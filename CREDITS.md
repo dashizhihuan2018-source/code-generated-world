@@ -12,7 +12,7 @@
 - SHA-256　`55357bd879e4e4aac44f05952fe631e71fb0938cf77df1b191c8a50319dddfe3`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 旧货摊便携电影摄影机
 
@@ -26,7 +26,7 @@
 - SHA-256　`b759120213f88db552594d6c3f4523eb2cf8867409ac98b8aaaaccbf7a13ed99`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/vintage_video_camera/vintage_video_camera_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 玻璃公交候车亭
 
@@ -40,7 +40,7 @@
 - SHA-256　`b7dbccbd5a8ecc0508bb68c3a3e0b1cbd44aad6cd40a45ea6d685a1e32d47a1d`
 - [可编辑源件](https://grab3d.com/dl/bus-stop-shelter/bus-stop-shelter.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 钢木步道长椅
 
@@ -54,7 +54,7 @@
 - SHA-256　`fb7d2ca121c2171b103313ba76ec1d0253ec5d6d03584e41f7ebf0717501754e`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/modular_street_seating/modular_street_seating_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 玻璃罩街灯
 
@@ -68,7 +68,7 @@
 - SHA-256　`c75035004303cbbd7139e18492d92ab329cc20844d7fb64a7047e694be589cc9`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/street_lamp_01/street_lamp_01_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 旧漆铸铁消防栓
 
@@ -82,7 +82,7 @@
 - SHA-256　`2e53d2e636b69c0c3edd8d23c56163954c65975b240f653d774e7aa1baaef4d6`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/fire_hydrant/fire_hydrant_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 混凝土道路隔离墩
 
@@ -96,7 +96,7 @@
 - SHA-256　`e2ccf9b8f36db9e1067c774a718e66567c64cc04a0b5dfcad19f4a8fd700736a`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/concrete_road_barrier/concrete_road_barrier_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 壁挂公共电话
 
@@ -110,7 +110,7 @@
 - SHA-256　`d977ee301f07f74a484620757bc79ee14241f40651aacc5de65e1131f9c20bcc`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/korean_public_payphone_01/korean_public_payphone_01_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 带盖锈蚀金属垃圾桶
 
@@ -124,7 +124,7 @@
 - SHA-256　`68f05bc3c2621a4458d6e8a73cca21986f2c23851985ddd11dfaee200db7f90a`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/metal_trash_can/metal_trash_can_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 铸铁给水井盖
 
@@ -138,7 +138,7 @@
 - SHA-256　`eb83445fe7c4749d2b1b216eb01cfeb5721588dfeb1b0aa46a45181e9472890d`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/water_manhole_cover/water_manhole_cover_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 街边公用设备箱
 
@@ -152,7 +152,7 @@
 - SHA-256　`03e708e27a7ff357e4a8ff10a1a060e9b7e4e0cde58665d4086ac3567f3de36e`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/utility_box_01/utility_box_01_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 风化木花箱
 
@@ -166,7 +166,7 @@
 - SHA-256　`b7d31ad1b60c31825c397b382079b282c88282bf28dc8668e76ce80ca2805a42`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/planter_box_01/planter_box_01_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 店前立式黑板
 
@@ -180,7 +180,7 @@
 - SHA-256　`82cf65347084a3ea36d8c4adbe6608388b7536641f7deb206206e8f88022f79e`
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/standing_chalkboard_01/standing_chalkboard_01_2k.blend)
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
 
 # 码头棱镜灯
 
@@ -191,6 +191,6 @@
 - 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
 - [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/generators/harbor-light/generate.py)
 - 处理　原创程序生成。
-- SHA-256　`8420f5b6a837996f6b6550cb29b43c130fcb895f3e37576f6ba67e2938c4b1b1`
+- SHA-256　`750c0e0a9c6ca4efbb52876c401e29d0a6a426b4fe609e46831d064579ee75ab`
 
-[分类制作记录](../guide/props.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/props.md)
