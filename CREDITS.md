@@ -143,19 +143,6 @@
 
 [分类制作记录](../guide/weather.md)
 
-# 风切浪花云
-
-连续云带上卷出四道逐渐收尖的浪峰，浪心保留空隙。
-
-- 素材 ID `weather-hq-shear-billows`
-- 作者或数据提供方　代码生成世界 contributors（云形）；JangaFX（三维密度细节）
-- 使用许可　[MIT；原始体积 CC0-1.0](https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4)
-- [原作或数据记录](https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_01_variant_0000.vdb)
-- 处理　由所列来源重建三维几何与表面材质。
-- SHA-256　`25bcfdea5b3afec919f0ac06136014b3ef81d8824551941bd71242ee6f5f6470`
-
-[分类制作记录](../guide/weather.md)
-
 # 高空纤丝卷云
 
 多束细丝沿剪切方向斜伸、分叉，横向观察可见丝带前后错层。
