@@ -6,7 +6,7 @@ on:
         description: Model family
         required: true
         type: choice
-        options: [trees, vehicles, people, props, weather, water, animals, buildings, roads]
+        options: [trees, vehicles, people, props, weather, water, animals, buildings, roads, portal]
       revision:
         description: Expected Git commit (40 hex digits)
         required: true
@@ -33,17 +33,17 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$REVISION" =~ ^[0-9a-f]{40}$ && "$DIGEST" =~ ^[0-9a-f]{64}$ ]]
-          case "$CATEGORY" in trees|vehicles|people|props|weather|water|animals|buildings|roads) ;; *) exit 2 ;; esac
+          case "$CATEGORY" in trees|vehicles|people|props|weather|water|animals|buildings|roads) BRANCH="models-$CATEGORY" ;; portal) BRANCH=main ;; *) exit 2 ;; esac
           mkdir "$RUNNER_TEMP/parts"
           cd "$RUNNER_TEMP/parts"
           gh release download atlas-transfer --repo "$GITHUB_REPOSITORY" --pattern "$CATEGORY-$REVISION.*"
           cat "$CATEGORY-$REVISION".* > "$RUNNER_TEMP/assets.bundle"
           echo "$DIGEST  $RUNNER_TEMP/assets.bundle" | sha256sum --check -
           cd "$GITHUB_WORKSPACE"
-          if git ls-remote --exit-code origin "refs/heads/models-$CATEGORY" >/dev/null; then
-            git fetch --no-tags origin "refs/heads/models-$CATEGORY:refs/remotes/origin/models-$CATEGORY"
+          if git ls-remote --exit-code origin "refs/heads/$BRANCH" >/dev/null; then
+            git fetch --no-tags origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
           fi
           git bundle verify "$RUNNER_TEMP/assets.bundle"
-          git fetch "$RUNNER_TEMP/assets.bundle" "refs/heads/models-$CATEGORY:refs/remotes/imported/models-$CATEGORY"
-          test "$(git rev-parse "refs/remotes/imported/models-$CATEGORY")" = "$REVISION"
-          git push origin "$REVISION:refs/heads/models-$CATEGORY"
+          git fetch "$RUNNER_TEMP/assets.bundle" "refs/heads/$BRANCH:refs/remotes/imported/$BRANCH"
+          test "$(git rev-parse "refs/remotes/imported/$BRANCH")" = "$REVISION"
+          git push origin "$REVISION:refs/heads/$BRANCH"
