@@ -1,0 +1,27 @@
+{
+  "id": "herringbone_pavement",
+  "author": "Charlotte Baglioni",
+  "url": "https://polyhaven.com/a/herringbone_pavement",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    1999.9996423721313,
+    1999.9996423721313
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 3796204,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/herringbone_pavement/herringbone_pavement_diff_2k.jpg",
+      "md5": "7ffdee19c0faa074828b4175cccb86f6"
+    },
+    "nor_gl": {
+      "size": 4225006,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/herringbone_pavement/herringbone_pavement_nor_gl_2k.jpg",
+      "md5": "683414aa7cbb22443d3712896e61ca0f"
+    },
+    "arm": {
+      "size": 3152961,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/herringbone_pavement/herringbone_pavement_arm_2k.jpg",
+      "md5": "384d9631186cc8f78105b18a4c785ed8"
+    }
+  }
+}

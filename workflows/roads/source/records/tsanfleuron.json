@@ -1,0 +1,27 @@
+{
+  "id": "tsanfleuron",
+  "name": "灿弗勒龙 · 岩溶地表",
+  "subtype": "terrain",
+  "span_m": 176,
+  "center_east_north_m": [
+    2584911,
+    1130686
+  ],
+  "crs": "EPSG:2056",
+  "elevation_range_m": [
+    2554.124755859375,
+    2745.147705078125
+  ],
+  "height_grid": [
+    353,
+    353
+  ],
+  "color_grid": [
+    1760,
+    1760
+  ],
+  "dtm": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2025_2584-1130/swissalti3d_2025_2584-1130_0.5_2056_5728.tif",
+  "ortho": "https://data.geo.admin.ch/ch.swisstopo.swissimage-dop10/swissimage-dop10_2023_2584-1130/swissimage-dop10_2023_2584-1130_0.1_2056.tif",
+  "dtm_item": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2025_2584-1130",
+  "ortho_item": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissimage-dop10/items/swissimage-dop10_2023_2584-1130"
+}

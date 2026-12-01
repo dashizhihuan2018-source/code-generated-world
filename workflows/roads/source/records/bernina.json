@@ -1,0 +1,27 @@
+{
+  "id": "bernina",
+  "name": "伯尔尼纳 · 高山岩坡",
+  "subtype": "terrain",
+  "span_m": 190,
+  "center_east_north_m": [
+    2790267,
+    1139904
+  ],
+  "crs": "EPSG:2056",
+  "elevation_range_m": [
+    3583.026123046875,
+    3835.74658203125
+  ],
+  "height_grid": [
+    381,
+    381
+  ],
+  "color_grid": [
+    1900,
+    1900
+  ],
+  "dtm": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2023_2790-1139/swissalti3d_2023_2790-1139_0.5_2056_5728.tif",
+  "ortho": "https://data.geo.admin.ch/ch.swisstopo.swissimage-dop10/swissimage-dop10_2025_2790-1139/swissimage-dop10_2025_2790-1139_0.1_2056.tif",
+  "dtm_item": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2023_2790-1139",
+  "ortho_item": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissimage-dop10/items/swissimage-dop10_2025_2790-1139"
+}

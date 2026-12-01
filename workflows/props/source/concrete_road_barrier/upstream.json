@@ -1,0 +1,61 @@
+{
+  "model": {
+    "include": {
+      "textures/concrete_road_barrier_arm_2k.jpg": {
+        "size": 2515448,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_arm_2k.jpg",
+        "md5": "ffad687f9d20a42036b6fbc61be26d82"
+      },
+      "textures/concrete_road_barrier_diff_2k.jpg": {
+        "size": 3189621,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_diff_2k.jpg",
+        "md5": "5d91066d8c6fc417a4090110839c282e"
+      },
+      "textures/concrete_road_barrier_nor_gl_2k.jpg": {
+        "size": 3888469,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_nor_gl_2k.jpg",
+        "md5": "e9837d7752eda58f46a01145538e3e22"
+      },
+      "concrete_road_barrier.bin": {
+        "size": 1374016,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/concrete_road_barrier/concrete_road_barrier.bin",
+        "md5": "f256cb4d2bd9e5623b062502605dfcf2"
+      }
+    },
+    "size": 2868,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/concrete_road_barrier/concrete_road_barrier_2k.gltf",
+    "md5": "2e769dcaa61d9bf95e655d49c4abeafb"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/concrete_road_barrier_disp_2k.png": {
+          "size": 6331501,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/concrete_road_barrier/concrete_road_barrier_disp_2k.png",
+          "md5": "0c22b9dbaa9f78b39f996000ca200d95"
+        },
+        "textures/concrete_road_barrier_diff_2k.jpg": {
+          "size": 3189621,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_diff_2k.jpg",
+          "md5": "5d91066d8c6fc417a4090110839c282e"
+        },
+        "textures/concrete_road_barrier_nor_gl_2k.exr": {
+          "size": 8231792,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/concrete_road_barrier/concrete_road_barrier_nor_gl_2k.exr",
+          "md5": "dbf41526ccb95f168c835ff5cc88c4ee"
+        },
+        "textures/concrete_road_barrier_rough_2k.exr": {
+          "size": 2123274,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/concrete_road_barrier/concrete_road_barrier_rough_2k.exr",
+          "md5": "74fa227e693642cf1b1b784e3fe93eeb"
+        }
+      },
+      "size": 2597594,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/concrete_road_barrier/concrete_road_barrier_2k.blend",
+      "md5": "927f209ebb08ef548be7f11738f22207"
+    }
+  },
+  "author": "Amal Kumar",
+  "url": "https://polyhaven.com/a/concrete_road_barrier",
+  "license": "CC0-1.0"
+}

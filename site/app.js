@@ -1,0 +1,115 @@
+const $ = selector => document.querySelector(selector);
+const labels = {trees:'树木',vehicles:'车辆',people:'人物',props:'街道配景',weather:'天气',water:'水体',animals:'动物',buildings:'建筑',roads:'道路与地形'};
+const repository = 'https://github.com/dashizhihuan2018-source/code-generated-world';
+const sourceNames = {generated:'原创生成',collected:'作者原作',derived:'数据重建'};
+let catalog = [], category = '', selected, studio, object, frame, generation = 0;
+function el(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+for (const [value,label] of Object.entries({'':'全部', ...labels})) {
+  const button = el('button',label);
+  button.onclick = () => {category=value;render();};
+  button.dataset.value = value;
+  $('#categories').append(button);
+}
+function render() {
+  const query = $('input[type=search]').value.trim().toLowerCase();
+  const source = $('#source').value;
+  const items = catalog.filter(a => (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (!source || a.origin===source) &&
+    [a.id,a.name,a.description,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
+  $('#count').textContent = items.length ? items.length + ($('#closeOnly').checked?' 件近景推荐':' 件素材')+' · 全库 '+catalog.length+' 件' : '没有匹配的素材，可清除搜索、切换分类或取消近景筛选。';
+  $('#categories').querySelectorAll('button').forEach(b => {
+    const active=b.dataset.value===category;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active);
+  });
+  $('#grid').replaceChildren(...items.map((a,i) => {
+    const card = el('button',null,'card');
+    const art = el('span',null,'art'), img = el('img');
+    img.src = a.preview; img.alt = ''; img.loading = i<4?'eager':'lazy';
+    art.append(img,el('span',sourceNames[a.origin],'type'));
+    const head = el('span',null,'cardhead');
+    head.append(el('strong',a.name),el('small',labels[a.category]+' / '+a.format));
+    card.append(art,head,el('span',a.description,'summary'));
+    card.onclick = () => inspect(a);
+    return card;
+  }));
+}
+function inspect(asset) {
+  selected = asset;
+  $('#kind').textContent=labels[asset.category]+' / '+sourceNames[asset.origin];
+  $('#name').textContent=asset.name;$('#desc').textContent=asset.description;
+  $('#detailpic').hidden=!asset.detail;$('#detailpic').textContent='查看局部';
+  $('#poster').src=asset.preview;$('#poster').alt=asset.name+'模型渲染';
+  const specs = [['素材 ID',asset.id],['格式',asset.format+' · '+(asset.bytes/1048576).toFixed(1)+' MiB']];
+  if(asset.triangles) specs.push(['三角面',asset.triangles.toLocaleString()]);
+  if(asset.imageCount)specs.push(['内嵌图像',asset.imageCount+' 张']);
+  if(asset.maxTexture) specs.push(['最大贴图边长',asset.maxTexture+' px']);
+  if(asset.use)specs.push(['适用镜头',asset.use]);
+  if(asset.review)specs.push(['实渲复核',asset.review]);
+  if(asset.viewNote)specs.push(['观察',asset.viewNote]);
+  specs.push(['作者',asset.author],['许可',asset.license]);
+  $('#spec').replaceChildren(...specs.flatMap(([key,value]) => [el('dt',key),el('dd',String(value))]));
+  $('#download').href=asset.file;$('#download').textContent='下载 '+asset.format;
+  $('#extras').replaceChildren();
+  for (const [url,label] of [[asset.sourceArchive,'下载重建源包'],[asset.editor,'作者编辑源件']]) {
+    if(!url)continue;
+    const link=el('a',label+' ↗','ref');link.href=url;link.target='_blank';link.rel='noopener';$('#extras').append(link);
+  }
+  $('#ref').href=asset.url;$('#ref').target='_blank';$('#ref').rel='noopener';
+  $('#license').href='https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/'+asset.id+'.md';
+  $('#ref').textContent='原始来源 ↗';
+  $('#poster').hidden=false;$('#canvas').hidden=true;$('#view').hidden=false;$('#status').textContent='';
+  $('#detail').showModal();
+}
+async function preview() {
+  const revision = ++generation;
+  try {
+    const asset=selected;
+    $('#status').textContent='正在读取 '+asset.format+' 模型…';
+    const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js'),import('./vendor/viewer-tools.js')]);
+    const next = asset.volume ? await (await import('./volume.js')).loadVolume(asset.volume)
+      : (await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(asset.file)).scene;
+    if (revision!==generation) {disposeObject(next);return;}
+    studio ??= makeStudio($('#canvas'),{interactive:true});
+    if(object)disposeObject(object);
+    object=next;await studio.environmentReady;
+    if(revision!==generation)return;
+    $('#poster').hidden=true;$('#canvas').hidden=false;$('#view').hidden=true;$('#detailpic').hidden=true;
+    studio.show(object,{background:asset.volume?'#63819d':'#d6d7cf',shadows:!asset.volume,direction:asset.direction});
+    $('#status').textContent='拖动旋转，滚轮或双指缩放。';
+    
+    cancelAnimationFrame(frame);
+    function draw(t) {
+      const stage=$('.stage'), ratio=Math.min(2,window.devicePixelRatio || 1);
+      const w=Math.max(1,Math.round(stage.clientWidth*ratio)),h=Math.max(1,Math.round(stage.clientHeight*ratio));
+      if ($('#canvas').width!==w || $('#canvas').height!==h) studio.resize(w,h);
+      studio.draw();frame=requestAnimationFrame(draw);
+    }
+    frame=requestAnimationFrame(draw);
+  } catch (e) {if(revision===generation)$('#status').textContent='预览未能打开。'+e.message;}
+}
+$('#detail').addEventListener('close',async () => {
+  ++generation;cancelAnimationFrame(frame);
+  const previous=object;object=null;
+  if(previous)(await import('./studio.js')).disposeObject(previous);
+});
+$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close();});
+$('#detailpic').onclick=()=>{const zoom=$('#detailpic').textContent==='查看局部';$('#poster').src=zoom?selected.detail:selected.preview;$('#detailpic').textContent=zoom?'查看全貌':'查看局部';};
+$('#close').onclick=()=>$('#detail').close();$('#view').onclick=preview;
+async function copy(text) {
+  try {await navigator.clipboard.writeText(text);$('#status').textContent='已复制。安装和使用说明见「接入新项目」。';}
+  catch {$('#status').textContent=text;}
+}
+$('#copy').onclick=()=>copy(selected.format==='VDB'
+  ? "from world import add_to_blender\nadd_to_blender('"+selected.id+"')"
+  : "import { loadAsset } from 'code-generated-world';\nconst { scene: model } = await loadAsset('"+selected.id+"');\nscene.add(model);");
+$('#command').onclick=()=>copy("curl -fL '"+selected.file+"' -o '"+selected.id+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
+$('#closeOnly').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
+try {
+  const response=await fetch('./catalog.json');
+  if (!response.ok) throw new Error(response.status);
+  catalog=await response.json();
+  render();
+}catch(e){$('#count').textContent='素材目录加载失败，请刷新页面。';}

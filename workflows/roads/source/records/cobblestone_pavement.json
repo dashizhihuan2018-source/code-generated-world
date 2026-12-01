@@ -1,0 +1,27 @@
+{
+  "id": "cobblestone_pavement",
+  "author": "Charlotte Baglioni",
+  "url": "https://polyhaven.com/a/cobblestone_pavement",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    2500,
+    2500
+  ],
+  "files": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_pavement/cobblestone_pavement_diff_2k.jpg",
+      "md5": "7e1a36a54633669eb8a0f53dfee3683c",
+      "size": 3437228
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_pavement/cobblestone_pavement_nor_gl_2k.jpg",
+      "md5": "f42cf901d5d00d9c14b309b32266f0f2",
+      "size": 2724539
+    },
+    "arm": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_pavement/cobblestone_pavement_arm_2k.jpg",
+      "md5": "108b924ff708e4b5f998ced9d466194b",
+      "size": 1718347
+    }
+  }
+}

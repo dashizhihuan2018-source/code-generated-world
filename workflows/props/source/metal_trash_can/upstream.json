@@ -1,0 +1,96 @@
+{
+  "model": {
+    "include": {
+      "textures/metal_trash_can_arm_2k.jpg": {
+        "size": 2756651,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_arm_2k.jpg",
+        "md5": "635558bf6d3c32ff8c81727cb5c83414"
+      },
+      "textures/metal_trash_can_rust_diff_2k.jpg": {
+        "size": 2716140,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_rust_diff_2k.jpg",
+        "md5": "92ff88b0455c0d8d2e234727e2b494a7"
+      },
+      "textures/metal_trash_can_rust_arm_2k.jpg": {
+        "size": 2270609,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_rust_arm_2k.jpg",
+        "md5": "531274b720ddc1b7ef2e94d3c2acb2fe"
+      },
+      "textures/metal_trash_can_diff_2k.jpg": {
+        "size": 2073937,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_diff_2k.jpg",
+        "md5": "9320eaea1cad31ba288ead643aa13a2a"
+      },
+      "metal_trash_can.bin": {
+        "size": 378288,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_trash_can/metal_trash_can.bin",
+        "md5": "fbde1679a66ea644223b97ebc8336a77"
+      },
+      "textures/metal_trash_can_rust_nor_gl_2k.jpg": {
+        "size": 4229931,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_rust_nor_gl_2k.jpg",
+        "md5": "4c6cbca1e0d276f7206d94708ecec624"
+      },
+      "textures/metal_trash_can_nor_gl_2k.jpg": {
+        "size": 3034809,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_nor_gl_2k.jpg",
+        "md5": "a2a82099a9f7330a852047a24b1dcabe"
+      }
+    },
+    "size": 15481,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/metal_trash_can/metal_trash_can_2k.gltf",
+    "md5": "f6089fb6e3a6e56c1671bc0a3a2da13b"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/metal_trash_can_rust_metal_2k.png": {
+          "size": 8198068,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/metal_trash_can/metal_trash_can_rust_metal_2k.png",
+          "md5": "03207ff24c2e59f45fdc3cf9fe0aa2d4"
+        },
+        "textures/metal_trash_can_rust_nor_gl_2k.png": {
+          "size": 21149372,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/metal_trash_can/metal_trash_can_rust_nor_gl_2k.png",
+          "md5": "98a617fbc6c7ba782161a280d7e91396"
+        },
+        "textures/metal_trash_can_diff_2k.jpg": {
+          "size": 2073937,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_diff_2k.jpg",
+          "md5": "9320eaea1cad31ba288ead643aa13a2a"
+        },
+        "textures/metal_trash_can_rough_2k.exr": {
+          "size": 2134564,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/metal_trash_can/metal_trash_can_rough_2k.exr",
+          "md5": "ffc846eb07e3279c7ba2a238ff8e941b"
+        },
+        "textures/metal_trash_can_metal_2k.exr": {
+          "size": 3080586,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/metal_trash_can/metal_trash_can_metal_2k.exr",
+          "md5": "df1d1ff53a5b27b6c867234ba74ac72c"
+        },
+        "textures/metal_trash_can_rust_rough_2k.png": {
+          "size": 5394566,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/metal_trash_can/metal_trash_can_rust_rough_2k.png",
+          "md5": "38ff885b5fbd8f3a69b9ecb6fa187c17"
+        },
+        "textures/metal_trash_can_nor_gl_2k.exr": {
+          "size": 6626127,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/metal_trash_can/metal_trash_can_nor_gl_2k.exr",
+          "md5": "554563cf506687130b9006d81ce9db99"
+        },
+        "textures/metal_trash_can_rust_diff_2k.png": {
+          "size": 18486848,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/metal_trash_can/metal_trash_can_rust_diff_2k.png",
+          "md5": "8fba8dff301df0eeeb56f53ca4fdf6a5"
+        }
+      },
+      "size": 417892,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/metal_trash_can/metal_trash_can_2k.blend",
+      "md5": "312fe44fe1f4603d5591e5f427ba4ec8"
+    }
+  },
+  "author": "GurJas Studios",
+  "url": "https://polyhaven.com/a/metal_trash_can",
+  "license": "CC0-1.0"
+}

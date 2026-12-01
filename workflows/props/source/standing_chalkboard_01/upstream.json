@@ -1,0 +1,96 @@
+{
+  "model": {
+    "include": {
+      "textures/standing_chalkboard_01_board_nor_gl_2k.jpg": {
+        "size": 701314,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_chalkboard_01/standing_chalkboard_01_board_nor_gl_2k.jpg",
+        "md5": "5f9a224632855978330481285de9df9e"
+      },
+      "textures/standing_chalkboard_01_board_arm_2k.jpg": {
+        "size": 1741020,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_chalkboard_01/standing_chalkboard_01_board_arm_2k.jpg",
+        "md5": "a7936bdf1e9963e5464c4338bba4f39c"
+      },
+      "standing_chalkboard_01.bin": {
+        "size": 100120,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/standing_chalkboard_01/standing_chalkboard_01.bin",
+        "md5": "cd6fb01779de556d67b5a1040713e10c"
+      },
+      "textures/standing_chalkboard_01_frame_nor_gl_2k.jpg": {
+        "size": 2113127,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_chalkboard_01/standing_chalkboard_01_frame_nor_gl_2k.jpg",
+        "md5": "9d4ff6db3b37b97810faa956c23fe538"
+      },
+      "textures/standing_chalkboard_01_frame_diff_2k.jpg": {
+        "size": 2012704,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_chalkboard_01/standing_chalkboard_01_frame_diff_2k.jpg",
+        "md5": "8a56760df94843405d0610ff7dab0de9"
+      },
+      "textures/standing_chalkboard_01_frame_arm_2k.jpg": {
+        "size": 2308599,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_chalkboard_01/standing_chalkboard_01_frame_arm_2k.jpg",
+        "md5": "505253eade6a307400990f947611e9ea"
+      },
+      "textures/standing_chalkboard_01_board_diff_2k.jpg": {
+        "size": 540295,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_chalkboard_01/standing_chalkboard_01_board_diff_2k.jpg",
+        "md5": "ab59432b802cf7ff0c339fbfaa4047ee"
+      }
+    },
+    "size": 5145,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/standing_chalkboard_01/standing_chalkboard_01_2k.gltf",
+    "md5": "68e21daae4f419fada67f338f5433770"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/standing_chalkboard_01_frame_nor_gl_2k.png": {
+          "size": 15179180,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/standing_chalkboard_01/standing_chalkboard_01_frame_nor_gl_2k.png",
+          "md5": "125636248f6bca16e4648869072efd54"
+        },
+        "textures/standing_chalkboard_01_board_metal_2k.png": {
+          "size": 50729,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/standing_chalkboard_01/standing_chalkboard_01_board_metal_2k.png",
+          "md5": "84e124084fa9916507e7760d2d0ee732"
+        },
+        "textures/standing_chalkboard_01_frame_diff_2k.png": {
+          "size": 17179948,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/standing_chalkboard_01/standing_chalkboard_01_frame_diff_2k.png",
+          "md5": "b93536627e9c1eec524aa930a5e4aa08"
+        },
+        "textures/standing_chalkboard_01_board_diff_2k.png": {
+          "size": 4080010,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/standing_chalkboard_01/standing_chalkboard_01_board_diff_2k.png",
+          "md5": "9ebd9426fc228e0cf20ee1a68315a80d"
+        },
+        "textures/standing_chalkboard_01_board_rough_2k.png": {
+          "size": 4111687,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/standing_chalkboard_01/standing_chalkboard_01_board_rough_2k.png",
+          "md5": "6ff5c9a6bcc5f9dcbcca576e1477ec0c"
+        },
+        "textures/standing_chalkboard_01_frame_metal_2k.png": {
+          "size": 294620,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/standing_chalkboard_01/standing_chalkboard_01_frame_metal_2k.png",
+          "md5": "4a0182f5ca803248d5f5a742fece07bf"
+        },
+        "textures/standing_chalkboard_01_board_nor_gl_2k.png": {
+          "size": 4716855,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/standing_chalkboard_01/standing_chalkboard_01_board_nor_gl_2k.png",
+          "md5": "c127cb05f9cc3ecf5d9cd477f9224616"
+        },
+        "textures/standing_chalkboard_01_frame_rough_2k.png": {
+          "size": 5295711,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/standing_chalkboard_01/standing_chalkboard_01_frame_rough_2k.png",
+          "md5": "b90f5537a1e0401e1d2af0547f2c042f"
+        }
+      },
+      "size": 153644,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/standing_chalkboard_01/standing_chalkboard_01_2k.blend",
+      "md5": "b2def7b67a9431394422b13ff192e8f2"
+    }
+  },
+  "author": "ParzivalCG",
+  "url": "https://polyhaven.com/a/standing_chalkboard_01",
+  "license": "CC0-1.0"
+}

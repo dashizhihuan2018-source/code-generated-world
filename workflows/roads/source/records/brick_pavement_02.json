@@ -1,0 +1,27 @@
+{
+  "id": "brick_pavement_02",
+  "author": "Charlotte Baglioni",
+  "url": "https://polyhaven.com/a/brick_pavement_02",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    2000,
+    2000
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 3883116,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_pavement_02/brick_pavement_02_diff_2k.jpg",
+      "md5": "84c27615eb81a6b7c2c60bcdebb04ab7"
+    },
+    "nor_gl": {
+      "size": 4341100,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_pavement_02/brick_pavement_02_nor_gl_2k.jpg",
+      "md5": "5f878cb6e9ea226500b18b979f62bc6e"
+    },
+    "arm": {
+      "size": 2955711,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_pavement_02/brick_pavement_02_arm_2k.jpg",
+      "md5": "3bff5178188ed5b0d4293e55b73f1fd2"
+    }
+  }
+}

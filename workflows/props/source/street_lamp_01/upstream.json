@@ -1,0 +1,66 @@
+{
+  "model": {
+    "include": {
+      "textures/street_lamp_01_nor_gl_2k.jpg": {
+        "size": 1827395,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/street_lamp_01/street_lamp_01_nor_gl_2k.jpg",
+        "md5": "b847bb892a00d30f516176fcfef54cb6"
+      },
+      "textures/street_lamp_01_diff_2k.jpg": {
+        "size": 993834,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/street_lamp_01/street_lamp_01_diff_2k.jpg",
+        "md5": "7487f2ca1deee8f1fcaaaaadaa6dade0"
+      },
+      "textures/street_lamp_01_arm_2k.jpg": {
+        "size": 2332682,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/street_lamp_01/street_lamp_01_arm_2k.jpg",
+        "md5": "f13fca31be6fda9b1444e36a866c0860"
+      },
+      "street_lamp_01.bin": {
+        "size": 748908,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/street_lamp_01/street_lamp_01.bin",
+        "md5": "324bc6295e3962322514ddcfc7037b23"
+      }
+    },
+    "size": 6419,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/street_lamp_01/street_lamp_01_2k.gltf",
+    "md5": "c3f9bdf69e98a0dc325aef79f9aca17c"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/street_lamp_01_nor_gl_2k.exr": {
+          "size": 4006012,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/street_lamp_01/street_lamp_01_nor_gl_2k.exr",
+          "md5": "0f3295229d1b2f209f3f6e166cba5284"
+        },
+        "textures/street_lamp_01_opacity_2k.png": {
+          "size": 793855,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/street_lamp_01/street_lamp_01_opacity_2k.png",
+          "md5": "f5625a7c2ff02c5313be1739ebed697a"
+        },
+        "textures/street_lamp_01_rough_2k.exr": {
+          "size": 2198841,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/street_lamp_01/street_lamp_01_rough_2k.exr",
+          "md5": "8a19e29837154af63f148050567ca7be"
+        },
+        "textures/street_lamp_01_metal_2k.exr": {
+          "size": 1070239,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/street_lamp_01/street_lamp_01_metal_2k.exr",
+          "md5": "a9648a82c0897ca8a848835513268439"
+        },
+        "textures/street_lamp_01_diff_2k.jpg": {
+          "size": 993834,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/street_lamp_01/street_lamp_01_diff_2k.jpg",
+          "md5": "7487f2ca1deee8f1fcaaaaadaa6dade0"
+        }
+      },
+      "size": 793423,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/street_lamp_01/street_lamp_01_2k.blend",
+      "md5": "3a7370921587c058db37066adf2bf990"
+    }
+  },
+  "author": "Josh Dean",
+  "url": "https://polyhaven.com/a/street_lamp_01",
+  "license": "CC0-1.0"
+}

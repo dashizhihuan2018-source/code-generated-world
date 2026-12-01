@@ -1,0 +1,869 @@
+[
+  {
+    "id": "buildings-hq-berlin-shopfront",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 97118,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 13514260,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -1.3666842552021912,
+      6.938893903907228e-18,
+      -5.224533552538545
+    ],
+    "boundMax": [
+      1.3666842552021912,
+      3.3021472414319315,
+      5.224533552538545
+    ]
+  },
+  {
+    "id": "buildings-hq-stieff-silver",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 999418,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 44436040,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -31.44640350341797,
+      0,
+      -27.594918251037598
+    ],
+    "boundMax": [
+      31.44640350341797,
+      22.68434405326844,
+      27.594918251037598
+    ]
+  },
+  {
+    "id": "buildings-hq-obozerskaya-station",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 200238,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 8038504,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -13.847614585476489,
+      4.440892098500626e-16,
+      -9.337159561010292
+    ],
+    "boundMax": [
+      13.847614585476492,
+      15.209340747245662,
+      9.33715956101029
+    ]
+  },
+  {
+    "id": "buildings-hq-halikko-windmill",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 572790,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 25942344,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -7.770904779434204,
+      0,
+      -6.559370517730713
+    ],
+    "boundMax": [
+      7.770904779434204,
+      12.130335391964765,
+      6.559370517730713
+    ]
+  },
+  {
+    "id": "buildings-hq-zubrnice-chapel",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 500000,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 20112040,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -2.779573807073348,
+      1.1102230246251565e-16,
+      -3.846042793883271
+    ],
+    "boundMax": [
+      2.779573807073348,
+      7.494929277365828,
+      3.846042793883271
+    ]
+  },
+  {
+    "id": "buildings-hq-kizhi-lazarus",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 100700,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 6302100,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -5.791048356088625,
+      2.220446049250313e-16,
+      -3.2197723739695654
+    ],
+    "boundMax": [
+      5.791048356088625,
+      8.775533833165962,
+      3.2197723739695663
+    ]
+  },
+  {
+    "id": "buildings-hq-kokura-keep",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 1460392,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 54730924,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -73.9493585791015,
+      0,
+      -73.20438797949215
+    ],
+    "boundMax": [
+      73.9493585791015,
+      83.31563468115236,
+      73.20438797949215
+    ]
+  },
+  {
+    "id": "buildings-hq-clifton-valve-house",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 894676,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 54265800,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -19.653892517089844,
+      0,
+      -21.718111991882324
+    ],
+    "boundMax": [
+      19.653892517089844,
+      23.69402885437012,
+      21.718111991882324
+    ]
+  },
+  {
+    "id": "buildings-hq-seven-foot-knoll",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 994652,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 43950668,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -11.949098110198975,
+      0,
+      -12.346343040466309
+    ],
+    "boundMax": [
+      11.949098110198975,
+      15.311125755310055,
+      12.346343040466309
+    ]
+  },
+  {
+    "id": "buildings-hq-caer-gai-house",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 999999,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 45386940,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -12.654256280501077,
+      0,
+      -8.835542290313848
+    ],
+    "boundMax": [
+      12.654256280501077,
+      6.787521985145607,
+      8.835542290313848
+    ]
+  },
+  {
+    "id": "buildings-hq-holbeach-chapel",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 999999,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 41957252,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -20.911672592163086,
+      -2.910938837522546e-16,
+      -11.386816024780273
+    ],
+    "boundMax": [
+      20.911672592163086,
+      39.81291198730468,
+      11.386816024780273
+    ]
+  },
+  {
+    "id": "buildings-hq-louhisaari-manor",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 663533,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 29223936,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -47.78036308288574,
+      0,
+      -50.328636169433594
+    ],
+    "boundMax": [
+      47.78036308288574,
+      35.57789278030396,
+      50.328636169433594
+    ]
+  },
+  {
+    "id": "buildings-hq-katowice-water-tower",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 932678,
+    "textureSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 41088648,
+    "sourceArchiveMatchesLFS": true,
+    "binChunkUnchanged": true,
+    "preview": [
+      1000,
+      720
+    ],
+    "boundMin": [
+      -13.346206635259502,
+      0,
+      -18.009780138557392
+    ],
+    "boundMax": [
+      13.346206635259502,
+      44.239410400390625,
+      18.00978013855736
+    ]
+  },
+  {
+    "id": "buildings-hq-carnegie-mansion",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 203807,
+    "textureSizes": [
+      [
+        2048,
+        1024
+      ],
+      [
+        646,
+        933
+      ],
+      [
+        1049,
+        1158
+      ],
+      [
+        1024,
+        512
+      ],
+      [
+        1024,
+        2048
+      ],
+      [
+        2048,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1536,
+        2531
+      ],
+      [
+        1024,
+        512
+      ],
+      [
+        256,
+        1024
+      ],
+      [
+        252,
+        261
+      ],
+      [
+        3480,
+        327
+      ],
+      [
+        512,
+        256
+      ],
+      [
+        387,
+        387
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        256
+      ],
+      [
+        1363,
+        460
+      ],
+      [
+        1363,
+        174
+      ],
+      [
+        2048,
+        512
+      ],
+      [
+        2048,
+        1024
+      ],
+      [
+        2048,
+        1024
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        64,
+        512
+      ],
+      [
+        2048,
+        2018
+      ],
+      [
+        746,
+        978
+      ],
+      [
+        1024,
+        2048
+      ],
+      [
+        2048,
+        512
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        256,
+        1024
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        306,
+        3041
+      ],
+      [
+        1024,
+        512
+      ],
+      [
+        4572,
+        440
+      ],
+      [
+        3576,
+        141
+      ],
+      [
+        2048,
+        1024
+      ],
+      [
+        1285,
+        796
+      ],
+      [
+        1024,
+        512
+      ],
+      [
+        512,
+        1024
+      ],
+      [
+        64,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        1024
+      ],
+      [
+        205,
+        836
+      ],
+      [
+        436,
+        1526
+      ],
+      [
+        1024,
+        2048
+      ],
+      [
+        2048,
+        512
+      ],
+      [
+        1315,
+        2048
+      ],
+      [
+        2048,
+        64
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        684,
+        854
+      ],
+      [
+        924,
+        1024
+      ]
+    ],
+    "bytes": 21778160,
+    "preview": [
+      1100,
+      800
+    ],
+    "boundMin": [
+      -18.61049885160105,
+      0,
+      -28.768886645218586
+    ],
+    "boundMax": [
+      18.61049885160105,
+      24.00067619630022,
+      28.768886645218586
+    ],
+    "fourViews": "premium/buildings/previews/carnegie-mansion-four-views.webp",
+    "closeup": "premium/buildings/previews/carnegie-mansion-close.webp",
+    "additionalDetail": "premium/buildings/previews/carnegie-mansion-detail.webp",
+    "camera": {
+      "hero": {
+        "az": 125,
+        "el": 16
+      },
+      "close": {
+        "az": 95,
+        "el": 5,
+        "zoom": 3.8,
+        "fx": 0.53,
+        "fy": 0.59
+      },
+      "door": {
+        "az": 110,
+        "el": 4,
+        "zoom": 3,
+        "fx": 0.5,
+        "fy": 0.37
+      }
+    },
+    "fourViewAzimuthDegrees": [
+      25,
+      115,
+      205,
+      295
+    ],
+    "sourceSHA256": "bcabb3a9ce2702d683acbaa6ec57b71f10d7becd4b6e2128218f1eb1beb53960"
+  },
+  {
+    "id": "buildings-hq-point-of-pines-cabin",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 149997,
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bytes": 12393152,
+    "preview": [
+      1100,
+      800
+    ],
+    "boundMin": [
+      -3.4453489780426025,
+      0,
+      -3.407284736633301
+    ],
+    "boundMax": [
+      3.4453489780426025,
+      5.711754666641355,
+      3.407284736633301
+    ],
+    "fourViews": "premium/buildings/previews/point-of-pines-cabin-four-views.webp",
+    "closeup": "premium/buildings/previews/point-of-pines-cabin-close.webp",
+    "additionalDetail": "premium/buildings/previews/point-of-pines-cabin-detail.webp",
+    "camera": {
+      "hero": {
+        "az": 162,
+        "el": 13
+      },
+      "close": {
+        "az": 163,
+        "el": 4,
+        "zoom": 1.85,
+        "fx": 0.58,
+        "fy": 0.48
+      },
+      "gable": {
+        "az": 105,
+        "el": 8,
+        "zoom": 1.9,
+        "fx": 0.61,
+        "fy": 0.53
+      }
+    },
+    "fourViewAzimuthDegrees": [
+      25,
+      115,
+      205,
+      295
+    ],
+    "sourceSHA256": "38144c35f8de70fd42f7bd38899adffa01b92879225329162ff3ed64839cf0e6"
+  },
+  {
+    "id": "buildings-hq-west-yorkshire-stone-cottage",
+    "format": "glTF 2.0 binary",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 1464637,
+    "textureSizes": [],
+    "bytes": 59534332,
+    "preview": [
+      1100,
+      800
+    ],
+    "boundMin": [
+      -7.889589693384989,
+      -3.552713678800501e-15,
+      -5.081034801216301
+    ],
+    "boundMax": [
+      7.889589693384959,
+      6.978037805710064,
+      5.081034801216308
+    ],
+    "fourViews": "premium/buildings/previews/west-yorkshire-stone-cottage-four-views.webp",
+    "closeup": "premium/buildings/previews/west-yorkshire-stone-cottage-close.webp",
+    "additionalDetail": "premium/buildings/previews/west-yorkshire-stone-cottage-detail.webp",
+    "camera": {
+      "hero": {
+        "az": 115,
+        "el": 14
+      },
+      "close": {
+        "az": 114,
+        "el": 4,
+        "zoom": 2.8,
+        "fx": 0.49,
+        "fy": 0.46
+      },
+      "roof": {
+        "az": 115,
+        "el": 30,
+        "zoom": 3.1,
+        "fx": 0.55,
+        "fy": 0.66
+      }
+    },
+    "fourViewAzimuthDegrees": [
+      25,
+      115,
+      205,
+      295
+    ],
+    "sourceSHA256": "210b3380f4ec52e5fcdcb7c436ae96c8ef87d8c7214bfd62864738b426a13ea4"
+  }
+]

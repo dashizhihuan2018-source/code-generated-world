@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"../site/vendor/three.module.min.js"}}</script>
+<canvas></canvas><script type="module">
+import {studio,disposeObject} from '../site/studio.js';
+import {GLTFLoader,MeshoptDecoder} from '../site/vendor/viewer-tools.js';
+const canvas=document.querySelector('canvas'),engine=studio(canvas);
+const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+await engine.environmentReady;
+window.shot=async({file,background='#c7c9c0',direction=[1.5,.6,2],margin=1.08,width=900,height=640})=>{
+  const {scene}=await loader.loadAsync(file);
+  engine.show(scene,{background,direction,margin});
+  engine.resize(width,height);engine.draw();
+  const data=canvas.toDataURL('image/webp',.94).split(',')[1];
+  disposeObject(scene);
+  return data;
+};
+</script>

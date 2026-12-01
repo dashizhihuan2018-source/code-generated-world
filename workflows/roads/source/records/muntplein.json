@@ -1,0 +1,79 @@
+{
+  "id": "muntplein",
+  "name": "阿姆斯特丹 · 铸币广场南侧 Vijzelstraat",
+  "subtype": "road",
+  "span_m": 54,
+  "center_east_north_m": [
+    121385,
+    486652
+  ],
+  "crs": "EPSG:28992",
+  "elevation_range_m": [
+    0.42444998025894165,
+    2.328925132751465
+  ],
+  "height_grid": [
+    109,
+    109
+  ],
+  "color_grid": [
+    675,
+    675
+  ],
+  "ortho": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?service=WMS&request=GetMap&version=1.1.1&layers=2024_orthoHR&styles=&srs=EPSG%3A28992&bbox=121358.0%2C486625.0%2C121412.0%2C486679.0&width=675&height=675&format=image%2Fpng",
+  "dtm": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCoverage&version=1.0.0&coverage=dtm_05m&crs=EPSG%3A28992&bbox=121357.75%2C486624.75%2C121412.25%2C486679.25&width=109&height=109&format=GeoTIFF",
+  "footprints": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.89325933%2C52.36647802%2C4.89405755%2C52.36696664&limit=1000&f=json",
+  "source_ids": [
+    "G0363.28fdc4d704a842eb98fd54253b04cb95",
+    "G0363.ba92488551974c2bb5b62d7be566efc8",
+    "G0363.1a1385abf57e45b2b2f6fc6e7399a0da",
+    "G0363.5f000bef37d540efb85f6d306f8f50e3",
+    "G0363.a2877ea06df44d70968735cd740c1a7f",
+    "G0363.8ddd3550c0e14169a94416c6278b4a15",
+    "G0363.fe7b1a28fdf44777bed578d799646fb8",
+    "G0363.0557112e5f6443c5a639e5f9f30cee1a",
+    "G0363.269278ebe70e40fab8a65538e7686529",
+    "G0363.773710e5b1564c50b24da69f9711e386",
+    "G0363.c4e7f8b3c616491abd61081cd19d3b62",
+    "G0363.2a7faaa64b4c44a4915a3e97f28828fc",
+    "G0363.ca8ffb2d15c44a968902969eb02d743b",
+    "G0363.0c114853afaa46a992e5b87fae408dba",
+    "G0363.2d48a2e4b3854a09ae30e289855eae6e",
+    "G0363.0698d551f875482c874ae1fcc3f40ab1"
+  ],
+  "authorities": [
+    "G0363"
+  ],
+  "filled_fraction": 0.5892601632859187,
+  "detail_sources": {
+    "put": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/put/items?bbox=4.89325933%2C52.36647802%2C4.89405755%2C52.36696664&limit=1000&f=json",
+    "spoor": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/spoor/items?bbox=4.89325933%2C52.36647802%2C4.89405755%2C52.36696664&limit=1000&f=json",
+    "paal": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/paal/items?bbox=4.89325933%2C52.36647802%2C4.89405755%2C52.36696664&limit=1000&f=json"
+  },
+  "detail_ids": [
+    "G0363.3dc7869e54ff4c20acbf395ee525cf8f",
+    "G0363.4835d17c18ab4b1bbec1adae6b48a3e7",
+    "G0363.796aef27d7d0409a88185a47e3e4facf",
+    "G0363.c8706c9b42304c58b03a2df65a9ad5e6",
+    "G0363.0a2b0b9105054e7fa7f63c36e00e99ea",
+    "G0363.24862bb6b2c646c3879183018e2bcdb2",
+    "G0363.bc80b84aa15a4ec6a876e9b580dea874",
+    "G0363.d08eeafde3fa46b0bd45228578c803b1",
+    "G0363.d8849ed26ef54005816b9a2dbc64b09a",
+    "G0363.fad6455105734196a6b89fd42fa81514",
+    "G0363.5051d81a29c8448c8fdde80de025b933",
+    "G0363.d71a45e1492840b4b9a26a1cbbf6c9a0",
+    "G0363.1de479d589ea4195aeaa149d93a0a657",
+    "G0363.9f600dbbe40d4a4cb1dc671db8ac24d0"
+  ],
+  "landscape_sources": {
+    "begroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/begroeidterreindeel/items?bbox=4.89325933%2C52.36647802%2C4.89405755%2C52.36696664&limit=1000&f=json",
+    "ondersteunendwegdeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/ondersteunendwegdeel/items?bbox=4.89325933%2C52.36647802%2C4.89405755%2C52.36696664&limit=1000&f=json",
+    "onbegroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/onbegroeidterreindeel/items?bbox=4.89325933%2C52.36647802%2C4.89405755%2C52.36696664&limit=1000&f=json"
+  },
+  "landscape_ids": [
+    "G0363.5ba0e2d50385499297a37c210b42717d",
+    "G0363.2cd32b4fca6d4fd2922f7054cc7ec014",
+    "G0363.8aeb8c390e634711adeec624484bb545"
+  ]
+}

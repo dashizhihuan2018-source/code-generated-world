@@ -1,0 +1,41 @@
+{
+  "name": "考马湖 · 湖心岛浅滩",
+  "boundsLV95": [
+    2741554.4,
+    1187090.2,
+    2741686.4,
+    1187222.2
+  ],
+  "ground": [
+    {
+      "item": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2023_2741-1187",
+      "file": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2023_2741-1187/swissalti3d_2023_2741-1187_0.5_2056_5728.tif",
+      "epoch": "2023-01-01T00:00:00Z",
+      "sha256": "144498623e65f1e5f351f0a6fe9b21a3a2765195c1bcb7b9b44f989a94f14912"
+    }
+  ],
+  "surface": [
+    {
+      "item": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swisssurface3d-raster/items/swisssurface3d-raster_2020_2741-1187",
+      "file": "https://data.geo.admin.ch/ch.swisstopo.swisssurface3d-raster/swisssurface3d-raster_2020_2741-1187/swisssurface3d-raster_2020_2741-1187_0.5_2056_5728.tif",
+      "epoch": "2020-01-01T00:00:00Z",
+      "sha256": "05140058c24875e46f98487da31b67a147258f464b3453d3ad945121fd7ec04c"
+    }
+  ],
+  "outlines": [
+    {
+      "url": "https://vectortiles.geo.admin.ch/tiles/ch.swisstopo.base.vt/v1.0.0/14/8614/5774.pbf",
+      "sha256": "00a5894cb99620f250a5602d947e57fa4a446bd3c417baaaf4ed0f1f45ff2e0d"
+    },
+    {
+      "url": "https://vectortiles.geo.admin.ch/tiles/ch.swisstopo.base.vt/v1.0.0/14/8615/5774.pbf",
+      "sha256": "d4a11ac3e78e0392b53c65f739582b29efbde2c1d212f2c1c93cdcb958483e51"
+    }
+  ],
+  "orthophoto": {
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=ch.swisstopo.swissimage&STYLES=&SRS=EPSG%3A2056&BBOX=2741554.4%2C1187090.2%2C2741686.4%2C1187222.2&WIDTH=2048&HEIGHT=2048&FORMAT=image%2Fjpeg",
+    "sha256": "3b3f38de25f0a119ee9bc8d497d970afa7769d877fc69e315b4f912562d890a2"
+  },
+  "surveySHA256": "112762e531c5e9d162dfea791c3f86604e0ab5d41589dacf5a7bd01b383c2968",
+  "waterFraction": 0.7388
+}

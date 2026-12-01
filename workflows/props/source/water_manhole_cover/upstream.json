@@ -1,0 +1,61 @@
+{
+  "model": {
+    "include": {
+      "textures/water_manhole_cover_nor_gl_2k.jpg": {
+        "size": 4062229,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/water_manhole_cover/water_manhole_cover_nor_gl_2k.jpg",
+        "md5": "43f2e6e27fa22ceaa5889491a80864bc"
+      },
+      "water_manhole_cover.bin": {
+        "size": 202320,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/water_manhole_cover/water_manhole_cover.bin",
+        "md5": "5262562d69ba05d21228aec9f5b0306d"
+      },
+      "textures/water_manhole_cover_diff_2k.jpg": {
+        "size": 1519932,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/water_manhole_cover/water_manhole_cover_diff_2k.jpg",
+        "md5": "d8ac01165bd42c4ab8b5f320286b1815"
+      },
+      "textures/water_manhole_cover_arm_2k.jpg": {
+        "size": 2167214,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/water_manhole_cover/water_manhole_cover_arm_2k.jpg",
+        "md5": "5eec60f9588ad9343e629f7c33c57ded"
+      }
+    },
+    "size": 4253,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/water_manhole_cover/water_manhole_cover_2k.gltf",
+    "md5": "c399dbfad92d8c15a4b00af20c4cbbb8"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/water_manhole_cover_rough_2k.exr": {
+          "size": 2809536,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/water_manhole_cover/water_manhole_cover_rough_2k.exr",
+          "md5": "ab763f6feb234f25b1d9fe84455d4d29"
+        },
+        "textures/water_manhole_cover_nor_gl_2k.exr": {
+          "size": 8475483,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/water_manhole_cover/water_manhole_cover_nor_gl_2k.exr",
+          "md5": "c59e8080033e27ead502a794fefcd985"
+        },
+        "textures/water_manhole_cover_diff_2k.jpg": {
+          "size": 1519932,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/water_manhole_cover/water_manhole_cover_diff_2k.jpg",
+          "md5": "d8ac01165bd42c4ab8b5f320286b1815"
+        },
+        "textures/water_manhole_cover_metal_2k.exr": {
+          "size": 4024586,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/water_manhole_cover/water_manhole_cover_metal_2k.exr",
+          "md5": "32ab87a09862b8e024c497d74c482d2a"
+        }
+      },
+      "size": 270520,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/water_manhole_cover/water_manhole_cover_2k.blend",
+      "md5": "516c8cd721d8aada9edd7f56ba8a43ad"
+    }
+  },
+  "author": "Raunox",
+  "url": "https://polyhaven.com/a/water_manhole_cover",
+  "license": "CC0-1.0"
+}

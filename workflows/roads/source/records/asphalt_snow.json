@@ -1,0 +1,40 @@
+{
+  "id": "asphalt_snow",
+  "author": "eye-candy.xyz",
+  "url": "https://polyhaven.com/a/asphalt_snow",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    2000,
+    2000
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 5348934,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_snow/asphalt_snow_diff_2k.jpg",
+      "md5": "52429896df12af9545b12bea8cac35ff"
+    },
+    "nor_gl": {
+      "size": 5798307,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_snow/asphalt_snow_nor_gl_2k.jpg",
+      "md5": "325042f93b37ebe31357dab198aeb5ba"
+    },
+    "arm": {
+      "size": 3275729,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_snow/asphalt_snow_arm_2k.jpg",
+      "md5": "4a248536da99a860122ca6a07a6e5261"
+    }
+  },
+  "reliefSources": {
+    "height.png": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_snow/asphalt_snow_disp_2k.png",
+      "md5": "6865c0331811b8ebe2cb1ab55727bce2",
+      "size": 9828368
+    },
+    "surface.mtlx": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/mtlx/2k/asphalt_snow/asphalt_snow_2k.mtlx",
+      "md5": "87b383f294b24cc6d15002afcafb5357",
+      "size": 4703
+    }
+  },
+  "source_displacement_scale": 0.01
+}

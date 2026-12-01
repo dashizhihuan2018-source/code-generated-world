@@ -1,0 +1,40 @@
+{
+  "id": "cobblestone_embedded_asphalt",
+  "author": "Amal Kumar",
+  "url": "https://polyhaven.com/a/cobblestone_embedded_asphalt",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    1899.999976158142,
+    1899.999976158142
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 3847551,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_embedded_asphalt/cobblestone_embedded_asphalt_diff_2k.jpg",
+      "md5": "bf278812e5bdae1e1b76acff907f4d7c"
+    },
+    "nor_gl": {
+      "size": 4738133,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_embedded_asphalt/cobblestone_embedded_asphalt_nor_gl_2k.jpg",
+      "md5": "8d87566b97f4ec21d9c27e05a2d8c9f9"
+    },
+    "arm": {
+      "size": 3312275,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_embedded_asphalt/cobblestone_embedded_asphalt_arm_2k.jpg",
+      "md5": "0b94e5bff01f42cdab127e8dd63204cf"
+    }
+  },
+  "reliefSources": {
+    "height.png": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/cobblestone_embedded_asphalt/cobblestone_embedded_asphalt_disp_2k.png",
+      "md5": "878340875c7e84c4c3391cd41aec659f",
+      "size": 6643471
+    },
+    "surface.mtlx": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/mtlx/2k/cobblestone_embedded_asphalt/cobblestone_embedded_asphalt_2k.mtlx",
+      "md5": "0767236cdcbd34112124fcf07fae71ac",
+      "size": 4911
+    }
+  },
+  "source_displacement_scale": 0.01
+}

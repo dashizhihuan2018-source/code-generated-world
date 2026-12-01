@@ -1,0 +1,65 @@
+{
+  "blender": "5.2.0 LTS",
+  "items": [
+    {
+      "id": "water-hq-shore-pebble-spring",
+      "instantiatedMeshes": 40,
+      "instantiatedFaces": 698130,
+      "packedImages": 7
+    },
+    {
+      "id": "water-hq-shore-moss-riffle",
+      "instantiatedMeshes": 26,
+      "instantiatedFaces": 289763,
+      "packedImages": 8
+    },
+    {
+      "id": "water-hq-shore-stair-cascade",
+      "instantiatedMeshes": 22,
+      "instantiatedFaces": 246696,
+      "packedImages": 8
+    },
+    {
+      "id": "water-hq-shore-braided-bar",
+      "instantiatedMeshes": 41,
+      "instantiatedFaces": 813365,
+      "packedImages": 8
+    },
+    {
+      "id": "water-hq-shore-rock-tidepool",
+      "instantiatedMeshes": 14,
+      "instantiatedFaces": 306583,
+      "packedImages": 8
+    },
+    {
+      "id": "water-hq-shore-tidal-runnels",
+      "instantiatedMeshes": 15,
+      "instantiatedFaces": 183837,
+      "packedImages": 7
+    },
+    {
+      "id": "water-hq-shore-shingle-swash",
+      "instantiatedMeshes": 15,
+      "instantiatedFaces": 444301,
+      "packedImages": 8
+    },
+    {
+      "id": "water-hq-shore-bedrock-kettle",
+      "instantiatedMeshes": 15,
+      "instantiatedFaces": 376322,
+      "packedImages": 7
+    },
+    {
+      "id": "water-hq-shore-snag-backwater",
+      "instantiatedMeshes": 10,
+      "instantiatedFaces": 196300,
+      "packedImages": 7
+    },
+    {
+      "id": "water-hq-shore-plunge-ledge",
+      "instantiatedMeshes": 22,
+      "instantiatedFaces": 231996,
+      "packedImages": 8
+    }
+  ]
+}

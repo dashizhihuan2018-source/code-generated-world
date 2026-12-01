@@ -1,0 +1,156 @@
+{
+  "author": "Stuart Attenborrow",
+  "url": "https://polyhaven.com/a/modular_street_seating",
+  "license": "CC0-1.0",
+  "model": {
+    "include": {
+      "textures/modular_street_seating_supports_nor_gl_2k.jpg": {
+        "size": 1733497,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_supports_nor_gl_2k.jpg",
+        "md5": "9b0456513d0c0125d5bdffd41207463b"
+      },
+      "textures/modular_street_seating_armrests_diff_2k.jpg": {
+        "size": 2299594,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_armrests_diff_2k.jpg",
+        "md5": "1df516088e92dc2e4db5a229f994e85b"
+      },
+      "textures/modular_street_seating_timber_diff_2k.jpg": {
+        "size": 2400500,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_timber_diff_2k.jpg",
+        "md5": "b28f937feec52f10701347375656daea"
+      },
+      "textures/modular_street_seating_connectors_arm_2k.jpg": {
+        "size": 2108273,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_connectors_arm_2k.jpg",
+        "md5": "564a14f2a10bc8254c1699872da40bf5"
+      },
+      "textures/modular_street_seating_connectors_nor_gl_2k.jpg": {
+        "size": 1821216,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_connectors_nor_gl_2k.jpg",
+        "md5": "8c2c3a8a192f8f8580893c6d8622b3ce"
+      },
+      "textures/modular_street_seating_timber_nor_gl_2k.jpg": {
+        "size": 2592455,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_timber_nor_gl_2k.jpg",
+        "md5": "fe8e5c6b0f40147e46f9c579c4c8c9b3"
+      },
+      "textures/modular_street_seating_armrests_nor_gl_2k.jpg": {
+        "size": 1165480,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_armrests_nor_gl_2k.jpg",
+        "md5": "6b06d48d281a2f7d0407bd9e69d2ce53"
+      },
+      "textures/modular_street_seating_armrests_arm_2k.jpg": {
+        "size": 2348093,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_armrests_arm_2k.jpg",
+        "md5": "89677529b385f129afa31b3514e27e71"
+      },
+      "textures/modular_street_seating_supports_diff_2k.jpg": {
+        "size": 2552643,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_supports_diff_2k.jpg",
+        "md5": "3965289bd3861b778632e6e4ed7e2b7c"
+      },
+      "textures/modular_street_seating_supports_arm_2k.jpg": {
+        "size": 2624832,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_supports_arm_2k.jpg",
+        "md5": "34beeb0b3023c9eb2a16fa11e50b0a70"
+      },
+      "textures/modular_street_seating_timber_arm_2k.jpg": {
+        "size": 3013735,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_timber_arm_2k.jpg",
+        "md5": "456838681c86daccf74387dd915854a5"
+      },
+      "textures/modular_street_seating_connectors_diff_2k.jpg": {
+        "size": 758472,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_street_seating/modular_street_seating_connectors_diff_2k.jpg",
+        "md5": "1eb758649f68b52d335f93a7947f7f95"
+      },
+      "modular_street_seating.bin": {
+        "size": 977224,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/modular_street_seating/modular_street_seating.bin",
+        "md5": "5c0426b5068d5d41f0a301035ecac9ab"
+      }
+    },
+    "size": 29629,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/modular_street_seating/modular_street_seating_2k.gltf",
+    "md5": "9602035ed8ce036b5eb19524df78007a"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/modular_street_seating_supports_metal_2k.png": {
+          "size": 2583306,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_supports_metal_2k.png",
+          "md5": "1b389046952be85e5246c7382fe1ff00"
+        },
+        "textures/modular_street_seating_connectors_nor_gl_2k.png": {
+          "size": 3962108,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_connectors_nor_gl_2k.png",
+          "md5": "d3382b2a7739341b522fd00dea0c57bd"
+        },
+        "textures/modular_street_seating_timber_nor_gl_2k.png": {
+          "size": 4960352,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_timber_nor_gl_2k.png",
+          "md5": "aa978a3b05c31f3d5c5c9986ced72287"
+        },
+        "textures/modular_street_seating_connectors_diff_2k.png": {
+          "size": 1567333,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_connectors_diff_2k.png",
+          "md5": "af171ea248d73aa62f20bb66637cd4dc"
+        },
+        "textures/modular_street_seating_armrests_rough_2k.png": {
+          "size": 1966067,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_armrests_rough_2k.png",
+          "md5": "e23e10e1ac3f4c4d9f9c738edefe7901"
+        },
+        "textures/modular_street_seating_timber_diff_2k.png": {
+          "size": 5414741,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_timber_diff_2k.png",
+          "md5": "4c8f74e8719ae7f51a47d6969bf6a905"
+        },
+        "textures/modular_street_seating_timber_rough_2k.png": {
+          "size": 2540767,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_timber_rough_2k.png",
+          "md5": "02d3d918223a86de86101f6c72acf9ff"
+        },
+        "textures/modular_street_seating_armrests_metal_2k.png": {
+          "size": 2297399,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_armrests_metal_2k.png",
+          "md5": "d4c3cd4d2b660cafa90a97907f60d594"
+        },
+        "textures/modular_street_seating_connectors_rough_2k.png": {
+          "size": 1735121,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_connectors_rough_2k.png",
+          "md5": "1a28f74e886eeb30578a298dfdad1a5e"
+        },
+        "textures/modular_street_seating_armrests_nor_gl_2k.png": {
+          "size": 2792045,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_armrests_nor_gl_2k.png",
+          "md5": "52702f8a4abcefbe600933938fbabe90"
+        },
+        "textures/modular_street_seating_supports_diff_2k.png": {
+          "size": 5537318,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_supports_diff_2k.png",
+          "md5": "4b0422dda3c2513db07946d8b33569da"
+        },
+        "textures/modular_street_seating_supports_nor_gl_2k.png": {
+          "size": 4018042,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_supports_nor_gl_2k.png",
+          "md5": "7c770585fd6f4ab941b76c9c0d84d100"
+        },
+        "textures/modular_street_seating_armrests_diff_2k.png": {
+          "size": 5161559,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_armrests_diff_2k.png",
+          "md5": "805aee3730e9fd0223a1007c13086e04"
+        },
+        "textures/modular_street_seating_supports_rough_2k.png": {
+          "size": 2154551,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/modular_street_seating/modular_street_seating_supports_rough_2k.png",
+          "md5": "d9c9f0d63142a6429d76da33b39ea4cb"
+        }
+      },
+      "size": 672211,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/modular_street_seating/modular_street_seating_2k.blend",
+      "md5": "9b4c0a6d9990a51531c23eda6a6e6c2b"
+    }
+  }
+}

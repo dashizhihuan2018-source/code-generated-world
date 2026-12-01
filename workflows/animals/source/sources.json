@@ -1,0 +1,318 @@
+[
+  {
+    "id": "animals-hq-blue-jay",
+    "title": "Blue Jay",
+    "author": "Kat Jarvinen / RISD Nature Lab",
+    "publisher": "RISD Nature Lab",
+    "url": "https://sketchfab.com/3d-models/blue-jay-6408ce75336142c09e5069145b66180b",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "6408ce75336142c09e5069145b66180b",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-143/6408ce75336142c09e5069145b66180b.glb",
+    "sourceSHA256": "c3022269b24edd2b035aae69f1fce338efa8c3e7c84671d3b709599ce22ee2c9",
+    "triangles": 1000000,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.34,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "RISD Nature Lab (https://sketchfab.com/RISDNaturelab)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/blue-jay-6408ce75336142c09e5069145b66180b",
+      "title": "Blue Jay"
+    }
+  },
+  {
+    "id": "animals-hq-scarlet-tanager",
+    "title": "Scarlet Tanager",
+    "author": "RISD Nature Lab",
+    "publisher": "RISD Nature Lab",
+    "url": "https://sketchfab.com/3d-models/scarlet-tanager-1b850768909c4d5487f2a0c6eec1a49b",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "1b850768909c4d5487f2a0c6eec1a49b",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-023/1b850768909c4d5487f2a0c6eec1a49b.glb",
+    "sourceSHA256": "9fcac41a2d49777e6b1f06c59db988622f9aaf3e7ad2224056339d0e914f9a28",
+    "triangles": 500000,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.26,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "RISD Nature Lab (https://sketchfab.com/RISDNaturelab)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/scarlet-tanager-1b850768909c4d5487f2a0c6eec1a49b",
+      "title": "Scarlet Tanager"
+    }
+  },
+  {
+    "id": "animals-hq-spiny-iguana",
+    "title": "Spiny-tailed Iguana",
+    "author": "RISD Nature Lab",
+    "publisher": "RISD Nature Lab",
+    "url": "https://sketchfab.com/3d-models/spiny-tailed-iguana-a0c89ae010d044e0b1d4a6ae3ceafd12",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "a0c89ae010d044e0b1d4a6ae3ceafd12",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-134/a0c89ae010d044e0b1d4a6ae3ceafd12.glb",
+    "sourceSHA256": "db4253ab354ae1bcbca3909e81dded9567762d0330dede35c187c9438a2c7e40",
+    "triangles": 999862,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.9,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "RISD Nature Lab (https://sketchfab.com/RISDNaturelab)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/spiny-tailed-iguana-a0c89ae010d044e0b1d4a6ae3ceafd12",
+      "title": "Spiny-tailed Iguana"
+    }
+  },
+  {
+    "id": "animals-hq-jacksons-chameleon",
+    "title": "Jackson's Chameleon",
+    "author": "RISD Nature Lab",
+    "publisher": "RISD Nature Lab",
+    "url": "https://sketchfab.com/3d-models/jacksons-chameleon-695e5d1b11794acca685c1e86a29d35f",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "695e5d1b11794acca685c1e86a29d35f",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-023/695e5d1b11794acca685c1e86a29d35f.glb",
+    "sourceSHA256": "1b8c6b2b41c7507f392357be3c669ad8b4488d9952f91462c5dd00c978fc65c0",
+    "triangles": 717916,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.35,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "RISD Nature Lab (https://sketchfab.com/RISDNaturelab)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/jacksons-chameleon-695e5d1b11794acca685c1e86a29d35f",
+      "title": "Jackson's Chameleon"
+    }
+  },
+  {
+    "id": "animals-hq-snapping-turtle",
+    "title": "Snapping Turtle",
+    "author": "RISD Nature Lab",
+    "publisher": "RISD Nature Lab",
+    "url": "https://sketchfab.com/3d-models/snapping-turtle-794f3bd346d04b1ea13ea33ed1a02e16",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "794f3bd346d04b1ea13ea33ed1a02e16",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-005/794f3bd346d04b1ea13ea33ed1a02e16.glb",
+    "sourceSHA256": "1aa493669ba4ae4b81968f7727df8bd19852bedfe305c1e131f9c7898c7d17f3",
+    "triangles": 1000000,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.51,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "RISD Nature Lab (https://sketchfab.com/RISDNaturelab)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/snapping-turtle-794f3bd346d04b1ea13ea33ed1a02e16",
+      "title": "Snapping Turtle"
+    }
+  },
+  {
+    "id": "animals-hq-little-penguin",
+    "title": "Little Blue Penguin / Kororā",
+    "author": "Auckland Museum",
+    "publisher": "Auckland Museum",
+    "url": "https://sketchfab.com/3d-models/little-blue-penguin-korora-8a58020139cf43bc821bfdfa01e13208",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "8a58020139cf43bc821bfdfa01e13208",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-030/8a58020139cf43bc821bfdfa01e13208.glb",
+    "sourceSHA256": "4ba6f49c006f5f5e40456c499d875d578bc2259f7a38e0a224aa78080e8852df",
+    "triangles": 318670,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.33,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "Auckland Museum (https://sketchfab.com/aucklandmuseum)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/little-blue-penguin-korora-8a58020139cf43bc821bfdfa01e13208",
+      "title": "Little Blue Penguin / Kororā"
+    }
+  },
+  {
+    "id": "animals-hq-monarch-butterfly",
+    "title": "Monarch Butterfly",
+    "author": "Maureen Saverot / University Libraries at Virginia Tech, Department of Entomology",
+    "publisher": "University Libraries at Virginia Tech",
+    "url": "https://sketchfab.com/3d-models/monarch-butterfly-3a5fc9a496cb402297ffdb6700d2ab60",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "3a5fc9a496cb402297ffdb6700d2ab60",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-134/3a5fc9a496cb402297ffdb6700d2ab60.glb",
+    "sourceSHA256": "20090f8868deddb72e958ae936938d74b8ee8fa33b8e50066bffc1658c94508d",
+    "triangles": 304715,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.1,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "University Libraries at Virginia Tech (https://sketchfab.com/VirginiaTechUnivLibraries)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/monarch-butterfly-3a5fc9a496cb402297ffdb6700d2ab60",
+      "title": "Monarch Butterfly"
+    }
+  },
+  {
+    "id": "animals-hq-tiger-swallowtail",
+    "title": "Tiger Swallowtail",
+    "author": "Maureen Saverot / University Libraries at Virginia Tech, Department of Entomology",
+    "publisher": "University Libraries at Virginia Tech",
+    "url": "https://sketchfab.com/3d-models/tiger-swallowtail-4119ac2975e84a659f164b37025c558e",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "4119ac2975e84a659f164b37025c558e",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-071/4119ac2975e84a659f164b37025c558e.glb",
+    "sourceSHA256": "e49f51eb851688b1b19de6e692978e87eb051cdbc3e4ef98a6c7c379b9493570",
+    "triangles": 149520,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.125,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "University Libraries at Virginia Tech (https://sketchfab.com/VirginiaTechUnivLibraries)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/tiger-swallowtail-4119ac2975e84a659f164b37025c558e",
+      "title": "Tiger Swallowtail"
+    }
+  },
+  {
+    "id": "animals-hq-duckling",
+    "title": "Taxidermy Duckling",
+    "author": "Kevin N. Murphy",
+    "publisher": "Kevin N. Murphy",
+    "url": "https://sketchfab.com/3d-models/taxidermy-duckling-644f39cf68eb4e8f9ecb8eaff78dd7e7",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "644f39cf68eb4e8f9ecb8eaff78dd7e7",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-005/644f39cf68eb4e8f9ecb8eaff78dd7e7.glb",
+    "sourceSHA256": "3253896f510d570f7727b55af4bf32e389e7fe510d44c75c8760f2f70347bbe4",
+    "triangles": 98588,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.13,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "Kevin N. Murphy (https://sketchfab.com/knmurphy)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/taxidermy-duckling-644f39cf68eb4e8f9ecb8eaff78dd7e7",
+      "title": "Taxidermy Duckling"
+    }
+  },
+  {
+    "id": "animals-hq-king-crab",
+    "title": "King Crab",
+    "author": "Auckland Museum",
+    "publisher": "Auckland Museum",
+    "url": "https://sketchfab.com/3d-models/king-crab-ba482cf822e84d11950924b79ea8ed5b",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "ba482cf822e84d11950924b79ea8ed5b",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-125/ba482cf822e84d11950924b79ea8ed5b.glb",
+    "sourceSHA256": "ddb986eb3e7e02d2affa5ea1a4e60470d5a8e4a05d12eb88419c83ee1ae7d63e",
+    "triangles": 257164,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.8,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "Auckland Museum (https://sketchfab.com/aucklandmuseum)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/king-crab-ba482cf822e84d11950924b79ea8ed5b",
+      "title": "King Crab"
+    }
+  },
+  {
+    "id": "animals-hq-king-baboon",
+    "title": "King Baboon Tarantula",
+    "author": "Auckland Museum",
+    "publisher": "Auckland Museum",
+    "url": "https://sketchfab.com/3d-models/king-baboon-tarantula-92c84c9dac9043ee81e87173e2ee0381",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "92c84c9dac9043ee81e87173e2ee0381",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-131/92c84c9dac9043ee81e87173e2ee0381.glb",
+    "sourceSHA256": "14db223e6809fc45fafd311514429b041f891804f02db2acd2f9ef3b1c56a878",
+    "triangles": 239276,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.18,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "Auckland Museum (https://sketchfab.com/aucklandmuseum)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/king-baboon-tarantula-92c84c9dac9043ee81e87173e2ee0381",
+      "title": "King Baboon Tarantula"
+    }
+  },
+  {
+    "id": "animals-hq-resting-dog",
+    "title": "Dog sleeping on a mat photoscan",
+    "author": "sm_sahil",
+    "publisher": "sm_sahil",
+    "url": "https://sketchfab.com/3d-models/dog-sleeping-on-a-mat-photoscan-c2e5e7c13e3f453aac2519a652995e2d",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "uid": "c2e5e7c13e3f453aac2519a652995e2d",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-095/c2e5e7c13e3f453aac2519a652995e2d.glb",
+    "sourceSHA256": "f47e3187e4277399fafe11dad78f1667a24aa33185b767bd457d77578aa0810a",
+    "triangles": 12257,
+    "textureDimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "maxExtentMetres": 0.79,
+    "scaleMethod": "展示估值",
+    "originalCredits": {
+      "author": "sm_sahil (https://sketchfab.com/sm_sahil)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/dog-sleeping-on-a-mat-photoscan-c2e5e7c13e3f453aac2519a652995e2d",
+      "title": "Dog sleeping on a mat photoscan"
+    }
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "animals-hq-standing-tabby",
+    "author": "Grab3D",
+    "url": "https://grab3d.com/models/animals/cat/",
+    "license": "CC0 1.0",
+    "upstreamFileLicense": "CC0-1.0",
+    "download": "https://grab3d.com/dl/cat/cat.glb",
+    "editorDownload": "https://grab3d.com/dl/cat/cat.blend",
+    "sourceSHA256": "1f6af2bf9d0cb49765c7fd681f9d94cef0f014ddb1a000a2cb5bcc8dd3a8140c",
+    "deliveredSHA256": "0b9d83ea649d5598206ad7dc9156a5d6d2ced7927ac2e475f15ac452e35d2b08",
+    "method": "Base mesh and textures generated with an AI image-to-3D tool (Meshy), then cleaned up, scaled, textured and checked in Blender.",
+    "scaleMethod": "作者设定尺寸",
+    "extentMetres": [
+      0.37347,
+      0.5,
+      0.41458
+    ],
+    "triangles": 765012,
+    "texturePixels": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bytes": 36977600
+  },
+  {
+    "id": "animals-hq-standing-hound",
+    "author": "Grab3D",
+    "url": "https://grab3d.com/models/animals/dog/",
+    "license": "CC0 1.0",
+    "upstreamFileLicense": "CC0-1.0",
+    "download": "https://grab3d.com/dl/dog/dog.glb",
+    "editorDownload": "https://grab3d.com/dl/dog/dog.blend",
+    "sourceSHA256": "d3b6e308c4fb5272c07111b5c63a72ea2c74aa4ab88edcc6fb7be07eba42d82b",
+    "deliveredSHA256": "27f4d894e432aa31dc8f2d71d2e478364ae7bc5146812b2205ac7e20d56fde2a",
+    "method": "Base mesh and textures generated with an AI image-to-3D tool (Meshy), then cleaned up, scaled, textured and checked in Blender.",
+    "scaleMethod": "作者设定尺寸",
+    "extentMetres": [
+      0.52912,
+      0.7448,
+      0.94987
+    ],
+    "triangles": 329190,
+    "texturePixels": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bytes": 18864452
+  },
+  {
+    "id": "animals-hq-white-tailed-buck",
+    "author": "Grab3D",
+    "url": "https://grab3d.com/models/animals/deer/",
+    "license": "CC0 1.0",
+    "upstreamFileLicense": "CC0-1.0",
+    "download": "https://grab3d.com/dl/deer/deer.glb",
+    "editorDownload": "https://grab3d.com/dl/deer/deer.blend",
+    "sourceSHA256": "09b893d95df9ab8657879bce4bc18943a49737714c6b93ecd858bdb6a70c26ce",
+    "deliveredSHA256": "db3121551535e972b57b146d703349f14d4d82f6f2463bd01e1c20390ebf50cf",
+    "method": "Base mesh and textures generated with an AI image-to-3D tool (Meshy), then cleaned up, scaled, textured and checked in Blender.",
+    "scaleMethod": "作者设定尺寸",
+    "extentMetres": [
+      0.59105,
+      1.7,
+      1.56386
+    ],
+    "triangles": 745466,
+    "texturePixels": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bytes": 36180400
+  },
+  {
+    "id": "animals-hq-forest-green-tree-frog",
+    "author": "ffish.asia / floraZia.com",
+    "url": "https://sketchfab.com/3d-models/green-tree-frog-rhacophorus-arboreus-a9c23391171c4e1abd859b05887e00af",
+    "license": "CC BY 4.0",
+    "upstreamFileLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-096/a9c23391171c4e1abd859b05887e00af.glb",
+    "editorDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-096/a9c23391171c4e1abd859b05887e00af.glb",
+    "sourceSHA256": "2397ca5b90d46914bdabddef4ece77f4be9c1c0cdab20727db7a7e07cdb4b15d",
+    "deliveredSHA256": "23b68f9310129ef4ddcd9b30344db7375805b3b0a409ca5031d70be9f6573836",
+    "method": "实物标本数字化",
+    "scaleMethod": "整件展示估值，含栖木（如有）",
+    "extentMetres": [
+      0.07629,
+      0.03785,
+      0.09
+    ],
+    "triangles": 1333419,
+    "texturePixels": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 45802240
+  },
+  {
+    "id": "animals-hq-luna-lionfish",
+    "author": "ffish.asia / floraZia.com",
+    "url": "https://sketchfab.com/3d-models/luna-lionfish-pterois-lunulata-701f33ba0db84058900232bf7ee91fec",
+    "license": "CC BY 4.0",
+    "upstreamFileLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-118/701f33ba0db84058900232bf7ee91fec.glb",
+    "editorDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-118/701f33ba0db84058900232bf7ee91fec.glb",
+    "sourceSHA256": "55f02d3500de287fa106cc2142fb2a9d9332f77b6542c8124b9fa944cd560735",
+    "deliveredSHA256": "08244bf0b3bf6944c52eafab8f8646c136d4e62f51f146b3942f068449611aff",
+    "method": "实物标本数字化",
+    "scaleMethod": "整件展示估值，含栖木（如有）",
+    "extentMetres": [
+      0.32,
+      0.19461,
+      0.2419
+    ],
+    "triangles": 546363,
+    "texturePixels": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 19905360
+  },
+  {
+    "id": "animals-hq-red-bellied-woodpecker",
+    "author": "RISD Nature Lab",
+    "url": "https://sketchfab.com/3d-models/red-bellied-woodpecker-ae6d926ddace4139974027a2156c3eeb",
+    "license": "CC BY 4.0",
+    "upstreamFileLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-015/ae6d926ddace4139974027a2156c3eeb.glb",
+    "editorDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-015/ae6d926ddace4139974027a2156c3eeb.glb",
+    "sourceSHA256": "4303d9336f16276ceaede88c078e66d49f930d1df74075a3584fa475a3b53771",
+    "deliveredSHA256": "0231feeaddd96d037286744bcaeaccfd4a9cfe6a619fae14eef95ab8f4e01361",
+    "method": "实物标本数字化",
+    "scaleMethod": "整件展示估值，含栖木（如有）",
+    "extentMetres": [
+      0.09435,
+      0.45,
+      0.13632
+    ],
+    "triangles": 500000,
+    "texturePixels": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 55144636
+  },
+  {
+    "id": "animals-hq-powerful-woodpecker",
+    "author": "Амир Ахтамзян / Государственный Дарвиновский музей (darwinmuseum.ru)",
+    "url": "https://sketchfab.com/3d-models/powerful-woodpecker-7dbd98d691474cfeb578f215b4068d0a",
+    "license": "CC0 1.0",
+    "upstreamFileLicense": "CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-106/7dbd98d691474cfeb578f215b4068d0a.glb",
+    "editorDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-106/7dbd98d691474cfeb578f215b4068d0a.glb",
+    "sourceSHA256": "589aec9cc906b14456be38b999f09aa8d544a1425a03135cba47559f61d43eca",
+    "deliveredSHA256": "b12132af41ccc080bbbb1316940404422e647ef8483831670167c777f163e730",
+    "method": "实物标本数字化",
+    "scaleMethod": "按馆方公布的最大尺寸 27 厘米",
+    "extentMetres": [
+      0.18317,
+      0.27,
+      0.10186
+    ],
+    "triangles": 999462,
+    "texturePixels": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bytes": 33353360
+  }
+]

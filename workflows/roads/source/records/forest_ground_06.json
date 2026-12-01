@@ -1,0 +1,40 @@
+{
+  "id": "forest_ground_06",
+  "author": "Charlotte Baglioni",
+  "url": "https://polyhaven.com/a/forest_ground_06",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    2109.999895095825,
+    2109.999895095825
+  ],
+  "files": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_06/forest_ground_06_diff_2k.jpg",
+      "md5": "6891c030533e7af2abd81cb9aecb1eb9",
+      "size": 3375916
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_06/forest_ground_06_nor_gl_2k.jpg",
+      "md5": "fe2db5a165f671b893bb583667462670",
+      "size": 5786341
+    },
+    "arm": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_06/forest_ground_06_arm_2k.jpg",
+      "md5": "592747c9d3170231d2e5c64b689dba6d",
+      "size": 4209470
+    }
+  },
+  "reliefSources": {
+    "height.png": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/forest_ground_06/forest_ground_06_disp_2k.png",
+      "md5": "72ade2dc6a4def629844cdc993edeb80",
+      "size": 6971733
+    },
+    "surface.mtlx": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/mtlx/2k/forest_ground_06/forest_ground_06_2k.mtlx",
+      "md5": "bf95c076dc1baaad91dacfe3573a7ef1",
+      "size": 4674
+    }
+  },
+  "source_displacement_scale": 0.01
+}

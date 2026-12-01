@@ -1,0 +1,101 @@
+{
+  "id": "hofplein",
+  "name": "鹿特丹 · 霍夫广场",
+  "subtype": "road",
+  "span_m": 72,
+  "center_east_north_m": [
+    92448,
+    437725
+  ],
+  "crs": "EPSG:28992",
+  "elevation_range_m": [
+    -0.5070500373840332,
+    0.07530000060796738
+  ],
+  "height_grid": [
+    145,
+    145
+  ],
+  "color_grid": [
+    900,
+    900
+  ],
+  "ortho": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?service=WMS&request=GetMap&version=1.1.1&layers=2024_orthoHR&styles=&srs=EPSG%3A28992&bbox=92412.0%2C437689.0%2C92484.0%2C437761.0&width=900&height=900&format=image%2Fpng",
+  "dtm": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCoverage&version=1.0.0&coverage=dtm_05m&crs=EPSG%3A28992&bbox=92411.75%2C437688.75%2C92484.25%2C437761.25&width=145&height=145&format=GeoTIFF",
+  "footprints": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.47730711%2C51.92415410%2C4.47836680%2C51.92480929&limit=1000&f=json",
+  "source_ids": [
+    "G0599.325144d89f0e492784c0ecf108b40190",
+    "G0599.170ade222b6ea2d73e050210a7e24429",
+    "G0599.170ade222fedf2d73e050210a7e24429",
+    "G0599.170ade24432f92d73e050210a7e24429",
+    "G0599.170ade22229482d73e050210a7e24429",
+    "G0599.170ade222294f2d73e050210a7e24429",
+    "G0599.170ade222b73e2d73e050210a7e24429",
+    "G0599.170ade222fe672d73e050210a7e24429",
+    "G0599.119f515dec144c958f6621254a190fbc",
+    "G0599.d50008d37ddb4e22a54a3b2157fe1a4a"
+  ],
+  "authorities": [
+    "G0599"
+  ],
+  "filled_fraction": 0.0003329369797859691,
+  "detail_sources": {
+    "put": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/put/items?bbox=4.47730711%2C51.92415410%2C4.47836680%2C51.92480929&limit=1000&f=json",
+    "spoor": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/spoor/items?bbox=4.47730711%2C51.92415410%2C4.47836680%2C51.92480929&limit=1000&f=json",
+    "paal": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/paal/items?bbox=4.47730711%2C51.92415410%2C4.47836680%2C51.92480929&limit=1000&f=json"
+  },
+  "detail_ids": [
+    "G0599.16fd017991997cac9e050210a7e24119",
+    "G0599.16fd017991a08cac9e050210a7e24119",
+    "G0599.16fd017991a09cac9e050210a7e24119",
+    "G0599.16fd017991a0acac9e050210a7e24119",
+    "G0599.16fd017991a0bcac9e050210a7e24119",
+    "G0599.16fd017991cc5cac9e050210a7e24119",
+    "G0599.16fd017991cc6cac9e050210a7e24119",
+    "G0599.16fd017991cc7cac9e050210a7e24119",
+    "G0599.16fd017991cf5cac9e050210a7e24119",
+    "G0599.16fd017991cfccac9e050210a7e24119",
+    "G0599.16fd017991cf7cac9e050210a7e24119",
+    "G0599.53fc4d1258f34ac484a6e3d3891dcb29",
+    "G0599.79ba881d6f3c4ba5aa92efa9cb40a251",
+    "G0599.86c677c586194f3ba0ee80060fa363d0",
+    "G0599.9038a929804643c19eb9b685dc0f0f21",
+    "G0599.b4a96f0408c04db6b481bad6b5c56457",
+    "G0599.f07025035e1f451281d18035154beb19",
+    "G0599.57a32b406d4b427a87ebe0952315a1ec",
+    "G0599.8500749f431b426596b2b381c2b3a32f",
+    "G0599.ad483d1b7d104dad9ead1b08b328106a",
+    "G0599.cf9353e250a841dcb2e08ea61fc44b15",
+    "G0599.d7778194791842fca5d2254a71c8050e",
+    "G0599.edf3a8f9bd5c47f48ba947142c15a7c9",
+    "G0599.eefb997ca9cc4385852d9110d53c490a",
+    "G0599.613e9a352a6e4939841d57ce1f02a9cc"
+  ],
+  "landscape_sources": {
+    "begroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/begroeidterreindeel/items?bbox=4.47730711%2C51.92415410%2C4.47836680%2C51.92480929&limit=1000&f=json",
+    "ondersteunendwegdeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/ondersteunendwegdeel/items?bbox=4.47730711%2C51.92415410%2C4.47836680%2C51.92480929&limit=1000&f=json",
+    "onbegroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/onbegroeidterreindeel/items?bbox=4.47730711%2C51.92415410%2C4.47836680%2C51.92480929&limit=1000&f=json"
+  },
+  "landscape_ids": [
+    "G0599.16fca6c7770306560e050210a7e247d7",
+    "G0599.16fca6c7770316560e050210a7e247d7",
+    "G0599.16fca6c7770326560e050210a7e247d7",
+    "G0599.16fca6c7770336560e050210a7e247d7",
+    "G0599.16fca6c7770346560e050210a7e247d7",
+    "G0599.16fca6c7770a16560e050210a7e247d7",
+    "G0599.16fca6c7770a26560e050210a7e247d7",
+    "G0599.16fca6c7770a36560e050210a7e247d7",
+    "G0599.16fca6c7770a86560e050210a7e247d7",
+    "G0599.16fca6c77fd626560e050210a7e247d7",
+    "G0599.16fca6c7770296560e050210a7e247d7",
+    "G0599.16fca6c77702f6560e050210a7e247d7",
+    "G0599.0b356121a2ee407ab78aeb731f28144e",
+    "G0599.16fca6c7770356560e050210a7e247d7",
+    "G0599.333ce06d02814e4a9cc6862809a6af17",
+    "G0599.723e90b1cb4440a5a2a243b1e7442806",
+    "G0599.5e0424c71bce46558bf7cb0ebb721ac6",
+    "G0599.8029ef2fa8434ad7afd075521803ea22",
+    "G0599.16fd016ccd6c2cac9e050210a7e24119",
+    "G0599.7499025fdc5d4fbd9f41c4eb50fc5f0a"
+  ]
+}

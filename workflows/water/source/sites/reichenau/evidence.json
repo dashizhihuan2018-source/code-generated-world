@@ -1,0 +1,37 @@
+{
+  "name": "赖兴瑙 · 前后莱茵河汇口",
+  "boundsLV95": [
+    2750189.4,
+    1187638.1,
+    2750330.4,
+    1187779.1
+  ],
+  "ground": [
+    {
+      "item": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2023_2750-1187",
+      "file": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2023_2750-1187/swissalti3d_2023_2750-1187_0.5_2056_5728.tif",
+      "epoch": "2023-01-01T00:00:00Z",
+      "sha256": "69542bc60ca047d69e96ff62adbd22476260e76fcb09c394caaf379efbcf51f1"
+    }
+  ],
+  "surface": [
+    {
+      "item": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swisssurface3d-raster/items/swisssurface3d-raster_2020_2750-1187",
+      "file": "https://data.geo.admin.ch/ch.swisstopo.swisssurface3d-raster/swisssurface3d-raster_2020_2750-1187/swisssurface3d-raster_2020_2750-1187_0.5_2056_5728.tif",
+      "epoch": "2020-01-01T00:00:00Z",
+      "sha256": "c7ae0962d0675b2f9803f1bc7e8c65b87cfe737b9bf45b54fae2d9d8c8f88ae3"
+    }
+  ],
+  "outlines": [
+    {
+      "url": "https://vectortiles.geo.admin.ch/tiles/ch.swisstopo.base.vt/v1.0.0/14/8620/5774.pbf",
+      "sha256": "e6478912c45d7541d88fb3560bb1f09ef28591d5f4397704d06210cafc60421c"
+    }
+  ],
+  "orthophoto": {
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=ch.swisstopo.swissimage&STYLES=&SRS=EPSG%3A2056&BBOX=2750189.4%2C1187638.1%2C2750330.4%2C1187779.1&WIDTH=2048&HEIGHT=2048&FORMAT=image%2Fjpeg",
+    "sha256": "59e0ae22986c7ccf5ec2509e877c5654780a52700361509c7b2f50a004fb2a56"
+  },
+  "surveySHA256": "7f6e91113046f07feccd327d74654e96688522a30055645d707939fab8c2591b",
+  "waterFraction": 0.7719
+}

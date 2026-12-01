@@ -1,0 +1,27 @@
+{
+  "id": "rock_face_03",
+  "author": "Dario Barresi, Rico Cilliers",
+  "url": "https://polyhaven.com/a/rock_face_03",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    2699.9995708465576,
+    2699.9995708465576
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 3814362,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_diff_2k.jpg",
+      "md5": "657add9e8a8dffaeed19bdfc58078b59"
+    },
+    "nor_gl": {
+      "size": 4473242,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_nor_gl_2k.jpg",
+      "md5": "279b33e71ae6275cafa24e6597024c98"
+    },
+    "arm": {
+      "size": 3215097,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_arm_2k.jpg",
+      "md5": "f7999b2d14ebbea91e1a5adfb7beabc3"
+    }
+  }
+}

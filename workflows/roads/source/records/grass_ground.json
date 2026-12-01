@@ -1,0 +1,27 @@
+{
+  "id": "grass_ground",
+  "author": "Charlotte Baglioni",
+  "url": "https://polyhaven.com/a/grass_ground",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    2509.999990463257,
+    2509.999990463257
+  ],
+  "files": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_diff_2k.jpg",
+      "md5": "fd97f2402677e6686b2d9159fc3a4256",
+      "size": 3787330
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_nor_gl_2k.jpg",
+      "md5": "c8b2dd95f09868c4aacb91f62c673344",
+      "size": 5968024
+    },
+    "arm": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_arm_2k.jpg",
+      "md5": "75b34cc0f86f6b7ccd7f41898963ad15",
+      "size": 3850286
+    }
+  }
+}

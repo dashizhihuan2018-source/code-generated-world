@@ -1,0 +1,61 @@
+{
+  "model": {
+    "include": {
+      "textures/korean_public_payphone_01_diff_2k.jpg": {
+        "size": 570755,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/korean_public_payphone_01/korean_public_payphone_01_diff_2k.jpg",
+        "md5": "77e966ea774a7fb02d45dee748b08fe3"
+      },
+      "textures/korean_public_payphone_01_arm_2k.jpg": {
+        "size": 581217,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/korean_public_payphone_01/korean_public_payphone_01_arm_2k.jpg",
+        "md5": "753276d1a4d60fcab7833f89adff3e5e"
+      },
+      "textures/korean_public_payphone_01_nor_gl_2k.jpg": {
+        "size": 227346,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/korean_public_payphone_01/korean_public_payphone_01_nor_gl_2k.jpg",
+        "md5": "03a4df1e2217cf6c8ef718024bb64545"
+      },
+      "korean_public_payphone_01.bin": {
+        "size": 5152208,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/korean_public_payphone_01/korean_public_payphone_01.bin",
+        "md5": "8e227190c38b50d059e464517140a7fa"
+      }
+    },
+    "size": 2929,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/korean_public_payphone_01/korean_public_payphone_01_2k.gltf",
+    "md5": "d1676491504c2285c452e4df622bbe1f"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/korean_public_payphone_01_diff_2k.jpg": {
+          "size": 570755,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/korean_public_payphone_01/korean_public_payphone_01_diff_2k.jpg",
+          "md5": "77e966ea774a7fb02d45dee748b08fe3"
+        },
+        "textures/korean_public_payphone_01_rough_2k.jpg": {
+          "size": 498607,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/korean_public_payphone_01/korean_public_payphone_01_rough_2k.jpg",
+          "md5": "9a8b3ee16ba3c8839e019480105fc10c"
+        },
+        "textures/korean_public_payphone_01_nor_gl_2k.exr": {
+          "size": 1598225,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/korean_public_payphone_01/korean_public_payphone_01_nor_gl_2k.exr",
+          "md5": "09def34a4dde070615d59c31275c3766"
+        },
+        "textures/korean_public_payphone_01_metal_2k.exr": {
+          "size": 192606,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/korean_public_payphone_01/korean_public_payphone_01_metal_2k.exr",
+          "md5": "909510dcaa17abe50d196a264334299f"
+        }
+      },
+      "size": 2020867,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/korean_public_payphone_01/korean_public_payphone_01_2k.blend",
+      "md5": "1e8fdebe3446bb6020fac51a66ec176e"
+    }
+  },
+  "author": "UM JOORIN",
+  "url": "https://polyhaven.com/a/korean_public_payphone_01",
+  "license": "CC0-1.0"
+}

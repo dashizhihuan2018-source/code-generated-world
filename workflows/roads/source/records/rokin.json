@@ -1,0 +1,69 @@
+{
+  "id": "rokin",
+  "name": "阿姆斯特丹 · 罗金大道",
+  "subtype": "road",
+  "span_m": 44,
+  "center_east_north_m": [
+    121309,
+    487091
+  ],
+  "crs": "EPSG:28992",
+  "elevation_range_m": [
+    -2.4526333808898926,
+    0.8360000252723694
+  ],
+  "height_grid": [
+    89,
+    89
+  ],
+  "color_grid": [
+    550,
+    550
+  ],
+  "ortho": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?service=WMS&request=GetMap&version=1.1.1&layers=2024_orthoHR&styles=&srs=EPSG%3A28992&bbox=121287.0%2C487069.0%2C121331.0%2C487113.0&width=550&height=550&format=image%2Fpng",
+  "dtm": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCoverage&version=1.0.0&coverage=dtm_05m&crs=EPSG%3A28992&bbox=121286.75%2C487068.75%2C121331.25%2C487113.25&width=89&height=89&format=GeoTIFF",
+  "footprints": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.89217340%2C52.37046403%2C4.89282386%2C52.37086217&limit=1000&f=json",
+  "source_ids": [
+    "G0363.103f9fc1a2214d79b5976b27cb7d5000",
+    "G0363.020646cc5c2e4e5786a0e3afbfb8819b",
+    "G0363.094ff41dbca4402cb31b8820013e7832",
+    "G0363.1304f09b397641a0a9d3bf7620579ada",
+    "G0363.1547079bc02f44a6b0d8ffc2d1d5051f",
+    "G0363.bbb46fc7f8674ad8844351d45d3ee62e",
+    "G0363.c3c03577825d469d95509ef2828709b9",
+    "G0363.cedec92b552a44efbc5431dbd4af1867",
+    "G0363.e65a099994e34dca83aaefa4011f8278",
+    "G0363.fee3712223124093b1af5f5ff1bc307a",
+    "G0363.c11cbd0e6086473fb19af8afdd7c02e3",
+    "G0363.12a393749ffa4c9daee084d08c2bb09f",
+    "G0363.47b0f9144ae3416d83b397108fcc0123",
+    "G0363.c15fa14ddbf249c29351c29cda29aa07"
+  ],
+  "authorities": [
+    "G0363"
+  ],
+  "filled_fraction": 0.3534907208685772,
+  "detail_sources": {
+    "put": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/put/items?bbox=4.89217340%2C52.37046403%2C4.89282386%2C52.37086217&limit=1000&f=json",
+    "spoor": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/spoor/items?bbox=4.89217340%2C52.37046403%2C4.89282386%2C52.37086217&limit=1000&f=json",
+    "paal": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/paal/items?bbox=4.89217340%2C52.37046403%2C4.89282386%2C52.37086217&limit=1000&f=json"
+  },
+  "detail_ids": [
+    "G0363.6185c4f1feb740e18ec7a0aa80b71144",
+    "G0363.9f170d51adaa4726b01561d48d399bfc"
+  ],
+  "landscape_sources": {
+    "begroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/begroeidterreindeel/items?bbox=4.89217340%2C52.37046403%2C4.89282386%2C52.37086217&limit=1000&f=json",
+    "ondersteunendwegdeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/ondersteunendwegdeel/items?bbox=4.89217340%2C52.37046403%2C4.89282386%2C52.37086217&limit=1000&f=json",
+    "onbegroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/onbegroeidterreindeel/items?bbox=4.89217340%2C52.37046403%2C4.89282386%2C52.37086217&limit=1000&f=json"
+  },
+  "landscape_ids": [
+    "G0363.68339410afaf49ccb06492d760d3a4e3",
+    "G0363.80713ef8856b468f8f4fb759c27a8b7f",
+    "G0363.fd8961ce563742edbf2a50af8f4a369e",
+    "G0363.dd1fde4be15f49f186f53ab80b442af4",
+    "G0363.a48736def3ee486ea8e70724a1a20d44",
+    "G0363.ceb2f87f82254085808d7ed9bca7764c",
+    "G0363.46cbb69dbac34b3496b2a1f794ca6f08"
+  ]
+}

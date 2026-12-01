@@ -1,0 +1,429 @@
+[
+  {
+    "id": "buildings-hq-berlin-shopfront",
+    "uid": "db31aa66748d4146b52def68294b86ee",
+    "title": "A Shop in Friedrichshain, Berlin",
+    "author": "Azad Balabanian",
+    "profile": "https://sketchfab.com/azadbal",
+    "archivedCredit": "Azad Balabanian (https://sketchfab.com/azadbal)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/a-shop-in-friedrichshain-berlin-db31aa66748d4146b52def68294b86ee",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-147/db31aa66748d4146b52def68294b86ee.glb",
+    "sourceSHA256": "7bf58d8dc9de2f947c9371017d538e40ada72d040d9bfa5bf135001e79c8781d",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      0.3938336576501449,
+      0.7293448944174747,
+      -2.122032468337367
+    ],
+    "bytes": 13514260,
+    "sizeXYZ": [
+      2.7334,
+      3.3021,
+      10.4491
+    ],
+    "triangles": 97118,
+    "images": 5,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-stieff-silver",
+    "uid": "c39960f200064c9ea81eba58a45fd853",
+    "title": "Stieff Silver Building",
+    "author": "Katie Wolfe",
+    "profile": "https://sketchfab.com/katiewolfe",
+    "archivedCredit": "Katie Wolfe (https://sketchfab.com/katiewolfe)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/stieff-silver-building-c39960f200064c9ea81eba58a45fd853",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-045/c39960f200064c9ea81eba58a45fd853.glb",
+    "sourceSHA256": "692304ab237c5adc5519d3b61abcb9170cf783599a8c8ec77d6ca919fb6a42bd",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      2.005962371826172,
+      1.819342374801642,
+      -1.6805944442749023
+    ],
+    "bytes": 44436040,
+    "sizeXYZ": [
+      62.8928,
+      22.6843,
+      55.1898
+    ],
+    "triangles": 999418,
+    "images": 2,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-obozerskaya-station",
+    "uid": "eaf01bb74b5a47e59f1ab104ed2303c0",
+    "title": "Станция Обозерская, Архангельская область",
+    "author": "Mikhail Volkov",
+    "profile": "https://sketchfab.com/mgv",
+    "archivedCredit": "Mikhail Volkov (https://sketchfab.com/mgv)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/eaf01bb74b5a47e59f1ab104ed2303c0",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-034/eaf01bb74b5a47e59f1ab104ed2303c0.glb",
+    "sourceSHA256": "7225913df68d47ef4105178ad2cf8effa1a0285c9cdfd3bddf318a5a1abdea1e",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      -1.1900556597355365,
+      8.626166095758325,
+      -29.37897489523601
+    ],
+    "bytes": 8038504,
+    "sizeXYZ": [
+      27.6952,
+      15.2093,
+      18.6743
+    ],
+    "triangles": 200238,
+    "images": 3,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-halikko-windmill",
+    "uid": "2a43c8bd492d4d11ad73e1d3f7ccb58a",
+    "title": "Windmill in Halikko, Kreivinmäki, Finland",
+    "author": "Lassi Kaukonen",
+    "profile": "https://sketchfab.com/thesidekick",
+    "archivedCredit": "Lassi Kaukonen (https://sketchfab.com/thesidekick)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/windmill-in-halikko-kreivinmaki-finland-2a43c8bd492d4d11ad73e1d3f7ccb58a",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-073/2a43c8bd492d4d11ad73e1d3f7ccb58a.glb",
+    "sourceSHA256": "81e2db68bd83a001aa2afb82f20a1b63e382a30571c024e7935671c82b52eafc",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      0.6624696254730225,
+      0.0021319999359558917,
+      -0.2629213333129883
+    ],
+    "bytes": 25942344,
+    "sizeXYZ": [
+      15.5418,
+      12.1303,
+      13.1187
+    ],
+    "triangles": 572790,
+    "images": 3,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-zubrnice-chapel",
+    "uid": "51de2b1c040548458207f148b9aeba29",
+    "title": "Chapel of Holy Trinity in Zubrnice",
+    "author": "kubacpetr",
+    "profile": "https://sketchfab.com/kubacpetr",
+    "archivedCredit": "kubacpetr (https://sketchfab.com/kubacpetr)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/chapel-of-holy-trinity-in-zubrnice-51de2b1c040548458207f148b9aeba29",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-052/51de2b1c040548458207f148b9aeba29.glb",
+    "sourceSHA256": "a0e16c3e263df398ac1c53fdffbee227945057c79b3e4ec44336753a8d3777d2",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      -4.1228589697186635,
+      35.63898688978907,
+      1.266982693061899
+    ],
+    "bytes": 20112040,
+    "sizeXYZ": [
+      5.5591,
+      7.4949,
+      7.6921
+    ],
+    "triangles": 500000,
+    "images": 5,
+    "photoCredit": "地面摄影 matousekfoto"
+  },
+  {
+    "id": "buildings-hq-kizhi-lazarus",
+    "uid": "e0dac10c232044e7baef110f16226b10",
+    "title": "Church of resurrection of Lazarus, Kizhi island",
+    "author": "Mikhail Volkov",
+    "profile": "https://sketchfab.com/mgv",
+    "archivedCredit": "Mikhail Volkov (https://sketchfab.com/mgv)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/church-of-resurrection-of-lazarus-kizhi-island-e0dac10c232044e7baef110f16226b10",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-132/e0dac10c232044e7baef110f16226b10.glb",
+    "sourceSHA256": "0c47ca0bfe7d36be36c921380aacd9ce3a3e9dd013592ff195509fad3f76ec83",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      0.8281323059471148,
+      2.830452227755023,
+      11.294100592901852
+    ],
+    "bytes": 6302100,
+    "sizeXYZ": [
+      11.5821,
+      8.7755,
+      6.4395
+    ],
+    "triangles": 100700,
+    "images": 3,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-kokura-keep",
+    "uid": "aba23531911c45439067a6e0aaccad07",
+    "title": "Kokura Castle",
+    "author": "AVATTA",
+    "profile": "https://sketchfab.com/avatta",
+    "archivedCredit": "AVATTA (https://sketchfab.com/avatta)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/kokura-castle-aba23531911c45439067a6e0aaccad07",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-095/aba23531911c45439067a6e0aaccad07.glb",
+    "sourceSHA256": "279083917dd491b0a18a65afb4a53075c138ccaca9cbf9ca46780db66c786bb6",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      -73.9493535791016,
+      -0.0000010000000016398996,
+      73.20439497949225
+    ],
+    "bytes": 54730924,
+    "sizeXYZ": [
+      147.8987,
+      83.3156,
+      146.4088
+    ],
+    "triangles": 1460392,
+    "images": 2,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-clifton-valve-house",
+    "uid": "4797800d83f74e07a97e5350639e26d1",
+    "title": "Clifton Park Valve House",
+    "author": "Katie Wolfe",
+    "profile": "https://sketchfab.com/katiewolfe",
+    "archivedCredit": "Katie Wolfe (https://sketchfab.com/katiewolfe)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/clifton-park-valve-house-4797800d83f74e07a97e5350639e26d1",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-109/4797800d83f74e07a97e5350639e26d1.glb",
+    "sourceSHA256": "919b27d123166d79cd8e82b8d4c5347ddf7d85348d41f90b925dcd3d71215c8f",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      -1.1498489379882812,
+      -1.6153392791748,
+      1.162764549255371
+    ],
+    "bytes": 54265800,
+    "sizeXYZ": [
+      39.3078,
+      23.694,
+      43.4362
+    ],
+    "triangles": 894676,
+    "images": 2,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-seven-foot-knoll",
+    "uid": "949111fbde5b4564811cad303b09727c",
+    "title": "Seven Foot Knoll Lighthouse",
+    "author": "Katie Wolfe",
+    "profile": "https://sketchfab.com/katiewolfe",
+    "archivedCredit": "Katie Wolfe (https://sketchfab.com/katiewolfe)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/seven-foot-knoll-lighthouse-949111fbde5b4564811cad303b09727c",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-073/949111fbde5b4564811cad303b09727c.glb",
+    "sourceSHA256": "7c7c25f4b342538bf2307967a24d803c229f233bce55abf6e8c0603f82b9bb88",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      -0.02144002914428711,
+      -2.282582283020022,
+      -0.24206256866455078
+    ],
+    "bytes": 43950668,
+    "sizeXYZ": [
+      23.8982,
+      15.3111,
+      24.6927
+    ],
+    "triangles": 994652,
+    "images": 2,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-caer-gai-house",
+    "uid": "863fc5f0d4504a97a855a8d998659c3f",
+    "title": "Caer Gai 17th c. House, Llanuwchllyn, Gwynedd",
+    "author": "Mark Walters",
+    "profile": "https://sketchfab.com/markwalters",
+    "archivedCredit": "Mark Walters (https://sketchfab.com/markwalters)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/caer-gai-17th-c-house-llanuwchllyn-gwynedd-863fc5f0d4504a97a855a8d998659c3f",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-062/863fc5f0d4504a97a855a8d998659c3f.glb",
+    "sourceSHA256": "12a84e204a9cd5451b2e05a6ebefbadab48f87105105af6ba9bba74305239d7e",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      3.5094389758523477,
+      0.8889054177392399,
+      10.13048007172193
+    ],
+    "bytes": 45386940,
+    "sizeXYZ": [
+      25.3085,
+      6.7875,
+      17.6711
+    ],
+    "triangles": 999999,
+    "images": 1,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-holbeach-chapel",
+    "uid": "11d45085a31d422cb2b28eb7328d989a",
+    "title": "Holbeach Cemetery Chapel, Lincolnshire, UK",
+    "author": "JackMGlauser",
+    "profile": "https://sketchfab.com/JackMGlauser",
+    "archivedCredit": "JackMGlauser (https://sketchfab.com/JackMGlauser)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/holbeach-cemetery-chapel-lincolnshire-uk-11d45085a31d422cb2b28eb7328d989a",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-079/11d45085a31d422cb2b28eb7328d989a.glb",
+    "sourceSHA256": "560824fceef1ddce44188af647146390b7bcfbd117fe09e333f0aa65a376ed34",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      -1.310211181640625,
+      9.274875640869142,
+      -21.651079177856445
+    ],
+    "bytes": 41957252,
+    "sizeXYZ": [
+      41.8233,
+      39.8129,
+      22.7736
+    ],
+    "triangles": 999999,
+    "images": 1,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-louhisaari-manor",
+    "uid": "79a42fdf84bb4f739bca9da1c86f668f",
+    "title": "Louhisaari Manor in Askainen, Finland",
+    "author": "Lassi Kaukonen",
+    "profile": "https://sketchfab.com/thesidekick",
+    "archivedCredit": "Lassi Kaukonen (https://sketchfab.com/thesidekick)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/louhisaari-manor-in-askainen-finland-79a42fdf84bb4f739bca9da1c86f668f",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-058/79a42fdf84bb4f739bca9da1c86f668f.glb",
+    "sourceSHA256": "829879138b6eebc6e8575a2e23a4873e6ecc474d1dd85a4de3a897a67b583332",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
+    "rootTranslation": [
+      -3.7049922943115234,
+      3.012547016143803,
+      2.1105384826660156
+    ],
+    "bytes": 29223936,
+    "sizeXYZ": [
+      95.5607,
+      35.5779,
+      100.6573
+    ],
+    "triangles": 663533,
+    "images": 3,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-katowice-water-tower",
+    "uid": "5cffd03d87a141f0a97a8c6432e87b2a",
+    "title": "Old Water Tower | Katowice",
+    "author": "Śląskogrametria（GLB 原署名 Z）",
+    "profile": "https://sketchfab.com/ZM_Photogrammetry",
+    "archivedCredit": "Z (https://sketchfab.com/N0NE)",
+    "licenseFromGLB": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "licenseUID": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "source": "https://sketchfab.com/3d-models/old-water-tower-katowice-5cffd03d87a141f0a97a8c6432e87b2a",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-083/5cffd03d87a141f0a97a8c6432e87b2a.glb",
+    "sourceSHA256": "39dd35f2dd16bc31bd639ade15a2fb80b7428326b0d743b681e296b25e52c4f9",
+    "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。将已弃用的高光光泽度材质映射为核心 PBR，恢复 Three.js r180 的墙面色图显示。",
+    "rootTranslation": [
+      -19.307125169119868,
+      3.5732727050782955,
+      -290.91847507090483
+    ],
+    "bytes": 41088648,
+    "sizeXYZ": [
+      26.6924,
+      44.2394,
+      36.0196
+    ],
+    "triangles": 932678,
+    "images": 2,
+    "photoCredit": ""
+  },
+  {
+    "id": "buildings-hq-carnegie-mansion",
+    "uid": "5010a19c-2f7f-4325-b43c-bebe6711b473",
+    "title": "Carnegie Mansion: Exterior",
+    "author": "3D Systems / Cooper Hewitt, Smithsonian Design Museum",
+    "source": "https://3d.si.edu/object/3d/carnegie-mansion-exterior%3A5010a19c-2f7f-4325-b43c-bebe6711b473",
+    "sourceDownload": "https://3d-api.si.edu/content/document/3d_package:5010a19c-2f7f-4325-b43c-bebe6711b473/cooper-hewitt-exterior-high.glb",
+    "sourceSHA256": "bcabb3a9ce2702d683acbaa6ec57b71f10d7becd4b6e2128218f1eb1beb53960",
+    "supportingSource": "https://3d-api.si.edu/content/document/3d_package:5010a19c-2f7f-4325-b43c-bebe6711b473/scene.svx.json",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "馆方 High 档 Draco 解码，校正非金属命名构件的金属度，原比例居中落地。",
+    "bytes": 21778160,
+    "sizeXYZ": [
+      37.221,
+      24.0007,
+      57.5378
+    ],
+    "triangles": 203807,
+    "images": 55
+  },
+  {
+    "id": "buildings-hq-point-of-pines-cabin",
+    "uid": "5879321a-d9ef-4791-a036-8413b640289d",
+    "title": "Cabin from Point of Pines Plantation",
+    "author": "Smithsonian National Museum of African American History and Culture；藏品由 The Edisto Island Historic Preservation Society 捐赠",
+    "source": "https://3d.si.edu/object/3d/cabin-point-pines-plantation-charleston-county-south-carolina%3A5879321a-d9ef-4791-a036-8413b640289d",
+    "sourceDownload": "https://3d-api.si.edu/content/document/3d_package:5879321a-d9ef-4791-a036-8413b640289d/2013_57_001_WEB3-150k-4096-high.glb",
+    "sourceSHA256": "38144c35f8de70fd42f7bd38899adffa01b92879225329162ff3ed64839cf0e6",
+    "supportingSource": "https://3d-api.si.edu/content/document/3d_package:5879321a-d9ef-4791-a036-8413b640289d/scene.svx.json",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "馆方 High 档 Draco 解码，生成显式 MikkTSpace 切线并修正一个退化切线，原比例居中落地。",
+    "bytes": 12393152,
+    "sizeXYZ": [
+      6.8907,
+      5.7118,
+      6.8146
+    ],
+    "triangles": 149997,
+    "images": 3
+  },
+  {
+    "id": "buildings-hq-west-yorkshire-stone-cottage",
+    "uid": "029e72360e3d440db3d59722de5c0e83",
+    "title": "House Model",
+    "author": "lampycol",
+    "source": "https://sketchfab.com/3d-models/house-model-029e72360e3d440db3d59722de5c0e83",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-108/029e72360e3d440db3d59722de5c0e83.glb",
+    "sourceSHA256": "210b3380f4ec52e5fcdcb7c436ae96c8ef87d8c7214bfd62864738b426a13ea4",
+    "supportingSource": "https://zenodo.org/records/10217539",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "增设落地居中节点，以 2.6 倍估算住宅尺度。对屋面六个小孔补入 73 个三角面，用边界顶点实测颜色插值。",
+    "bytes": 59534332,
+    "sizeXYZ": [
+      15.7792,
+      6.978,
+      10.1621
+    ],
+    "triangles": 1464637,
+    "images": 0
+  }
+]

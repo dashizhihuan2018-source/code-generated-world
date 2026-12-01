@@ -1,0 +1,13 @@
+{
+  "id": "AsphaltDamage001",
+  "author": "Lennart Demes / ambientCG",
+  "license": "CC0-1.0",
+  "url": "https://ambientcg.com/a/AsphaltDamage001",
+  "sourceArchive": "https://ambientcg.com/get?file=AsphaltDamage001_2K-JPG.zip",
+  "sourceSHA256": "fd1150305512ad835e96c1fd7d3fac9d561e7f7db54e5b055b43cd5b6dbd537d",
+  "size_cm": [
+    120,
+    120
+  ],
+  "method": "Height field photogrammetry"
+}

@@ -1,0 +1,60 @@
+{
+  "author": "John Hutcheson",
+  "roles": {
+    "John Hutcheson": "All"
+  },
+  "url": "https://polyhaven.com/a/rusted_wheel_rim_01",
+  "license": "CC0-1.0",
+  "captureEvidence": "https://gamemog.com/library",
+  "model": {
+    "include": {
+      "textures/rusted_wheel_rim_01_nor_gl_2k.jpg": {
+        "size": 3192611,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_nor_gl_2k.jpg",
+        "md5": "b391ac581188f0b1e32ad43de12bc47c"
+      },
+      "textures/rusted_wheel_rim_01_arm_2k.jpg": {
+        "size": 2014744,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_arm_2k.jpg",
+        "md5": "ab1fa048b85fc8f7b3ffe7493bab4fca"
+      },
+      "rusted_wheel_rim_01.bin": {
+        "size": 654048,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rusted_wheel_rim_01/rusted_wheel_rim_01.bin",
+        "md5": "57c16c9c67031ec1b10e24a2f8ceebc1"
+      },
+      "textures/rusted_wheel_rim_01_diff_2k.jpg": {
+        "size": 1839110,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_diff_2k.jpg",
+        "md5": "788721ab4a7fe67d5d673724c8cbe017"
+      }
+    },
+    "size": 3748,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_2k.gltf",
+    "md5": "7d0a074b920f911a4cf9c377010dd213"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/rusted_wheel_rim_01_nor_gl_2k.exr": {
+          "size": 7004113,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_nor_gl_2k.exr",
+          "md5": "eccbfb10b9b8b61d0e07dd3198e7b146"
+        },
+        "textures/rusted_wheel_rim_01_rough_2k.exr": {
+          "size": 3020972,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_rough_2k.exr",
+          "md5": "8df3d8f0f52c541db2652d9dd34000b5"
+        },
+        "textures/rusted_wheel_rim_01_diff_2k.jpg": {
+          "size": 1839110,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_diff_2k.jpg",
+          "md5": "788721ab4a7fe67d5d673724c8cbe017"
+        }
+      },
+      "size": 597817,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_2k.blend",
+      "md5": "2000d46907ecadf26623070103450ef5"
+    }
+  }
+}

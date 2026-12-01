@@ -1,0 +1,27 @@
+{
+  "id": "creux",
+  "name": "克勒迪旺 · 林缘陡坡",
+  "subtype": "terrain",
+  "span_m": 188,
+  "center_east_north_m": [
+    2546095,
+    1198412
+  ],
+  "crs": "EPSG:2056",
+  "elevation_range_m": [
+    1187.308837890625,
+    1348.152587890625
+  ],
+  "height_grid": [
+    377,
+    377
+  ],
+  "color_grid": [
+    1880,
+    1880
+  ],
+  "dtm": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2021_2546-1198/swissalti3d_2021_2546-1198_0.5_2056_5728.tif",
+  "ortho": "https://data.geo.admin.ch/ch.swisstopo.swissimage-dop10/swissimage-dop10_2023_2546-1198/swissimage-dop10_2023_2546-1198_0.1_2056.tif",
+  "dtm_item": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2021_2546-1198",
+  "ortho_item": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissimage-dop10/items/swissimage-dop10_2023_2546-1198"
+}
