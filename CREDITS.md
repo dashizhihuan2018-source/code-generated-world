@@ -11,7 +11,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`5894f8870a61411b5bd7623bcb5dfc7dcb5c048056a9aa7f1ab401589281ca4c`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 阿姆斯特丹 · 铸币广场南侧 Vijzelstraat
 
@@ -24,7 +24,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`c3436f8ea01c5600dc6311414dd6c25f91cc5ea92b54b2b99a7c9f9c728f2c32`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 阿姆斯特丹 · 莱顿广场
 
@@ -37,7 +37,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`8eb4c982dc1a5fc8af9de79eae614babf1e5c5d1598bc1c81057f16c4ac2c994`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 阿姆斯特丹 · Weesperstraat 街段
 
@@ -50,7 +50,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`f8468a5fa910786057ba7594c900720dbf0d312d34c1afcae7f243d71252bba1`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 阿姆斯特丹 · 罗金大道
 
@@ -63,7 +63,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`4089b75aecc3d84b1f3c8a7cfe9149e6d5d097975d59ee2fe534a8cfc2018f18`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 鹿特丹 · 霍夫广场
 
@@ -76,7 +76,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`86a2bb9bf29c50bc98ceab422dea9f7f5de63076316d348c37fa99887b9305a6`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 鹿特丹 · 布拉克大道
 
@@ -89,7 +89,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`e944ac3fc38bb6ca483743a88523ff76db68880ae9a35640d1e42152d900012a`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 鹿特丹 · 库尔辛格尔大道
 
@@ -102,7 +102,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`e20f006de115bbcea3f86726792531aaa7ffcda6a4b5ac007f90ba158050f822`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 乌得勒支 · Hollandse Toren 街段
 
@@ -115,7 +115,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`a184eb41550c1e566d5281305d4e693ca489b87ef98572ea11caf1aa168d38d5`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 乌得勒支 · 讷德广场
 
@@ -128,7 +128,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`f337265b91d1fb7e80937e008be27d319d58bc38d32f54e2ea571d60f0bedddd`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 戈尔纳 · 冰川谷
 
@@ -141,7 +141,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`c8954a6cdcfe4bc0501a1a95e2f2b7973f60c25221b5a3ca0a68437b520400a6`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 阿莱奇地区 · 高山坡面
 
@@ -154,7 +154,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`6726fa38f9181d0fc6eeac84d4a7d9b2c50bd9c7d4661c39cc643fe12376f398`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 森蒂斯 · 山脊
 
@@ -167,7 +167,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`01d69126e42dffaffae4d3b97f91cde0ca9644184137a1ab1f979d55d3e4c655`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 罗讷 · 冰前湖岸
 
@@ -180,7 +180,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`9bb85e906e3203a4ef0374c6f398ec8230c7e5e4897e587bc5b74642ebe49702`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 灿弗勒龙 · 岩溶地表
 
@@ -193,7 +193,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`947ea80cb3172f98cfc48d8e61fb63f2ab7424be10befd65e33d0b6034df6f2b`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 伯尔尼纳 · 高山岩坡
 
@@ -206,7 +206,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`a7c157972a0c54b74f9106b10cbee6f7cdf1242d85887afb0f5787ec4f23882b`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 铺面近摄 · 沥青包嵌卵石
 
@@ -219,7 +219,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`a7ddaa3809c4b3a0f15160cc7ec3f7fbe53223e300217f50b66f3ae9184f2bd2`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 铺面近摄 · 破损路面断口
 
@@ -232,7 +232,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`d0593aa92b3238bc4c49e835ec62cca62a2292e150f5bb8b18f5c537e90208d2`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 铺面近摄 · 残雪沥青
 
@@ -245,7 +245,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`f628cef3f5d71b576e0bcd4e3f04cea0597d060bcfdca7e20b55695c47a20312`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 地表近摄 · 森林枯枝落叶
 
@@ -258,7 +258,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`a53b6000954446c45f78693a00141e59d4f291eceb9360946dc742532beb1a55`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 地表近摄 · 红土碎石
 
@@ -271,7 +271,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`e4837045b52abb9302669abde211e5994d423b9b481cd224f66a12f826526de8`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 地表近摄 · 裂隙岩块表面
 
@@ -284,7 +284,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`2df04cfe21f7d3eaac557877ad763779ff50d0e9bf4435f169455ed95721c3fa`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 碎裂沥青与分节路缘
 
@@ -297,7 +297,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`cf34b9ea2119d4f1ee9744e0b4e5b1a9796d9bfa93e0eee54c539d1047934621`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 铸铁路井与放射状石圈
 
@@ -310,7 +310,7 @@
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`18315c22765eca23d53e358d25436ad74a56de0d1064cd30deb9ec3564f534ac`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 裂岩 · 节理与立面
 
@@ -323,7 +323,7 @@
 - 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
 - SHA-256　`43653c7daf057c0755ebc488d17db81c892d97d8e3ea1d3027b6df3289a3ba5e`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 潮间带 · 层状礁台
 
@@ -336,7 +336,7 @@
 - 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
 - SHA-256　`232cf5688c61494e862863abf5e62d46ba74f5f78c5bfc5e0db8b5f6e98ad4e3`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
 
 # 给水井盖与开槽回填带
 
@@ -349,4 +349,4 @@ Raunox 的独立井框、井盖网格嵌入非规则回填带。水字铭文、�
 - 处理　由所列来源重建三维几何与表面材质。
 - SHA-256　`95accc55fb7bc528f2d5b83f9beac57176aa541bcab4c122ec1fca422d8cf1ed`
 
-[分类制作记录](../guide/roads.md)
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/roads.md)
