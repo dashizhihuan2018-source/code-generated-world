@@ -40,6 +40,9 @@ jobs:
           cat "$CATEGORY-$REVISION".* > "$RUNNER_TEMP/assets.bundle"
           echo "$DIGEST  $RUNNER_TEMP/assets.bundle" | sha256sum --check -
           cd "$GITHUB_WORKSPACE"
+          if git ls-remote --exit-code origin "refs/heads/models-$CATEGORY" >/dev/null; then
+            git fetch --no-tags origin "refs/heads/models-$CATEGORY:refs/remotes/origin/models-$CATEGORY"
+          fi
           git bundle verify "$RUNNER_TEMP/assets.bundle"
           git fetch "$RUNNER_TEMP/assets.bundle" "refs/heads/models-$CATEGORY:refs/remotes/imported/models-$CATEGORY"
           test "$(git rev-parse "refs/remotes/imported/models-$CATEGORY")" = "$REVISION"
