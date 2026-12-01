@@ -39,7 +39,7 @@ jobs:
           export PREFIX="$CATEGORY-$REVISION."
           release_id=$(gh release view atlas-transfer --repo "$GITHUB_REPOSITORY" --json databaseId --jq .databaseId)
           gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$release_id/assets?per_page=100" \
-            --jq '.[] | select(.name | startswith(env.PREFIX)) | [.id,.name,.digest] | @tsv' > parts.tsv
+            --jq '.[] | [.id,.name,.digest] | @tsv' | awk -v prefix="$PREFIX" 'index($2,prefix)==1' > parts.tsv
           test -s parts.tsv
           while read -r asset_id filename checksum; do
             [[ "$filename" == "$PREFIX"* && "$filename" != */* ]]
