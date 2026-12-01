@@ -17,8 +17,8 @@ for (const [value,label] of Object.entries({'':'全部', ...labels})) {
 }
 function render() {
   const query = $('input[type=search]').value.trim().toLowerCase();
-  const source = $('#source').value;
-  const items = catalog.filter(a => (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (!source || a.origin===source) &&
+  const source = $('#source').value;$('#landform').hidden=category!=='roads';
+  const items = catalog.filter(a => (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || a.origin===source) &&
     [a.id,a.name,a.description,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
   $('#count').textContent = items.length ? items.length + ($('#closeOnly').checked?' 件近景推荐':' 件素材')+' · 全库 '+catalog.length+' 件' : '没有匹配的素材，可清除搜索、切换分类或取消近景筛选。';
   $('#categories').querySelectorAll('button').forEach(b => {
@@ -106,7 +106,7 @@ $('#copy').onclick=()=>copy(selected.format==='VDB'
   ? "from world import add_to_blender\nadd_to_blender('"+selected.id+"')"
   : "import { loadAsset } from 'code-generated-world';\nconst { scene: model } = await loadAsset('"+selected.id+"');\nscene.add(model);");
 $('#command').onclick=()=>copy("curl -fL '"+selected.file+"' -o '"+selected.id+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
-$('#closeOnly').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
+$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
 try {
   const response=await fetch('./catalog.json');
   if (!response.ok) throw new Error(response.status);

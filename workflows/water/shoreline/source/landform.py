@@ -7,6 +7,9 @@ def smooth(x):
 
 
 def profiles(kind,x,z):
+    if kind in ('seep','ruts'):
+        from stillwater import still_depth
+        return np.zeros_like(x),still_depth(kind,x,z)
     gx=np.zeros_like(x)
     water=gx.copy()
     meander=.29*np.sin(1.42*z+.3)+.13*np.sin(2.1*z)
@@ -74,6 +77,12 @@ def outline(x,z,w,l):
 
 def ground_height(kind,x,z,albedo_height):
     target,depth=profiles(kind,x,z)
+    if kind in ('seep','ruts'):
+        relief=.008*np.sin(7.2*x+3.1*z+.51*np.cos(z*3))+.004*np.sin(12.3*z-6.7*x)
+        if kind=='ruts':
+            from stillwater import tread,rut_soil,slump_relief
+            return -depth+relief+tread(x,z)+rut_soil(x,z)+slump_relief(x,z)+albedo_height*.034
+        return -depth+relief+albedo_height*.043
     rock=kind in ('kettle','steps','tidepool','plunge')
     broad=(.48*np.sin(x*2.2+z*1.85)+.28*np.sin(z*4.79-x*1.7)+.17*np.sin(x*7.25+z*3.83)+.07*np.cos(x*13.8-z*8.5))
     ridge=np.abs(np.sin(3.8*x+2.69*z+.62*np.sin(z*3.4)))
@@ -97,6 +106,9 @@ def ground_height(kind,x,z,albedo_height):
 
 
 def waves(kind,x,z,depth):
+    if kind in ('seep','ruts'):
+        from stillwater import still_waves
+        return still_waves(kind,x,z,depth)
     base,_=profiles(kind,x,z)
     amp={'spring':.0048,'riffle':.019,'steps':.025,'braid':.010,'tidepool':.0065,'runnel':.005,
          'swash':.036,'kettle':.004,'backwater':.0065,'plunge':.019}[kind]

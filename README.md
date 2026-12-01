@@ -2,7 +2,7 @@
 
 [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **151 件三维素材**。包括 100 件作者原作整理、48 件基于扫描或测绘资料等制作的衍生模型，以及 3 件原创程序模型。站内支持分类、关键词和近景筛选，每张卡均有真实渲染、三维预览、作者授权和下载入口。模型文件以固定 Git 提交寻址，SHA-256 随目录交付。
+共 **154 件三维素材**。包括 101 件作者原作整理、50 件基于扫描或测绘资料等制作的衍生模型，以及 3 件原创程序模型。站内支持分类、关键词和近景筛选，每张卡均有真实渲染、三维预览、作者授权和下载入口。模型文件以固定 Git 提交寻址，SHA-256 随目录交付。
 
 ![从模型实渲的素材选页](media/selection.webp)
 
@@ -11,11 +11,11 @@
 |树木|14|10|
 |车辆|16|12|
 |人物|12|10|
-|街道配景|14|12|
+|街道配景|14|13|
 |天气|17|12|
-|水体|18|6|
+|水体|20|10|
 |动物|17|13|
-|建筑|16|9|
+|建筑|17|10|
 |道路与地形|27|13|
 
 ## 在新项目中调用
@@ -34,7 +34,7 @@ import { loadAsset, populate } from 'code-generated-world';
 const { scene: car } = await loadAsset('vehicles-hq-mustang-mach1');
 scene.add(car);
 
-// 在 32 × 24 米的地块生成一排排树冠变化的植被，留出中间通道。
+// 在 32 × 24 米的地块生成树群，留出中间通道。
 const grove = await populate({
   ids: ['trees-hq-silver-birch', 'trees-hq-jacaranda-tree'],
   count: 9, width: 32, depth: 24, spacing: 5, seed: 42,
@@ -58,6 +58,7 @@ python3 world.py vehicles-hq-mustang-mach1 --out ./assets
 
 ### 重做素材
 
+- **树木、车辆、人物与动物**　通过种子改变树冠风弯、车漆、站姿重心或蝶翼开合，将带原纹理的衍生模型导出 GLB。[四类模型生成器与实际输出](generators/variants/)
 - **铜制码头灯**　Blender 生成十三道棱镜、铸造护架、垫圈、锚栓，以及 1K 铜绿、粗糙度和法线贴图。运行 `blender -b --factory-startup -P generators/harbor-light/generate.py -- 42 harbor-light.glb` 即可换种子导出。[生成器](generators/harbor-light/generate.py)
 - **雨雪与云体**　代码按雨滴和雪晶形态构造近摄网格，可从雷达体扫重建天气体积。VDB 用 Blender 或 Houdini 打开。网页提供按原密度场下采样的交互预览。[天气脚本](workflows/weather/source/)
 - **水域、道路与地形**　坐标、边界、高程、地表采样和贴图共同决定形体。导出前仍可调整水位、波形或表面构造。[水域脚本](workflows/water/) · [道路脚本](workflows/roads/)

@@ -8,5 +8,7 @@
  ["shingle-swash","浪洗卵石滩","斜弧形浪锋推上卵石坡，退水区留有深色湿带与断续泡沫。",6.4,4.5,"coast_sand_rocks_02","sand_rocks_small_01","swash"],
  ["bedrock-kettle","基岩壶穴","两个深浅不同的侵蚀穴由溢槽连通，侧向岩壁延伸至水下。",3.3,3.1,"rock_face_03","namaqualand_boulder_03","kettle"],
  ["snag-backwater","倒木回水湾","主流旁的小湾由凸岸掩护，倒木自岸上斜入浅水。",5.6,5.4,"brown_mud_rocks_01","dead_tree_trunk_02","backwater"],
- ["plunge-ledge","悬唇跌水潭","破碎岩口让几股不同厚度的水舌错落出挑，冲击点连成翻卷的白水床。",4.4,4.8,"rock_boulder_cracked","rock_07","plunge"]
+ ["plunge-ledge","悬唇跌水潭","破碎岩口让几股不同厚度的水舌错落出挑，冲击点连成翻卷的白水床。",4.4,4.8,"rock_boulder_cracked","rock_07","plunge"],
+ ["moss-seep","苔石裂隙渗泉","苔岩夹出一条暗色渗水裂隙，泉眼连到静水小湾。浮叶聚在背风岸，浅缘可见落叶和细砾。",3.6,3.3,"forest_floor","rock_moss_set_02","seep"],
+ ["rain-ruts","雨后车辙水洼","两道车辙中的积水在低陷处相通，断续胎纹压入湿泥。浅水里留有细砂、残叶和小石。",3.2,4.7,"brown_mud","namaqualand_boulders_01","ruts"]
 ]

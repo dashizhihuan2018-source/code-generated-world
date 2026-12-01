@@ -87,7 +87,7 @@
     "spanMeters": 148,
     "attribution": "© swisstopo. Base map attribution: © swisstopo, © FDFA, © FOEN, © FOCP, © SAC, © Naturefriends Switzerland, © opentransportdata.swiss",
     "viewRange": "mid-far",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-rhine-falls.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-rhine-falls.glb",
     "review": "适合中远景",
     "viewNote": "瀑流分汊与暗礁位置鲜明，但近图白水高光固定在航片上，适合俯瞰；临水镜头换有水舌厚度与独立泡沫的瀑布。",
     "use": "实测水域 · 区域或低空镜头"
@@ -131,7 +131,7 @@
     "triangles": 97118,
     "extensions": [],
     "imageCount": 5,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-berlin-shopfront.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-berlin-shopfront.glb",
     "review": "适合中远景",
     "viewNote": "海报、卷帘和彩棚适合正面街景，整体仅一段店面，转到街角的侧向信息不足。"
   },
@@ -143,18 +143,18 @@
     "author": "代码生成世界 contributors",
     "license": "MIT",
     "origin": "generated",
-    "hash": "8420f5b6a837996f6b6550cb29b43c130fcb895f3e37576f6ba67e2938c4b1b1",
+    "hash": "750c0e0a9c6ca4efbb52876c401e29d0a6a426b4fe609e46831d064579ee75ab",
     "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/generators/harbor-light/generate.py",
     "format": "GLB",
-    "bytes": 5783436,
+    "bytes": 8338452,
     "preview": "media/props-hq-harbor-light.webp",
     "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
-    "triangles": 65632,
+    "triangles": 188192,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-harbor-light.glb",
-    "review": "适合中远景",
-    "viewNote": "独立正侧近景能读出铜绿、护架、密封圈与玻璃棱环，但罩内为不透明橙色，连续高光显出多边形分段，灯芯不透出。建议保留金属构件，重做有厚度的透光玻璃再作主视近景。"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-harbor-light.glb",
+    "review": "推荐近景",
+    "viewNote": "从新版玻璃棱环之间能分辨灯丝、支撑线和浅色灯座，外侧铜护架、铜绿和深色密封圈也有清楚的前后关系。整灯近景中罩体轮廓顺滑，继续放大时个别棱环仍见短段高光。"
   },
   {
     "id": "weather-hq-cumulus-01",
@@ -210,6 +210,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-damrak.glb",
     "review": "适合中远景",
     "viewNote": "裂缝、路缘和双色车道能定位街道，箭头端部有明显折线，宜作街道中景。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -1148,7 +1149,7 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-pebble-spring.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-pebble-spring.glb",
     "review": "推荐近景",
     "viewNote": "泉口和砾床在清水下仍能分清粒径，石面与水线连续，适合岸边斜俯近景。",
     "use": "临水近景 · 扫描材质与水面组合"
@@ -1195,7 +1196,7 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-moss-riffle.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-moss-riffle.glb",
     "review": "推荐近景",
     "viewNote": "大石的迎水面、岸砾和浅流高光层次分开，湿区颜色过渡随石块转折。",
     "use": "临水近景 · 扫描材质与水面组合"
@@ -1204,17 +1205,17 @@
     "id": "water-hq-shore-stair-cascade",
     "name": "阶岩叠水",
     "category": "water",
-    "description": "水从上游岩槛跌过两级水阶，水舌和低处的白沫独立成形。",
+    "description": "水流在错位岩槛上分成宽窄各异的厚水舌，落点卷起泡沫和飞溅水珠。",
     "author": "Amal Kumar (dry_riverbed_rock)；Jenelle van Heerden (rock_09)；代码生成世界（水体预制件与组合）",
     "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
     "origin": "derived",
-    "hash": "1745f6960b6c9dfc00eba43861a03999140d38cd8cbda1622b3ea0406801a040",
+    "hash": "2645c8b6c38a21c82a0fd600dc21763b5622c415516d0c08ce25becf66560053",
     "url": "https://polyhaven.com/a/rock_09",
     "format": "GLB",
-    "bytes": 22939312,
+    "bytes": 25942756,
     "preview": "media/water-hq-shore-stair-cascade.webp",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "triangles": 246696,
+    "triangles": 301392,
     "extensions": [],
     "imageCount": 8,
     "detail": "media/water-hq-shore-stair-cascade-detail.webp",
@@ -1222,7 +1223,7 @@
       4.2,
       5.1
     ],
-    "viewRange": "shoreline-close",
+    "viewRange": "mid-far",
     "sources": [
       {
         "asset": "dry_riverbed_rock",
@@ -1241,26 +1242,26 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-stair-cascade.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-stair-cascade.glb",
     "review": "适合中远景",
-    "viewNote": "台阶关系清楚，但过坎的白线丝状且间距重复，靠近容易看成静态曲线，宜中景。",
-    "use": "临水近景 · 扫描材质与水面组合"
+    "viewNote": "水流沿石阶逐级转折，远看可读出每级落差。近看，几股水舌都有光滑的弧背和齐切的边缘，落进白沫处仍像硬片。建议按各级流量改变水舌厚度，让薄边断成水滴，露出部分下游潭面。",
+    "use": "实测水域 · 区域或低空镜头"
   },
   {
     "id": "water-hq-shore-braided-bar",
     "name": "双汊砾洲",
     "category": "water",
-    "description": "两股浅水绕过露出的砾洲，在下游合成一条水道。",
-    "author": "Amal Kumar (dry_river_pebbles)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；代码生成世界（水体预制件与组合）",
+    "description": "两股浅水绕洲汇合，洲头粗砾逐渐过渡为洲尾细砾，实体卵石随汊流偏转叠置。",
+    "author": "Amal Kumar (ganges_river_pebbles)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；代码生成世界（水体预制件与组合）",
     "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
     "origin": "derived",
-    "hash": "31d5d0974f4b09bdf9971e5e0d3511822329a7f53b3ba305d6718446e9194cb1",
+    "hash": "e8d7686bceca245ad309858240f66bce1d378489b30fbc691f0ed62b47bfca70",
     "url": "https://polyhaven.com/a/namaqualand_boulders_01",
     "format": "GLB",
-    "bytes": 29052368,
+    "bytes": 40320300,
     "preview": "media/water-hq-shore-braided-bar.webp",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "triangles": 813365,
+    "triangles": 487939,
     "extensions": [],
     "imageCount": 8,
     "detail": "media/water-hq-shore-braided-bar-detail.webp",
@@ -1271,8 +1272,8 @@
     "viewRange": "shoreline-close",
     "sources": [
       {
-        "asset": "dry_river_pebbles",
-        "url": "https://polyhaven.com/a/dry_river_pebbles",
+        "asset": "ganges_river_pebbles",
+        "url": "https://polyhaven.com/a/ganges_river_pebbles",
         "authors": {
           "Amal Kumar": "All"
         },
@@ -1288,9 +1289,9 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-braided-bar.glb",
-    "review": "适合中远景",
-    "viewNote": "分汊轮廓直观，岸坡上拉长的扁石沿脊线铺排，材质尺度和方向过于一致。",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-braided-bar.glb",
+    "review": "推荐近景",
+    "viewNote": "洲头干砾、水线湿砾和水下偏绿的河床可以沿岸连续辨认。大小不一的卵石有斜卧、半埋和叠压，贴近分汊处仍能看清砂砾如何过渡到浅水。",
     "use": "临水近景 · 扫描材质与水面组合"
   },
   {
@@ -1336,7 +1337,7 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-rock-tidepool.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-rock-tidepool.glb",
     "review": "推荐近景",
     "viewNote": "细波高光随水面起伏变化，局部能透见礁石，岩壁与水线在近处保持清楚。",
     "use": "临水近景 · 扫描材质与水面组合"
@@ -1345,17 +1346,17 @@
     "id": "water-hq-shore-tidal-runnels",
     "name": "潮间沙沟",
     "category": "water",
-    "description": "潮退后的湿沙保留分叉细沟、沙脊与互通水穴。",
+    "description": "厘米级非对称湿砂脊沿潮沟弯曲，毫米级碎壳在槽底和背流侧聚集。",
     "author": "Dimitrios Savva (damp_beach_sand_02)；Kuutti Siitonen (lambis_shell)；代码生成世界（水体预制件与组合）",
     "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
     "origin": "derived",
-    "hash": "e7dd9ac1e6f2f30f4db99f6ed7d0bfe6f1ae7adc46b7675408f1e1293d46f89b",
+    "hash": "6177385d3bb4d75e73749b80e079d5fc20137b3712cb13390c774385cb521c96",
     "url": "https://polyhaven.com/a/lambis_shell",
     "format": "GLB",
-    "bytes": 21202092,
+    "bytes": 34688984,
     "preview": "media/water-hq-shore-tidal-runnels.webp",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "triangles": 183837,
+    "triangles": 470614,
     "extensions": [],
     "imageCount": 7,
     "detail": "media/water-hq-shore-tidal-runnels-detail.webp",
@@ -1382,9 +1383,9 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-tidal-runnels.glb",
-    "review": "适合中远景",
-    "viewNote": "槽形地貌可读，但沙面与槽底细节较软，局部近似光滑坡面；宜中景。",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-tidal-runnels.glb",
+    "review": "推荐近景",
+    "viewNote": "浅沟边的湿砂可辨颗粒和零散贝壳碎片，细波纹绕着沟缘转向，反向看时脊线仍有明暗起伏。近景宜取沟口和水线交接处，大片平沙上的波纹较规则。",
     "use": "临水近景 · 扫描材质与水面组合"
   },
   {
@@ -1429,7 +1430,7 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-shingle-swash.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-shingle-swash.glb",
     "review": "推荐近景",
     "viewNote": "回水泡沫沿鹅卵石滩破碎，岸面和水下石体共享合理尺度；适合近岸主镜头。",
     "use": "临水近景 · 扫描材质与水面组合"
@@ -1477,7 +1478,7 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-bedrock-kettle.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-bedrock-kettle.glb",
     "review": "推荐近景",
     "viewNote": "水下岩纹在深绿色水中逐渐衰减，前景岩唇和后壁均有厚度，水陆边界可信。",
     "use": "临水近景 · 扫描材质与水面组合"
@@ -1524,7 +1525,7 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-snag-backwater.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-snag-backwater.glb",
     "review": "推荐近景",
     "viewNote": "枯木表皮裂纹与曲折轮廓清晰，碎石岸和深色回流构成不同材质层。",
     "use": "临水近景 · 扫描材质与水面组合"
@@ -1533,17 +1534,17 @@
     "id": "water-hq-shore-plunge-ledge",
     "name": "悬唇跌水潭",
     "category": "water",
-    "description": "弯曲的出水唇悬于潭前，短瀑落入深槽，水帘前后都有实体厚度。",
+    "description": "破碎岩口让几股不同厚度的水舌错落出挑，冲击点连成翻卷的白水床。",
     "author": "Dario Barresi (rock_boulder_cracked)；Dimitrios Savva (rock_boulder_cracked)；Jenelle van Heerden (rock_07)；代码生成世界（水体预制件与组合）",
     "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
     "origin": "derived",
-    "hash": "af64c7c6fd58f91d6e5d75c58d716d424331724ae82636de2e9319c2c7aeffeb",
+    "hash": "39d92394bc8b28ea331f9ac46a206e0c47ec71ad6dd05b654edd6f569a473428",
     "url": "https://polyhaven.com/a/rock_07",
     "format": "GLB",
-    "bytes": 21603616,
+    "bytes": 23505796,
     "preview": "media/water-hq-shore-plunge-ledge.webp",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "triangles": 231996,
+    "triangles": 256147,
     "extensions": [],
     "imageCount": 8,
     "detail": "media/water-hq-shore-plunge-ledge-detail.webp",
@@ -1551,7 +1552,7 @@
       4.4,
       4.8
     ],
-    "viewRange": "shoreline-close",
+    "viewRange": "mid-far",
     "sources": [
       {
         "asset": "rock_boulder_cracked",
@@ -1571,9 +1572,110 @@
         "license": "CC0-1.0"
       }
     ],
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-shore-plunge-ledge.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-plunge-ledge.glb",
     "review": "适合中远景",
-    "viewNote": "落水外形有厚度，但石口过直、瀑帘呈均匀平行长丝；补不规则缺口和底部泡沫再拍特写。",
+    "viewNote": "岩坎与落潭的高度关系清楚。贴近崖唇，几股水帘呈厚而透明的板状，末端像冰棱，落点有一圈边界清晰的白沫。建议打散出流边缘，让翻白的水股在撞岩处破碎，并沿回流方向拉开泡沫。",
+    "use": "实测水域 · 区域或低空镜头"
+  },
+  {
+    "id": "water-hq-shore-moss-seep",
+    "name": "苔石裂隙渗泉",
+    "category": "water",
+    "description": "苔岩夹出一条暗色渗水裂隙，泉眼连到静水小湾。浮叶聚在背风岸，浅缘可见落叶和细砾。",
+    "author": "eye-candy.xyz (forest_floor)；Kless Gyzen (rock_moss_set_02)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "origin": "derived",
+    "hash": "40d6695607660ab73077b828febdefcd558fb6c0b244426bf954ad1e179340ed",
+    "url": "https://polyhaven.com/a/rock_moss_set_02",
+    "format": "GLB",
+    "bytes": 24780028,
+    "preview": "media/water-hq-shore-moss-seep.webp",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "triangles": 283584,
+    "extensions": [],
+    "imageCount": 7,
+    "detail": "media/water-hq-shore-moss-seep-detail.webp",
+    "spanMeters": [
+      3.6,
+      3.3
+    ],
+    "viewRange": "shoreline-close",
+    "sources": [
+      {
+        "asset": "forest_floor",
+        "url": "https://polyhaven.com/a/forest_floor",
+        "authors": {
+          "eye-candy.xyz": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "url": "https://polyhaven.com/a/rock_moss_set_02",
+        "authors": {
+          "Kless Gyzen": "All"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-moss-seep.glb",
+    "review": "推荐近景",
+    "viewNote": "全景可辨苔石围成的浅潭。两岸近看时，水面黄叶轮廓清楚，沉在石脚旁的落叶更暗，透过水面可辨细砾。双面检查中叶尖与叶缘连续，旧版的浅色方框已消失。推荐取石脚、水线与浮叶同框的岸边近景。",
+    "use": "临水近景 · 扫描材质与水面组合"
+  },
+  {
+    "id": "water-hq-shore-rain-ruts",
+    "name": "雨后车辙水洼",
+    "category": "water",
+    "description": "两道车辙中的积水在低陷处相通，断续胎纹压入湿泥。浅水里留有细砂、残叶和小石。",
+    "author": "Rob Tuytel (brown_mud)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；eye-candy.xyz (forest_floor)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "origin": "derived",
+    "hash": "427bf1e7db71366ccb77a15726ad204e526d7ccaa40a6cad78c8e1ab3d354226",
+    "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+    "format": "GLB",
+    "bytes": 30564016,
+    "preview": "media/water-hq-shore-rain-ruts.webp",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "triangles": 439033,
+    "extensions": [],
+    "imageCount": 8,
+    "detail": "media/water-hq-shore-rain-ruts-detail.webp",
+    "spanMeters": [
+      3.2,
+      4.7
+    ],
+    "viewRange": "shoreline-close",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "url": "https://polyhaven.com/a/brown_mud",
+        "authors": {
+          "Rob Tuytel": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "namaqualand_boulders_01",
+        "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+        "authors": {
+          "Greg Zaal": "Photography",
+          "Jenelle van Heerden": "modeling"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "forest_floor",
+        "url": "https://polyhaven.com/a/forest_floor",
+        "authors": {
+          "eye-candy.xyz": "All"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-shore-rain-ruts.glb",
+    "review": "推荐近景",
+    "viewNote": "全景可见两道车辙在泥脊低口相通。贴地斜看，沟沿塌口使水线时宽时窄，剩余泥脊上的压痕延伸到浅水里。两岸视角和双面检查中，浮叶都沿叶形收边。推荐取塌口与湿泥胎纹的近景，逆光下水面同心涟漪较规则。",
     "use": "临水近景 · 扫描材质与水面组合"
   },
   {
@@ -1596,7 +1698,7 @@
     "spanMeters": 178,
     "attribution": "© swisstopo. Base map attribution: © swisstopo, © FDFA, © FOEN, © FOCP, © SAC, © Naturefriends Switzerland, © opentransportdata.swiss",
     "viewRange": "mid-far",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-jonction.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-jonction.glb",
     "review": "适合中远景",
     "viewNote": "两股水色分界清楚，靠岸船和设施在俯视纹理中粘在一起，适合作高位水系交汇背景。",
     "use": "实测水域 · 区域或低空镜头"
@@ -1621,7 +1723,7 @@
     "spanMeters": 132,
     "attribution": "© swisstopo. Base map attribution: © swisstopo, © FDFA, © FOEN, © FOCP, © SAC, © Naturefriends Switzerland, © opentransportdata.swiss",
     "viewRange": "mid-far",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-caumasee.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-caumasee.glb",
     "review": "适合中远景",
     "viewNote": "岛滩浅深色过渡好，但尖塔状针叶树与写入地面的树影叠在一起；保留鸟瞰用途。",
     "use": "实测水域 · 区域或低空镜头"
@@ -1646,7 +1748,7 @@
     "spanMeters": 148,
     "attribution": "© swisstopo. Base map attribution: © swisstopo, © FDFA, © FOEN, © FOCP, © SAC, © Naturefriends Switzerland, © opentransportdata.swiss",
     "viewRange": "mid-far",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-oeschinensee.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-oeschinensee.glb",
     "review": "适合中远景",
     "viewNote": "水面高光密度随视角变化，岸线边缘却过直，重复针叶树轮廓不宜进入前景。",
     "use": "实测水域 · 区域或低空镜头"
@@ -1671,7 +1773,7 @@
     "spanMeters": 122,
     "attribution": "© swisstopo. Base map attribution: © swisstopo, © FDFA, © FOEN, © FOCP, © SAC, © Naturefriends Switzerland, © opentransportdata.swiss",
     "viewRange": "mid-far",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-seealpsee.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-seealpsee.glb",
     "review": "适合中远景",
     "viewNote": "透明青绿色能交代水深，沿岸道路与植被细节受航片分辨率限制。",
     "use": "实测水域 · 区域或低空镜头"
@@ -1696,7 +1798,7 @@
     "spanMeters": 124,
     "attribution": "© swisstopo. Base map attribution: © swisstopo, © FDFA, © FOEN, © FOCP, © SAC, © Naturefriends Switzerland, © opentransportdata.swiss",
     "viewRange": "mid-far",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-derborence.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-derborence.glb",
     "review": "适合中远景",
     "viewNote": "浅滩银色波纹明确，远岸石块和植被近看成散焦色斑；适合斜俯视。",
     "use": "实测水域 · 区域或低空镜头"
@@ -1721,7 +1823,7 @@
     "spanMeters": 165,
     "attribution": "© swisstopo. Base map attribution: © swisstopo, © FDFA, © FOEN, © FOCP, © SAC, © Naturefriends Switzerland, © opentransportdata.swiss",
     "viewRange": "mid-far",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-kander-delta.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-kander-delta.glb",
     "review": "适合中远景",
     "viewNote": "砂洲与浊水有可辨的冲刷纹路，但滩头呈大面积浅灰，缺少可辨鹅卵石或堆积层。",
     "use": "实测水域 · 区域或低空镜头"
@@ -1746,7 +1848,7 @@
     "spanMeters": 141,
     "attribution": "© swisstopo. Base map attribution: © swisstopo, © FDFA, © FOEN, © FOCP, © SAC, © Naturefriends Switzerland, © opentransportdata.swiss",
     "viewRange": "mid-far",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b23ff9813e61a67cef50341b8b4045807e8f9bfb/water-hq-reichenau.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a122c3cef103b8d12324645b98049e22f4670837/water-hq-reichenau.glb",
     "review": "适合中远景",
     "viewNote": "灰绿水面与细白波脊可读；近岸礁石和对岸过于模糊，适合作流域背景。",
     "use": "实测水域 · 区域或低空镜头"
@@ -2120,7 +2222,7 @@
     "triangles": 999418,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-stieff-silver.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-stieff-silver.glb",
     "review": "推荐近景",
     "viewNote": "檐口砖带、屋顶立体字和窗间墙的层次清楚，厂房的水平分段和入口台阶适合沿街近景。"
   },
@@ -2141,7 +2243,7 @@
     "triangles": 200238,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-obozerskaya-station.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-obozerskaya-station.glb",
     "review": "推荐近景",
     "viewNote": "金属屋面分片、木构压条和入口台阶均可读，适合车站入口的近景。"
   },
@@ -2162,7 +2264,7 @@
     "triangles": 572790,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-halikko-windmill.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-halikko-windmill.glb",
     "review": "适合中远景",
     "viewNote": "风叶有镂空，轮毂和塔身能辨；地坪边缘被截断，须限定机位或补接地面。"
   },
@@ -2183,7 +2285,7 @@
     "triangles": 500000,
     "extensions": [],
     "imageCount": 5,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-zubrnice-chapel.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-zubrnice-chapel.glb",
     "review": "推荐近景",
     "viewNote": "屋瓦、山墙木构和尖顶金属收头各有轮廓，入口有实际进深。"
   },
@@ -2204,7 +2306,7 @@
     "triangles": 100700,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-kizhi-lazarus.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-kizhi-lazarus.glb",
     "review": "推荐近景",
     "viewNote": "圆木端头、门廊台阶与屋面板逐层可读，适合乡村建筑入口近景。"
   },
@@ -2225,7 +2327,7 @@
     "triangles": 1460392,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-kokura-keep.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-kokura-keep.glb",
     "review": "适合中远景",
     "viewNote": "主楼叠檐可辨，外围植被和底座侧边被直线切开，近景宜换单体完整扫描。"
   },
@@ -2246,7 +2348,7 @@
     "triangles": 894676,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-clifton-valve-house.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-clifton-valve-house.glb",
     "review": "推荐近景",
     "viewNote": "砖砌拱券、屋面变色与老墙爬藤均可读，适合以入口为重点的历史建筑近景。"
   },
@@ -2267,7 +2369,7 @@
     "triangles": 994652,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-seven-foot-knoll.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-seven-foot-knoll.glb",
     "review": "推荐近景",
     "viewNote": "栈桥、外部钢梯与环形栏杆可见透空，灯塔窗框和上下分层清楚。"
   },
@@ -2288,7 +2390,7 @@
     "triangles": 999999,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-caer-gai-house.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-caer-gai-house.glb",
     "review": "适合中远景",
     "viewNote": "正立面门窗较清楚，扫描截取的左右地景过渡突兀，适合正面中景。"
   },
@@ -2309,7 +2411,7 @@
     "triangles": 999999,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-holbeach-chapel.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-holbeach-chapel.glb",
     "review": "推荐近景",
     "viewNote": "石质扶壁、彩窗窗框、塔身开孔和尖顶轮廓有层次，适合沿建筑边缘取景。"
   },
@@ -2330,7 +2432,7 @@
     "triangles": 663533,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-louhisaari-manor.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-louhisaari-manor.glb",
     "review": "适合中远景",
     "viewNote": "主馆和两座侧翼的尺度关系可信，但大面积白墙纹理较平，宜用于院落中景。"
   },
@@ -2351,7 +2453,7 @@
     "triangles": 932678,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-katowice-water-tower.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-katowice-water-tower.glb",
     "review": "适合中远景",
     "viewNote": "水塔主体和冠部比例可读，阴面窗洞与泛黑墙斑连在一起，近景可换七英尺浅滩灯塔。"
   },
@@ -2373,7 +2475,7 @@
     "extensions": [],
     "imageCount": 55,
     "detail": "media/buildings-hq-carnegie-mansion-detail.webp",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-carnegie-mansion.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-carnegie-mansion.glb",
     "review": "推荐近景",
     "viewNote": "近图可读出石窗套、券拱、腰线和砖石转换，立面主次分明；整体亦有侧翼、温室及屋顶构筑物。"
   },
@@ -2395,7 +2497,7 @@
     "extensions": [],
     "imageCount": 3,
     "detail": "media/buildings-hq-point-of-pines-cabin-detail.webp",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-point-of-pines-cabin.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-point-of-pines-cabin.glb",
     "review": "推荐近景",
     "viewNote": "近处檐口有厚度，瓦片、墙板及烟囱砌筑互相分清，门洞实际有室内进深；适合入口及檐下近景。"
   },
@@ -2417,9 +2519,31 @@
     "extensions": [],
     "imageCount": 0,
     "detail": "media/buildings-hq-west-yorkshire-stone-cottage-detail.webp",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5f0a531274851861d73df7a14ee44410bd2a318a/buildings-hq-west-yorkshire-stone-cottage.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-west-yorkshire-stone-cottage.glb",
     "review": "适合中远景",
     "viewNote": "整体石墙、门窗和烟囱能读出，近图屋瓦边缘有扫描糊边，右檐和山墙之间露出亮缝；宜作村落中景。"
+  },
+  {
+    "id": "buildings-hq-kynigos-katholikon",
+    "name": "雅典基尼戈斯修道院主教堂",
+    "category": "buildings",
+    "description": "实地摄影测量的拜占庭教堂。西门上方的雕板、双拱窗、石砌墙体和陶瓦檐口均可近看，随附西立面正射影像原像素局部。",
+    "author": "Styliani Verykokou, Konstantinos Nikolitsas, George Piniotis, Regina Chliverou, Efi Dimopoulou",
+    "license": "CC BY 4.0",
+    "origin": "collected",
+    "hash": "28c9f5ff13803004009dd197b3215c4d6907c82c123062f8639269669664e281",
+    "url": "https://zenodo.org/records/20639553",
+    "format": "GLB",
+    "bytes": 42869728,
+    "preview": "media/buildings-hq-kynigos-katholikon.webp",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "triangles": 719801,
+    "extensions": [],
+    "imageCount": 1,
+    "detail": "media/buildings-hq-kynigos-katholikon-detail.webp",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/7fb1efbb6de8049b09eab8f4dc47bfba7c4045ca/buildings-hq-kynigos-katholikon.glb",
+    "review": "推荐近景",
+    "viewNote": "双拱窗的砖券、窗洞进深和杂色砌石灰缝在斜视时仍清楚，屋顶筒瓦逐排搭接，檐口可见瓦端厚度。入口与穹顶下的砖石适合近景，斜屋面交接处有一小段瓦底残缺，特写宜避开。"
   },
   {
     "id": "props-hq-rusted-wheel-rim-01",
@@ -2444,7 +2568,7 @@
       0.15003
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/rusted_wheel_rim_01/rusted_wheel_rim_01_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-rusted-wheel-rim-01.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-rusted-wheel-rim-01.glb",
     "review": "推荐近景",
     "viewNote": "外圈压痕、螺孔厚度和棕色锈层能区分，适合作修车铺和废件堆的近景。"
   },
@@ -2471,7 +2595,7 @@
       0.13258
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/vintage_video_camera/vintage_video_camera_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-vintage-video-camera.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-vintage-video-camera.glb",
     "review": "推荐近景",
     "viewNote": "三镜头转塔、金属镜圈与皮纹机身各有深度，铭牌和按钮在斜前方可辨。"
   },
@@ -2498,7 +2622,7 @@
       1.7085
     ],
     "editor": "https://grab3d.com/dl/bus-stop-shelter/bus-stop-shelter.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-bus-stop-shelter.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-bus-stop-shelter.glb",
     "review": "推荐近景",
     "viewNote": "新版局部实渲显示玻璃双螺钉夹件、柱脚底板和四颗锚栓，整体的玻璃防撞带与木椅分离，可近看。"
   },
@@ -2525,7 +2649,7 @@
       0.67039
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/modular_street_seating/modular_street_seating_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-modular-street-seating.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-modular-street-seating.glb",
     "review": "推荐近景",
     "viewNote": "长条木板间隙连续，两端扶手与椅脚连接清晰，适合街道坐人尺度。"
   },
@@ -2552,7 +2676,7 @@
       0.38649
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/street_lamp_01/street_lamp_01_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-street-lamp-01.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-street-lamp-01.glb",
     "review": "推荐近景",
     "viewNote": "近图能辨灯罩分片、内部灯泡和卷曲托架，小构件保留了镂空。"
   },
@@ -2579,7 +2703,7 @@
       0.31774
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/fire_hydrant/fire_hydrant_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-fire-hydrant.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-fire-hydrant.glb",
     "review": "推荐近景",
     "viewNote": "独立实渲放大后仍能读出盖面铸字、三角扳手头、褪色漆层和逐环垂链。"
   },
@@ -2606,7 +2730,7 @@
       0.63874
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/concrete_road_barrier/concrete_road_barrier_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-concrete-road-barrier.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-concrete-road-barrier.glb",
     "review": "推荐近景",
     "viewNote": "黑白涂装随混凝土破损而中断，底座厚度、角部磕碰和表面颗粒一致。"
   },
@@ -2633,7 +2757,7 @@
       0.30122
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/korean_public_payphone_01/korean_public_payphone_01_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-korean-public-payphone-01.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-korean-public-payphone-01.glb",
     "review": "推荐近景",
     "viewNote": "听筒卷线、键盘、显示窗和投币口具有各自的深度与材质。"
   },
@@ -2660,7 +2784,7 @@
       0.54901
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/metal_trash_can/metal_trash_can_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-metal-trash-can.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-metal-trash-can.glb",
     "review": "适合中远景",
     "viewNote": "侧把、揭开的桶盖和竖筋可读，但阴面近黑，半圈锈纹被压暗；补一张掠射侧光再评。"
   },
@@ -2687,7 +2811,7 @@
       0.69076
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/water_manhole_cover/water_manhole_cover_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-water-manhole-cover.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-water-manhole-cover.glb",
     "review": "推荐近景",
     "viewNote": "盖面文字和同心圈有真实边缘与高差，锈色在金属凸起和槽底分布有别。"
   },
@@ -2714,7 +2838,7 @@
       0.432
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/utility_box_01/utility_box_01_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-utility-box-01.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-utility-box-01.glb",
     "review": "推荐近景",
     "viewNote": "门铰、警示贴、散热孔和锁具分别可见，顶盖折边在侧光下清楚。"
   },
@@ -2741,7 +2865,7 @@
       0.41367
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/planter_box_01/planter_box_01_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-planter-box-01.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-planter-box-01.glb",
     "review": "推荐近景",
     "viewNote": "板缝、木纹走向和箱内衬能连贯读出，短端接缝与长边构造一致。"
   },
@@ -2768,7 +2892,7 @@
       0.7587
     ],
     "editor": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/standing_chalkboard_01/standing_chalkboard_01_2k.blend",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/af95a263bbef367fdb0ef2e64916909390c45425/props-hq-standing-chalkboard-01.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/db14e9a9426794a3f0138d033f1ba1a5181068d1/props-hq-standing-chalkboard-01.glb",
     "review": "推荐近景",
     "viewNote": "两片支架分开，顶边与板面有厚度，木纹和粉笔面保留各自光泽。"
   },
@@ -3284,6 +3408,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-muntplein.glb",
     "review": "适合中远景",
     "viewNote": "铺砖弧形边界可信，转角的白色标记像不规则斑块，缺少路面漆边。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -3308,6 +3433,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-leidseplein.glb",
     "review": "推荐近景",
     "viewNote": "方石色差和轨槽方向清晰，分段路缘与不同铺装交接完整，适合步行尺度的一般近景。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -3332,6 +3458,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-weesperplein.glb",
     "review": "适合中远景",
     "viewNote": "左侧灯柱细节少，路缘切线整齐，石块颗粒有变化但重复明显。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -3356,6 +3483,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-rokin.glb",
     "review": "推荐近景",
     "viewNote": "自行车道、砖面和沥青三类表面相接，裂纹与分段缘石清楚；适合靠路沿取景。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -3380,6 +3508,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-hofplein.glb",
     "review": "推荐近景",
     "viewNote": "复核当前哈希的两条箭头与弧形分道线，转弯箭头外缘连续，路面旧漆明度与沥青协调。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -3404,6 +3533,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-blaak.glb",
     "review": "适合中远景",
     "viewNote": "横贯路面的长裂缝近似平行重复，路缘和路面在中景可用。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -3428,6 +3558,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-coolsingel.glb",
     "review": "适合中远景",
     "viewNote": "步行区与车道边界清楚，但水泥面和路缘过于一致，缺少近地尺度使用痕迹。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -3452,6 +3583,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-vredenburg.glb",
     "review": "适合中远景",
     "viewNote": "同一路径上石块色相有变化，侧缘呈笔直条带，适合中距离铺装背景。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -3476,6 +3608,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-neude.glb",
     "review": "适合中远景",
     "viewNote": "平铺小砖和井盖可辨，大面积砖组重复明显；建议加入真实井圈与局部修补再用于近景。",
+    "subtype": "road",
     "use": "测绘街段 · 街区布局"
   },
   {
@@ -3500,6 +3633,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-gorner.glb",
     "review": "适合中远景",
     "viewNote": "冰岩裂隙可辨但近图发虚，适合冰川地形远景；按地形陈列。",
+    "subtype": "terrain",
     "use": "实测地形 · 低空或俯视"
   },
   {
@@ -3524,6 +3658,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-aletsch.glb",
     "review": "适合中远景",
     "viewNote": "阳光下雪岩沟槽可见，近图有彩边及航片放大感；适合高山背景。",
+    "subtype": "terrain",
     "use": "实测地形 · 低空或俯视"
   },
   {
@@ -3548,6 +3683,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-saentis.glb",
     "review": "适合中远景",
     "viewNote": "亮岩表面有层状节理，但近处细节均匀发软；适合山体中远景。",
+    "subtype": "terrain",
     "use": "实测地形 · 低空或俯视"
   },
   {
@@ -3572,6 +3708,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-rhone.glb",
     "review": "适合中远景",
     "viewNote": "冰川岩面纹理方向可读，起伏在这一距离缺少可辨颗粒；以地形展示。",
+    "subtype": "terrain",
     "use": "实测地形 · 低空或俯视"
   },
   {
@@ -3596,6 +3733,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-tsanfleuron.glb",
     "review": "适合中远景",
     "viewNote": "岩床纹理沿地形延伸但陡坡被拉长，适合作山地远景。",
+    "subtype": "terrain",
     "use": "实测地形 · 低空或俯视"
   },
   {
@@ -3620,6 +3758,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-bernina.glb",
     "review": "适合中远景",
     "viewNote": "雪面轮廓适合宏观地形，细小灰纹缺少厚度，对近地镜头信息不足。",
+    "subtype": "terrain",
     "use": "实测地形 · 低空或俯视"
   },
   {
@@ -3644,7 +3783,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-cobblestone-embedded-asphalt.glb",
     "review": "推荐近景",
     "viewNote": "露出的块石边角磨损、大小与深色沥青填缝有变化，适合路面材质近景。",
-    "use": "测绘街段 · 街区布局"
+    "subtype": "road",
+    "use": "实物表面 · 近距离构图"
   },
   {
     "id": "roads-hq-road-damaged",
@@ -3668,7 +3808,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-road-damaged.glb",
     "review": "适合中远景",
     "viewNote": "修补痕迹能读出，整片呈暗红褐色且凹陷深度不明显，适合次要路段。",
-    "use": "测绘街段 · 街区布局"
+    "subtype": "road",
+    "use": "实物表面 · 近距离构图"
   },
   {
     "id": "roads-hq-asphalt-snow",
@@ -3692,7 +3833,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-asphalt-snow.glb",
     "review": "推荐近景",
     "viewNote": "松散融雪间可见石粒和深色湿地，覆盖边缘不规则，能表现薄雪路面。",
-    "use": "测绘街段 · 街区布局"
+    "subtype": "road",
+    "use": "实物表面 · 近距离构图"
   },
   {
     "id": "roads-hq-forest-ground-06",
@@ -3716,7 +3858,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-forest-ground-06.glb",
     "review": "推荐近景",
     "viewNote": "土面露出散石和枝梗，颗粒粗细分层自然，适合林地步道近景。",
-    "use": "实测地形 · 低空或俯视"
+    "subtype": "terrain",
+    "use": "实物表面 · 近距离构图"
   },
   {
     "id": "roads-hq-red-laterite-soil-stones",
@@ -3740,7 +3883,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-red-laterite-soil-stones.glb",
     "review": "推荐近景",
     "viewNote": "红壤中细砾与大块石分布不均，色差和表面颗粒可辨，适合作土路地表。",
-    "use": "实测地形 · 低空或俯视"
+    "subtype": "terrain",
+    "use": "实物表面 · 近距离构图"
   },
   {
     "id": "roads-hq-rock-boulder-cracked",
@@ -3764,7 +3908,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-rock-boulder-cracked.glb",
     "review": "推荐近景",
     "viewNote": "裂隙分叉、深部阴影和块岩边缘相互吻合，适合岩所在地表近拍。",
-    "use": "实测地形 · 低空或俯视"
+    "subtype": "terrain",
+    "use": "实物表面 · 近距离构图"
   },
   {
     "id": "roads-hq-fractured-kerb",
@@ -3788,7 +3933,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-fractured-kerb.glb",
     "review": "推荐近景",
     "viewNote": "缘石剥口保留实体侧面，磨损沥青与分块铺装有高度及颗粒差异，可作人行道近景。",
-    "use": "测绘街段 · 街区布局"
+    "subtype": "road",
+    "use": "街道构件 · 路缘与接缝"
   },
   {
     "id": "roads-hq-gully-sett-fan",
@@ -3812,7 +3958,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-gully-sett-fan.glb",
     "review": "推荐近景",
     "viewNote": "金属盖孔、扇形围砖和外圈方石沿半径变化，真实拼缝支持贴地镜头。",
-    "use": "测绘街段 · 街区布局"
+    "subtype": "road",
+    "use": "街道构件 · 路缘与接缝"
   },
   {
     "id": "roads-hq-split-rock-face",
@@ -3836,7 +3983,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-split-rock-face.glb",
     "review": "推荐近景",
     "viewNote": "近露岩层有厚度、湿色和苔藓，裂缝的明暗与表面转折一致，作为岩壁地形使用。",
-    "use": "实测地形 · 低空或俯视"
+    "subtype": "terrain",
+    "use": "实景岩面 · 近距离构图"
   },
   {
     "id": "roads-hq-tidal-rock-shelf",
@@ -3860,7 +4008,8 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-tidal-rock-shelf.glb",
     "review": "推荐近景",
     "viewNote": "悬挑岩缘底部有阴影，砂粒、泥色与底部绿苔可分辨；适合潮间带地表近景。",
-    "use": "实测地形 · 低空或俯视"
+    "subtype": "terrain",
+    "use": "实景岩面 · 近距离构图"
   },
   {
     "id": "roads-hq-water-valve-repair",
@@ -3884,6 +4033,7 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5dac4064f36007cbcb550895575fe7f8cadbba83/roads-hq-water-valve-repair.glb",
     "review": "推荐近景",
     "viewNote": "新版井盖朝向可正读 WATER，边缘收在分层修补的粗粒沥青内，上一版外露的波状泥圈已收窄。",
-    "use": "测绘街段 · 街区布局"
+    "subtype": "road",
+    "use": "街道构件 · 路缘与接缝"
   }
 ]

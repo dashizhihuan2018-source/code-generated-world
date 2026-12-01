@@ -9,7 +9,7 @@ from scipy import ndimage as nd
 from acquire import CACHE,SCENES,SRC
 from glb import Scene, scan_models, unit
 from falls import exposed_face,falling_water
-from sediment import gravel_bar,shell_hash,sand_phase
+from sediment import gravel_bar,shell_hash,sand_phase,sand_microtexture
 from landform import ground_height,outline,profiles,smooth,waves
 from optics import as_png,borders,droplets,foam_atlas,foam_strength,grid_faces,wave_normal
 
@@ -30,6 +30,8 @@ def scan_scatter(scene,kind,asset,bed_at,water_at,seed,w,l):
     rng=np.random.default_rng(seed);models=scan_models(scene,asset)
     # Each object has its own measured shape and UV. Signs are dry bank, submerged or emergent.
     heroes={
+      'seep':[(-.44,-.69,1.07),(.47,-.87,1.25),(-.88,-.06,.63),(.91,.31,.42),(-.70,.79,.34),(.26,.78,.16)],
+      'ruts':[(.14,.19,.12),(-.82,.74,.078),(.68,-1.13,.064),(.28,-.85,.075)],
       'spring':[(-.95,-.16,.46),(.86,.38,.35),(-.50,.72,.35)],
       'riffle':[(-.72,-.92,1.0),(.62,-.08,.83),(-.38,.68,.58),(.77,1.23,.85)],
       'steps':[(-.82,-.65,1.06),(.79,-.62,.81),(-.76,.53,.90),(.78,.49,1.14)],
@@ -52,13 +54,14 @@ def scan_scatter(scene,kind,asset,bed_at,water_at,seed,w,l):
         scene.place(ix,asset+' '+str(i+1),translation=[float(x),float(h),float(z)],scale=[scale]*3,rotation=[0,float(np.sin(ang/2)),0,float(np.cos(ang/2))])
     for i,(x,z,size) in enumerate(heroes):
         place(x,z,size,i,-.76 if kind=='backwater' else None)
-    count={'spring':28,'riffle':11,'steps':10,'braid':0,'tidepool':1,'runnel':3,'swash':2,'kettle':6,'backwater':0,'plunge':10}[kind]
+    count={'seep':11,'ruts':8,'spring':28,'riffle':11,'steps':10,'braid':0,'tidepool':1,'runnel':3,'swash':2,'kettle':6,'backwater':0,'plunge':10}[kind]
     for i in range(count):
         x=rng.uniform(-w*.38,w*.38);z=rng.uniform(-l*.42,l*.42)
         if kind=='plunge' and -.85<z<.14:continue
         _,depth=water_at(x,z)
         if depth<-.26 and kind!='riffle':continue
         size=rng.uniform(.075,.24) if kind not in ('riffle','plunge','steps','swash','tidepool') else rng.uniform(.17,.39)
+        if kind=='ruts':size=rng.uniform(.032,.072)
         if kind=='runnel':size=rng.uniform(.053,.091)
         place(x,z,size,len(heroes)+i)
 
@@ -66,12 +69,14 @@ def scan_scatter(scene,kind,asset,bed_at,water_at,seed,w,l):
 def build(scene_info,idx):
     slug,name,desc,w,l,soil,prop,kind=scene_info
     seed=1601+idx*257
-    sources=[dict(asset=k,url=LOCK[k]['url'],authors=LOCK[k]['authors'],license='CC0-1.0') for k in (soil,prop)]
+    still=kind in ('ruts','seep')
+    inputs=[soil,prop]+(['forest_floor'] if kind=='ruts' else [])
+    sources=[dict(asset=k,url=LOCK[k]['url'],authors=LOCK[k]['authors'],license='CC0-1.0') for k in inputs]
     scene=Scene(name,dict(sourceAssets=sources,unit='metre',origin='water datum',morphology=kind,
-               scannedComponents=[soil,prop],simulatedComponents=['bed form','water volume','waves','foam where flow breaks']))
+               scannedComponents=inputs,simulatedComponents=['bed form','water volume','waves','foam where flow breaks']))
     folder=CACHE/soil
     # 18–24 mm terrain sampling resolves the scans' displacement in the actual substrate.
-    spacing=.014 if kind=='runnel' else .022
+    spacing=.014 if still or kind=='runnel' else .022
     nx=int(w/spacing)+1;nz=int(l/spacing)+1
     xs=np.linspace(-w/2,w/2,nx);zs=np.linspace(-l/2,l/2,nz);x,z=np.meshgrid(xs,zs)
     dx=xs[1]-xs[0];dz=zs[1]-zs[0]
@@ -101,8 +106,13 @@ def build(scene_info,idx):
     faces=grid[np.all(outline(x,z,w,l).ravel()[grid],axis=1)]
     p=np.stack((x,bed,z),axis=-1)
     wp=np.stack((x,fluid,z),axis=-1)
-    color=scene.tex(soil+' albedo',(folder/'Diffuse.jpg').read_bytes())
-    normal=scene.tex(soil+' normal',(folder/'nor_gl.jpg').read_bytes())
+    if kind=='runnel':
+        albedo,normal_bytes=sand_microtexture(folder,seed)
+    else:
+        albedo=(folder/'Diffuse.jpg').read_bytes()
+        normal_bytes=(folder/'nor_gl.jpg').read_bytes()
+    color=scene.tex(soil+' albedo',albedo)
+    normal=scene.tex(soil+' normal',normal_bytes)
     rough=scene.tex(soil+' packed roughness',(folder/'arm.jpg').read_bytes())
     def bank_material(label,r):
         return scene.mat(name=label,pbrMetallicRoughness=dict(baseColorTexture={'index':color},roughnessFactor=r,
@@ -110,15 +120,21 @@ def build(scene_info,idx):
     drymat=bank_material('Exposed '+soil,.94);wetmat=bank_material('Wet '+soil,.51)
     wetness=smooth((depth+.15)/.17)
     tone=1-.25*wetness
+    if still:
+        capillary_band=.042
+        if kind=='ruts':
+            capillary_band+=.024*np.sin(3.1*x+2.4*z)+.015*np.cos(8.3*z-2.8*x)+.010*np.cos(13*x+5*z)
+        wetness=smooth((depth+capillary_band)/.055)
+        tone=1-.49*wetness
     # Dry-to-wet diffuse transition remains continuous across material boundaries.
     tint=np.stack((tone,tone*(1+.013*wetness),tone*(1+.014*wetness)),axis=-1)
     if kind=='runnel':
-        trough=(1-np.sin(sand_phase(x,z)))*.5
+        trough=(1-np.sin(sand_phase(x,z)))*.5*(.52+.48*np.sin(1.6*x+3.3*z)**2)
         lag=smooth((depth+.04)/.22)*trough
         tint*=np.stack((1-.19*lag,1-.17*lag,1-.14*lag),axis=-1)
-    wetbed=depth.ravel()[faces].mean(axis=1)>-.075
+    wetbed=depth.ravel()[faces].mean(axis=1)>(-.025 if still else -.075)
     face_n=n.reshape(-1,3)[faces].mean(axis=1)
-    steep=face_n[:,1]<.71
+    steep=face_n[:,1]<(.22 if kind in ('runnel','braid') else .71)
     along_x=np.abs(face_n[:,2])>np.abs(face_n[:,0])
     for label,selected,mat in [('Dry bank',~wetbed,drymat),('Wet margin and bed',wetbed,wetmat)]:
         mesh_layer(scene,label,p,faces[selected&~steep],n,uv,mat,tint)
@@ -176,6 +192,11 @@ def build(scene_info,idx):
          normalTexture=dict(index=ntex,scale=.59 if flowing else .34),
          extensions=dict(KHR_materials_ior={'ior':1.333},KHR_materials_specular=dict(specularFactor=1.0),
          KHR_materials_clearcoat=dict(clearcoatFactor=.87,clearcoatRoughnessFactor=.10,clearcoatNormalTexture=dict(index=ntex,scale=.46))))
+    if still:
+        sm=scene.doc['materials'][surface]
+        sm['pbrMetallicRoughness'].update(baseColorFactor=[.032,.040,.018,1] if kind=='seep' else [.109,.060,.025,1],roughnessFactor=.053)
+        sm['normalTexture']['scale']=.071
+        sm['extensions']['KHR_materials_clearcoat'].update(clearcoatRoughnessFactor=.045,clearcoatNormalTexture=dict(index=ntex,scale=.058))
     wf=faces[(fluid-bed).ravel()[faces].mean(axis=1)>-.004]
     wuv=np.stack((x/(.81 if flowing else .62),z/(.81 if flowing else .62)),axis=-1)
     # The visible surface is separate from the bed. Only a freely falling sheet has
@@ -186,6 +207,10 @@ def build(scene_info,idx):
     water_color=np.ones((*x.shape,4));submerged_depth=np.maximum(fluid-bed,0)
     turbidity={'runnel':1.20,'backwater':1.05,'swash':.96,'kettle':.82,'spring':.69}.get(kind,.89)
     water_color[:,:,3]=(.10+.48*(1-np.exp(-submerged_depth*turbidity*3.7)))
+    if kind=='runnel':water_color[:,:,3]*=.70
+    if still:
+        absorption=8 if kind=='seep' else 19
+        water_color[:,:,3]=.20+.66*(1-np.exp(-submerged_depth*absorption))
     if flowing:water_color[:,:,3]+=.065
     mesh_layer(scene,'Water surface',wp,wf,wn,wuv,surface,water_color)
     strength=foam_strength(kind,x,z,depth,0)
@@ -205,8 +230,16 @@ def build(scene_info,idx):
     else:
         droplets(scene,kind,seed,water_at)
     scan_scatter(scene,kind,prop,bed_at,water_at,seed,w,l)
+    if still:
+        from stillwater import add_litter
+        scene.doc['extras']['litter']=add_litter(scene,kind,bed_at,water_at,seed)
+    if kind=='ruts':
+        from stillwater import mud_clods
+        scene.doc['extras']['slumpedMudClods']=mud_clods(scene,bed_at,wetmat,tile,angle,seed)
     if kind=='braid':
-        count,types=gravel_bar(scene,disp,scan_tile,wetmat,bed_at,water_at,seed)
+        pebble_mat=scene.mat(name='Water-worn scan crowns',pbrMetallicRoughness=dict(baseColorTexture={'index':color},
+             metallicRoughnessTexture={'index':rough},metallicFactor=0,roughnessFactor=.79),normalTexture=dict(index=normal,scale=.23))
+        count,types=gravel_bar(scene,disp,scan_tile,pebble_mat,bed_at,water_at,seed)
         scene.doc['extras']['clasts']={'count':count,'scanCrownShapes':types,'longAxisRangeMetres':[.022,.192]}
     if kind=='runnel':
         shell_hash(scene,bed_at,water_at,seed)
@@ -222,6 +255,11 @@ def build(scene_info,idx):
       preview=PREFIX+'previews/'+slug+'.webp',alternatePreview=PREFIX+'previews/'+slug+'-reverse.webp',wholePreview=PREFIX+'previews/'+slug+'-whole.webp',bytes=model.stat().st_size,
       waterSurfaceTriangles=int(len(wf)),waterDepthMeters=round(float((fluid-bed).ravel()[topids].max()),3),
       containsFoam=bool(strength.max()>.19 or kind in ('plunge','steps')))
+    if kind in ('steps','plunge'):
+        row.update(viewRange='mid-far',usage='静帧水舌呈玻璃状，建议中远景。')
+    if still:
+        row.update(originalViews=[PREFIX+'previews/'+slug+'-bank-'+angle+'.png' for angle in ('a','b')],
+                   artReview='待总控终审',usage='临水近景候选，可在支持环境光照的查看器中绕岸观察。')
     print(slug,row['bytes'],row['waterDepthMeters'],flush=True)
     return row
 

@@ -15,14 +15,14 @@
     },
     {
       "id": "water-hq-shore-stair-cascade",
-      "instantiatedMeshes": 22,
-      "instantiatedFaces": 246696,
+      "instantiatedMeshes": 32,
+      "instantiatedFaces": 301392,
       "packedImages": 8
     },
     {
       "id": "water-hq-shore-braided-bar",
-      "instantiatedMeshes": 41,
-      "instantiatedFaces": 813365,
+      "instantiatedMeshes": 10,
+      "instantiatedFaces": 487939,
       "packedImages": 8
     },
     {
@@ -33,8 +33,8 @@
     },
     {
       "id": "water-hq-shore-tidal-runnels",
-      "instantiatedMeshes": 15,
-      "instantiatedFaces": 183837,
+      "instantiatedMeshes": 12,
+      "instantiatedFaces": 470614,
       "packedImages": 7
     },
     {
@@ -57,8 +57,20 @@
     },
     {
       "id": "water-hq-shore-plunge-ledge",
-      "instantiatedMeshes": 22,
-      "instantiatedFaces": 231996,
+      "instantiatedMeshes": 24,
+      "instantiatedFaces": 256147,
+      "packedImages": 8
+    },
+    {
+      "id": "water-hq-shore-moss-seep",
+      "instantiatedMeshes": 60,
+      "instantiatedFaces": 283584,
+      "packedImages": 7
+    },
+    {
+      "id": "water-hq-shore-rain-ruts",
+      "instantiatedMeshes": 40,
+      "instantiatedFaces": 439033,
       "packedImages": 8
     }
   ]

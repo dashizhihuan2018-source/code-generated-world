@@ -7,6 +7,6 @@
 - 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
 - [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/generators/harbor-light/generate.py)
 - 处理　原创程序生成。
-- SHA-256　`8420f5b6a837996f6b6550cb29b43c130fcb895f3e37576f6ba67e2938c4b1b1`
+- SHA-256　`750c0e0a9c6ca4efbb52876c401e29d0a6a426b4fe609e46831d064579ee75ab`
 
 [分类制作记录](../guide/props.md)

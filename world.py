@@ -1,18 +1,36 @@
 """Download one model with its attribution. Python 3.9+, no extra dependencies."""
 import argparse
+from contextlib import contextmanager
 import hashlib
 import json
 from pathlib import Path
 import shutil
 import tempfile
+import subprocess
+from urllib.error import URLError
 from urllib.parse import urljoin
 from urllib.request import Request, urlopen
 
 CATALOG = "https://dashizhihuan2018-source.github.io/code-generated-world/catalog.json"
 
 
+@contextmanager
 def request(url):
-    return urlopen(Request(url,headers={"User-Agent":"code-generated-world/2.0"}),timeout=180)
+    try:
+        response = urlopen(Request(url,headers={"User-Agent":"code-generated-world/2.0"}),timeout=180)
+    except URLError:
+        # Some standalone Python builds lack the macOS trust store. Use curl's
+        # verified HTTPS transport and system certificate bundle when available.
+        if not url.startswith("https://") or not shutil.which("curl"):
+            raise
+        with tempfile.TemporaryFile() as output:
+            subprocess.run(["curl","--proto","=https","--proto-redir","=https","-fLsS",
+                            "--retry","2","--max-time","180","--",url],stdout=output,check=True)
+            output.seek(0)
+            yield output
+    else:
+        with response:
+            yield response
 
 
 def fetch(asset_id, out="world-assets", catalog_url=CATALOG):

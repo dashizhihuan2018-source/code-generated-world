@@ -59,15 +59,15 @@ bronze = material("Weathered marine bronze", (0.21,0.13,0.055), 0.76, 0.37)
 brass = material("Machined brass contact edges", (0.51,0.31,0.105), 0.78, 0.29)
 dark = material("Black vulcanized gasket", (0.018,0.022,0.023), 0.02, 0.69)
 steel = material("Darkened stainless screw", (0.28,0.3,0.28), 0.87, 0.38)
-amber = material("Amber pressed optical glass", (0.63,0.20,0.025), 0.02, 0.14)
+amber = material("Amber pressed optical glass", (0.94,0.80,0.48), 0.0, 0.085)
 lens = amber.node_tree.nodes.get("Principled BSDF")
-lens.inputs["Transmission Weight"].default_value = 0.57
+lens.inputs["Transmission Weight"].default_value = 0.93
 lens.inputs["IOR"].default_value = 1.52
 lens.inputs["Coat Weight"].default_value = 0.4
-bulb = material("Warm filament envelope", (0.98,0.64,0.22), 0.0, 0.25)
+bulb = material("Incandescent filament", (1.0,0.64,0.19), 0.0, 0.28)
 lamp_shader = bulb.node_tree.nodes.get("Principled BSDF")
 lamp_shader.inputs["Emission Color"].default_value = (1,0.36,0.08,1)
-lamp_shader.inputs["Emission Strength"].default_value = 0.65
+lamp_shader.inputs["Emission Strength"].default_value = 3.2
 n = 1024
 coarse = noise_field(n,7) * 0.53 + noise_field(n,23)*0.32 + noise_field(n,91)*0.15
 fine = noise_field(n,156) * 0.56 + rng.random((n,n)) * 0.44
@@ -88,7 +88,7 @@ image_texture(bronze,"harbor_alloy_normal",normals,normal_node.inputs["Color"],T
 bronze.node_tree.links.new(normal_node.outputs["Normal"],bsdf.inputs["Normal"])
 
 
-def turned(name, profile, mat, segments=96):
+def turned(name, profile, mat, segments=192):
     verts=[]; faces=[]
     for radius,z in profile:
         for k in range(segments):
@@ -123,7 +123,7 @@ def rod(name, coords, radius, mat):
 
 
 def torus(name,r,t,z,mat):
-    bpy.ops.mesh.primitive_torus_add(major_segments=96,minor_segments=12,major_radius=r,minor_radius=t,location=(0,0,z))
+    bpy.ops.mesh.primitive_torus_add(major_segments=192,minor_segments=12,major_radius=r,minor_radius=t,location=(0,0,z))
     ob=bpy.context.object;ob.name=name;ob.data.materials.append(mat)
     for p in ob.data.polygons:p.use_smooth=True
     ob.select_set(False)
@@ -138,8 +138,23 @@ for k in range(13):
     z=.157+k*.0125
     profile.extend([(.091,z),(.097,z+.003),(.0973,z+.005),(.091,z+.011)])
 profile += [(.092,.323),(.089,.328),(.085,.327),(.085,.15)]
-turned("Thirteen prism rings around the Fresnel lens",profile,amber,128)
-turned("Filament mantle",[(0,.155),(.026,.155),(.028,.161),(.026,.197),(.035,.211),(.038,.239),(.032,.26),(.015,.271),(0,.271)],bulb)
+turned("Thirteen prism rings around the Fresnel lens",profile,amber,256)
+porcelain = material("Ivory ceramic insulator",(0.65,0.61,0.49),0.0,0.31)
+turned("Ceramic lamp holder",[(0,.151),(.031,.151),(.032,.156),(.032,.17),(.027,.175),(.024,.178),(.023,.19),(0,.19)],porcelain)
+for j in range(4):
+    torus("Brass socket screw thread",.022-.0005*j,.002,.181+.004*j,brass)
+# Two support wires carry a visible wound filament; its middle dips under gravity.
+for side in (-1,1):
+    rod("Nickel filament support",[(side*.009,0,.187),(side*.014,0,.209),(side*.025,0,.25)],.0018,steel)
+points=[]
+for j in range(161):
+    u=j/160
+    phase=u*TAU*16
+    points.append((-.025+.05*u,math.sin(phase)*.0026,.25-.009*math.sin(math.pi*u)+.0026*math.cos(phase)))
+rod("Wound hot tungsten coil",points,.00085,bulb)
+for k in range(10):
+    a=k*TAU/10
+    rod("Socket knurled edge",[(.025*math.cos(a),.025*math.sin(a),.174),(.025*math.cos(a+.09),.025*math.sin(a+.09),.18)],.0012,brass)
 for idx in range(8):
     a=idx*TAU/8
     path=[(r*math.cos(a),r*math.sin(a),z) for r,z in [(.11,.124),(.118,.144),(.115,.235),(.111,.317),(.104,.33)]]

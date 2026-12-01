@@ -4,6 +4,8 @@ from scipy import ndimage as nd
 from skimage.segmentation import watershed
 from skimage.feature import peak_local_max
 from glb import unit
+from PIL import Image
+import io
 
 
 def clast_prototypes(disp,tile):
@@ -35,18 +37,27 @@ def clast_prototypes(disp,tile):
         if min(radii)<2.6:continue
         radii=nd.gaussian_filter1d(radii,.72,mode='wrap')
         bx,by=cx+window[1].start,cy+window[0].start
-        coord=[[bx,by]]
-        for rr in [.23,.48,.73,.94,1.01]:
-            coord.extend(np.stack((bx+rr*radii*np.cos(angles),by+rr*radii*np.sin(angles)),axis=1))
+        # The original photographed displacement controls crown relief. Continue the
+        # measured outline around a rounded shoulder; bury the underside below the bed.
+        # Arc-length UVs retain colour variation down the sides.
+        latitude=np.deg2rad([19,39,58,78,102])
+        coord=[[bx,by]];geometry_xy=[[0.,0.]]
+        ring_h=[1.0]
+        for lat in latitude:
+            sample_r=.90*lat/latitude[-1]
+            coord.extend(np.stack((bx+sample_r*radii*np.cos(angles),by+sample_r*radii*np.sin(angles)),axis=1))
+            geometry_xy.extend(np.stack((np.sin(lat)*radii*np.cos(angles),np.sin(lat)*radii*np.sin(angles)),axis=1))
+            ring_h.extend(np.full(nt,np.cos(lat)))
         pixels=np.asarray(coord)
         h=nd.map_coordinates(reduced,[pixels[:,1],pixels[:,0]],order=1)
         uv=pixels*3/np.array(disp.shape[::-1])
-        horiz=(pixels-[bx,by])*(tile/reduced.shape[1])
+        horiz=np.asarray(geometry_xy)*(tile/reduced.shape[1])
         horiz=horiz@axes[:,::-1]
         length=np.ptp(horiz[:,0])
         if length<.03:continue
-        height=(h-h.min())/max(.045,np.ptp(h))*length*.39
-        height[-nt:]=-.037*length
+        shape=np.asarray(ring_h)
+        capture=(h-np.median(h))/max(.06,np.ptp(h))
+        height=length*(.24*shape+.073*capture*np.maximum(shape,0))
         pos=np.stack((horiz[:,0],height,horiz[:,1]),axis=1)/length
         f=[(0,1+i,1+(i+1)%nt) for i in range(nt)]
         for ring in range(4):
@@ -66,7 +77,7 @@ def clast_prototypes(disp,tile):
 def gravel_bar(scene,disp,tile,mat,bed_at,water_at,seed):
     rng=np.random.default_rng(seed);proto=clast_prototypes(disp,tile)
     p=[];n=[];uv=[];f=[];colors=[];offset=0;bins={}
-    for _ in range(5300):
+    for _ in range(7300):
         z=rng.uniform(-2.46,2.53)
         fork=1.04*np.exp(-((z-.05)/1.41)**2)
         x=rng.normal(.14*np.sin(1.64*z),.22+.66*fork)
@@ -89,7 +100,15 @@ def gravel_bar(scene,disp,tile,mat,bed_at,water_at,seed):
         ca,sa=np.cos(a),np.sin(a);cp,sp=np.cos(pitch),np.sin(pitch)
         rot=np.array([[ca,sa*sp,sa*cp],[0,cp,-sp],[-sa,ca*sp,ca*cp]])
         scale=np.array([L,L*rng.uniform(.69,1.04),L*rng.uniform(.85,1.13)])
-        p.append((pp*scale)@rot.T+[x,bed-.037*L,z]);n.append(unit((nn/scale)@rot.T));uv.append(tx);f.append(ff+offset);offset+=len(pp)
+        eps=max(.025,.42*L)
+        px=np.array([x+eps,x-eps,x,x]);pz=np.array([z,z,z+eps,z-eps])
+        survey=bed_at(px,pz)
+        gx,gz=np.clip([(survey[0]-survey[1])/(2*eps),(survey[2]-survey[3])/(2*eps)],-1.2,1.2)
+        up=unit(np.array([-gx,1.,-gz]));east=unit(np.array([1.,gx,0.]))
+        slope_frame=np.column_stack((east,up,np.cross(east,up)))
+        orient=slope_frame@rot
+        p.append((pp*scale)@orient.T+[x,bed-.015*L,z]);n.append(unit((nn/scale)@orient.T))
+        uv.append(tx);f.append(ff+offset);offset+=len(pp)
         value=rng.uniform(.78,1.0)*(.78 if d>-.017 else 1)
         colors.append(np.tile([value*.99,value,value*.98],(len(pp),1)))
     mesh=scene.mesh('Flow-imbricated scanned clasts',np.vstack(p),np.vstack(f),np.vstack(n),np.vstack(uv),mat,np.vstack(colors))
@@ -99,16 +118,19 @@ def gravel_bar(scene,disp,tile,mat,bed_at,water_at,seed):
 
 def sand_phase(x,z):
     # Wave-vector direction refracts around the larger runnel and forks at the bar.
-    return 2*np.pi*(z/.117+.93*x+1.36*np.sin(1.81*x+.34*z)
-            +.24*np.sin(3.7*x-1.17*z)+.35*np.arctan2(z+.71,x-1.35)/np.pi)
+    return 2*np.pi*(z/.117+.76*x+1.12*np.sin(1.69*x+.50*z)
+            +.32*np.sin(4.1*x-1.35*z)+.55*np.sin(1.38*z+1.7*x)
+            +.29*np.sin(2.46*z-1.8*x)+.26*np.arctan2(z+.71,x-1.35)/np.pi)
 
 
 def sand_relief(x,z,depth):
     phase=sand_phase(x,z)
     # Asymmetric stoss and lee slopes, muted where the active thalweg scours the bed.
     shape=np.sin(phase)+.29*np.sin(2*phase-.56)+.08*np.sin(3*phase-.91)
-    amp=(.0055+.005*np.exp(-((depth-.015)/.13)**2))*(.80+.20*np.sin(1.41*x+1.7*z))
-    return amp*shape
+    patch=np.clip(.48+.39*np.sin(2.35*x-1.8*z)+.25*np.cos(3*z+1.41*x)+.14*np.sin(5.3*x+.67*z),.13,1)
+    amp=(.0038+.0053*np.exp(-((depth-.015)/.12)**2))*(.35+.65*patch)
+    second=.0025*(1-patch)*np.sin(2*np.pi*(z/.16+1.47*x)+2.34*np.sin(x*3.42-z*.81))
+    return amp*shape+second
 
 
 def shell_hash(scene,bed_at,water_at,seed):
@@ -154,3 +176,24 @@ def shell_hash(scene,bed_at,water_at,seed):
         v=rng.uniform(.65,1);tints.append(np.tile((v,.97*v,.94*v),(len(pp),1)))
     ix=scene.mesh('Scanned shell hash in ripple troughs',np.vstack(points),np.vstack(faces),np.vstack(norm),np.vstack(coords),mat,np.vstack(tints))
     scene.place(ix,'湿砂槽底的碎壳沉积')
+
+
+def sand_microtexture(folder,seed):
+    # At 0.83 m per 2048 texels, one texel spans about 0.4 mm. Add resolved grain
+    # relief and dark heavy-mineral flecks to the original photographed sand.
+    rng=np.random.default_rng(seed)
+    rgb=np.asarray(Image.open(folder/'Diffuse.jpg').convert('RGB'),dtype=np.float32)/255
+    nor=np.asarray(Image.open(folder/'nor_gl.jpg').convert('RGB'),dtype=np.float32)/127.5-1
+    noise=rng.normal(size=rgb.shape[:2]).astype(np.float32)
+    grain=nd.gaussian_filter(noise,.68,mode='wrap')
+    grain/=grain.std()
+    mineral=np.clip((-grain-1.15)*.75,0,1)
+    modulation=np.clip(1+.080*grain-.27*mineral,.54,1.25)
+    rgb=np.clip(rgb*modulation[:,:,None],0,1)
+    gy,gx=np.gradient(grain)
+    nor[:,:,0]-=.10*gx;nor[:,:,1]+=.10*gy
+    packed=[]
+    for array in [rgb,(unit(nor)+1)*.5]:
+        b=io.BytesIO();Image.fromarray(np.uint8(np.clip(255*array,0,255))).save(b,'JPEG',quality=96,subsampling=0)
+        packed.append(b.getvalue())
+    return packed

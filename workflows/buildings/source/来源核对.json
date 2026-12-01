@@ -182,7 +182,7 @@
     "changes": "增加落地居中的父节点，保留原几何、UV、贴图和比例。",
     "rootTranslation": [
       -73.9493535791016,
-      -0.0000010000000016398996,
+      -1.0000000016398996e-06,
       73.20439497949225
     ],
     "bytes": 54730924,
@@ -425,5 +425,40 @@
     ],
     "triangles": 1464637,
     "images": 0
+  },
+  {
+    "id": "buildings-hq-kynigos-katholikon",
+    "title": "CH-PhotoSLAM3D: A Multi-Sensor Dataset for the 3D Geometric Documentation of a Cultural Heritage Monument Using Photogrammetry and SLAM",
+    "author": "Styliani Verykokou, Konstantinos Nikolitsas, George Piniotis, Regina Chliverou, Efi Dimopoulou",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://zenodo.org/records/20639553",
+    "doi": "10.5281/zenodo.20639553",
+    "archive": "https://zenodo.org/api/records/20639553/files/04_Photogrammetry_Products.zip/content",
+    "archiveMD5AsPublished": "md5:67f74cdc1bad459cfd522235b25599ec",
+    "sourceMembers": {
+      "04_Photogrammetry_Products/Textured_3D_mesh_3mil-faces/textured_3D_mesh_3mil-faces.jpg": {
+        "bytes": 10914993,
+        "sha256": "8acbd11d510dcc5e15c3237ba74db96201cfd57a94de627b9a2d417b47b3bf3c",
+        "crc32": "887b0e5b"
+      },
+      "04_Photogrammetry_Products/Textured_3D_mesh_3mil-faces/textured_3D_mesh_3mil-faces.mtl": {
+        "bytes": 238,
+        "sha256": "131e85dc894edf977bf4c0c41e640958ab609b80982198ecf4af52d8091c4075",
+        "crc32": "a090629b"
+      },
+      "04_Photogrammetry_Products/Textured_3D_mesh_3mil-faces/textured_3D_mesh_3mil-faces.obj": {
+        "bytes": 355128007,
+        "sha256": "d39e0bc6263ec3407ef92b3c9d849186f86316b05ae86d153c5121ecf497a175",
+        "crc32": "ab114e19"
+      },
+      "04_Photogrammetry_Products/Orthomosaics/western.tif": {
+        "bytes": 56859080,
+        "sha256": "15d8e85d57124e4675b44b3132e6e397892303da9ad4ec87834688316f852f96",
+        "crc32": "c3c894c0"
+      }
+    },
+    "crcCheckedAgainstZipDirectory": true,
+    "study": "https://doi.org/10.3390/ijgi15090404"
   }
 ]
