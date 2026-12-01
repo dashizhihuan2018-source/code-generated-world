@@ -28,27 +28,27 @@
 
 # 阶岩叠水
 
-水从上游岩槛跌过两级水阶，水舌和低处的白沫独立成形。
+水流在错位岩槛上分成宽窄各异的厚水舌，落点卷起泡沫和飞溅水珠。
 
 - 素材 ID `water-hq-shore-stair-cascade`
 - 作者或数据提供方　Amal Kumar (dry_riverbed_rock)；Jenelle van Heerden (rock_09)；代码生成世界（水体预制件与组合）
 - 使用许可　[CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/rock_09)
 - 处理　由所列来源重建三维几何与表面材质。
-- SHA-256　`1745f6960b6c9dfc00eba43861a03999140d38cd8cbda1622b3ea0406801a040`
+- SHA-256　`2645c8b6c38a21c82a0fd600dc21763b5622c415516d0c08ce25becf66560053`
 
 [分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/water.md)
 
 # 双汊砾洲
 
-两股浅水绕过露出的砾洲，在下游合成一条水道。
+两股浅水绕洲汇合，洲头粗砾逐渐过渡为洲尾细砾，实体卵石随汊流偏转叠置。
 
 - 素材 ID `water-hq-shore-braided-bar`
-- 作者或数据提供方　Amal Kumar (dry_river_pebbles)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；代码生成世界（水体预制件与组合）
+- 作者或数据提供方　Amal Kumar (ganges_river_pebbles)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；代码生成世界（水体预制件与组合）
 - 使用许可　[CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/namaqualand_boulders_01)
 - 处理　由所列来源重建三维几何与表面材质。
-- SHA-256　`31d5d0974f4b09bdf9971e5e0d3511822329a7f53b3ba305d6718446e9194cb1`
+- SHA-256　`e8d7686bceca245ad309858240f66bce1d378489b30fbc691f0ed62b47bfca70`
 
 [分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/water.md)
 
@@ -67,14 +67,14 @@
 
 # 潮间沙沟
 
-潮退后的湿沙保留分叉细沟、沙脊与互通水穴。
+厘米级非对称湿砂脊沿潮沟弯曲，毫米级碎壳在槽底和背流侧聚集。
 
 - 素材 ID `water-hq-shore-tidal-runnels`
 - 作者或数据提供方　Dimitrios Savva (damp_beach_sand_02)；Kuutti Siitonen (lambis_shell)；代码生成世界（水体预制件与组合）
 - 使用许可　[CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/lambis_shell)
 - 处理　由所列来源重建三维几何与表面材质。
-- SHA-256　`e7dd9ac1e6f2f30f4db99f6ed7d0bfe6f1ae7adc46b7675408f1e1293d46f89b`
+- SHA-256　`6177385d3bb4d75e73749b80e079d5fc20137b3712cb13390c774385cb521c96`
 
 [分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/water.md)
 
@@ -119,14 +119,40 @@
 
 # 悬唇跌水潭
 
-弯曲的出水唇悬于潭前，短瀑落入深槽，水帘前后都有实体厚度。
+破碎岩口让几股不同厚度的水舌错落出挑，冲击点连成翻卷的白水床。
 
 - 素材 ID `water-hq-shore-plunge-ledge`
 - 作者或数据提供方　Dario Barresi (rock_boulder_cracked)；Dimitrios Savva (rock_boulder_cracked)；Jenelle van Heerden (rock_07)；代码生成世界（水体预制件与组合）
 - 使用许可　[CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/rock_07)
 - 处理　由所列来源重建三维几何与表面材质。
-- SHA-256　`af64c7c6fd58f91d6e5d75c58d716d424331724ae82636de2e9319c2c7aeffeb`
+- SHA-256　`39d92394bc8b28ea331f9ac46a206e0c47ec71ad6dd05b654edd6f569a473428`
+
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/water.md)
+
+# 苔石裂隙渗泉
+
+苔岩夹出一条暗色渗水裂隙，泉眼连到静水小湾。浮叶聚在背风岸，浅缘可见落叶和细砾。
+
+- 素材 ID `water-hq-shore-moss-seep`
+- 作者或数据提供方　eye-candy.xyz (forest_floor)；Kless Gyzen (rock_moss_set_02)；代码生成世界（水体预制件与组合）
+- 使用许可　[CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)](https://creativecommons.org/publicdomain/zero/1.0/)
+- [原作或数据记录](https://polyhaven.com/a/rock_moss_set_02)
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`40d6695607660ab73077b828febdefcd558fb6c0b244426bf954ad1e179340ed`
+
+[分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/water.md)
+
+# 雨后车辙水洼
+
+两道车辙中的积水在低陷处相通，断续胎纹压入湿泥。浅水里留有细砂、残叶和小石。
+
+- 素材 ID `water-hq-shore-rain-ruts`
+- 作者或数据提供方　Rob Tuytel (brown_mud)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；eye-candy.xyz (forest_floor)；代码生成世界（水体预制件与组合）
+- 使用许可　[CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)](https://creativecommons.org/publicdomain/zero/1.0/)
+- [原作或数据记录](https://polyhaven.com/a/namaqualand_boulders_01)
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`427bf1e7db71366ccb77a15726ad204e526d7ccaa40a6cad78c8e1ab3d354226`
 
 [分类制作记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/guide/water.md)
 
