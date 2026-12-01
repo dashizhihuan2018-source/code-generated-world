@@ -36,7 +36,20 @@ jobs:
           case "$CATEGORY" in trees|vehicles|people|props|weather|water|animals|buildings|roads) BRANCH="models-$CATEGORY" ;; portal) BRANCH=main ;; *) exit 2 ;; esac
           mkdir "$RUNNER_TEMP/parts"
           cd "$RUNNER_TEMP/parts"
-          gh release download atlas-transfer --repo "$GITHUB_REPOSITORY" --pattern "$CATEGORY-$REVISION.*"
+          export PREFIX="$CATEGORY-$REVISION."
+          release_id=$(gh release view atlas-transfer --repo "$GITHUB_REPOSITORY" --json databaseId --jq .databaseId)
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$release_id/assets?per_page=100" \
+            --jq '.[] | select(.name | startswith(env.PREFIX)) | [.id,.name,.digest] | @tsv' > parts.tsv
+          test -s parts.tsv
+          while read -r asset_id filename checksum; do
+            [[ "$filename" == "$PREFIX"* && "$filename" != */* ]]
+            for attempt in 1 2 3 4; do
+              if gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$asset_id" > "$filename" &&
+                 echo "${checksum#sha256:}  $filename" | sha256sum --check --status; then break; fi
+              sleep "$attempt"
+            done
+            echo "${checksum#sha256:}  $filename" | sha256sum --check --status
+          done < parts.tsv
           cat "$CATEGORY-$REVISION".* > "$RUNNER_TEMP/assets.bundle"
           echo "$DIGEST  $RUNNER_TEMP/assets.bundle" | sha256sum --check -
           cd "$GITHUB_WORKSPACE"
