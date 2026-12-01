@@ -1,0 +1,46 @@
+name: Import verified model files
+on:
+  workflow_dispatch:
+    inputs:
+      category:
+        description: Model family
+        required: true
+        type: choice
+        options: [trees, vehicles, people, props, weather, water, animals, buildings, roads]
+      revision:
+        description: Expected Git commit (40 hex digits)
+        required: true
+      digest:
+        description: SHA-256 of the uploaded Git bundle
+        required: true
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Verify and publish model snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CATEGORY: ${{ inputs.category }}
+          REVISION: ${{ inputs.revision }}
+          DIGEST: ${{ inputs.digest }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$REVISION" =~ ^[0-9a-f]{40}$ && "$DIGEST" =~ ^[0-9a-f]{64}$ ]]
+          case "$CATEGORY" in trees|vehicles|people|props|weather|water|animals|buildings|roads) ;; *) exit 2 ;; esac
+          mkdir "$RUNNER_TEMP/parts"
+          cd "$RUNNER_TEMP/parts"
+          gh release download atlas-transfer --repo "$GITHUB_REPOSITORY" --pattern "$CATEGORY-$REVISION.*"
+          cat "$CATEGORY-$REVISION".* > "$RUNNER_TEMP/assets.bundle"
+          echo "$DIGEST  $RUNNER_TEMP/assets.bundle" | sha256sum --check -
+          cd "$GITHUB_WORKSPACE"
+          git bundle verify "$RUNNER_TEMP/assets.bundle"
+          git fetch "$RUNNER_TEMP/assets.bundle" "refs/heads/models-$CATEGORY:refs/remotes/imported/models-$CATEGORY"
+          test "$(git rev-parse "refs/remotes/imported/models-$CATEGORY")" = "$REVISION"
+          git push origin "$REVISION:refs/heads/models-$CATEGORY"
