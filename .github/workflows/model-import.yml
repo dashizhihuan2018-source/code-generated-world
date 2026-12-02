@@ -13,6 +13,10 @@ on:
       digest:
         description: SHA-256 of the uploaded Git bundle
         required: true
+      transfer_tag:
+        description: Draft release holding the verified bundle
+        required: false
+        default: atlas-transfer
 permissions:
   contents: write
 jobs:
@@ -28,16 +32,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           CATEGORY: ${{ inputs.category }}
           REVISION: ${{ inputs.revision }}
+          TRANSFER_TAG: ${{ inputs.transfer_tag }}
           DIGEST: ${{ inputs.digest }}
         shell: bash
         run: |
           set -euo pipefail
           [[ "$REVISION" =~ ^[0-9a-f]{40}$ && "$DIGEST" =~ ^[0-9a-f]{64}$ ]]
+          [[ "$TRANSFER_TAG" =~ ^atlas-transfer(-[a-zA-Z0-9.-]+)?$ ]]
           case "$CATEGORY" in trees|vehicles|people|props|weather|water|animals|buildings|roads) BRANCH="models-$CATEGORY" ;; portal) BRANCH=main ;; *) exit 2 ;; esac
           mkdir "$RUNNER_TEMP/parts"
           cd "$RUNNER_TEMP/parts"
           export PREFIX="$CATEGORY-$REVISION."
-          release_id=$(gh release view atlas-transfer --repo "$GITHUB_REPOSITORY" --json databaseId --jq .databaseId)
+          release_id=$(gh release view "$TRANSFER_TAG" --repo "$GITHUB_REPOSITORY" --json databaseId --jq .databaseId)
           gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$release_id/assets?per_page=100" \
             --jq '.[] | [.id,.name,.digest] | @tsv' | awk -v prefix="$PREFIX" 'index($2,prefix)==1' > parts.tsv
           test -s parts.tsv
