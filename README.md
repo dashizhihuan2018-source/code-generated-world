@@ -2,7 +2,7 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **442 件三维素材**，包括 139 件原创程序模型、242 件作者原作、61 件经数据处理的模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选。
+共 **470 件三维素材**，包括 143 件原创程序模型、266 件作者原作、61 件经数据处理的模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选。
 
 ![从模型实渲的素材选页](media/hangzhou-selection.webp)
 
@@ -16,7 +16,7 @@
 | 水体 | 41 | 31 | 21 | 18 |
 | 动物 | 87 | 83 | 15 | 65 |
 | 建筑 | 37 | 30 | 20 | 10 |
-| 道路与地形 | 45 | 31 | 18 | 10 |
+| 道路与地形 | 73 | 59 | 49 | 38 |
 
 ## 查询素材数据库
 
@@ -45,7 +45,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.4.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.5.tgz three@0.180.0
 ```
 
 ```js
