@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "21845a1d9ff3daf1936568717cd7a58ba3fb326411ebcd0c1b7887511eb7da53",
+  "catalog_sha256": "cfb0f6c95c3955de09e72b244f9eb5ffb55fc658f3865bf6cc7c3e4cffbb802d",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -1795,27 +1795,32 @@
       "maxTextureEdge": 512
     },
     "weather-proc-hz-plum-paving": {
-      "sha256": "2924691c962d8f2c49ec5a47fa821b8c4e5271caf7caaa28e9d2fc9ffb2b106d",
-      "bytes": 7021260,
+      "sha256": "94a396c245d6f93d3ac5dc45459215509b0be65c9b78d92434c0589717f48532",
+      "bytes": 13154876,
       "format": "GLB",
-      "trianglesAllMeshes": 174312,
-      "meshes": 4,
-      "primitives": 4,
-      "materials": 4,
+      "trianglesAllMeshes": 282116,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
       "animations": 0,
       "skins": 0,
-      "extensions": [
-        "KHR_materials_transmission",
-        "KHR_materials_ior"
-      ],
-      "embeddedImages": 1,
+      "extensions": [],
+      "embeddedImages": 3,
       "imageDimensions": [
         [
-          1024,
-          1024
+          1600,
+          893
+        ],
+        [
+          1600,
+          893
+        ],
+        [
+          1600,
+          893
         ]
       ],
-      "maxTextureEdge": 1024
+      "maxTextureEdge": 1600
     },
     "water-proc-hz-xixi-pond-cut": {
       "sha256": "bc5888927048146ab86ef42842ba807fa2f7753471968dac1962f119fd56e474",
@@ -26749,6 +26754,807 @@
         ]
       ],
       "maxTextureEdge": 2048
+    },
+    "trees-scan-3bb1c5445e22": {
+      "sha256": "6ff43672886d983e0473ecb8f6f2aadd88556e3d9abdb43dd26132f625783cf9",
+      "bytes": 26699040,
+      "format": "GLB",
+      "trianglesAllMeshes": 711264,
+      "meshes": 9,
+      "primitives": 9,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-scan-51ba62a6d456": {
+      "sha256": "53cccfa0fc8b738678d4b07377afa14c07bb3b6c5cb93d1982a0950faf11f51b",
+      "bytes": 12942392,
+      "format": "GLB",
+      "trianglesAllMeshes": 244965,
+      "meshes": 4,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-scan-870b595eda44": {
+      "sha256": "fc24cb20874935eecca4b4f9e3374e7c147bd09822cca7e5e3449c60d408adb1",
+      "bytes": 31534804,
+      "format": "GLB",
+      "trianglesAllMeshes": 601483,
+      "meshes": 9,
+      "primitives": 9,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-scan-61a7d76c03df": {
+      "sha256": "ba9c329371b14b14ae3d0d775d334f6127e8c1f1beaaa6a49c17e0b2767c5f94",
+      "bytes": 21914868,
+      "format": "GLB",
+      "trianglesAllMeshes": 378856,
+      "meshes": 8,
+      "primitives": 8,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-scan-4ef20a3b4e42": {
+      "sha256": "c8466362e81ec81948b72837db3645984053f4e263f795e6390d48f30e0b46e2",
+      "bytes": 2997812,
+      "format": "GLB",
+      "trianglesAllMeshes": 24768,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-scan-c6b6469facad": {
+      "sha256": "b439330dfcd66e39f9ed54deb9ac4063011b590fabb792b3f9df466e48390f1a",
+      "bytes": 6125684,
+      "format": "GLB",
+      "trianglesAllMeshes": 53925,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-scan-232dee257464": {
+      "sha256": "84bf1a9937804ed02b3fe4ab53010cfdfb3616e0dcaf23022c0902c00c8c9129",
+      "bytes": 6292988,
+      "format": "GLB",
+      "trianglesAllMeshes": 60174,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-pontoon": {
+      "sha256": "b70753dd80057cd52aa15d065287966f3a34dca90b9377474304cb76eb75b0a9",
+      "bytes": 19780008,
+      "format": "GLB",
+      "trianglesAllMeshes": 321613,
+      "meshes": 10,
+      "primitives": 10,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 15,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-medical-gurney": {
+      "sha256": "c214ab8b885f3b1aa7bdc6c51b6a8416b083981588b871c4c74745202807fff8",
+      "bytes": 5217556,
+      "format": "GLB",
+      "trianglesAllMeshes": 155095,
+      "meshes": 10,
+      "primitives": 10,
+      "materials": 5,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 0,
+      "imageDimensions": [],
+      "maxTextureEdge": 0
+    },
+    "vehicles-v4-road-king": {
+      "sha256": "78077a677c7dc40ac513a108f4d7c53ff2b677c361e24dea3d4c60bde0470612",
+      "bytes": 21493144,
+      "format": "GLB",
+      "trianglesAllMeshes": 658328,
+      "meshes": 81,
+      "primitives": 81,
+      "materials": 22,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 8,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          128
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          256,
+          32
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-hongqi-h9": {
+      "sha256": "7a804a2e40200d9afc1ab9e967faf9bfb06b0bfa1bbaf29292b80dc5286e37f6",
+      "bytes": 7011476,
+      "format": "GLB",
+      "trianglesAllMeshes": 127473,
+      "meshes": 162,
+      "primitives": 162,
+      "materials": 28,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-afterburner": {
+      "sha256": "7d9d7a6e6b0981418bcceb8d93191e561b4a9e5ba8557369460cd4c1d2da4c58",
+      "bytes": 52036416,
+      "format": "GLB",
+      "trianglesAllMeshes": 1395685,
+      "meshes": 28,
+      "primitives": 28,
+      "materials": 16,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 0,
+      "imageDimensions": [],
+      "maxTextureEdge": 0
+    },
+    "vehicles-v4-jcb-backhoe": {
+      "sha256": "e66432bb841656c2cd010ebbcc205a729d544aa38cf6dbbd2c49b5d7b9758ae4",
+      "bytes": 15564952,
+      "format": "GLB",
+      "trianglesAllMeshes": 152604,
+      "meshes": 3,
+      "primitives": 5,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission"
+      ],
+      "embeddedImages": 5,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-panigale": {
+      "sha256": "37c11053a28add16d9918889156bf010a0e3fa5b8b413582cca008043ff81eff",
+      "bytes": 18311592,
+      "format": "GLB",
+      "trianglesAllMeshes": 372664,
+      "meshes": 107,
+      "primitives": 107,
+      "materials": 27,
+      "animations": 1,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          512,
+          256
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-racing-bicycle": {
+      "sha256": "196418417e08d687d4173a24dd5a8f4248d503449ca746e3d0891e47d84aa1ff",
+      "bytes": 11923864,
+      "format": "GLB",
+      "trianglesAllMeshes": 189778,
+      "meshes": 11,
+      "primitives": 11,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-roadster-bicycle": {
+      "sha256": "f4f99d467d4f27df71f1cbefd24628ef1f572d8cc3f9e658055ee0b188a2cea6",
+      "bytes": 3138548,
+      "format": "GLB",
+      "trianglesAllMeshes": 17956,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-plank-skiff": {
+      "sha256": "fae14a05526baede93408deb1f71deeb5705b0aa67b2ac6258fb09c542a39233",
+      "bytes": 1845988,
+      "format": "GLB",
+      "trianglesAllMeshes": 8634,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-victorian-rowboat": {
+      "sha256": "b526342cdf942bd79c04ffec02159c9cdc75d10e71fb73eda2df87a553f3f872",
+      "bytes": 3560660,
+      "format": "GLB",
+      "trianglesAllMeshes": 7046,
+      "meshes": 21,
+      "primitives": 21,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-resiina": {
+      "sha256": "5dd53e692a7a0be00037e7ab97e06866b8960a19222434fc593f51e819592626",
+      "bytes": 36805184,
+      "format": "GLB",
+      "trianglesAllMeshes": 984978,
+      "meshes": 12,
+      "primitives": 12,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-toyota-lift": {
+      "sha256": "fc2672f42b7bf75164afaf885dad2f9f0bc8bfed92bbe28cd84ac94053ccf317",
+      "bytes": 3048048,
+      "format": "GLB",
+      "trianglesAllMeshes": 10702,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-porters-cart": {
+      "sha256": "3e5f69e564ce7626e8f55e38171f88c4b633db234d5500fe23bdf067f89cef8d",
+      "bytes": 4221980,
+      "format": "GLB",
+      "trianglesAllMeshes": 24136,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "weather-v4-hz-rafter-frost": {
+      "sha256": "fca9a977b2d21238825f1bd67ebbc76a619013f00ccab059b42d8d43078f0df0",
+      "bytes": 33324564,
+      "format": "GLB",
+      "trianglesAllMeshes": 982216,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1050,
+          2034
+        ],
+        [
+          1050,
+          2034
+        ],
+        [
+          1050,
+          2034
+        ]
+      ],
+      "maxTextureEdge": 2034
+    },
+    "weather-v4-hz-slush-track": {
+      "sha256": "98c2ec3866f4aa3c6395100934df487d847837e7bbcdf861b0b48cd9ba890100",
+      "bytes": 14219504,
+      "format": "GLB",
+      "trianglesAllMeshes": 347686,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1430,
+          991
+        ],
+        [
+          1430,
+          991
+        ],
+        [
+          1430,
+          991
+        ]
+      ],
+      "maxTextureEdge": 1430
+    },
+    "weather-v4-hz-sunshine-card": {
+      "sha256": "5f2688eba2b3848318c4897ef0d41eac31650161dd2b912a1a2a9307b32c3851",
+      "bytes": 5683380,
+      "format": "GLB",
+      "trianglesAllMeshes": 24264,
+      "meshes": 5,
+      "primitives": 5,
+      "materials": 5,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "weather-v4-hz-evaporation-hook": {
+      "sha256": "1f3032d5a819506e7e54a9cf824a221111be2f37cc8b8617c6349ca7c10f3f59",
+      "bytes": 3266396,
+      "format": "GLB",
+      "trianglesAllMeshes": 33524,
+      "meshes": 4,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "weather-v4-hz-psychrometer": {
+      "sha256": "188c1219e7a8b015b3a2a18f4589521d03fbe1959c80f8e05832dc2a559f53a6",
+      "bytes": 2956940,
+      "format": "GLB",
+      "trianglesAllMeshes": 14840,
+      "meshes": 6,
+      "primitives": 6,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "weather-v4-hz-cold-pipe": {
+      "sha256": "3d8554802c9508ebdbf6b465111a245468f6070e36a7c0367d9aafa937410244",
+      "bytes": 3962948,
+      "format": "GLB",
+      "trianglesAllMeshes": 72640,
+      "meshes": 4,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
     }
   }
 }

@@ -1,12 +1,17 @@
 # 梅雨积水里的交叠涟漪
 
-细雨落在石板低处，相邻雨圈在薄水膜内相遇，部分古石仍露在水面以上。
+实景碎石与接缝高差控制薄水覆盖，凹处可见几组不完整的毛细波，凸石保持颗粒反射。
 
-石面自身表现凹处薄膜与不同波长的交叠雨圈，低槽有独立接缝水线，湿润前缘沿地势扩散。
+- 素材 ID `weather-proc-hz-plum-paving`
+- 作者或数据提供方　代码生成世界 contributors / Amal Kumar
+- 使用许可　[MIT + CC0-1.0](https://opensource.org/license/mit)
+- [原作或数据记录](https://polyhaven.com/a/grey_stone_path)
+- 署名　原创天气几何及源码：代码生成世界 contributors（MIT）。实景基底：Amal Kumar，grey_stone_path，Poly Haven（CC0 1.0）。
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`94a396c245d6f93d3ac5dc45459215509b0be65c9b78d92434c0589717f48532`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/weather/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bdc379ac5bf254325e977bfff8dd6f93d56edb9f/source-weather-6991f0728076.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bdc379ac5bf254325e977bfff8dd6f93d56edb9f/weather-proc-hz-plum-paving.glb)
-- 最终文件 SHA-256 为 `2924691c962d8f2c49ec5a47fa821b8c4e5271caf7caaa28e9d2fc9ffb2b106d`。
-- 近景复核意见　新版雨圈齐平贴在局部积水里，两组波纹相遇后逐渐变浅，石缝仍可连续辨认。斜视能分清水膜和露出水面的石板，适合梅雨地面近景。
+[分类制作记录](../guide/weather.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild weather-proc-hz-plum-paving`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/417c55d922fa5063343f90b1c4a5e2836ba9c660/source-weather-587f632c9e9372be18af.zip)
+
+推荐近景复核　不规则石块大小、接缝宽度和表面颗粒各异，积水只在凹处连片，侧光下还能看见雨纹；适合贴地观察湿石，取景避开矩形样片外缘。
