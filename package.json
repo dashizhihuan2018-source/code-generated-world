@@ -1,6 +1,6 @@
 {
   "name": "code-generated-world",
-  "version": "4.0.1",
+  "version": "4.0.2",
   "description": "代码生成世界 · 可复现的三维素材库",
   "type": "module",
   "exports": "./runtime.js",

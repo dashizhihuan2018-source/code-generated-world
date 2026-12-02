@@ -1,12 +1,17 @@
 # 龙井泉池 · 石隙浮泉
 
-地下水从细砾泉眼上涌，池缘砌石的窄缺口向外泄水。
-
 折角石围池、泉眼翻砂、环波与低位泄水槽相连。
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/water/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/source-water-830ce7f787dd.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/water-proc-hz-longjing-spring-eye.glb)
-- 最终文件 SHA-256 为 `5083053700fd5c740464e76487ca995cfb082a5e9d657447fcf2aeaa3ea4c427`。
-- 近景复核意见　全貌清楚交代砌石围池和窄口泄水。局部可见池壁水线、泉眼碎砾与渐弱的同心波纹，透过水面能连续辨认水下石层，适合拍泉眼和出水口。
+- 素材 ID `water-proc-hz-longjing-spring-eye`
+- 作者或数据提供方　代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva
+- 使用许可　[MIT（源码和原创几何）；CC0-1.0（扫描材质）](https://polyhaven.com/license)
+- [原作或数据记录](https://polyhaven.com/a/damp_beach_sand_02)
+- 署名　原创几何与构造为代码生成世界 contributors。damp_beach_sand_02 — Dimitrios Savva (CC0-1.0). rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0-1.0).
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`2088f7d2e290bedba04c6df4f11c4a1a213360530853247deec2351015582421`
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild water-proc-hz-longjing-spring-eye`。生成器按固定参数写入模型，并保存来源与校验记录。
+[分类制作记录](../guide/water.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/715f10eb63f8dc13a7204c0ae03e3f7b9f4a9498/source-water-7195385acdf8238dcc45.zip)
+
+近景复核　池缘石块转角、断缝及水下砌层可辨；斜近照清楚表现缺口、水面反光与井壁前后关系。

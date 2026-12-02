@@ -1,12 +1,17 @@
 # 小河泊位 · 护舷尾涡
 
-系泊平台下的三根护桩迎着船行波，桩间形成弯曲尾涡。
-
 悬挑木平台、系缆柱、护舷与穿桩后的分叉波纹。
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/water/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/source-water-830ce7f787dd.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/water-proc-hz-xiaohe-wharf.glb)
-- 最终文件 SHA-256 为 `b0c219600522347abdd4539ce338de74d9b2f42c2be35e23cdaaceb17318eccd`。
-- 近景复核意见　全貌能看清平台、斜撑和三根入水护桩的连接。近看有木纹、分圈绕绳和桩身浸水后的明暗变化，桩下仍能透见水底，适合泊位临水侧近景。
+- 素材 ID `water-proc-hz-xiaohe-wharf`
+- 作者或数据提供方　代码生成世界 contributors；扫描 Rob Tuytel
+- 使用许可　[MIT（源码和原创几何）；CC0-1.0（扫描材质）](https://polyhaven.com/license)
+- [原作或数据记录](https://polyhaven.com/a/brown_mud)
+- 署名　原创几何与构造为代码生成世界 contributors。brown_mud — Rob Tuytel (CC0-1.0).
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`5e2486e676bc566b7da89d8e4a556b9597b133a222d170baabcbcef33719e465`
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild water-proc-hz-xiaohe-wharf`。生成器按固定参数写入模型，并保存来源与校验记录。
+[分类制作记录](../guide/water.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/715f10eb63f8dc13a7204c0ae03e3f7b9f4a9498/source-water-7195385acdf8238dcc45.zip)
+
+近景复核　桩身的水线、分股绳圈与上方木平台一一对应，斜向近照能读出桩、板与倒影的层次。

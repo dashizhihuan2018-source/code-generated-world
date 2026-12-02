@@ -1,12 +1,17 @@
 # 西溪荷盘晨露
 
-浅碗状荷叶上，细小露珠沿放射叶脉分布，在叶心和褶谷汇成较大的水珠。
+荷盘露滴下透见三级侧脉，叶肉带斑驳蜡层与细纹，细珠与叶心聚珠同时可见。
 
-偏心盾形叶、分叉叶脉、折边和有接触底面的独立水珠。
+- 素材 ID `weather-proc-hz-lotus-dew`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://opensource.org/license/mit)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/ef39f99198f052e50daad8479ac607802886d129/source-weather-68e34d976cb4993ee6d1.zip)
+- 署名　© 2026 代码生成世界 contributors · MIT
+- 处理　原创程序生成。
+- SHA-256　`dab5870ace3e51821f97dfe49cb769a78714f801c5c1616ff346cf8d5161b164`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/weather/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bdc379ac5bf254325e977bfff8dd6f93d56edb9f/source-weather-6991f0728076.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bdc379ac5bf254325e977bfff8dd6f93d56edb9f/weather-proc-hz-lotus-dew.glb)
-- 最终文件 SHA-256 为 `831cee58870ccfbf0f1322fd0016fb5bdb1e8f20bf3440b768d27af68946ebbf`。
-- 近景复核意见　西湖荷叶的主脉汇到叶脐，大小露珠顺叶面坡度聚集，侧向高光能分出珠面与叶面，适合叶心近景。
+[分类制作记录](../guide/weather.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild weather-proc-hz-lotus-dew`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ef39f99198f052e50daad8479ac607802886d129/source-weather-68e34d976cb4993ee6d1.zip)
+
+近景复核　整叶的拢水凹面与沿脉聚散的露珠清楚。叶心大珠下可见叶脉折射，近看叶肉多了细小色斑；放射主脉仍偏直，适合荷面近景。
