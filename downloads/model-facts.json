@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "0e44d39bb6853ce5f5547ef1417f06bb647079e6439695980301b31697d43f9a",
+  "catalog_sha256": "2b63a85c0ffa38e318556d277bb30bbf901f89ee03458d135e7ee71030b4c13c",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -2381,13 +2381,13 @@
       "maxTextureEdge": 512
     },
     "buildings-proc-hz-qiaoxi-godown": {
-      "sha256": "dcf7d16bf068622c3fb84f5a4c4adf5cd35837039cd0a76aa0873575e7e733b1",
-      "bytes": 7710820,
+      "sha256": "6fb64628af86ab75fa0ede3bcdd388a8f92bda49da7d685420d4c46817e272e1",
+      "bytes": 8716000,
       "format": "GLB",
-      "trianglesAllMeshes": 25206,
-      "meshes": 3,
-      "primitives": 16,
-      "materials": 11,
+      "trianglesAllMeshes": 34770,
+      "meshes": 6,
+      "primitives": 25,
+      "materials": 12,
       "animations": 0,
       "skins": 0,
       "extensions": [],
@@ -21783,6 +21783,1525 @@
         ]
       ],
       "maxTextureEdge": 2048
+    },
+    "water-v4-hz-burreed": {
+      "sha256": "011935003a6735d9c9ff201f1c2fd281cabd3247f1289032699e87005ec64883",
+      "bytes": 16453704,
+      "format": "GLB",
+      "trianglesAllMeshes": 151625,
+      "meshes": 12,
+      "primitives": 12,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 16,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-duckweed": {
+      "sha256": "932820ed42ecb59b3389f9aef909704925dde49444442cf2135aabaa06b9a887",
+      "bytes": 34622804,
+      "format": "GLB",
+      "trianglesAllMeshes": 340583,
+      "meshes": 11,
+      "primitives": 11,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 16,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-cattail": {
+      "sha256": "48e9365f66090f021542cdd637e99dd42d371bdff922b9475afc4ee9199ff62a",
+      "bytes": 17099884,
+      "format": "GLB",
+      "trianglesAllMeshes": 152535,
+      "meshes": 13,
+      "primitives": 13,
+      "materials": 8,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 19,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-mussels": {
+      "sha256": "fa5312083be590a4f35ba0d4ce1b6faec2d703351555e6fb5b4cf1a4ca689f55",
+      "bytes": 23976528,
+      "format": "GLB",
+      "trianglesAllMeshes": 296416,
+      "meshes": 9,
+      "primitives": 9,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 7,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-nests": {
+      "sha256": "bdd75e844ce7164d5b5ce0a53846314a8a6b9279e22bccfcd3553b5b20e9f1d2",
+      "bytes": 14723888,
+      "format": "GLB",
+      "trianglesAllMeshes": 151733,
+      "meshes": 10,
+      "primitives": 10,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 13,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-gravelredd": {
+      "sha256": "320298f2d9a53575f9176b145f59a40c4fbb9295d9c4a348b9cbc3d83e0f6c73",
+      "bytes": 29389528,
+      "format": "GLB",
+      "trianglesAllMeshes": 153214,
+      "meshes": 7,
+      "primitives": 7,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 7,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-chain": {
+      "sha256": "4b375b8a5212c21d5edac7eda91657e73716d7f6146316933e7fd6291ad92394",
+      "bytes": 28438348,
+      "format": "GLB",
+      "trianglesAllMeshes": 138300,
+      "meshes": 17,
+      "primitives": 17,
+      "materials": 9,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 14,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-well": {
+      "sha256": "15b9e3aa4bb90f8a494d96624c058dbade5430f874a2322391c7b51af9c1da49",
+      "bytes": 21020644,
+      "format": "GLB",
+      "trianglesAllMeshes": 111980,
+      "meshes": 14,
+      "primitives": 14,
+      "materials": 8,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 16,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-vane": {
+      "sha256": "3124067818460747937241f93e4bf7af4fe41bec9f6b48c07b7e5cbdda1ca289",
+      "bytes": 13587648,
+      "format": "GLB",
+      "trianglesAllMeshes": 113676,
+      "meshes": 25,
+      "primitives": 25,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 13,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-rain-garden": {
+      "sha256": "9998f774cc6122ce37b2175f0cd8956b828974ef9222f5432f2cb95d177e5bcb",
+      "bytes": 35995920,
+      "format": "GLB",
+      "trianglesAllMeshes": 199195,
+      "meshes": 12,
+      "primitives": 12,
+      "materials": 8,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 19,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1536,
+          1536
+        ],
+        [
+          1536,
+          1536
+        ],
+        [
+          1536,
+          1536
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-skimmer": {
+      "sha256": "4a1398820086fa6f9e87aa84a0a689008fa4f0195d36054a519031b33b8694d3",
+      "bytes": 13527012,
+      "format": "GLB",
+      "trianglesAllMeshes": 132888,
+      "meshes": 28,
+      "primitives": 28,
+      "materials": 5,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 10,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-shishi": {
+      "sha256": "25f432912febd84b56281d1c3606f71909da1da35a45f0e9865d224980f0d375",
+      "bytes": 31673904,
+      "format": "GLB",
+      "trianglesAllMeshes": 122006,
+      "meshes": 30,
+      "primitives": 30,
+      "materials": 9,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 14,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-fishladder": {
+      "sha256": "8df643aa65073877a0484e71c6affd829904374b6dcc59c805464390bbed624b",
+      "bytes": 33346752,
+      "format": "GLB",
+      "trianglesAllMeshes": 310620,
+      "meshes": 14,
+      "primitives": 14,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 8,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          768,
+          768
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "animals-v4-anax-parthenope": {
+      "sha256": "4ec32e8f3e2b5ea18d27a82f6d850c0f0fdfe39703a749ef6a4967303dd1af88",
+      "bytes": 19851160,
+      "format": "GLB",
+      "trianglesAllMeshes": 423683,
+      "meshes": 1,
+      "primitives": 7,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-macromia-elegans": {
+      "sha256": "595d10e32375283462eef3d00e912477766d9efdd98527fdc562af7b42f6ae20",
+      "bytes": 10828520,
+      "format": "GLB",
+      "trianglesAllMeshes": 176094,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-parachauliodes-japonicus": {
+      "sha256": "5ad9f26a0ac9d8bacdc59c79c185c3db917f118cd681bd3623a0589a90f5f3dd",
+      "bytes": 9681108,
+      "format": "GLB",
+      "trianglesAllMeshes": 165235,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-branchiostegus-japonicus": {
+      "sha256": "2aaf9f183101eec5b838ae1e32a7aeefdc55dbc045e3692ace98f19864fc6eab",
+      "bytes": 34002972,
+      "format": "GLB",
+      "trianglesAllMeshes": 765423,
+      "meshes": 1,
+      "primitives": 12,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-cololabis-saira": {
+      "sha256": "417e452f9e819615fa4289eba4f7110a586ed68b3dbe7f359a97ef6ce5ec5ac9",
+      "bytes": 37502572,
+      "format": "GLB",
+      "trianglesAllMeshes": 897462,
+      "meshes": 1,
+      "primitives": 13,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-dorippe-sinica": {
+      "sha256": "155ae8c69a1543929289974a26483fa4134f746b97a93225eefbafd959a39f6e",
+      "bytes": 19753400,
+      "format": "GLB",
+      "trianglesAllMeshes": 444264,
+      "meshes": 1,
+      "primitives": 7,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-konosirus-punctatus": {
+      "sha256": "7b129a1daa46739e3bb969bbc289af4e32a4c852547a227d247f29f671485ae9",
+      "bytes": 29508992,
+      "format": "GLB",
+      "trianglesAllMeshes": 657483,
+      "meshes": 1,
+      "primitives": 10,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-mactra-veneriformis": {
+      "sha256": "d341732b4cfea7040e1e550d0570d2a55275f38b619f5c3b79dac0c57fe4149b",
+      "bytes": 12378968,
+      "format": "GLB",
+      "trianglesAllMeshes": 274234,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-matuta-victor": {
+      "sha256": "34e0b553a459630231383a1d262a2d0dad87977de4ae68a855eecb0d1ff53534",
+      "bytes": 16503940,
+      "format": "GLB",
+      "trianglesAllMeshes": 347622,
+      "meshes": 1,
+      "primitives": 6,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-melolontha-frater": {
+      "sha256": "304bb739448fccefdb2d7ec94a4eb8fd1c55594c730f096fac55f41efa5d56c0",
+      "bytes": 9415552,
+      "format": "GLB",
+      "trianglesAllMeshes": 187985,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-octopus-minor": {
+      "sha256": "c4b23fd515ea0a6b840db86f29eb109c79ba10397b9f30c561dffe1368ea56ae",
+      "bytes": 32745440,
+      "format": "GLB",
+      "trianglesAllMeshes": 705530,
+      "meshes": 1,
+      "primitives": 12,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-pagrus-major": {
+      "sha256": "e6d6b9a7b533b83a16d695ce753c3768387572d93b5f146279e6ad377ef899a9",
+      "bytes": 28920604,
+      "format": "GLB",
+      "trianglesAllMeshes": 661380,
+      "meshes": 1,
+      "primitives": 10,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-patanga-japonica": {
+      "sha256": "2c420f68fdd684eeec296438790ee55c6333dfc36a79b3159095f663a4881263",
+      "bytes": 14073352,
+      "format": "GLB",
+      "trianglesAllMeshes": 243959,
+      "meshes": 1,
+      "primitives": 5,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-portunus-trituberculatus": {
+      "sha256": "4e0bd616a439f69cd143ec4f95e15cf910dfb4b4d222fb715aa658840db49fa2",
+      "bytes": 67154312,
+      "format": "GLB",
+      "trianglesAllMeshes": 1403482,
+      "meshes": 1,
+      "primitives": 24,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-prionus-insularis": {
+      "sha256": "4769a4ee0b645b6537348308e337ff1f122a4118cfde14bd1029d0b39e2a492b",
+      "bytes": 9841156,
+      "format": "GLB",
+      "trianglesAllMeshes": 192468,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-rapana-venosa": {
+      "sha256": "bb3574f56fc1a9b4eafb3c65fb3d8bcf18bc7176e780af79d78f71b80ea2ceef",
+      "bytes": 30810584,
+      "format": "GLB",
+      "trianglesAllMeshes": 679470,
+      "meshes": 1,
+      "primitives": 10,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-ruditapes-philippinarum": {
+      "sha256": "aff09050769f1581263e42e2d07e94b0709a6b41b064ba739e24a1b66697e3cf",
+      "bytes": 24590560,
+      "format": "GLB",
+      "trianglesAllMeshes": 593040,
+      "meshes": 1,
+      "primitives": 8,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-scomber-japonicus": {
+      "sha256": "ce9812bfffc4dc280c5b161ce3c3c4aedcc6e18359599c036761af6229d1ea7b",
+      "bytes": 33707072,
+      "format": "GLB",
+      "trianglesAllMeshes": 812989,
+      "meshes": 1,
+      "primitives": 12,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-sepia-esculenta": {
+      "sha256": "56251437bb4e4e7b21f072c718cd7618f36674ce4530bba08c7ae3ff75947660",
+      "bytes": 50920320,
+      "format": "GLB",
+      "trianglesAllMeshes": 1205504,
+      "meshes": 1,
+      "primitives": 17,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-stephanolepis-cirrhifer": {
+      "sha256": "43abd6953a6fe7733bf627c37c2766c8bb0c6b76bedf67fec35effe015dabcd7",
+      "bytes": 22885332,
+      "format": "GLB",
+      "trianglesAllMeshes": 472302,
+      "meshes": 1,
+      "primitives": 8,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-trachurus-japonicus": {
+      "sha256": "93832ba884cc6c76035b2b73682bc56faabdee50d143c48c39714d63ce30de41",
+      "bytes": 29584156,
+      "format": "GLB",
+      "trianglesAllMeshes": 686063,
+      "meshes": 1,
+      "primitives": 10,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "animals-v4-zeus-faber": {
+      "sha256": "96cc339aa7cc16ca5d16c4e69701c63bde7bd6e250701e335848f52fb7130cf3",
+      "bytes": 64833740,
+      "format": "GLB",
+      "trianglesAllMeshes": 1502215,
+      "meshes": 1,
+      "primitives": 22,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "buildings-v4-hz-metro-entrance": {
+      "sha256": "a1b0c34e5d284119004d984c1a4dd9f64d5c9696374318ae9c794d3aea8c4685",
+      "bytes": 4404768,
+      "format": "GLB",
+      "trianglesAllMeshes": 9768,
+      "meshes": 2,
+      "primitives": 13,
+      "materials": 10,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 8,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "buildings-v4-hz-waterbus-pontoon": {
+      "sha256": "4ce726cf32098251d8da7c6643b8a9eb5ac7b6f21820e7ebfe993b7f9f4980a5",
+      "bytes": 3416220,
+      "format": "GLB",
+      "trianglesAllMeshes": 9940,
+      "meshes": 2,
+      "primitives": 13,
+      "materials": 9,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
     }
   }
 }

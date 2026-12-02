@@ -3,6 +3,7 @@ const labels = {trees:'树木',vehicles:'车辆',people:'人物',props:'街道�
 const repository = 'https://github.com/dashizhihuan2018-source/code-generated-world';
 const sourceNames = {generated:'原创生成',collected:'作者原作',derived:'数据重建'};
 let catalog = [], category = '', selected, studio, object, frame, generation = 0;
+let modelProfiles;
 function el(tag, text, className) {
   const node = document.createElement(tag);
   if (text) node.textContent = text;
@@ -23,7 +24,7 @@ function render() {
   menu.replaceChildren(new Option('全部地点',''),...places.map(p=>new Option(p,p)));
   menu.value=places.includes(previous) ? previous : '';
   $('#placeFilter').hidden=source!=='hangzhou';
-  const items = catalog.filter(a => (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (source==='hangzhou' ? a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
+  const items = catalog.filter(a => (!$('#rebuildOnly').checked || a.generator) && (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (source==='hangzhou' ? a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
     [a.id,a.name,a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
   $('#count').textContent = items.length ? items.length + ($('#closeOnly').checked?' 件近景推荐':' 件素材')+' · 全库 '+catalog.length+' 件' : '没有匹配的素材，可清除搜索、切换分类或取消近景筛选。';
   $('#categories').querySelectorAll('button').forEach(b => {
@@ -53,9 +54,7 @@ function inspect(asset, updateURL=true) {
   $('#detailpic').hidden=!asset.detail;$('#detailpic').textContent='查看局部';
   $('#poster').src=asset.preview;$('#poster').alt=asset.name+'模型渲染';
   const specs = [['素材 ID',asset.id],['格式',asset.format+' · '+(asset.bytes/1048576).toFixed(1)+' MiB']];
-  if(asset.triangles) specs.push(['三角面',asset.triangles.toLocaleString()]);
-  if(asset.imageCount)specs.push(['内嵌图像',asset.imageCount+' 张']);
-  if(asset.maxTexture) specs.push(['最大贴图边长',asset.maxTexture+' px']);
+
   if(asset.scene)specs.push(['适用场景',asset.scene]);
   if(asset.season)specs.push(['适用时节',asset.season]);
   if(asset.localNote)specs.push(['在地依据',asset.localNote]);
@@ -65,6 +64,7 @@ function inspect(asset, updateURL=true) {
   if(asset.viewNote)specs.push(['观察',asset.viewNote]);
   specs.push(['作者',asset.author],['许可',asset.license]);
   $('#spec').replaceChildren(...specs.flatMap(([key,value]) => [el('dt',key),el('dd',String(value))]));
+  if(asset.format==='GLB') showModelProfile(asset);
   $('#download').href=asset.file;$('#download').textContent='下载 '+asset.format;
   $('#rebuild').hidden=!asset.generator;
   $('#extras').replaceChildren();
@@ -123,9 +123,31 @@ async function copy(text) {
 $('#copy').onclick=()=>copy(selected.format==='VDB'
   ? "from world import add_to_blender\nadd_to_blender('"+selected.id+"')"
   : "import { loadAsset } from 'code-generated-world';\nconst { scene: model } = await loadAsset('"+selected.id+"');\nscene.add(model);");
+async function showModelProfile(asset) {
+  try {
+    modelProfiles ||= fetch('./downloads/model-facts.json').then(response => {
+      if (!response.ok) throw Error(response.status);
+      return response.json();
+    });
+    const data=await modelProfiles;
+    const facts=data.profiles[asset.id];
+    if(selected!==asset || facts?.sha256!==asset.hash) return;
+    const fields=[['三角面（全部网格）',facts.trianglesAllMeshes.toLocaleString()],['内嵌贴图',facts.embeddedImages+' 张']];
+    if(facts.maxTextureEdge)fields.push(['最大已知贴图边长',facts.maxTextureEdge+' px']);
+    if(facts.skins)fields.push(['蒙皮',facts.skins+' 套']);
+    if(facts.animations)fields.push(['动画',facts.animations+' 段']);
+    if (!$('#spec [data-profile]')) {
+      const nodes=fields.flatMap(([key,value])=>[el('dt',key),el('dd',value)]);
+      nodes[0].dataset.profile='';
+      $('#spec').append(...nodes);
+    }
+  }catch{
+    modelProfiles=undefined;
+  }
+}
 $('#rebuild').onclick=()=>copy("curl -fLsS 'https://dashizhihuan2018-source.github.io/code-generated-world/world.py' -o world.py && python3 world.py --rebuild '"+selected.id+"' --out ./world-assets");
 $('#command').onclick=()=>copy("curl -fL '"+selected.file+"' -o '"+selected.id+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
-$('#place').onchange=render;$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
+$('#rebuildOnly').onchange=render;$('#place').onchange=render;$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
 try {
   const response=await fetch('./catalog.json');
   if (!response.ok) throw new Error(response.status);

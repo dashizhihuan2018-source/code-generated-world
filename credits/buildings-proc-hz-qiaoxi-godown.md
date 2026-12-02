@@ -1,12 +1,16 @@
 # 桥西码头转运仓
 
-高台仓库设双开木滑门、檐下挑出的吊货滑轮、小板车和系缆桩。
+高台双扇木滑门，两条槽口导向、铆钉栓件、交替朝向的货链、出檐空心滴水瓦和正面装车台。
 
-仓底高台与前沿装卸台连续，轨道悬门让出完整货口。
+- 素材 ID `buildings-proc-hz-qiaoxi-godown`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/2cd06d5a3fef4bb9838cbba3bcf27015417bb022/source-buildings-a9c6b66191fc52e5b3f7.zip)
+- 处理　原创程序生成。
+- SHA-256　`6fb64628af86ab75fa0ede3bcdd388a8f92bda49da7d685420d4c46817e272e1`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/buildings/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/2459d9bf1862b06cb1d4528bb256a3f8ee59ad09/source-buildings-289ebcb87c26.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/2459d9bf1862b06cb1d4528bb256a3f8ee59ad09/buildings-proc-hz-qiaoxi-godown.glb)
-- 最终文件 SHA-256 为 `dcf7d16bf068622c3fb84f5a4c4adf5cd35837039cd0a76aa0873575e7e733b1`。
-- 近景复核意见　桥西货栈门前留有装卸台阶，木吊门斜撑、顶轨、系缆桩和板车把货流方向交代清楚，适合装卸口近景。
+[分类制作记录](../guide/buildings.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild buildings-proc-hz-qiaoxi-godown`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/2cd06d5a3fef4bb9838cbba3bcf27015417bb022/source-buildings-a9c6b66191fc52e5b3f7.zip)
+
+近景复核　桥西仓栈侧后方实渲可见连续弧瓦、山墙侧窗和架高台基。正面双滑门的吊轮、链钩、斜撑均有厚度，适合门轨及装卸台近景。背墙纹理重复，镜头宜放在临运河的装卸面。
