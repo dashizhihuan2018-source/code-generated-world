@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "988e19252a5e8167f47b5b25ec3c27d27b29c33f4dfd88b243aac0bf5f3b578f",
+  "catalog_sha256": "e7e4eb927a360b23ae274c7e587846e98b512893782dbf7381e45c40d8570bbf",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -25227,6 +25227,21 @@
         ]
       ],
       "maxTextureEdge": 1024
+    },
+    "weather-survey-hz-meiyu-20240623": {
+      "sha256": "253c7dc59f5ea5875a935707b214b94d0daec0c8867cd18e7c12d451fab95799",
+      "bytes": 77434,
+      "format": "VDB"
+    },
+    "weather-survey-gpm-fuzhou-core": {
+      "sha256": "c8b84620e1e78c960cbe2a758d5110682545855a5e225c58a3c684e9e5dc3fd9",
+      "bytes": 71601,
+      "format": "VDB"
+    },
+    "weather-survey-gpm-jiangxi-stratiform": {
+      "sha256": "2584552c05c592c12cc69e85378baa4edd5680ea1cc2249b9abbb966f307bcdb",
+      "bytes": 113245,
+      "format": "VDB"
     }
   }
 }

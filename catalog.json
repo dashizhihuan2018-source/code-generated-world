@@ -18858,5 +18858,257 @@
     "extensions": [],
     "imageCount": 5,
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-vespa-b57c990931df6047.glb"
+  },
+  {
+    "id": "weather-survey-hz-meiyu-20240623",
+    "name": "杭州梅雨锋 · 梅雨带雨水场",
+    "category": "weather",
+    "description": "2024-06-23 00:00 UTC，临安发布暴雨红色预警的早晨。",
+    "structure": "采自19个独立气压面及对应位势高度，按真实每柱高度转为250米垂直坐标；原生经纬网格为0.25°，雨或雪混合比以g/kg保存。",
+    "origin": "derived",
+    "author": "NOAA/NCEP GFS",
+    "license": "NOAA open data (U.S. Government work)",
+    "licenseUrl": "https://registry.opendata.aws/noaa-gfs-bdp-pds/",
+    "city": "杭州",
+    "scene": "杭州临安、浙北及沿江南侧",
+    "season": "夏季",
+    "localSource": "https://z.hangzhou.com.cn/2024/202406hzrm/content/content_8748358_0.htm",
+    "localNote": "2024-06-23 08:00 北京时间。天气系统的区域航拍与科学剖面，水平网格约24至28千米。",
+    "dimensionsMeters": [
+      891755.0,
+      555660.0,
+      7000.0
+    ],
+    "viewRange": "天气系统的区域航拍与科学剖面，水平网格约24至28千米。",
+    "attribution": "NOAA/NCEP GFS, U.S. government weather data. Derived dataset and new plots by code-generated-world. No affiliation or endorsement by NOAA.",
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20240623/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+    "hash": "253c7dc59f5ea5875a935707b214b94d0daec0c8867cd18e7c12d451fab95799",
+    "format": "VDB",
+    "bytes": 77434,
+    "review": "区域天气体积",
+    "viewNote": "2024-06-23 00 UTC 的19层 GFS 雨水混合比。斜视可循东西向主雨带，30.25°N 剖面有多段高值柱，杭州最近格点峰值0.590 g/kg。适合约24–28千米水平网格上的区域航拍与科学剖面。",
+    "preview": "media/weather-survey-hz-meiyu-20240623-253c7dc59f5ea587-full-5631c25a.webp",
+    "detail": "media/weather-survey-hz-meiyu-20240623-253c7dc59f5ea587-detail-7153ff2f.webp",
+    "volume": {
+      "file": "media/density/weather-survey-hz-meiyu-20240623-253c7dc59f5ea587.gz",
+      "shape": [
+        37,
+        28,
+        20
+      ],
+      "extent": [
+        1.0,
+        0.007849689493794136,
+        0.6231083520173786
+      ]
+    },
+    "survey": {
+      "method": "operational-analysis",
+      "producer": "NOAA/NCEP GFS",
+      "time": "2024-06-23 08:00 北京时间",
+      "site": "杭州临安、浙北及沿江南侧",
+      "source": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20240623/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+      "context": "https://z.hangzhou.com.cn/2024/202406hzrm/content/content_8748358_0.htm",
+      "scalarGrid": "rain_mixing_ratio_g_kg",
+      "unit": "g/kg",
+      "bounds": [
+        115.5,
+        124.5,
+        26.5,
+        33.5
+      ],
+      "nativeVerticalLevels": 19,
+      "nativeHorizontal": "0.25 degree pressure analysis",
+      "inputs": "hz-meiyu-20240623.npz",
+      "inputSHA256": "6e3d90079bfb5da723909df673e69ed1b78c208c7410ec8ba5fe4a1b3b753978",
+      "sourceParameters": "hz-meiyu-20240623.json",
+      "grid": "rain_mixing_ratio_g_kg",
+      "sourceLevels": 19,
+      "physicalRange": [
+        0.003000202588737011,
+        2.857992649078369
+      ],
+      "voxelSpacingMeters": [
+        24101.486987320928,
+        27783.0,
+        250.0
+      ]
+    },
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1375987d69f4130d576bd854ac31bea9e328d022/weather-survey-hz-meiyu-20240623-253c7dc59f5ea587.vdb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1375987d69f4130d576bd854ac31bea9e328d022/source-weather-63900d2f953c27915fb3.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1375987d69f4130d576bd854ac31bea9e328d022/source-weather-63900d2f953c27915fb3.zip",
+      "sha256": "63900d2f953c27915fb32f57dc97640122e04ac7935b523ebc06a8c6120820a8",
+      "entry": "build_one.py",
+      "id": "weather-survey-hz-meiyu-20240623"
+    }
+  },
+  {
+    "id": "weather-survey-gpm-fuzhou-core",
+    "name": "抚州邻域 · 对流高反射率核心",
+    "category": "weather",
+    "description": "星载 Ku 波段逐脚印的 176 档垂直观测，筛出雨团 175。",
+    "structure": "观测脚印 132 个，其中层状 72 个、对流 60 个。原生约5千米脚印与125米距离库，原单位dBZ；舍去回波底以下、缺测及12 dBZ以下。",
+    "origin": "derived",
+    "author": "Jiayan Yang / GPM DPR",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "江西抚州",
+    "scene": "江西抚州邻域",
+    "season": "春夏",
+    "localSource": "https://doi.org/10.5281/zenodo.11215414",
+    "localNote": "2018—2022 年各年 4—6 月，单次日时缺测。卫星视角和公里尺度剖面，单次卫星过境日时原数据缺测。",
+    "dimensionsMeters": [
+      100800.0,
+      57600.0,
+      8750.0
+    ],
+    "viewRange": "卫星视角和公里尺度剖面，单次卫星过境日时原数据缺测。",
+    "attribution": "CC BY 4.0 / Jiayan Yang, 2024 / DOI 10.5281/zenodo.11215414. Subset extraction, grid conversion and figures by code-generated-world.",
+    "url": "https://zenodo.org/records/11215414",
+    "hash": "c8b84620e1e78c960cbe2a758d5110682545855a5e225c58a3c684e9e5dc3fd9",
+    "format": "VDB",
+    "bytes": 71601,
+    "review": "区域天气体积",
+    "viewNote": "江西抚州邻域175号雨团。132个独立脚印各176库，Ku反射率峰值53.23 dBZ，强核在斜视和垂直剖面均可辨。可用于约5千米脚印与125米标称库距的对流核心展示。单次过境时刻缺测。",
+    "preview": "media/weather-survey-gpm-fuzhou-core-c8b84620e1e78c96-full-9e27ad32.webp",
+    "detail": "media/weather-survey-gpm-fuzhou-core-c8b84620e1e78c96-detail-0e1e9c82.webp",
+    "volume": {
+      "file": "media/density/weather-survey-gpm-fuzhou-core-c8b84620e1e78c96.gz",
+      "shape": [
+        21,
+        70,
+        12
+      ],
+      "extent": [
+        1.0,
+        0.08680555555555555,
+        0.5714285714285714
+      ]
+    },
+    "survey": {
+      "method": "satellite-radar",
+      "producer": "Jiayan Yang / GPM DPR",
+      "time": "2018—2022 年各年 4—6 月，单次日时缺测",
+      "site": "江西抚州邻域",
+      "source": "https://zenodo.org/records/11215414",
+      "context": "https://doi.org/10.5281/zenodo.11215414",
+      "scalarGrid": "ku_reflectivity_dbz",
+      "unit": "dBZ",
+      "bounds": [
+        116.01097106933594,
+        116.9873275756836,
+        27.52111053466797,
+        27.99964714050293
+      ],
+      "nativeVerticalLevels": 176,
+      "nativeHorizontal": "5 km radar footprint",
+      "inputs": "gpm-fuzhou-core.npz",
+      "inputSHA256": "72086f089598edf8b4d61c5dbd0ee127b6de372e3b6a870cc6ebfd8ff349e079",
+      "sourceParameters": "gpm-fuzhou-core.json",
+      "grid": "ku_reflectivity_dbz",
+      "sourceLevels": 176,
+      "physicalRange": [
+        13.359999656677246,
+        53.22999954223633
+      ],
+      "voxelSpacingMeters": [
+        4800.0,
+        4800.0,
+        125.0
+      ]
+    },
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1375987d69f4130d576bd854ac31bea9e328d022/weather-survey-gpm-fuzhou-core-c8b84620e1e78c96.vdb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1375987d69f4130d576bd854ac31bea9e328d022/source-weather-ab383960161e397531e4.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1375987d69f4130d576bd854ac31bea9e328d022/source-weather-ab383960161e397531e4.zip",
+      "sha256": "ab383960161e397531e40c7f663f5f71443a8ade41fe744a2017ca55cc19080b",
+      "entry": "build_one.py",
+      "id": "weather-survey-gpm-fuzhou-core"
+    }
+  },
+  {
+    "id": "weather-survey-gpm-jiangxi-stratiform",
+    "name": "赣东邻域 · 层状降水回波",
+    "category": "weather",
+    "description": "星载 Ku 波段多距离库刻画雨团 167 的垂直结构。",
+    "structure": "观测脚印 282 个，其中层状 263 个、对流 19 个。原生约5千米脚印与125米距离库，原单位dBZ；舍去回波底以下、缺测及12 dBZ以下。",
+    "origin": "derived",
+    "author": "Jiayan Yang / GPM DPR",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "江西抚州",
+    "scene": "江西抚州南部",
+    "season": "春夏",
+    "localSource": "https://doi.org/10.5281/zenodo.11215414",
+    "localNote": "2018—2022 年各年 4—6 月，单次日时缺测。卫星视角和公里尺度剖面，单次卫星过境日时原数据缺测。",
+    "dimensionsMeters": [
+      110400.0,
+      124800.0,
+      7375.0
+    ],
+    "viewRange": "卫星视角和公里尺度剖面，单次卫星过境日时原数据缺测。",
+    "attribution": "CC BY 4.0 / Jiayan Yang, 2024 / DOI 10.5281/zenodo.11215414. Subset extraction, grid conversion and figures by code-generated-world.",
+    "url": "https://zenodo.org/records/11215414",
+    "hash": "2584552c05c592c12cc69e85378baa4edd5680ea1cc2249b9abbb966f307bcdb",
+    "format": "VDB",
+    "bytes": 113245,
+    "review": "区域天气体积",
+    "viewNote": "赣东167号雨团与175号源记录不重叠。282个脚印中263个属层状，实渲表现为较宽、强度较低且边缘断续的回波区，峰值37.63 dBZ。适用于公里级区域剖面，标称高度未逐脚印校正视角；过境时刻缺测。",
+    "preview": "media/weather-survey-gpm-jiangxi-stratiform-2584552c05c592c1-full-ab53b69c.webp",
+    "detail": "media/weather-survey-gpm-jiangxi-stratiform-2584552c05c592c1-detail-c965528c.webp",
+    "volume": {
+      "file": "media/density/weather-survey-gpm-jiangxi-stratiform-2584552c05c592c1.gz",
+      "shape": [
+        23,
+        59,
+        26
+      ],
+      "extent": [
+        0.8846153846153846,
+        0.05909455128205128,
+        1.0
+      ]
+    },
+    "survey": {
+      "method": "satellite-radar",
+      "producer": "Jiayan Yang / GPM DPR",
+      "time": "2018—2022 年各年 4—6 月，单次日时缺测",
+      "site": "江西抚州南部",
+      "source": "https://zenodo.org/records/11215414",
+      "context": "https://doi.org/10.5281/zenodo.11215414",
+      "scalarGrid": "ku_reflectivity_dbz",
+      "unit": "dBZ",
+      "bounds": [
+        115.92173767089844,
+        116.99275207519531,
+        26.90546989440918,
+        27.998546600341797
+      ],
+      "nativeVerticalLevels": 176,
+      "nativeHorizontal": "5 km radar footprint",
+      "inputs": "gpm-jiangxi-stratiform.npz",
+      "inputSHA256": "03a2acc32ec3850e01f24d46709c023ff73238f84d59015197c2b61f721bfed7",
+      "sourceParameters": "gpm-jiangxi-stratiform.json",
+      "grid": "ku_reflectivity_dbz",
+      "sourceLevels": 176,
+      "physicalRange": [
+        12.970000267028809,
+        37.630001068115234
+      ],
+      "voxelSpacingMeters": [
+        4800.0,
+        4800.0,
+        125.0
+      ]
+    },
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1375987d69f4130d576bd854ac31bea9e328d022/weather-survey-gpm-jiangxi-stratiform-2584552c05c592c1.vdb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1375987d69f4130d576bd854ac31bea9e328d022/source-weather-1f8babcdd3d3dba2d1bb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1375987d69f4130d576bd854ac31bea9e328d022/source-weather-1f8babcdd3d3dba2d1bb.zip",
+      "sha256": "1f8babcdd3d3dba2d1bbef02f1baa02f2cce4aebe90e837f3f66b70255a1915a",
+      "entry": "build_one.py",
+      "id": "weather-survey-gpm-jiangxi-stratiform"
+    }
   }
 ]
