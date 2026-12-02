@@ -1,12 +1,17 @@
 # 龙井茶芽辐射霜
 
-早春嫩芽和锯齿状成熟叶边积有薄霜，叶脉之间能看到透出的叶肉。
-
 互生茶叶与顶芽保持绿色轮廓，叶面和次脉间散布团簇状亚毫米霜粒与较小的晶片。
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/weather/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bdc379ac5bf254325e977bfff8dd6f93d56edb9f/source-weather-6991f0728076.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bdc379ac5bf254325e977bfff8dd6f93d56edb9f/weather-proc-hz-tea-frost.glb)
-- 最终文件 SHA-256 为 `f2b8d88d4da441974c25a56017a55672b3f37071f1abde78a84dc5d5cae60031`。
-- 近景复核意见　新版把霜细化到叶面，近看结晶在叶缘和侧脉旁聚散，叶肉、锯齿和顶芽均可认出，适合早霜茶梢近景。
+- 素材 ID `weather-proc-hz-tea-frost`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://opensource.org/license/mit)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/956427f337181be261b0a1be7bbb2e5f6c0acf6d/source-weather-4defedf1eb1ee4751a28.zip)
+- 署名　© 2026 代码生成世界 contributors · MIT
+- 处理　原创程序生成。
+- SHA-256　`3132a710bc3a7f9d0245326f761888363f4c92e22e584bd4c9fa2ca7d1db5bac`
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild weather-proc-hz-tea-frost`。生成器按固定参数写入模型，并保存来源与校验记录。
+[分类制作记录](../guide/weather.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/956427f337181be261b0a1be7bbb2e5f6c0acf6d/source-weather-4defedf1eb1ee4751a28.zip)
+
+近景复核　新版叶肉起伏分明，主脉与侧脉沿卷叶起伏，细粒霜沿局部聚集，梢顶嫩芽也有包裹关系。适合局部表现茶芽初霜。

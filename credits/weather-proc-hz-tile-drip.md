@@ -1,12 +1,17 @@
 # 江南瓦檐雨歇悬滴
 
-青灰瓦沟接住坡面的水，瓦舌有连续水线、收颈悬滴和刚脱落的雨珠。
-
 仰瓦和盖瓦交错搭接，水线沿凹槽汇聚，悬滴跟瓦口相接。
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/weather/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bdc379ac5bf254325e977bfff8dd6f93d56edb9f/source-weather-6991f0728076.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bdc379ac5bf254325e977bfff8dd6f93d56edb9f/weather-proc-hz-tile-drip.glb)
-- 最终文件 SHA-256 为 `ac6c02598855aeb583c2a11f7686ddc5fe231247f9ccff3f7bff29c03bab19e8`。
-- 近景复核意见　水沿覆瓦搭接进入瓦沟，檐端先收细成颈再滴落，脱离水滴与挂滴上下对应。适合江南雨檐的瓦端近景。
+- 素材 ID `weather-proc-hz-tile-drip`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://opensource.org/license/mit)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/956427f337181be261b0a1be7bbb2e5f6c0acf6d/source-weather-4defedf1eb1ee4751a28.zip)
+- 署名　© 2026 代码生成世界 contributors · MIT
+- 处理　原创程序生成。
+- SHA-256　`2cc0c2a4320103a4442ac20b8c1befed40930886b6b23a285475d8ba7e0e4d15`
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild weather-proc-hz-tile-drip`。生成器按固定参数写入模型，并保存来源与校验记录。
+[分类制作记录](../guide/weather.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/956427f337181be261b0a1be7bbb2e5f6c0acf6d/source-weather-4defedf1eb1ee4751a28.zip)
+
+近景复核　檐瓦的层搭、湿边和最低点拉长的水颈清晰，滴落后与上方水线断开；近图可辨瓦唇磨蚀和边缘积水。
