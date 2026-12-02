@@ -5,3 +5,5 @@ h1,h2,h3,p,figure{margin:0}h1,h2{font-family:"Songti SC","STSong","Noto Serif CJ
 
 .contemporary>p{max-width:785px}.selection-count{margin:4px 0 15px;color:#214b3c;font-size:18px}.selection-count strong{font-size:26px}.scan-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:22px 0}.scan-grid article{min-width:0}.scan-grid img{display:block;width:100%;height:clamp(210px,31vw,350px);object-fit:contain;background:#e2e4dc}.scan-grid a{text-decoration:none}.scan-grid a:hover{text-decoration:underline}.scan-grid h3{margin:12px 0 5px}.scan-grid p{font-size:14px;color:var(--muted)}.scan-grid .record{display:inline-block;font-size:13px;margin-top:7px}.era{margin-top:43px;padding:20px 22px;border-left:3px solid #435742;background:#eceee5}.era h2{font-size:28px}.era p{font-size:14px;color:var(--muted);margin-top:5px}
 @media(max-width:600px){.scan-grid{grid-template-columns:1fr}.scan-grid img{height:240px}}
+
+.d5{margin-top:24px;border-top:1px solid var(--line);padding-top:18px}.d5 p{max-width:790px}.d5 a{display:inline-block;font-size:14px;margin-top:8px}
