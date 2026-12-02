@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "3237bf9dfa5d528cdc87f7e0de854ea43a05a861f634a007417860435b9a2511",
+  "catalog_sha256": "ea2b03861ed54c0ba8df5fbb8febd54e2bcea99d8273cffa2e81dbd9387a6b1b",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -4893,8 +4893,8 @@
       "maxTextureEdge": 1024
     },
     "trees-hq-silver-birch": {
-      "sha256": "7e2e6df031369f62ebc8431e9249411b2638d809e1dc0510be54f1e5938891b2",
-      "bytes": 43636128,
+      "sha256": "2051c10a3208ec8b0d825d9106703452ead45479849bc5c52c84cc41bb2e0934",
+      "bytes": 41625684,
       "format": "GLB",
       "trianglesAllMeshes": 1218999,
       "meshes": 1,
@@ -6352,8 +6352,8 @@
       "maxTextureEdge": 512
     },
     "trees-hq-jacaranda-tree": {
-      "sha256": "2f04bae40e43cf34398a0a2cdaf234af4554af9bfb84b4aa86027f18d5f759ba",
-      "bytes": 63588184,
+      "sha256": "56c2812dfd5886c0f7bacfa433236a9f92a64df31904ef9115729d98202fb5e0",
+      "bytes": 62296036,
       "format": "GLB",
       "trianglesAllMeshes": 1133618,
       "meshes": 1,
@@ -6409,8 +6409,8 @@
       "maxTextureEdge": 2048
     },
     "trees-hq-tree-small-02": {
-      "sha256": "b318e3ee8eb0d6ecd2dc1ec000d38562635beaa7931a2102280938a3d9d427a8",
-      "bytes": 58002744,
+      "sha256": "0b9ad97176d92e176d9db8b37578b562669a79794b6650cadb3ff8681de1db06",
+      "bytes": 56451128,
       "format": "GLB",
       "trianglesAllMeshes": 1149995,
       "meshes": 1,
@@ -23514,6 +23514,254 @@
         ]
       ],
       "maxTextureEdge": 2048
+    },
+    "buildings-v4-hz-neighborhood-wet-market": {
+      "sha256": "cdf251f28b7cf6ffa9f5f8a16782fdb32266d5bd5bd7be9c1b47ead05f2dd7c2",
+      "bytes": 7050060,
+      "format": "GLB",
+      "trianglesAllMeshes": 36768,
+      "meshes": 4,
+      "primitives": 29,
+      "materials": 19,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 8,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "buildings-v4-hz-flower-harbor-moon-gate": {
+      "sha256": "006c6abc219e560c623ddfc3b74a036458a94f0ee327fec857e3489b5567edae",
+      "bytes": 6867332,
+      "format": "GLB",
+      "trianglesAllMeshes": 22272,
+      "meshes": 2,
+      "primitives": 9,
+      "materials": 9,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 10,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "buildings-v4-hz-xixi-boatwright": {
+      "sha256": "fc36c933248a59723d4cd447490622d7c16ac823388a65f4cd7328d0c0244c64",
+      "bytes": 6074660,
+      "format": "GLB",
+      "trianglesAllMeshes": 25308,
+      "meshes": 3,
+      "primitives": 16,
+      "materials": 10,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 8,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "buildings-v4-hz-riverbank-sluice": {
+      "sha256": "8467c3dbea4b1e68b542996c2bb63e609f0a9a8e0a04142201c43ca58ef3fcbe",
+      "bytes": 3459148,
+      "format": "GLB",
+      "trianglesAllMeshes": 8484,
+      "meshes": 2,
+      "primitives": 9,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "buildings-v4-hz-fuyang-paper-vat": {
+      "sha256": "db36cbadcc0e042d5f252007f95dbeb2e8e55ad00497c1e00f223663f4c81459",
+      "bytes": 5434344,
+      "format": "GLB",
+      "trianglesAllMeshes": 11840,
+      "meshes": 3,
+      "primitives": 20,
+      "materials": 13,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 10,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
     }
   }
 }

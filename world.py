@@ -27,7 +27,7 @@ def request(url):
             raise
         with tempfile.TemporaryFile() as output:
             subprocess.run(["curl","--proto","=https","--proto-redir","=https","-fLsS",
-                            "--retry","2","--max-time","180","--",url],stdout=output,check=True)
+                            "--retry","2","--connect-timeout","20","--speed-limit","256","--speed-time","120","--",url],stdout=output,check=True)
             output.seek(0)
             yield output
     else:
@@ -96,6 +96,12 @@ def rebuild(asset_id, out="world-assets", catalog_url=CATALOG):
                 if source not in full.parents:
                     raise ValueError("源码包含无效路径")
             bundle.extractall(source)
+        if (source / "package-lock.json").is_file() and (source / "package.json").is_file():
+            npm = shutil.which("npm")
+            if not npm:
+                raise RuntimeError("此源包需要 Node.js 和 npm，请安装后重试。")
+            subprocess.run([npm, "ci", "--ignore-scripts", "--no-audit", "--no-fund", "--prefer-offline"],
+                           cwd=source, check=True)
         output = work / target.name
         subprocess.run([sys.executable, str(source / "build_one.py"), asset_id, str(output)],
                        cwd=source, check=True)
@@ -139,7 +145,7 @@ if __name__ == "__main__":
     parser.add_argument("id",help="图鉴中的素材 ID")
     parser.add_argument("--out",default="world-assets")
     parser.add_argument("--catalog",default=CATALOG)
-    parser.add_argument("--rebuild", action="store_true", help="执行此素材公开的原创生成代码")
+    parser.add_argument("--rebuild", action="store_true", help="运行此素材附带的已校验重建配方")
     options=parser.parse_args()
     operation = rebuild if options.rebuild else fetch
     print(operation(options.id,options.out,options.catalog))

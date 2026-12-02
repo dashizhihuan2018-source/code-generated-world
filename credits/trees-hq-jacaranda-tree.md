@@ -6,9 +6,11 @@
 - 作者或数据提供方　Rico Cilliers、Rob Tuytel
 - 使用许可　[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/jacaranda_tree)
-- 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
-- SHA-256　`2f04bae40e43cf34398a0a2cdaf234af4554af9bfb84b4aa86027f18d5f759ba`
-- [原始文件](https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/jacaranda_tree/jacaranda_tree_2k.gltf)
+- 处理　保留原网格与 UV，在原始法线基础上叠加对应颜色纹理的局部细节，并对缺少粗糙度图的表面补入派生贴图。
+- SHA-256　`56c2812dfd5886c0f7bacfa433236a9f92a64df31904ef9115729d98202fb5e0`
+- [原始文件](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/756c8b602a14f43d862e1733135d3021ba9f7f71/trees-hq-jacaranda-tree.glb)
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/jacaranda_tree/jacaranda_tree_2k.blend)
 
 [分类制作记录](../guide/trees.md)
+
+近景复核　多干分叉粗细自然，局部树皮有纵向肌理，远近枝的羽叶交叠仍有透光层，适合分枝和树冠下沿近景。
