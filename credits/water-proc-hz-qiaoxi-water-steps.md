@@ -1,12 +1,17 @@
-# 桥西河埠 · 石阶拍水
+# 桥西河埠 · 磨石水阶
 
-分块石阶逐级沉入运河，船波沿阶鼻反射，水线留在石缝。
+逐块磨凹踏鼻、临水铁系环、石缝积泥及水下返波。
 
-嵌入驳岸缺口的错缝踏步，前两阶没水，两侧石墙围合。
+- 素材 ID `water-proc-hz-qiaoxi-water-steps`
+- 作者或数据提供方　代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel
+- 使用许可　[MIT（源码和原创几何）；CC0-1.0（扫描材质）](https://polyhaven.com/license)
+- [原作或数据记录](https://polyhaven.com/a/river_small_rocks)
+- 署名　原创几何与构造为代码生成世界 contributors。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0-1.0). rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0-1.0).
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`59a3bd4a93997413c7d3a8bbd433a1181d0381e30cbf6e88f472f6ed6164cf54`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/water/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/source-water-830ce7f787dd.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/water-proc-hz-qiaoxi-water-steps.glb)
-- 最终文件 SHA-256 为 `f9b6204da374f1bd425b24dc4fda4224f648ba3c2ac1023c286e56911e25175f`。
-- 近景复核意见　石阶从干岸延续到水下，两翼砌块和踏步错缝清楚。近看能沿同一条阶鼻追到水线下的折射位置，水波与石缝分得开，适合河埠交界近景。
+[分类制作记录](../guide/water.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild water-proc-hz-qiaoxi-water-steps`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/fe94b2fdbd69040d7a1ee04ba227e7fc208df9bc/source-water-7195385acdf8238dcc45.zip)
+
+近景复核　阶鼻破损、错缝和入水逐级变化清楚，侧翼系船环有锚点，水下仍可追到踏面。适合沿石阶交界近拍。

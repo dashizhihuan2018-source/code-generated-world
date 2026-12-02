@@ -2,21 +2,21 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **262 件三维素材**，包括 111 件原创程序模型、101 件作者原作、50 件经数据处理的模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选。
+共 **291 件三维素材**，包括 135 件原创程序模型、101 件作者原作、55 件经数据处理的模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选。
 
 ![从模型实渲的素材选页](media/hangzhou-selection.webp)
 
 | 类别 | 全部来源 | 推荐近景 | 可从源文件重建 | 杭州场景 |
 |---|---:|---:|---:|---:|
-| 树木 | 24 | 20 | 10 | 10 |
+| 树木 | 29 | 25 | 15 | 10 |
 | 车辆 | 35 | 31 | 19 | 10 |
 | 人物 | 12 | 10 | 0 | 0 |
-| 街道配景 | 28 | 27 | 14 | 10 |
-| 天气 | 29 | 24 | 12 | 10 |
-| 水体 | 33 | 23 | 13 | 10 |
-| 动物 | 27 | 23 | 10 | 10 |
+| 街道配景 | 33 | 32 | 20 | 10 |
+| 天气 | 31 | 26 | 14 | 10 |
+| 水体 | 37 | 27 | 17 | 14 |
+| 动物 | 32 | 28 | 15 | 10 |
 | 建筑 | 37 | 30 | 20 | 10 |
-| 道路与地形 | 37 | 23 | 10 | 10 |
+| 道路与地形 | 45 | 31 | 18 | 10 |
 
 ## 查询素材数据库
 
@@ -45,7 +45,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.0.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.1.tgz three@0.180.0
 ```
 
 ```js
@@ -79,7 +79,7 @@ python3 world.py props-proc-hz-tea-tray --out ./assets
 ### 重做素材
 
 - **树木、车辆、人物与动物**　通过种子改变树冠风弯、车漆、站姿重心或蝶翼开合，将带原纹理的衍生模型导出 GLB。[四类模型生成器与实际输出](generators/variants/)
-- **铜制码头灯**　Blender 生成十三道棱镜、铸造护架、垫圈、锚栓，以及 1K 铜绿、粗糙度和法线贴图。运行 `blender -b --factory-startup -P generators/harbor-light/generate.py -- 42 harbor-light.glb` 即可换种子导出。[生成器](generators/harbor-light/generate.py)
+- **铜制码头灯**　可重建棱镜、铸造护架、灯盖铰链、防水进线压盖和胶封。运行 `python3 world.py --rebuild props-hq-harbor-light` 可导出本版模型。[本版源码包](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d0c161c7064398e93da87be9d5162b85dd512b07/source-props-fadcb28b942209d7a975.zip)
 - **雨雪与云体**　代码按雨滴和雪晶形态构造近摄网格，可从雷达体扫重建天气体积。VDB 用 Blender 或 Houdini 打开。网页提供按原密度场下采样的交互预览。[天气脚本](workflows/weather/source/)
 - **水域、道路与地形**　坐标、边界、高程、地表采样和贴图共同决定形体。导出前仍可调整水位、波形或表面构造。[水域脚本](workflows/water/) · [道路脚本](workflows/roads/)
 
