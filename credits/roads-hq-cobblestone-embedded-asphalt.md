@@ -6,7 +6,12 @@
 - 作者或数据提供方　Amal Kumar / Poly Haven
 - 使用许可　[CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/cobblestone_embedded_asphalt)
+- 署名　Amal Kumar / Poly Haven / CC0-1.0
 - 处理　由所列来源重建三维几何与表面材质。
-- SHA-256　`a7ddaa3809c4b3a0f15160cc7ec3f7fbe53223e300217f50b66f3ae9184f2bd2`
+- SHA-256　`e35364693e8744a33990e45f9d3aed158172bf6d466e0f7c7cc2b983ce6be2d1`
 
 [分类制作记录](../guide/roads.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f67009f8a25a2fcac450bf5c1f2872bdcf3282e9/source-roads-dba97884497d7d362a4a.zip)
+
+推荐近景复核　粗石嵌入暗色沥青，外露块高低不同，接缝破损与粗骨料大小可辨；适合修补路段地面镜头。

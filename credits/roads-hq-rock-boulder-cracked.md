@@ -6,7 +6,12 @@
 - 作者或数据提供方　Dario Barresi, Dimitrios Savva / Poly Haven
 - 使用许可　[CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/rock_boulder_cracked)
+- 署名　Dario Barresi, Dimitrios Savva / Poly Haven / CC0-1.0
 - 处理　由所列来源重建三维几何与表面材质。
-- SHA-256　`2df04cfe21f7d3eaac557877ad763779ff50d0e9bf4435f169455ed95721c3fa`
+- SHA-256　`b55369ae0450b4a94ce91841bd55409b0587b2caab1671fe37a4b35c9daa3edb`
 
 [分类制作记录](../guide/roads.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f67009f8a25a2fcac450bf5c1f2872bdcf3282e9/source-roads-dba97884497d7d362a4a.zip)
+
+推荐近景复核　浅色岩面裂缝分支并随硬壳起伏，近看裂边略翘，适合作露岩地段表面。

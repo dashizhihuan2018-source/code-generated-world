@@ -2,11 +2,16 @@
 
 堤顶巡护带临江一侧设弧面挡墙，背侧有浅沟和分段箅盖。
 
-挡墙采用带反弧压顶的截面；伸缩缝、外坡消浪砌面与堤后排水沟沿不同标高连接。
+- 素材 ID `roads-proc-hz-binjiang-crest`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT (geometry and code) + CC0-1.0 (credited PBR maps)](https://opensource.org/license/mit)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads)
+- 署名　代码生成世界 contributors / MIT；Dimitrios Savva / https://polyhaven.com/a/concrete_floor_worn_02 / CC0；Jenelle van Heerden, Sergej Majboroda / https://polyhaven.com/a/asphalt_04 / CC0
+- 处理　原创程序生成。
+- SHA-256　`681377aea2bffab4a3e693c00ec056bb7206913d9f0374d2c1568e17e4248c74`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/roads/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5e9510afea8cffa8a25837c84e522bd7f942f30a/source-roads-1e3f1beead50.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5e9510afea8cffa8a25837c84e522bd7f942f30a/roads-proc-hz-binjiang-crest.glb)
-- 最终文件 SHA-256 为 `65f988399727a2ca67f8041066c139ec68a61f7c174b6f822422753a41c1239b`。
-- 近景复核意见　海塘断面由斜砌坡、堤顶压石和巡护路组成，压石缝与后方排水条形成不同方向的层次，适合堤顶近景。
+[分类制作记录](../guide/roads.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild roads-proc-hz-binjiang-crest`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f67009f8a25a2fcac450bf5c1f2872bdcf3282e9/source-roads-35bb31cf77ab5491af43.zip)
+
+推荐近景复核　顶面条栅、帽石分缝和下部条石坡面清楚，压顶与砌体有高度变化，适合堤顶近景。

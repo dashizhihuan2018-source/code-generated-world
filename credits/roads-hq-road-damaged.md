@@ -6,7 +6,12 @@
 - 作者或数据提供方　Dimitrios Savva / Poly Haven
 - 使用许可　[CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/road_damaged)
+- 署名　Dimitrios Savva / Poly Haven / CC0-1.0
 - 处理　由所列来源重建三维几何与表面材质。
-- SHA-256　`d0593aa92b3238bc4c49e835ec62cca62a2292e150f5bb8b18f5c537e90208d2`
+- SHA-256　`1ffcf9b309b88512bbe0aeffb2cb12542652fa1d768e28fc974729f35b847694`
 
 [分类制作记录](../guide/roads.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f67009f8a25a2fcac450bf5c1f2872bdcf3282e9/source-roads-dba97884497d7d362a4a.zip)
+
+推荐近景复核　坑穴、旧修补与周围沥青形成深浅边界，局部露出的土和松散碎料有层次，可拍损坏路面。

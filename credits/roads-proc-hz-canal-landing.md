@@ -2,11 +2,16 @@
 
 石阶顺着岸墙落向低水位停靠面，墙上嵌有可转动的系船圈。
 
-高岸墙内退形成阶梯，系船耳座和闭合铁环嵌在侧壁，石鼻下有潮湿色带。
+- 素材 ID `roads-proc-hz-canal-landing`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT (geometry and code) + CC0-1.0 (credited PBR maps)](https://opensource.org/license/mit)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads)
+- 署名　代码生成世界 contributors / MIT；Dario Barresi, Rico Cilliers / https://polyhaven.com/a/rock_face_03 / CC0
+- 处理　原创程序生成。
+- SHA-256　`8d01cf43ed0d343dfb5020af19c02a4fe16730f98fb278a450f4a379c2c2bacd`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/roads/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5e9510afea8cffa8a25837c84e522bd7f942f30a/source-roads-1e3f1beead50.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5e9510afea8cffa8a25837c84e522bd7f942f30a/roads-proc-hz-canal-landing.glb)
-- 最终文件 SHA-256 为 `262d934e749be8c61f8dcd098205a3d1b4731c7303d7f3d14e53e3196268bf76`。
-- 近景复核意见　桥西船埠的石梯下到水面，铁环穿过石壁上的锚眼，踏步有前后错缝，近看能交代系泊处与踏面的高差。
+[分类制作记录](../guide/roads.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild roads-proc-hz-canal-landing`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f67009f8a25a2fcac450bf5c1f2872bdcf3282e9/source-roads-b371c01da810855a1ce5.zip)
+
+推荐近景复核　踏步下缘接入浅水、岸侧系船铁环有厚度，近图能看清踏面、落水石与墙身交点。
