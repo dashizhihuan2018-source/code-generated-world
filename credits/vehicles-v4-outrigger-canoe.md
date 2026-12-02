@@ -6,9 +6,10 @@
 - 作者或数据提供方　Hialda Alpizar
 - 使用许可　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [原作或数据记录](https://sketchfab.com/3d-models/polynesian-voyaging-canoe-84ec29cfd2e642e6b223456f5d23ad4f)
-- 处理　统一米制与摆放原点，超过 2K 的嵌图等比缩放到 2K。
-- SHA-256　`7d2f4a415d76e79000368b82bbd767d96b3cc5d110be1b7133e7550465bbbb48`
+- 署名　Hialda Alpizar (https://sketchfab.com/dahlia3d) · CC BY 4.0
+- 处理　统一米制与摆放原点，超过 2K 的嵌图等比缩放到 2K。 将木甲板、船壳、织帆和系索从旧高光光泽材质迁移为 glTF 核心金属粗糙度材质，重打包材质贴图。
+- SHA-256　`18a62e5bd0b82b144272ea83e679a1c7486e3dc52f6c2197e9dd84954e40b65f`
 
 [分类制作记录](../guide/vehicles.md)
 
-近景复核　帆面可见人字编纹与周圈绑线，桅杆绳索连接到细长船体，两个帆的尺度与外伸结构清楚。
+推荐近景复核　新版独立网页能正确显示两面帆的棕橙编织纹、木甲板、拉索与舷外横撑，原先全白已消除，适合拍帆装与船舷。

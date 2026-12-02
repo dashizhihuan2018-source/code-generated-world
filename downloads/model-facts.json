@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "79e84da77689ca718a31c7f0af5e3b8641fb2127394758c257e924692f977975",
+  "catalog_sha256": "988e19252a5e8167f47b5b25ec3c27d27b29c33f4dfd88b243aac0bf5f3b578f",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -445,12 +445,12 @@
       "maxTextureEdge": 1024
     },
     "trees-proc-hz-camphor": {
-      "sha256": "22fc7cced71aee57694c99f9d508483de74fddf985fe529e9db39b49e0258edc",
-      "bytes": 29199324,
+      "sha256": "8e051fcda285b63f54192f883433e825ddd5a93dd1976fae93aa817e87040306",
+      "bytes": 59172768,
       "format": "GLB",
-      "trianglesAllMeshes": 743640,
+      "trianglesAllMeshes": 1348440,
       "meshes": 1,
-      "primitives": 4,
+      "primitives": 17,
       "materials": 4,
       "animations": 0,
       "skins": 0,
@@ -477,12 +477,12 @@
           384
         ],
         [
-          256,
-          512
+          512,
+          1024
         ],
         [
-          256,
-          512
+          512,
+          1024
         ]
       ],
       "maxTextureEdge": 1024
@@ -24466,6 +24466,764 @@
         [
           1024,
           1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-cyclekart": {
+      "sha256": "c478194dd3987b84a1e0f005957cd691085582027a6a819fdd222cd3330d206e",
+      "bytes": 8402880,
+      "format": "GLB",
+      "trianglesAllMeshes": 13619,
+      "meshes": 21,
+      "primitives": 21,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-outrigger-canoe": {
+      "sha256": "18a62e5bd0b82b144272ea83e679a1c7486e3dc52f6c2197e9dd84954e40b65f",
+      "bytes": 36092096,
+      "format": "GLB",
+      "trianglesAllMeshes": 313334,
+      "meshes": 12,
+      "primitives": 12,
+      "materials": 9,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 27,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-skid-steer": {
+      "sha256": "57b1d62a7ae0ca8daf3fe6e8923b0bc39c9974fc31137d3a467efd8047e08aca",
+      "bytes": 22610164,
+      "format": "GLB",
+      "trianglesAllMeshes": 683479,
+      "meshes": 128,
+      "primitives": 128,
+      "materials": 19,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 13,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-volvo-pv654": {
+      "sha256": "d4a29cf3caa90e681a6ce08f2c2cbbdf695c267f173b57329fc959e17e93f302",
+      "bytes": 4439972,
+      "format": "GLB",
+      "trianglesAllMeshes": 47415,
+      "meshes": 89,
+      "primitives": 89,
+      "materials": 16,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission"
+      ],
+      "embeddedImages": 5,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-yamaha-wakeboat": {
+      "sha256": "c04569ab38cfcaceb0ab6e12325ce7803eaadc23228478865afac0d1f49d5395",
+      "bytes": 15518428,
+      "format": "GLB",
+      "trianglesAllMeshes": 300008,
+      "meshes": 7,
+      "primitives": 7,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 5,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-nissan-micra": {
+      "sha256": "e7baa206c20fc806566d1e3d13dddc10b6bb7c852b91b8a2c59fb52d2945ab4e",
+      "bytes": 7960716,
+      "format": "GLB",
+      "trianglesAllMeshes": 94393,
+      "meshes": 55,
+      "primitives": 55,
+      "materials": 26,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 12,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-airflow": {
+      "sha256": "d1448c6c02e05b428de48fb4fe63d1ab41db7faf97e635158002431862e373d3",
+      "bytes": 15807864,
+      "format": "GLB",
+      "trianglesAllMeshes": 51082,
+      "meshes": 19,
+      "primitives": 19,
+      "materials": 19,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission"
+      ],
+      "embeddedImages": 16,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-silver-arrow": {
+      "sha256": "3ba06430d1c91f6425a1d55c14f88f9c239801a41ee88a738f4a94bd3d457caa",
+      "bytes": 13035912,
+      "format": "GLB",
+      "trianglesAllMeshes": 57671,
+      "meshes": 87,
+      "primitives": 87,
+      "materials": 16,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 13,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-rural-mail": {
+      "sha256": "1e79751d124ae447d39a4f6a7f94f4d8177f177dbea286979edb519f3fea15bb",
+      "bytes": 9165904,
+      "format": "GLB",
+      "trianglesAllMeshes": 11526,
+      "meshes": 240,
+      "primitives": 240,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-stagecoach": {
+      "sha256": "26cf2803f9bd08f3f4f636b889cccfc0a83ebff20962a3ffd231af7c91d406ce",
+      "bytes": 7984660,
+      "format": "GLB",
+      "trianglesAllMeshes": 6340,
+      "meshes": 5,
+      "primitives": 5,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 9,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-grader": {
+      "sha256": "397b0d2686451e0ba32374f825dd5162da4da98308ede7430d197585cf9b7546",
+      "bytes": 46521620,
+      "format": "GLB",
+      "trianglesAllMeshes": 1002400,
+      "meshes": 10,
+      "primitives": 10,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-benz-ssk": {
+      "sha256": "2c33f67d36d02442aaccbdf32d92a91ce313b0248cd04f0560ae2965f34371f1",
+      "bytes": 39075672,
+      "format": "GLB",
+      "trianglesAllMeshes": 1008776,
+      "meshes": 40,
+      "primitives": 40,
+      "materials": 31,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          512
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "vehicles-v4-yamaha-xs1": {
+      "sha256": "3b3938d5d88249707722e8845a3f9d92762b050fec40a73440477a5b90ec3da8",
+      "bytes": 1759180,
+      "format": "GLB",
+      "trianglesAllMeshes": 22992,
+      "meshes": 26,
+      "primitives": 26,
+      "materials": 24,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 9,
+      "imageDimensions": [
+        [
+          256,
+          256
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          256,
+          128
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "vehicles-v4-vespa": {
+      "sha256": "b57c990931df6047edeeec824ee0f1a0ba6bc5b7010d1724a4361bb0eaa59ec3",
+      "bytes": 10095740,
+      "format": "GLB",
+      "trianglesAllMeshes": 342100,
+      "meshes": 91,
+      "primitives": 91,
+      "materials": 11,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 5,
+      "imageDimensions": [
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          64,
+          64
         ]
       ],
       "maxTextureEdge": 1024
