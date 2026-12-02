@@ -18,7 +18,7 @@ for (const [value,label] of Object.entries({'':'全部', ...labels})) {
 function render() {
   const query = $('input[type=search]').value.trim().toLowerCase();
   const source = $('#source').value;$('#landform').hidden=category!=='roads';
-  const places = [...new Set(catalog.filter(a=>a.city==='杭州' && (!category || a.category===category)).map(a=>a.scene))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
+  const places = [...new Set(catalog.filter(a=>a.city==='杭州' && a.scene && (!category || a.category===category)).map(a=>a.scene))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
   const menu=$('#place'), previous=menu.value;
   menu.replaceChildren(new Option('全部地点',''),...places.map(p=>new Option(p,p)));
   menu.value=places.includes(previous) ? previous : '';
@@ -56,7 +56,8 @@ function inspect(asset, updateURL=true) {
   if(asset.triangles) specs.push(['三角面',asset.triangles.toLocaleString()]);
   if(asset.imageCount)specs.push(['内嵌图像',asset.imageCount+' 张']);
   if(asset.maxTexture) specs.push(['最大贴图边长',asset.maxTexture+' px']);
-  if(asset.scene)specs.push(['杭州场景',asset.scene],['适用时节',asset.season]);
+  if(asset.scene)specs.push(['适用场景',asset.scene]);
+  if(asset.season)specs.push(['适用时节',asset.season]);
   if(asset.localNote)specs.push(['在地依据',asset.localNote]);
   if(asset.structure)specs.push(['构造特征',asset.structure]);
   if(asset.use)specs.push(['适用镜头',asset.use]);

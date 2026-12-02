@@ -2,21 +2,21 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **234 件三维素材**，包括 **83 件原创程序模型**、101 件作者原作和 50 件数据重建模型。杭州新增 80 种独立构造。默认展示杭州原创近景，支持按类别和杭州地点筛选，切换「全部来源」并取消近景筛选可浏览完整馆藏。
+共 **262 件三维素材**，包括 111 件原创程序模型、101 件作者原作、50 件经数据处理的模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选。
 
 ![从模型实渲的素材选页](media/hangzhou-selection.webp)
 
-| 类别 | 杭州新增原创 | 累计原创 | 全部来源 | 推荐近景 |
+| 类别 | 全部来源 | 推荐近景 | 可从源文件重建 | 杭州场景 |
 |---|---:|---:|---:|---:|
-| 树木 | 10 | 10 | 24 | 20 |
-| 车辆 | 10 | 10 | 26 | 22 |
-| 人物 | 0 | 0 | 12 | 10 |
-| 街道配景 | 10 | 11 | 24 | 23 |
-| 天气 | 10 | 12 | 27 | 22 |
-| 水体 | 10 | 10 | 30 | 20 |
-| 动物 | 10 | 10 | 27 | 23 |
-| 建筑 | 10 | 10 | 27 | 20 |
-| 道路与地形 | 10 | 10 | 37 | 23 |
+| 树木 | 24 | 20 | 10 | 10 |
+| 车辆 | 35 | 31 | 19 | 10 |
+| 人物 | 12 | 10 | 0 | 0 |
+| 街道配景 | 28 | 27 | 14 | 10 |
+| 天气 | 29 | 24 | 12 | 10 |
+| 水体 | 33 | 23 | 13 | 10 |
+| 动物 | 27 | 23 | 10 | 10 |
+| 建筑 | 37 | 30 | 20 | 10 |
+| 道路与地形 | 37 | 23 | 10 | 10 |
 
 ## 查询素材数据库
 
@@ -33,7 +33,7 @@ sqlite3 -header -column catalog.sqlite "SELECT name, scene, file FROM asset WHER
 
 ### 从源码重新生成
 
-选中新版原创模型后，点击「复制重建命令」。本机 Python 工具会核对源码包的 SHA-256，并运行该模型自己的构造程序；输出目录同时保存模型、作者、许可与生成结果指纹。各类需要的运行环境见[生成器索引](generators/hangzhou/README.md)。也可以直接下载原尺寸 GLB 或 OpenVDB。
+选中附有生成器的模型后，点击「复制重建命令」。本机 Python 工具会核对源码包的 SHA-256，并运行该模型自己的构造程序；输出目录同时保存模型、作者、许可与生成结果指纹。各类需要的运行环境见[生成器索引](generators/hangzhou/README.md)。也可以直接下载原尺寸 GLB 或 OpenVDB。
 
 ```sh
 curl -fLO https://dashizhihuan2018-source.github.io/code-generated-world/world.py
@@ -45,7 +45,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-3.0.0.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.0.tgz three@0.180.0
 ```
 
 ```js
