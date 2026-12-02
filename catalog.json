@@ -613,37 +613,38 @@
     }
   },
   {
+    "id": "trees-proc-hz-peach",
+    "name": "白堤碧桃",
+    "category": "trees",
+    "description": "白堤春季碧桃。沿短梗可看见分离的萼片、错层微卷的重瓣、花丝与成对花药。",
+    "structure": "低分叉的开张树冠。花筒有五枚萼片，花丝围绕独立柱头；九种局部花形以 GPU 实例化分布于同一棵树。",
+    "origin": "generated",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
     "city": "杭州",
     "scene": "西湖白堤",
     "season": "春季，桃花盛开、嫩叶初展",
     "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2024-03/23/content_8705401_0.htm",
     "localNote": "岳庙管理处工作人员介绍白堤桃柳间植，桃树基本为碧桃。报道记录三月景象。",
-    "id": "trees-proc-hz-peach",
-    "name": "白堤碧桃",
-    "description": "约 3.8 米高的白堤碧桃，表现春季，桃花盛开、嫩叶初展的树相。",
-    "structure": "开心形斜主枝上抽生长花枝，深浅粉复瓣贴近枝节，间有柳叶形嫩叶。",
-    "category": "trees",
-    "origin": "generated",
-    "author": "代码生成世界 contributors",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
-    "hash": "bc27e5ced38675ece41a3fdaabfdedd668199ab2556c57b76ad7cf61a2d85f1f",
-    "format": "GLB",
-    "bytes": 28430844,
-    "review": "推荐近景",
-    "viewNote": "低处分叉的桃冠向外打开，红褐色长枝上花朵贴生，狭长嫩叶穿插，花心和花瓣可分，适合春桃花枝近景。",
-    "use": "原创程序建模 · 近景",
-    "triangles": 629056,
-    "extensions": [],
-    "imageCount": 8,
-    "preview": "media/trees-proc-hz-peach.webp",
-    "detail": "media/trees-proc-hz-peach-detail.webp",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/trees-proc-hz-peach.glb",
-    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/source-trees-268c9c2438dc.zip",
     "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "hash": "78fe5b0bcefe0f35fb488a7980d9f4fcbad1db6e0df1b9678f2445d7b60efa3c",
+    "format": "GLB",
+    "bytes": 13199864,
+    "review": "推荐近景",
+    "viewNote": "适合枝头数朵同框的近景。旧版花心较平，新版两层花瓣前后错开，略侧转的花可见萼托与花丝，九种花形共用不影响一簇的辨识。实渲中枝杈偏直，满屏单朵微距仍见折面；整树落地应掩住放射状根尖。",
+    "preview": "media/trees-proc-hz-peach-78fe5b0bcefe0f35-full-a441ad9a.webp",
+    "detail": "media/trees-proc-hz-peach-78fe5b0bcefe0f35-detail-1f2255c5.webp",
+    "triangles": 310266,
+    "extensions": [
+      "EXT_mesh_gpu_instancing"
+    ],
+    "imageCount": 8,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1e8708180ba762d501eeb41f32628b57b6cfc47b/trees-proc-hz-peach-78fe5b0bcefe0f35.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1e8708180ba762d501eeb41f32628b57b6cfc47b/source-trees-500998c86585936c4adb.zip",
     "generator": {
-      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/source-trees-268c9c2438dc.zip",
-      "sha256": "268c9c2438dc37d1c3471fb7fdbcabb36a52e0d63266d312ccfa0cdd9d4e0e05",
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1e8708180ba762d501eeb41f32628b57b6cfc47b/source-trees-500998c86585936c4adb.zip",
+      "sha256": "500998c86585936c4adbfd9c1462528eab293cb6d8ae05b5694341f692e1f5eb",
       "entry": "build_one.py",
       "id": "trees-proc-hz-peach"
     }
@@ -17698,5 +17699,745 @@
       "id": "buildings-v4-hz-fuyang-paper-vat"
     },
     "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/183df77128b55436d469ac921bf17db254619faf/source-buildings-c93419ce6bef340d44a2.zip"
+  },
+  {
+    "id": "vehicles-v4-ramona",
+    "name": "拉莫娜双层蒸汽客船",
+    "category": "vehicles",
+    "description": "双层有篷甲板围绕中央烟囱展开，船旁廊道由立柱托住，栏杆、窗列和救生器具沿舷布置。",
+    "structure": "双层有篷甲板围绕中央烟囱展开，船旁廊道由立柱托住，栏杆、窗列和救生器具沿舷布置。",
+    "origin": "collected",
+    "author": "Lucas Soler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州滨水交通与船艇主题虚拟展陈",
+    "season": "四季",
+    "localSource": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf",
+    "localNote": "小河换乘站项目资料提供杭州运河水上交通与码头背景。模型作为船型对照展品。",
+    "use": "杭州场景候选 · 静态车辆",
+    "attribution": "Lucas Soler (https://sketchfab.com/lucassoler) · CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/ramona-steam-boat-040005360e65424eb8095e3ca400ed83",
+    "hash": "32f5e7c77afb756857f579f0eb7e55ab2b07ac9e3365df9f48c53a8e24dc39fd",
+    "format": "GLB",
+    "bytes": 12881652,
+    "review": "推荐近景",
+    "viewNote": "双层蒸船的烟囱拉索、甲板栏杆和两层乘客区分明，近处可读桅索、舷边木栏与座区，适合登船外观。",
+    "preview": "media/vehicles-v4-ramona-32f5e7c77afb7568-full-b602924b.webp",
+    "detail": "media/vehicles-v4-ramona-32f5e7c77afb7568-detail-a4fd6aac.webp",
+    "triangles": 47904,
+    "extensions": [],
+    "imageCount": 33,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-ramona-32f5e7c77afb7568.glb"
+  },
+  {
+    "id": "vehicles-v4-hxd2-electric",
+    "name": "和谐 2 双节电力机车",
+    "category": "vehicles",
+    "description": "两节车体由中央连接处串联，前后独立驾驶端与车顶受电弓、绝缘子和散热器阵列分开。",
+    "structure": "两节车体由中央连接处串联，前后独立驾驶端与车顶受电弓、绝缘子和散热器阵列分开。",
+    "origin": "collected",
+    "author": "chinarailstory",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州白塔公园铁路遗产主题虚拟展陈",
+    "season": "四季",
+    "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2014-04/30/content_5264029_0.htm",
+    "localNote": "园方建设报道记载铁路遗址与蒸汽机车展陈。此车可作为虚拟对照展品。",
+    "use": "杭州场景候选 · 静态车辆",
+    "attribution": "chinarailstory (https://sketchfab.com/chinarailstory) · CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/hxd2-electric-locomotive-2-97847f39791e4292a4cbd837d9fbf6ba",
+    "hash": "3ae8630f14919c028bcf161d5ece9d7880e11377fa4a164e9b6a6192bfcb80a8",
+    "format": "GLB",
+    "bytes": 47175348,
+    "review": "推荐近景",
+    "viewNote": "和谐电力机车双节车体上各有受电弓、绝缘件与车顶设备，侧壁检修门、车号和转向架在近处可辨。",
+    "preview": "media/vehicles-v4-hxd2-electric-3ae8630f14919c02-full-9b3d09cb.webp",
+    "detail": "media/vehicles-v4-hxd2-electric-3ae8630f14919c02-detail-8870709f.webp",
+    "triangles": 1025560,
+    "extensions": [],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-hxd2-electric-3ae8630f14919c02.glb"
+  },
+  {
+    "id": "vehicles-v4-grand-banks",
+    "name": "飞桥式巡航游艇",
+    "category": "vehicles",
+    "description": "巡航船底层前舱、主驾驶楼和飞桥逐层退台，环绕廊道与飞桥顶棚形成独立框架。",
+    "structure": "巡航船底层前舱、主驾驶楼和飞桥逐层退台，环绕廊道与飞桥顶棚形成独立框架。",
+    "origin": "collected",
+    "author": "BoatUS Foundation",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州滨水交通与船艇主题虚拟展陈",
+    "season": "四季",
+    "localSource": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf",
+    "localNote": "小河换乘站项目资料提供杭州运河水上交通与码头背景。模型作为船型对照展品。",
+    "use": "杭州场景候选 · 静态车辆",
+    "attribution": "BoatUS Foundation (https://sketchfab.com/boatusfoundation) · CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/2002-grand-banks-14564c5ec6ee4f11a3ea8e213b981cb1",
+    "hash": "a562f738e2deaf7b86bbda4137ae6e4495e2b60cd140939b2bc22f677c755340",
+    "format": "GLB",
+    "bytes": 29743124,
+    "review": "推荐近景",
+    "viewNote": "游艇前甲板舱盖、立体上层驾驶台、木色门框和蓝篷有多层关系，可拍船首到驾驶舱的外观近景。",
+    "preview": "media/vehicles-v4-grand-banks-a562f738e2deaf7b-full-a97c23d4.webp",
+    "detail": "media/vehicles-v4-grand-banks-a562f738e2deaf7b-detail-42809ad2.webp",
+    "triangles": 556061,
+    "extensions": [],
+    "imageCount": 16,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-grand-banks-a562f738e2deaf7b.glb"
+  },
+  {
+    "id": "vehicles-v4-work-towboat",
+    "name": "小型拖带作业艇",
+    "category": "vehicles",
+    "description": "封闭驾驶室前留出带护栏的作业区，艇身环设粗橡胶护舷，艉端并排舷外机和拖带设备。",
+    "structure": "封闭驾驶室前留出带护栏的作业区，艇身环设粗橡胶护舷，艉端并排舷外机和拖带设备。",
+    "origin": "collected",
+    "author": "BoatUS Foundation",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州滨水交通与船艇主题虚拟展陈",
+    "season": "四季",
+    "localSource": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf",
+    "localNote": "小河换乘站项目资料提供杭州运河水上交通与码头背景。模型作为船型对照展品。",
+    "use": "杭州场景候选 · 静态车辆",
+    "attribution": "BoatUS Foundation (https://sketchfab.com/boatusfoundation) · CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/tow-boat-86939cf48b914951aa3c6ed2bc8bb446",
+    "hash": "d37e1acab23b02a2d9f210544f98a8a7244b0dbbf6a2a37fde2311db4747c32d",
+    "format": "GLB",
+    "bytes": 7640484,
+    "review": "推荐近景",
+    "viewNote": "红色护舷、金属驾驶室和多台舷外机清楚，窗框、后甲板与外围栏杆分层，适合拍拖带作业船外观。",
+    "preview": "media/vehicles-v4-work-towboat-d37e1acab23b02a2-full-4d5e92b1.webp",
+    "detail": "media/vehicles-v4-work-towboat-d37e1acab23b02a2-detail-9b9c8252.webp",
+    "triangles": 146779,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-work-towboat-d37e1acab23b02a2.glb"
+  },
+  {
+    "id": "vehicles-v4-new-haven",
+    "name": "纽黑文平底工作帆艇",
+    "category": "vehicles",
+    "description": "浅水尖艏平底艇采用双桅纵帆，前后帆的帆脚、桅位和索具分开，舱口围板高出甲板。",
+    "structure": "浅水尖艏平底艇采用双桅纵帆，前后帆的帆脚、桅位和索具分开，舱口围板高出甲板。",
+    "origin": "collected",
+    "author": "Center for American Marine Art",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州滨水交通与船艇主题虚拟展陈",
+    "season": "四季",
+    "localSource": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf",
+    "localNote": "小河换乘站项目资料提供杭州运河水上交通与码头背景。模型作为船型对照展品。",
+    "use": "杭州场景候选 · 静态车辆",
+    "attribution": "nickraposo (https://sketchfab.com/nickraposo) · CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/new-haven-sharpie-875ccc93fef441aea3b878eab8f6e92f",
+    "hash": "b62e60a9c23173c9e31f6d1d1471e3990395020e9865c4d3b84e177ea45d2e1b",
+    "format": "GLB",
+    "bytes": 8578016,
+    "review": "推荐近景",
+    "viewNote": "两桅白帆的帆缝、横杆和索具能连贯追踪，开放舱边见到深色实木线脚；适合帆装及整艇近景。",
+    "preview": "media/vehicles-v4-new-haven-b62e60a9c23173c9-full-6d267b25.webp",
+    "detail": "media/vehicles-v4-new-haven-b62e60a9c23173c9-detail-d82c2a46.webp",
+    "triangles": 81237,
+    "extensions": [],
+    "imageCount": 9,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-new-haven-b62e60a9c23173c9.glb"
+  },
+  {
+    "id": "vehicles-v4-mary-chalmers",
+    "name": "玛丽·查默斯传统船艇",
+    "category": "vehicles",
+    "description": "木质划艇两端收尖，舱内横座与成列肋材交叉，两支长桨沿船内铺放，可辨桨叶和桨位。",
+    "structure": "木质划艇两端收尖，舱内横座与成列肋材交叉，两支长桨沿船内铺放，可辨桨叶和桨位。",
+    "origin": "collected",
+    "author": "Scottish Maritime Museum",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "city": "杭州",
+    "scene": "杭州滨水交通与船艇主题虚拟展陈",
+    "season": "四季",
+    "localSource": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf",
+    "localNote": "小河换乘站项目资料提供杭州运河水上交通与码头背景。模型作为船型对照展品。",
+    "use": "杭州场景候选 · 静态车辆",
+    "attribution": "Scottish Maritime Museum (https://sketchfab.com/ScottishMaritimeMuseum) · CC0 1.0",
+    "url": "https://sketchfab.com/3d-models/mary-chalmers-7a7fd136ff5c470784b908960601b3b9",
+    "hash": "c24d95077a4a810bc24d3ef736041ee06dcc9221be7e9af30034ab5c5696eefc",
+    "format": "GLB",
+    "bytes": 6182048,
+    "review": "推荐近景",
+    "viewNote": "细长开放艇的薄木板外壳、横档、桨锁及内衬色差不同，俯视能看到长桨与支撑的连接，适合艇舱近景。",
+    "preview": "media/vehicles-v4-mary-chalmers-c24d95077a4a810b-full-eabbe0ed.webp",
+    "detail": "media/vehicles-v4-mary-chalmers-c24d95077a4a810b-detail-516635bf.webp",
+    "triangles": 79985,
+    "extensions": [],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-mary-chalmers-c24d95077a4a810b.glb"
+  },
+  {
+    "id": "buildings-scan-8fb4773d006a",
+    "name": "带壁面彩饰的旧街屋门面",
+    "category": "buildings",
+    "description": "单层街屋的两扇窗和入户门留有原木工构件、斑驳墙脚与彩饰花带。 213张照片重建的单面立面片段，适合街边贴临使用。",
+    "structure": "单层街屋的两扇窗和入户门留有原木工构件、斑驳墙脚与彩饰花带。",
+    "origin": "collected",
+    "author": "3dhdscan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "213张照片重建的单面立面片段，适合街边贴临使用。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "The facade of an old house — 3dhdscan (https://sketchfab.com/3dhdscan). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/the-facade-of-an-old-house-8fb4773d006a4917a65aebf320515998",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/the-facade-of-an-old-house-8fb4773d006a4917a65aebf320515998"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-116/8fb4773d006a4917a65aebf320515998.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/the-facade-of-an-old-house-8fb4773d006a4917a65aebf320515998",
+    "hash": "f102ea1e192fcdfc49571019726889aa5bf928d432f060ff070d8fb0b039851d",
+    "format": "GLB",
+    "bytes": 4049208,
+    "review": "推荐近景",
+    "viewNote": "单面外墙的搪灰浮饰、砖脚露底、木窗框及台阶都有近景层次，适合沿街立面近拍。布置时靠实墙并遮住切边。",
+    "preview": "media/buildings-scan-8fb4773d006a-f102ea1e192fcdfc-full-0e46cb2f.webp",
+    "detail": "media/buildings-scan-8fb4773d006a-f102ea1e192fcdfc-detail-d0976c25.webp",
+    "triangles": 60712,
+    "extensions": [],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-8fb4773d006a-f102ea1e192fcdfc.glb"
+  },
+  {
+    "id": "buildings-scan-e2ad197a958d",
+    "name": "拉脱维亚里耶涅基风磨遗址",
+    "category": "buildings",
+    "description": "向上收束的石砌塔体设有错层窗口，入口和墙面残迹清楚。 含积雪地面，主体为风磨残塔，原有风翼已消失。",
+    "structure": "向上收束的石砌塔体设有错层窗口，入口和墙面残迹清楚。",
+    "origin": "collected",
+    "author": "Viesturs Dille",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "含积雪地面，主体为风磨残塔，原有风翼已消失。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "Rijnieku vējdzirnavas — Viesturs Dille (https://sketchfab.com/vdille). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/rijnieku-vejdzirnavas-e2ad197a958d4f8ab8e5cdd7d73c3b42",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/rijnieku-vejdzirnavas-e2ad197a958d4f8ab8e5cdd7d73c3b42"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-064/e2ad197a958d4f8ab8e5cdd7d73c3b42.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/rijnieku-vejdzirnavas-e2ad197a958d4f8ab8e5cdd7d73c3b42",
+    "hash": "d554e62e7aa10e16444d22932f087d77781e0fa0627462ebacef4c8500b3d6e3",
+    "format": "GLB",
+    "bytes": 72930664,
+    "review": "推荐近景",
+    "viewNote": "雪覆锥塔的砌石突出于积雪，开口外缘、塔口和邻近小屋清楚，适合雪景塔身外观；外围树丛扫描较碎，宜避开特写。",
+    "preview": "media/buildings-scan-e2ad197a958d-d554e62e7aa10e16-full-3e7d7f77.webp",
+    "detail": "media/buildings-scan-e2ad197a958d-d554e62e7aa10e16-detail-f458bae5.webp",
+    "triangles": 664943,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-e2ad197a958d-d554e62e7aa10e16.glb"
+  },
+  {
+    "id": "buildings-scan-5142b456d675",
+    "name": "废弃坡顶小站房",
+    "category": "buildings",
+    "description": "红瓦下设浅色双开间门廊，小站房后方另有矮披屋，山墙与墙面风化可见。 附植被基座，可独立放置。",
+    "structure": "红瓦下设浅色双开间门廊，小站房后方另有矮披屋，山墙与墙面风化可见。",
+    "origin": "collected",
+    "author": "Vasilis Haroupas",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "附植被基座，可独立放置。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "Abandoned Train Station — Vasilis Haroupas (https://sketchfab.com/vashar). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/abandoned-train-station-5142b456d67546fc9abbd29d1693639e",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/abandoned-train-station-5142b456d67546fc9abbd29d1693639e"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-157/5142b456d67546fc9abbd29d1693639e.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/abandoned-train-station-5142b456d67546fc9abbd29d1693639e",
+    "hash": "052f1f0801c863efeb0d9b9d2fe59a0da15a9f52473f58aea65323576f01b620",
+    "format": "GLB",
+    "bytes": 7513368,
+    "review": "推荐近景",
+    "viewNote": "小礼拜堂的瓦垄、拱门收边和灰砖红角石可分辨，从侧面可读山墙及窗洞深度；地台边沿需融入地形。",
+    "preview": "media/buildings-scan-5142b456d675-052f1f0801c863ef-full-f2360429.webp",
+    "detail": "media/buildings-scan-5142b456d675-052f1f0801c863ef-detail-791efd3d.webp",
+    "triangles": 200000,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-5142b456d675-052f1f0801c863ef.glb"
+  },
+  {
+    "id": "buildings-scan-e48dc73afd86",
+    "name": "涂鸦平顶砖砌值房",
+    "category": "buildings",
+    "description": "平顶单间的白砖墙面、门洞与背面的涂鸦均有实拍纹理，屋面包边清晰。 适合街巷或旧厂区外景。",
+    "structure": "平顶单间的白砖墙面、门洞与背面的涂鸦均有实拍纹理，屋面包边清晰。",
+    "origin": "collected",
+    "author": "Abandoned Scans",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "适合街巷或旧厂区外景。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "Brick Building #free — Abandoned Scans (https://sketchfab.com/realMrAnderson). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/brick-building-free-e48dc73afd864eac9b5a5c73a7ee74ff",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/brick-building-free-e48dc73afd864eac9b5a5c73a7ee74ff"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-026/e48dc73afd864eac9b5a5c73a7ee74ff.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/brick-building-free-e48dc73afd864eac9b5a5c73a7ee74ff",
+    "hash": "256c583ac32d91a38bfc6b430e913883eabaedd468d57e0d957d7bb8ef1d40c8",
+    "format": "GLB",
+    "bytes": 5220072,
+    "review": "推荐近景",
+    "viewNote": "平顶砖房的涂鸦、门洞进深与转角砌法连贯，顶部压边和入口内壁都带实物磨痕，适合墙面与门洞近景。",
+    "preview": "media/buildings-scan-e48dc73afd86-256c583ac32d91a3-full-1fffb01e.webp",
+    "detail": "media/buildings-scan-e48dc73afd86-256c583ac32d91a3-detail-0e61ad7a.webp",
+    "triangles": 50000,
+    "extensions": [],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-e48dc73afd86-256c583ac32d91a3.glb"
+  },
+  {
+    "id": "buildings-scan-1a6f03e7b10a",
+    "name": "纽约石墙旅馆沿街面",
+    "category": "buildings",
+    "description": "檐下两层窗列与商铺门楣分区清楚，人行道、拱门及门面装饰保存于沿街一面。 单面扫描，面向街道并遮蔽后侧使用。",
+    "structure": "檐下两层窗列与商铺门楣分区清楚，人行道、拱门及门面装饰保存于沿街一面。",
+    "origin": "collected",
+    "author": "Miguel Bandera",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "单面扫描，面向街道并遮蔽后侧使用。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "The Stonewall Inn photogrammetry scan — Miguel Bandera (https://sketchfab.com/miguelbandera). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/the-stonewall-inn-photogrammetry-scan-1a6f03e7b10a4115ac6f079bf60bfaba",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/the-stonewall-inn-photogrammetry-scan-1a6f03e7b10a4115ac6f079bf60bfaba"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-148/1a6f03e7b10a4115ac6f079bf60bfaba.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/the-stonewall-inn-photogrammetry-scan-1a6f03e7b10a4115ac6f079bf60bfaba",
+    "hash": "8d9002352c1780dc7948d93d5e355442ebe617aad0da421412c60043fbc1a159",
+    "format": "GLB",
+    "bytes": 9116220,
+    "review": "推荐近景",
+    "viewNote": "店面立面的门砖拱、上层细窗、花盆和招租牌可近看，窄人行道与墙脚关系完整。单片街墙应贴靠场景后墙。",
+    "preview": "media/buildings-scan-1a6f03e7b10a-8d9002352c1780dc-full-953d3786.webp",
+    "detail": "media/buildings-scan-1a6f03e7b10a-8d9002352c1780dc-detail-748f0beb.webp",
+    "triangles": 199902,
+    "extensions": [],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-1a6f03e7b10a-8d9002352c1780dc.glb"
+  },
+  {
+    "id": "buildings-scan-80b37c94bb08",
+    "name": "巴尔的摩旧美容学校街屋",
+    "category": "buildings",
+    "description": "红砖楼沿陡檐展开，错列的石阶、窗套、侧墙褪色广告和街边入口可辨。 侧后方以裁切面封闭，面向街道使用。",
+    "structure": "红砖楼沿陡檐展开，错列的石阶、窗套、侧墙褪色广告和街边入口可辨。",
+    "origin": "collected",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "侧后方以裁切面封闭，面向街道使用。",
+    "direction": [
+      -1.15,
+      0.65,
+      1
+    ],
+    "attribution": "Baltimore School of Beauty Culture — Katie Wolfe (https://sketchfab.com/katiewolfe). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/baltimore-school-of-beauty-culture-80b37c94bb08495e99cf12d1d6026ea5",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/baltimore-school-of-beauty-culture-80b37c94bb08495e99cf12d1d6026ea5"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-002/80b37c94bb08495e99cf12d1d6026ea5.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/baltimore-school-of-beauty-culture-80b37c94bb08495e99cf12d1d6026ea5",
+    "hash": "5f23ffb72eff5801ae9ccd79c0c2435009fdae2b08e3955ebd4ee17b472ec7ad",
+    "format": "GLB",
+    "bytes": 42348276,
+    "review": "推荐近景",
+    "viewNote": "红砖排屋的双梯、门罩、转角皮砖和檐沟分层清楚，两机位都能认出门窗边线。灰色展示底座需埋入街面。",
+    "preview": "media/buildings-scan-80b37c94bb08-5f23ffb72eff5801-full-46dad875.webp",
+    "detail": "media/buildings-scan-80b37c94bb08-5f23ffb72eff5801-detail-29bbc859.webp",
+    "triangles": 999760,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-80b37c94bb08-5f23ffb72eff5801.glb"
+  },
+  {
+    "id": "buildings-scan-0f080e7890a2",
+    "name": "肯特韦尔庄园陶窑",
+    "category": "buildings",
+    "description": "圆筒形窑体上收成穹顶，阶梯状添柴口、砌筑层和底座一体成形。 适合手工作坊院落外景。",
+    "structure": "圆筒形窑体上收成穹顶，阶梯状添柴口、砌筑层和底座一体成形。",
+    "origin": "collected",
+    "author": "Beer Knight",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "适合手工作坊院落外景。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "Pottery Kiln Kentwell Hall Suffolk — Beer Knight (https://sketchfab.com/dontshootnow). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/pottery-kiln-kentwell-hall-suffolk-0f080e7890a24718a85f18f0835a47cf",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/pottery-kiln-kentwell-hall-suffolk-0f080e7890a24718a85f18f0835a47cf"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-106/0f080e7890a24718a85f18f0835a47cf.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/pottery-kiln-kentwell-hall-suffolk-0f080e7890a24718a85f18f0835a47cf",
+    "hash": "978024afc4bd07d40de6b6e22179054b736654e0ad75ca27e4064f6c020a1c63",
+    "format": "GLB",
+    "bytes": 11438928,
+    "review": "推荐近景",
+    "viewNote": "圆窑的穹顶砖壳、逐层收口和拱形炉口有实际起伏，破损露出不同砖层，适合窑口和圆台近景。",
+    "preview": "media/buildings-scan-0f080e7890a2-978024afc4bd07d4-full-1681a4b0.webp",
+    "detail": "media/buildings-scan-0f080e7890a2-978024afc4bd07d4-detail-375f97bd.webp",
+    "triangles": 269427,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-0f080e7890a2-978024afc4bd07d4.glb"
+  },
+  {
+    "id": "buildings-scan-745ab213fd9d",
+    "name": "大同云冈第20窟主尊与崖壁",
+    "category": "buildings",
+    "description": "岩壁中的大型石窟、佛龛边缘与主尊衣纹均由现场影像重建，可分辨壁体的剥蚀面。 适合从窟口正面观看，崖体背侧为扫描边界。",
+    "structure": "岩壁中的大型石窟、佛龛边缘与主尊衣纹均由现场影像重建，可分辨壁体的剥蚀面。",
+    "origin": "collected",
+    "author": "Di Luo 罗迪",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "适合从窟口正面观看，崖体背侧为扫描边界。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "Yungang Cave 20 — Di Luo 罗迪 (https://sketchfab.com/dluo). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/yungang-cave-20-745ab213fd9d468e9646a99c60f1183e",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/yungang-cave-20-745ab213fd9d468e9646a99c60f1183e"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-119/745ab213fd9d468e9646a99c60f1183e.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/yungang-cave-20-745ab213fd9d468e9646a99c60f1183e",
+    "hash": "8713e9efdea857bbeb42664ca19dfc3a49d48371e3c66e1973d45837c6e6a657",
+    "format": "GLB",
+    "bytes": 13273356,
+    "review": "推荐近景",
+    "viewNote": "主尊面容、衣褶、双手和旁侧立像在凹入的岩龛内清晰，能看到雕像与背崖的前后关系。近拍取主尊正面，避开外缘扫描裁口。",
+    "preview": "media/buildings-scan-745ab213fd9d-8713e9efdea857bb-full-399caddf.webp",
+    "detail": "media/buildings-scan-745ab213fd9d-8713e9efdea857bb-detail-4ff79b08.webp",
+    "triangles": 405175,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-745ab213fd9d-8713e9efdea857bb.glb"
+  },
+  {
+    "id": "buildings-scan-26516a817a17",
+    "name": "长苔红瓦巷尾平房",
+    "category": "buildings",
+    "description": "红瓦屋面、山墙木窗和贴墙矮檐组成一间小屋，可见错落瓦片和檐边蔓草。 独立外景扫描，适合旧巷或村舍场景。",
+    "structure": "红瓦屋面、山墙木窗和贴墙矮檐组成一间小屋，可见错落瓦片和檐边蔓草。",
+    "origin": "collected",
+    "author": "nedo",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "独立外景扫描，适合旧巷或村舍场景。",
+    "direction": [
+      -1.15,
+      0.65,
+      1
+    ],
+    "attribution": "Old abandoned house — nedo (https://sketchfab.com/nedo). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/old-abandoned-house-26516a817a1746d190527ae3f6e317a1",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/old-abandoned-house-26516a817a1746d190527ae3f6e317a1"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-058/26516a817a1746d190527ae3f6e317a1.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/old-abandoned-house-26516a817a1746d190527ae3f6e317a1",
+    "hash": "acf395015e713175bd939a3b800800b02519f0b198878ff042d362baa8a7d987",
+    "format": "GLB",
+    "bytes": 9483420,
+    "review": "推荐近景",
+    "viewNote": "瓦沟间苔藓斑块沿坡延伸，瓦片参差露头、墙面剥蚀和檐下木架均清楚。可从正山墙和屋坡交界取近景。",
+    "preview": "media/buildings-scan-26516a817a17-acf395015e713175-full-cd2bf5d6.webp",
+    "detail": "media/buildings-scan-26516a817a17-acf395015e713175-detail-6eeea764.webp",
+    "triangles": 135314,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-26516a817a17-acf395015e713175.glb"
+  },
+  {
+    "id": "buildings-scan-3da761737f17",
+    "name": "西里尔与美多德教堂山墙",
+    "category": "buildings",
+    "description": "陡尖山墙内有圆形花窗，下设层叠券口和带拱的小列柱，墙体由不规则石块砌成。 单片入口立面，需沿建筑正面放置。",
+    "structure": "陡尖山墙内有圆形花窗，下设层叠券口和带拱的小列柱，墙体由不规则石块砌成。",
+    "origin": "collected",
+    "author": "VR3D.CZ | Libor Telupil",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "单片入口立面，需沿建筑正面放置。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "Entry to Church of Saints Cyril and Methodius — VR3D.CZ | Libor Telupil (https://sketchfab.com/libortelupil). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/entry-to-church-of-saints-cyril-and-methodius-3da761737f174f9c9fd79993f4485a3c",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/entry-to-church-of-saints-cyril-and-methodius-3da761737f174f9c9fd79993f4485a3c"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-058/3da761737f174f9c9fd79993f4485a3c.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/entry-to-church-of-saints-cyril-and-methodius-3da761737f174f9c9fd79993f4485a3c",
+    "hash": "234227c48203eb7a14cbe0649ac0c4fcb33d3c305e10c5b923d1d3ffc7621c18",
+    "format": "GLB",
+    "bytes": 11014232,
+    "review": "推荐近景",
+    "viewNote": "山墙玫瑰窗、券门和上方成列小拱层次分明，石材明暗随构件转折，适合正面入口及窗花近景。",
+    "preview": "media/buildings-scan-3da761737f17-234227c48203eb7a-full-779e185f.webp",
+    "detail": "media/buildings-scan-3da761737f17-234227c48203eb7a-detail-4775ec7f.webp",
+    "triangles": 249046,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-3da761737f17-234227c48203eb7a.glb"
+  },
+  {
+    "id": "buildings-scan-f1c78e82d9ce",
+    "name": "奥斯托波维采未完工拱桥",
+    "category": "buildings",
+    "description": "独立桥段中央有砌块拱券，拱外厚重的翼墙顺坡展开，表面有黑色风化纹。 桥段两端为剖切界，与地形接合使用。",
+    "structure": "独立桥段中央有砌块拱券，拱外厚重的翼墙顺坡展开，表面有黑色风化纹。",
+    "origin": "collected",
+    "author": "3dhdscan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "桥段两端为剖切界，与地形接合使用。",
+    "direction": [
+      -1,
+      0.65,
+      -1.45
+    ],
+    "attribution": "Hitler highway, unfinished bridge at Ostopovice — 3dhdscan (https://sketchfab.com/3dhdscan). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/hitler-highway-unfinished-bridge-at-ostopovice-f1c78e82d9ce40b08c06748cf56b0c07",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/hitler-highway-unfinished-bridge-at-ostopovice-f1c78e82d9ce40b08c06748cf56b0c07"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-143/f1c78e82d9ce40b08c06748cf56b0c07.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/hitler-highway-unfinished-bridge-at-ostopovice-f1c78e82d9ce40b08c06748cf56b0c07",
+    "hash": "f2ad0204885cd3c63aecdabb5d6262da5beb9e62b3403374031dfe4b442289d1",
+    "format": "GLB",
+    "bytes": 7984488,
+    "review": "推荐近景",
+    "viewNote": "未闭合的拱券边和支墩清楚，端部砌材、潮黑分层及墙脚接地都能辨认。近拍拱脚、券面可用。",
+    "preview": "media/buildings-scan-f1c78e82d9ce-f2ad0204885cd3c6-full-b60018e1.webp",
+    "detail": "media/buildings-scan-f1c78e82d9ce-f2ad0204885cd3c6-detail-1d119aee.webp",
+    "triangles": 89898,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-f1c78e82d9ce-f2ad0204885cd3c6.glb"
+  },
+  {
+    "id": "buildings-scan-4a31d813346b",
+    "name": "低矮厂房的锯齿山墙",
+    "category": "buildings",
+    "description": "浅色砖面有上下两排不等宽开口，中部山墙高过两翼，旧门洞上方可见过梁。 沿街单面构件，后方需与别的厂房相接。",
+    "structure": "浅色砖面有上下两排不等宽开口，中部山墙高过两翼，旧门洞上方可见过梁。",
+    "origin": "collected",
+    "author": "Abandoned Scans",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "沿街单面构件，后方需与别的厂房相接。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "Old Factory Facade 01 — Abandoned Scans (https://sketchfab.com/realMrAnderson). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/old-factory-facade-01-4a31d813346b43bdadef9815197f2703",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/old-factory-facade-01-4a31d813346b43bdadef9815197f2703"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-105/4a31d813346b43bdadef9815197f2703.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/old-factory-facade-01-4a31d813346b43bdadef9815197f2703",
+    "hash": "85a908dbb0cb5d005434ab6398b6187cc76bef9f71f96d6f92e8f7a2def101f8",
+    "format": "GLB",
+    "bytes": 8344076,
+    "review": "推荐近景",
+    "viewNote": "浅色砖墙门洞、拱顶和剥落位置各异，植物沿接地的墙根向上长。适合从沿街面近拍，模型侧边为扫描裁口。",
+    "preview": "media/buildings-scan-4a31d813346b-85a908dbb0cb5d00-full-70d5985b.webp",
+    "detail": "media/buildings-scan-4a31d813346b-85a908dbb0cb5d00-detail-9266daf4.webp",
+    "triangles": 202633,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-4a31d813346b-85a908dbb0cb5d00.glb"
+  },
+  {
+    "id": "buildings-scan-2c5bdd2a41f6",
+    "name": "布罗莫塞尔策钟塔",
+    "category": "buildings",
+    "description": "窄长楼身以竖向窗带收束于四面钟盘，上部设券拱和围栏，底层有独立门廊。 适合从街道仰望，檐顶细部可单独查看。",
+    "structure": "窄长楼身以竖向窗带收束于四面钟盘，上部设券拱和围栏，底层有独立门廊。",
+    "origin": "collected",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "适合从街道仰望，檐顶细部可单独查看。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "Bromo Seltzer Tower — Katie Wolfe (https://sketchfab.com/katiewolfe). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/bromo-seltzer-tower-2c5bdd2a41f646db93dd0357c40aa8e5",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/bromo-seltzer-tower-2c5bdd2a41f646db93dd0357c40aa8e5"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-050/2c5bdd2a41f646db93dd0357c40aa8e5.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/bromo-seltzer-tower-2c5bdd2a41f646db93dd0357c40aa8e5",
+    "hash": "3e4935ac06c700d170dff37facba7ad49755294f15b4f4211e0edc289927b7d1",
+    "format": "GLB",
+    "bytes": 41743096,
+    "review": "推荐近景",
+    "viewNote": "近图可读钟面、指针、出挑檐口及钟楼上下层的券窗，塔角前后层次明确，可用塔楼正侧近景。",
+    "preview": "media/buildings-scan-2c5bdd2a41f6-3e4935ac06c700d1-full-1db2df5e.webp",
+    "detail": "media/buildings-scan-2c5bdd2a41f6-3e4935ac06c700d1-detail-edf630da.webp",
+    "triangles": 999812,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-2c5bdd2a41f6-3e4935ac06c700d1.glb"
+  },
+  {
+    "id": "buildings-scan-09823ece1122",
+    "name": "老公寓雨棚入口",
+    "category": "buildings",
+    "description": "长阶通向带木围板的门廊，细立柱支起薄顶雨棚，砖墙和台阶开裂可见。 单独入口构件，可用于街区住宅门厅。",
+    "structure": "长阶通向带木围板的门廊，细立柱支起薄顶雨棚，砖墙和台阶开裂可见。",
+    "origin": "collected",
+    "author": "Abandoned Scans",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "单独入口构件，可用于街区住宅门厅。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "Soviet Building Entrance with a Roof — Abandoned Scans (https://sketchfab.com/realMrAnderson). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/soviet-building-entrance-with-a-roof-09823ece112247408295241a6d0aa4b1",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/soviet-building-entrance-with-a-roof-09823ece112247408295241a6d0aa4b1"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-064/09823ece112247408295241a6d0aa4b1.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/soviet-building-entrance-with-a-roof-09823ece112247408295241a6d0aa4b1",
+    "hash": "af367d093f0805add29f001ccddea91d4e85cbe8600c80f6c3320b605ea251e0",
+    "format": "GLB",
+    "bytes": 10549692,
+    "review": "推荐近景",
+    "viewNote": "楼梯磕缺、扶墙砖层、风化门洞和薄雨棚立柱均有体量，可近拍入口踏步或雨棚下方，避开两侧截边。",
+    "preview": "media/buildings-scan-09823ece1122-af367d093f0805ad-full-c3236098.webp",
+    "detail": "media/buildings-scan-09823ece1122-af367d093f0805ad-detail-d8d18796.webp",
+    "triangles": 74993,
+    "extensions": [],
+    "imageCount": 8,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e6abe57d700430208c6c08249b53ee9eb5b19450/buildings-scan-09823ece1122-af367d093f0805ad.glb"
   }
 ]

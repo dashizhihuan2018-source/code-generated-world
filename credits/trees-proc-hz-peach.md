@@ -1,12 +1,16 @@
 # 白堤碧桃
 
-约 3.8 米高的白堤碧桃，表现春季，桃花盛开、嫩叶初展的树相。
+白堤春季碧桃。沿短梗可看见分离的萼片、错层微卷的重瓣、花丝与成对花药。
 
-开心形斜主枝上抽生长花枝，深浅粉复瓣贴近枝节，间有柳叶形嫩叶。
+- 素材 ID `trees-proc-hz-peach`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://opensource.org/license/mit)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees)
+- 处理　原创程序生成。
+- SHA-256　`78fe5b0bcefe0f35fb488a7980d9f4fcbad1db6e0df1b9678f2445d7b60efa3c`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/trees/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/source-trees-268c9c2438dc.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/trees-proc-hz-peach.glb)
-- 最终文件 SHA-256 为 `bc27e5ced38675ece41a3fdaabfdedd668199ab2556c57b76ad7cf61a2d85f1f`。
-- 近景复核意见　低处分叉的桃冠向外打开，红褐色长枝上花朵贴生，狭长嫩叶穿插，花心和花瓣可分，适合春桃花枝近景。
+[分类制作记录](../guide/trees.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild trees-proc-hz-peach`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1e8708180ba762d501eeb41f32628b57b6cfc47b/source-trees-500998c86585936c4adb.zip)
+
+推荐近景复核　适合枝头数朵同框的近景。旧版花心较平，新版两层花瓣前后错开，略侧转的花可见萼托与花丝，九种花形共用不影响一簇的辨识。实渲中枝杈偏直，满屏单朵微距仍见折面；整树落地应掩住放射状根尖。
