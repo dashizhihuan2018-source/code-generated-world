@@ -6,9 +6,11 @@
 - 作者或数据提供方　Rob Tuytel、Rico Cilliers
 - 使用许可　[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/island_tree_03)
-- 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
-- SHA-256　`698e76b3e06b4c7c44a6bf8c81640926df5da5fdf624f96ee7c8aa457144c51d`
-- [原始文件](https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/island_tree_03/island_tree_03_2k.gltf)
+- 处理　保留原网格与 UV，在原始法线基础上叠加对应颜色纹理的局部细节，并对缺少粗糙度图的表面补入派生贴图。
+- SHA-256　`b2b0e4fe918fbe57eafbbd497472b98b8fada6626f4a5c65220e2b62ad5d1707`
+- [原始文件](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/756c8b602a14f43d862e1733135d3021ba9f7f71/trees-hq-island-tree-03.glb)
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/island_tree_03/island_tree_03_2k.blend)
 
 [分类制作记录](../guide/trees.md)
+
+推荐近景复核　低位多干绕开裸露根基，偏冠左右不对称，侧向枝条后面透出叶间空隙。适合扭曲根颈和下冠近景。

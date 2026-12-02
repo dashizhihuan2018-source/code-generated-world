@@ -25,11 +25,13 @@ def request(url):
         # verified HTTPS transport and system certificate bundle when available.
         if not url.startswith("https://") or not shutil.which("curl"):
             raise
-        with tempfile.TemporaryFile() as output:
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder) / "download"
             subprocess.run(["curl","--proto","=https","--proto-redir","=https","-fLsS",
-                            "--retry","2","--connect-timeout","20","--speed-limit","256","--speed-time","120","--",url],stdout=output,check=True)
-            output.seek(0)
-            yield output
+                            "--http1.1","--retry","2","--retry-all-errors","--connect-timeout","20","--speed-limit","256","--speed-time","120",
+                            "--output",str(output),"--",url],check=True)
+            with output.open("rb") as stream:
+                yield stream
     else:
         with response:
             yield response

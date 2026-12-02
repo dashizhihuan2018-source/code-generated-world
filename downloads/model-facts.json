@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "ea2b03861ed54c0ba8df5fbb8febd54e2bcea99d8273cffa2e81dbd9387a6b1b",
+  "catalog_sha256": "52cb7d5eb765b810b367d44a7d72c7d5a977a114d7034889d14f3f5b749093c4",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -6878,8 +6878,8 @@
       "maxTextureEdge": 2048
     },
     "trees-hq-island-tree-01": {
-      "sha256": "ffefd12fdb064690b53ff24092a8cd0b6c1d96be7e153276e4a1ce90006316f4",
-      "bytes": 54291616,
+      "sha256": "24e652028cbd2966df77940b7b6b1e964e73b492ba58f79814fd26adf074183e",
+      "bytes": 52965524,
       "format": "GLB",
       "trianglesAllMeshes": 1148559,
       "meshes": 1,
@@ -6935,8 +6935,8 @@
       "maxTextureEdge": 2048
     },
     "trees-hq-island-tree-02": {
-      "sha256": "49dfe4a244300cbf8dfdc1c4e5f6dd777b4a63ea339fb783f838b3b080bb406b",
-      "bytes": 50466508,
+      "sha256": "a9411b09309305a0ec9125436807f3cce8213aeedcea4c25477ce4047799dc64",
+      "bytes": 49040656,
       "format": "GLB",
       "trianglesAllMeshes": 1072213,
       "meshes": 1,
@@ -6992,8 +6992,8 @@
       "maxTextureEdge": 2048
     },
     "trees-hq-island-tree-03": {
-      "sha256": "698e76b3e06b4c7c44a6bf8c81640926df5da5fdf624f96ee7c8aa457144c51d",
-      "bytes": 54420396,
+      "sha256": "b2b0e4fe918fbe57eafbbd497472b98b8fada6626f4a5c65220e2b62ad5d1707",
+      "bytes": 53165728,
       "format": "GLB",
       "trianglesAllMeshes": 1147374,
       "meshes": 1,
@@ -7092,8 +7092,8 @@
       "maxTextureEdge": 2048
     },
     "trees-hq-quiver-tree-02": {
-      "sha256": "5e3745971f78976dba361932db377a1e96215ca9cadd178a40c1fdaa7d9c9b89",
-      "bytes": 10511320,
+      "sha256": "a80b12d8ed08e513c1c07baf55a687c622a20be0c5922bcfe41297a50219fe6f",
+      "bytes": 9947180,
       "format": "GLB",
       "trianglesAllMeshes": 82074,
       "meshes": 1,

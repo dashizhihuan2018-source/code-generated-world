@@ -6,9 +6,11 @@
 - 作者或数据提供方　Dario Barresi、Rico Cilliers
 - 使用许可　[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/quiver_tree_02)
-- 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
-- SHA-256　`5e3745971f78976dba361932db377a1e96215ca9cadd178a40c1fdaa7d9c9b89`
-- [原始文件](https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/quiver_tree_02/quiver_tree_02_2k.gltf)
+- 处理　保留原网格与 UV，在原始法线基础上叠加对应颜色纹理的局部细节，并对缺少粗糙度图的表面补入派生贴图。
+- SHA-256　`a80b12d8ed08e513c1c07baf55a687c622a20be0c5922bcfe41297a50219fe6f`
+- [原始文件](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/756c8b602a14f43d862e1733135d3021ba9f7f71/trees-hq-quiver-tree-02.glb)
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/quiver_tree_02/quiver_tree_02_2k.blend)
 
 [分类制作记录](../guide/trees.md)
+
+推荐近景复核　粗壮树干与冠顶的弯曲厚叶有清晰压叠。叶面脊线、尖端干枯部和基部下垂层次可辨，适合叶冠近景。
