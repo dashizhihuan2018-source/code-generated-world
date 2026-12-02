@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "cfb0f6c95c3955de09e72b244f9eb5ffb55fc658f3865bf6cc7c3e4cffbb802d",
+  "catalog_sha256": "f13a0f163508e23a8f8211a29791ef22e7879a2b3e80ad6acfda259d07b3253b",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -13932,10 +13932,10 @@
       "maxTextureEdge": 512
     },
     "roads-proc-finger-expansion": {
-      "sha256": "4f74a011648ef0b9c9613971fa2dea8500fbd8c918dfb1a10607c8ab23f9dd5f",
-      "bytes": 12490624,
+      "sha256": "e2747dbcf2ebcb152954361f34b4a6acad799bc0eaf757fa6229d6e3e6027abe",
+      "bytes": 12739356,
       "format": "GLB",
-      "trianglesAllMeshes": 8012,
+      "trianglesAllMeshes": 11576,
       "meshes": 4,
       "primitives": 8,
       "materials": 7,
@@ -14032,10 +14032,10 @@
       "maxTextureEdge": 1024
     },
     "roads-proc-hinged-storm-inlet": {
-      "sha256": "4c2b8e3fbbe0c18f1b2de078eb50a517afe0f4a4c1f9905520cec5924ded76a7",
-      "bytes": 15284976,
+      "sha256": "b887ab2c319040a8636d1c1421fd50bd53a0d58ff869fdd0936c28ee43e2d3f2",
+      "bytes": 15681352,
       "format": "GLB",
-      "trianglesAllMeshes": 4828,
+      "trianglesAllMeshes": 10468,
       "meshes": 4,
       "primitives": 9,
       "materials": 6,
@@ -14120,17 +14120,17 @@
       "maxTextureEdge": 1024
     },
     "roads-proc-tactile-dropped-kerb": {
-      "sha256": "1d257d80c8db72a561f9f1700713cfdfe59f2bdcab23d1554a1b64f74d098130",
-      "bytes": 16818992,
+      "sha256": "42398ad6288ceb52d9e50fd0b1460eb762c8d7fbf5c44957e2270fa3ba34744b",
+      "bytes": 26072884,
       "format": "GLB",
-      "trianglesAllMeshes": 22340,
+      "trianglesAllMeshes": 42740,
       "meshes": 3,
-      "primitives": 5,
-      "materials": 5,
+      "primitives": 7,
+      "materials": 7,
       "animations": 0,
       "skins": 0,
       "extensions": [],
-      "embeddedImages": 15,
+      "embeddedImages": 21,
       "imageDimensions": [
         [
           1024,
@@ -14145,16 +14145,16 @@
           1024
         ],
         [
-          512,
-          512
+          1024,
+          1024
         ],
         [
-          512,
-          512
+          1024,
+          1024
         ],
         [
-          512,
-          512
+          1024,
+          1024
         ],
         [
           1024,
@@ -14191,15 +14191,39 @@
         [
           512,
           512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
         ]
       ],
       "maxTextureEdge": 1024
     },
     "roads-proc-radial-sett-compass": {
-      "sha256": "99a988141154d1deb3499e4d85804e43235ab0b232b5c69be1be9c861a2fdb15",
-      "bytes": 20411756,
+      "sha256": "a8b910c83e5eccbc1b2624189ba5fa7a26166e5e573d615a0a8e1c2ba752bf6b",
+      "bytes": 23855616,
       "format": "GLB",
-      "trianglesAllMeshes": 17320,
+      "trianglesAllMeshes": 66460,
       "meshes": 3,
       "primitives": 6,
       "materials": 5,
@@ -14272,10 +14296,10 @@
       "maxTextureEdge": 1024
     },
     "roads-proc-bolted-speed-cushion": {
-      "sha256": "87be268b7a1ce2e160586f26320dc60a0b22e578f6bbbc8ad2ca9bb638c7c369",
-      "bytes": 8808384,
+      "sha256": "d62894918fc2cb1aaab5afe6c6406b01ecb7992695cbcb4abf4c146edd0ce22b",
+      "bytes": 10117756,
       "format": "GLB",
-      "trianglesAllMeshes": 8084,
+      "trianglesAllMeshes": 28160,
       "meshes": 2,
       "primitives": 4,
       "materials": 4,
@@ -14336,10 +14360,10 @@
       "maxTextureEdge": 1024
     },
     "roads-proc-laced-gabion": {
-      "sha256": "d1d556da0f20b93d05d97e603c30243bad1a00b7c47bf164ef609fa37641c8f4",
-      "bytes": 24916740,
+      "sha256": "0fe77605e8c357f0cd327b4a2fd5f196a1efe164feab833a9c22e12b7c8a841a",
+      "bytes": 26475012,
       "format": "GLB",
-      "trianglesAllMeshes": 25924,
+      "trianglesAllMeshes": 47008,
       "meshes": 4,
       "primitives": 6,
       "materials": 5,
@@ -14412,10 +14436,10 @@
       "maxTextureEdge": 1024
     },
     "roads-proc-spliced-boardwalk": {
-      "sha256": "d20518eb923fba11b5ddbc0b28a307518a47f8b84f6442236f06e5885f9bf4e1",
-      "bytes": 7493776,
+      "sha256": "762360e5b9cae439f4deafa83b1b5932aafa8c65a7a9179e3f4ae3364af142c7",
+      "bytes": 7985988,
       "format": "GLB",
-      "trianglesAllMeshes": 10212,
+      "trianglesAllMeshes": 17352,
       "meshes": 6,
       "primitives": 10,
       "materials": 4,
@@ -14476,10 +14500,10 @@
       "maxTextureEdge": 1024
     },
     "roads-proc-corrugated-outfall": {
-      "sha256": "b5dd8ee79329ccba2a69f7a2b0bfbb94d458b7058b1a1f678365b2ccc580fa6c",
-      "bytes": 26529016,
+      "sha256": "f929a428232bc17233b5aa4ef44cc9ac6ebd2f462171fd77faf7724f7f41ea78",
+      "bytes": 28299716,
       "format": "GLB",
-      "trianglesAllMeshes": 68924,
+      "trianglesAllMeshes": 93296,
       "meshes": 3,
       "primitives": 7,
       "materials": 6,
@@ -27555,6 +27579,112 @@
         ]
       ],
       "maxTextureEdge": 1024
+    },
+    "trees-v4-hz-loquat": {
+      "sha256": "1cb0f967d71bca49ae29ca6430a52bb5484b10a528d56283c770a9509015a257",
+      "bytes": 11079988,
+      "format": "GLB",
+      "trianglesAllMeshes": 231356,
+      "meshes": 14,
+      "primitives": 28,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "embeddedImages": 8,
+      "imageDimensions": [
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          512,
+          768
+        ],
+        [
+          512,
+          768
+        ],
+        [
+          512,
+          768
+        ],
+        [
+          512,
+          768
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 768
+    },
+    "trees-scan-71cf2fd0f8e1": {
+      "sha256": "bc19ec0c2c3d7cb6b1595bdc9e3b93bcec139ff6491c01567a859297fa5bd78e",
+      "bytes": 4511448,
+      "format": "GLB",
+      "trianglesAllMeshes": 29866,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-scan-polyhaven-forest-stump": {
+      "sha256": "b98e8a8962e44fe0707278a6b66e523abc98b06ee744166a5ce7c46aee73d43c",
+      "bytes": 11374160,
+      "format": "GLB",
+      "trianglesAllMeshes": 41046,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
     }
   }
 }

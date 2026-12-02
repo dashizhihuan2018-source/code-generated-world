@@ -68,13 +68,13 @@ function inspect(asset, updateURL=true) {
   $('#download').href=asset.file;$('#download').textContent='下载 '+asset.format;
   $('#rebuild').hidden=!asset.generator;
   $('#extras').replaceChildren();
-  for (const [url,label] of [[asset.localSource,'杭州参考资料'],[asset.sourceArchive,'下载重建源包'],[asset.editor,'作者编辑源件']]) {
+  for (const [url,label] of [[asset.localSource,asset.city ? asset.city+'地点与尺度依据' : '地点与尺度依据'],[asset.sourceArchive,'下载重建源包'],[asset.editor,'作者编辑源件']]) {
     if(!url)continue;
     const link=el('a',label+' ↗','ref');link.href=url;link.target='_blank';link.rel='noopener';$('#extras').append(link);
   }
   $('#ref').href=asset.url;$('#ref').target='_blank';$('#ref').rel='noopener';
   $('#license').href='https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/'+asset.id+'.md';
-  $('#ref').textContent=asset.generator?'查看生成器源码 ↗':'原始来源 ↗';
+  $('#ref').textContent='原始资料 ↗';
   $('#poster').hidden=false;$('#canvas').hidden=true;$('#view').hidden=false;$('#status').textContent='';
   $('#detail').showModal();
 }
