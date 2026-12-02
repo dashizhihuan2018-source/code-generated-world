@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "945d034411550dd3778a260fc1c158de5d2722ea6bcc3f865fa83b5e5b273a31",
+  "catalog_sha256": "d09c6866a1805d30539228e3cc39bc379a10ac24988656b12c0992d30c84c39a",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -29132,6 +29132,78 @@
       "embeddedImages": 0,
       "imageDimensions": [],
       "maxTextureEdge": 0
+    },
+    "trees-v4-col-european-olive": {
+      "sha256": "b442d1bee0b4e400e15fe03a94c571c0d6246a25ea849fbc5b31c035bdc07fe2",
+      "bytes": 6206420,
+      "format": "GLB",
+      "trianglesAllMeshes": 67438,
+      "meshes": 3,
+      "primitives": 3,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-v4-col-jeffrey-pine": {
+      "sha256": "00920a555409a21af6faebf40e81b5531ac736bb65cf6569396b97a3558bfe83",
+      "bytes": 42068324,
+      "format": "GLB",
+      "trianglesAllMeshes": 261572,
+      "meshes": 8,
+      "primitives": 8,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          256,
+          1024
+        ],
+        [
+          256,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          1024
+        ],
+        [
+          512,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
     }
   }
 }

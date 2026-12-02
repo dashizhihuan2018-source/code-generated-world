@@ -22326,8 +22326,8 @@
     "hash": "dee16880017de97597cc8fa3d5644bbe39af082fa0a90cc6429880a8d312d56b",
     "format": "GLB",
     "bytes": 23053252,
-    "review": "推荐近景",
-    "viewNote": "冰楔剖面明确上宽下尖并向下伸进土层，冰内有亮点，土带纹理和冰体边界清楚，可作实尺度剖面特写。",
+    "review": "适合中远景",
+    "viewNote": "岩石表面裂纹可见，冰楔剖面向下收窄，但冰体近看是一片均匀的灰色，层理和与裂口咬合处不清。",
     "preview": "media/weather-v4-hz-frost-wedge-dee16880017de975-full-0b450838.webp",
     "detail": "media/weather-v4-hz-frost-wedge-dee16880017de975-detail-45322d22.webp",
     "triangles": 114612,
@@ -22340,7 +22340,8 @@
       "sha256": "92c438bed2e24c178096602ad9e9d8cd714dd842a1d256aceb37ff048357c8ae",
       "entry": "build_one.py",
       "id": "weather-v4-hz-frost-wedge"
-    }
+    },
+    "use": "中远景"
   },
   {
     "id": "weather-v4-hz-scarp",
@@ -22427,8 +22428,8 @@
     "hash": "8b79121add137f4f06e7c73730ba5ca4fc9d4c7cb0820cc03fa8be7becfdefb0",
     "format": "GLB",
     "bytes": 3296020,
-    "review": "推荐近景",
-    "viewNote": "雨水口弧形罩条与外法兰分开，水面沿圆座聚集并形成反射，近看罩下排水空间仍可读。",
+    "review": "适合中远景",
+    "viewNote": "能清楚看到半球格栅和下方落口；地表水大片发灰，口缘水线重复成环，适合作设施全景。",
     "preview": "media/weather-v4-hz-overflow-bell-8b79121add137f4f-full-7760edd5.webp",
     "detail": "media/weather-v4-hz-overflow-bell-8b79121add137f4f-detail-f672b1a1.webp",
     "triangles": 32314,
@@ -22442,7 +22443,8 @@
       "entry": "build_one.py",
       "id": "weather-v4-hz-overflow-bell"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/915a461b601520abd629b23cc595786fb137903f/source-weather-88ef58f19c3b549c9f39.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/915a461b601520abd629b23cc595786fb137903f/source-weather-88ef58f19c3b549c9f39.zip",
+    "use": "中远景"
   },
   {
     "id": "weather-v4-hz-pappus",
@@ -22479,5 +22481,79 @@
       "id": "weather-v4-hz-pappus"
     },
     "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/915a461b601520abd629b23cc595786fb137903f/source-weather-1a01151a5fb512a2ecef.zip"
+  },
+  {
+    "id": "trees-v4-col-european-olive",
+    "name": "油橄榄",
+    "category": "trees",
+    "description": "Olea europaea。粗短扭曲老干，枝端细长灰绿叶，设计放置高度 4.8 米。",
+    "structure": "粗短扭曲老干，枝端细长灰绿叶",
+    "origin": "derived",
+    "author": "massive-graphisme",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州 · 地中海木本展示庭院",
+    "season": "展叶或常绿树相",
+    "localSource": "https://www.hnxb.org.cn/CN/10.11869/j.issn.100-8551.2021.04.0960",
+    "localNote": "浙江省农业科学院在浙江丽水做过五年品种田间试验；本件用于杭州展示庭院，未核实杭州定植点或栽培品种。",
+    "use": "来源明确的完整树木 · 等待独立视评",
+    "attribution": "Old olive tree — massive-graphisme，CC BY 4.0。",
+    "url": "https://sketchfab.com/3d-models/old-olive-tree-6328df8a0f214143a880a72b86db2ab4",
+    "hash": "b442d1bee0b4e400e15fe03a94c571c0d6246a25ea849fbc5b31c035bdc07fe2",
+    "format": "GLB",
+    "bytes": 6206420,
+    "review": "推荐近景",
+    "viewNote": "油橄榄粗老分叉、细枝和细长叶上下错位，叶片浅背深面有区分，枝间缝隙保留，可作树干及周围叶簇近景。",
+    "preview": "media/trees-v4-col-european-olive-b442d1bee0b4e400-full-ef457d60.webp",
+    "detail": "media/trees-v4-col-european-olive-b442d1bee0b4e400-detail-23c6c7c6.webp",
+    "triangles": 67438,
+    "extensions": [],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/370d74d7f08097b4b6443fe0e473da2fed6bd332/trees-v4-col-european-olive-b442d1bee0b4e400.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/370d74d7f08097b4b6443fe0e473da2fed6bd332/source-trees-7cb1ecdd874027635433.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/370d74d7f08097b4b6443fe0e473da2fed6bd332/source-trees-7cb1ecdd874027635433.zip",
+      "sha256": "7cb1ecdd874027635433807ad29f84bc4c5a867b7bc105bf130861e9eab8e733",
+      "entry": "build_one.py",
+      "id": "trees-v4-col-european-olive"
+    }
+  },
+  {
+    "id": "trees-v4-col-jeffrey-pine",
+    "name": "杰弗里松",
+    "category": "trees",
+    "description": "Pinus jeffreyi。裂纹树皮、轮生侧枝和枝顶针束，设计放置高度 11.5 米。",
+    "structure": "裂纹树皮、轮生侧枝和枝顶针束",
+    "origin": "derived",
+    "author": "Valery.Li",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州 · 北美松类展示区",
+    "season": "展叶或常绿树相",
+    "localSource": "https://www.hkx.org.cn/index/xihuqu/8165.html",
+    "localNote": "北美树种的引种展示方案，未核实杭州的栽植记录。",
+    "use": "来源明确的完整树木 · 等待独立视评",
+    "attribution": "Tree exotic. Jeffrey Pine — Valery.Li，CC BY 4.0。",
+    "url": "https://sketchfab.com/3d-models/tree-exotic-jeffrey-pine-e5de4ce7179e4387961077d6b302494d",
+    "hash": "00920a555409a21af6faebf40e81b5531ac736bb65cf6569396b97a3558bfe83",
+    "format": "GLB",
+    "bytes": 42068324,
+    "review": "推荐近景",
+    "viewNote": "强弯粗主枝的裂纹与侧梢成束长针能分出，近图还能见到木枝和嫩针接合，适合展现风剪树姿及枝段。",
+    "preview": "media/trees-v4-col-jeffrey-pine-00920a555409a21a-full-ce625e0a.webp",
+    "detail": "media/trees-v4-col-jeffrey-pine-00920a555409a21a-detail-f13414e2.webp",
+    "triangles": 261572,
+    "extensions": [],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/370d74d7f08097b4b6443fe0e473da2fed6bd332/trees-v4-col-jeffrey-pine-00920a555409a21a.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/370d74d7f08097b4b6443fe0e473da2fed6bd332/source-trees-6440b9f38d9213db8478.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/370d74d7f08097b4b6443fe0e473da2fed6bd332/source-trees-6440b9f38d9213db8478.zip",
+      "sha256": "6440b9f38d9213db84788011aff6544afe6a3a03b4bc26c8ec4874f1dc047996",
+      "entry": "build_one.py",
+      "id": "trees-v4-col-jeffrey-pine"
+    }
   }
 ]
