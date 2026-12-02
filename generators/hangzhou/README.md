@@ -1,0 +1,108 @@
+# 杭州原创生成器
+
+每类模型的源代码、依赖和运行方法均在对应目录。以下命令在分类目录执行，输出路径使用绝对路径。网站也可直接复制任意一件的重建命令。
+
+## [树木](./trees/README.md)
+
+- 乌桕 · `trees-proc-hz-tallow`　低位错分的主干托起疏阔树冠，菱形叶下露出开裂果壳与蜡白种子。。杭州城区道路绿地 · 深秋，红叶与白籽并存。[在地依据](https://zlxb.zafu.edu.cn/article/doi/10.11833/j.issn.2095-0756.2014.04.016)
+- 香樟 · `trees-proc-hz-camphor`　粗根颈、展开的常绿冠、互生三出脉叶与枝端的小黑果。。杭州城市林荫道 · 常绿树的秋季果期。[在地依据](https://stxb.ijournals.cn/stxb/article/html/stxb202501240192)
+- 白堤碧桃 · `trees-proc-hz-peach`　开心形斜主枝上抽生长花枝，深浅粉复瓣贴近枝节，间有柳叶形嫩叶。。西湖白堤 · 春季，桃花盛开、嫩叶初展。[在地依据](https://hznews.hangzhou.com.cn/chengshi/content/2024-03/23/content_8705401_0.htm)
+- 太子湾山樱 · `trees-proc-hz-cherry`　水平皮孔横越棕色枝皮，展开的侧枝末端悬出数朵有梗绯红花。。太子湾公园瀑布水系 · 早春，较早开花的一批。[在地依据](https://zjnews.zjol.com.cn/zjnews/hznews/202102/t20210218_22126964.shtml)
+- 白堤垂柳 · `trees-proc-hz-willow`　偏水侧延伸的骨架长出垂落柳条，嫩叶沿每根细条交错排开。。西湖白堤临水侧 · 春季，柳丝初绿。[在地依据](https://hznews.hangzhou.com.cn/chengshi/content/2024-03/23/content_8705401_0.htm)
+- 满觉陇桂花 · `trees-proc-hz-osmanthus`　近地多干、革质叶对生，叶腋短梗聚着细小四裂金黄色花。。满觉陇村道与院落 · 秋季，桂花开放。[在地依据](https://eng.hangzhou.gov.cn/art/2022/10/13/art_811217_58875919.html)
+- 灵峰梅树 · `trees-proc-hz-plum`　偏斜老桩与屈折枝承托直立细梢，短枝有红萼、浅色五瓣花与未开花蕾。。杭州植物园灵峰片区 · 冬末至早春，先花后叶。[在地依据](https://eng.hangzhou.gov.cn/art/2024/12/24/art_811217_58876453.html)
+- 秋色银杏 · `trees-proc-hz-ginkgo`　高位上扬主枝与瘤状短枝分明，长柄扇叶成束放射，中央浅缺。。杭州城区行道树列 · 晚秋，叶片转黄。[在地依据](https://zlxb.zafu.edu.cn/article/doi/10.11833/j.issn.2095-0756.2014.04.016)
+- 秋色水杉 · `trees-proc-hz-redwood`　单一直立主轴带沟槽根颈，侧枝对出，扁平叶沿小枝两侧成对排列。。杭州城区道路林带 · 秋季，羽状叶枝转为铜褐色。[在地依据](https://zlxb.zafu.edu.cn/article/doi/10.11833/j.issn.2095-0756.2014.04.016)
+- 三裂叶枫香 · `trees-proc-hz-sweetgum`　长主干上侧枝渐次展开，互生三裂叶带锯齿，柄端挂带刺聚合果。。杭州城区秋色道路绿地 · 深秋，橙红叶间挂褐果。[在地依据](https://zlxb.zafu.edu.cn/article/doi/10.11833/j.issn.2095-0756.2014.04.016)
+
+## [车辆](./vehicles/README.md)
+
+- 马家湾摇橹篷船 · `vehicles-proc-hz-sculling-awning`　偏置橹支点、长橹、可见肋骨与四道篷弓。。西湖马家湾码头近岸 · 春秋。[在地依据](https://apiv4.cst123.cn/cst/news/shareDetail?id=970342273030029312)
+- 西湖游赏画舫 · `vehicles-proc-hz-pavilion-barge`　灰瓦歇山式舱顶、木柱梁架、格栅与艏部露台。。西湖湖滨至小瀛洲水面 · 四季。[在地依据](https://www.tech.net.cn/upfiles/zlbg2023/qiye/zhejiang/zhejiang%20%2824%29.pdf)
+- 北里湖四座自开电船 · `vehicles-proc-hz-electric-runabout`　圆舭船壳、方向盘、分体风挡与艉部推进舱。。西湖北里湖自开船水域 · 春夏秋。[在地依据](https://apiv4.cst123.cn/cst/news/shareDetail?id=970342273030029312)
+- 运河通勤水上巴士 · `vehicles-proc-hz-canal-ferry`　长型排水船体、分隔客舱、侧面登船口、系缆桩和防碰靠把。。京杭大运河杭州段小河公园码头水面 · 四季。[在地依据](https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf)
+- 五常端午龙舟 · `vehicles-proc-hz-festival-dragon`　多人并排划桨的长窄木船，艏设鼓座，艉有独立掌舵区。。余杭五常水网端午龙舟活动场景 · 端午。[在地依据](https://www.ihchina.cn/project_details/20207.html)
+- 富阳单人双桨赛艇 · `vehicles-proc-hz-racing-single`　封闭尖艏艉、滑座双轨、鞋板、三角桨架与开口桨锁。。富阳北支江水上运动中心赛道 · 秋季赛事。[在地依据](https://www.sport.gov.cn/n14471/n14498/n14540/c26473878/content.html)
+- 灵隐低地板接驳公交 · `vehicles-proc-hz-lingyin-bus`　低地板城巴的侧墙绕过车轮，车门由玻璃、门柱与门槛围合。。龙翔桥至灵隐景区接驳场景 · 四季。[在地依据](https://eng.hangzhou.gov.cn/art/2024/4/29/art_811217_58876266.html)
+- 杭州电子锁小红车 · `vehicles-proc-hz-red-sharebike`　踏板中轴、链传动、交叉编辐轮、前货篮支杆与后轮锁壳。。杭州城区公共自行车借还点 · 四季。[在地依据](https://eng.hangzhou.gov.cn/col/col811217/art/2026/art_db5175beb3f741b48ebe30b929d38cdb.html)
+- 街巷快递电动三轮 · `vehicles-proc-hz-parcel-trike`　前叉转向、后桥驱动、货厢门铰链与竖向锁杆。。杭州城区快递末端网点 · 四季。[在地依据](https://www.spb.gov.cn/gjyzj/c100015/c100017/202604/55cdd893772143ae93f1fb5f6325982c.shtml)
+- 湘湖敞侧环湖电瓶车 · `vehicles-proc-hz-xianghu-roadtrain`　四轮长轴距车架上跨设四排座位，逐跨连接车柱与上方纵梁。。萧山湘湖景区环湖游线 · 春夏秋。[在地依据](https://credit.hangzhou.gov.cn/art/2023/5/19/art_1229634862_32006.html)
+
+## [街道配景](./props/README.md)
+
+- 龙井摊青竹匾 · `props-proc-hz-tea-tray`　经纬竹篾上下交错，浅口边沿用绕篾锁紧，底部有抬高的支圈。。龙井村茶户廊下 · 春季。[在地依据](https://mzj.sh.gov.cn/lnb-lyxx/20240521/89c37397112645138464d600a2f3e113.html)
+- 龙井手工炒茶锅 · `props-proc-hz-tea-wok`　圆形金属内胆穿过木柜台面，灶面分瓣围锅，下方带通风格栅和调温盘。。龙井村制茶间 · 春季。[在地依据](https://mzj.sh.gov.cn/lnb-lyxx/20240521/89c37397112645138464d600a2f3e113.html)
+- 余杭纸伞穿线架 · `props-proc-hz-umbrella-frame`　竹骨从上巢辐射，下巢短撑逐根相接；花线往复跨接，台面用双颚夹持伞杆。。余杭纸伞作坊 · 四季。[在地依据](https://www.ihchina.cn/Article/Index/detail?id=26604)
+- 春茶市集试饮摊 · `props-proc-hz-tea-stall`　四柱托住双坡布篷，木柜前格配竹板，杯架与样罐落在操作台上。。杭州市集茶摊 · 春季。[在地依据](https://gxs.huaibei.gov.cn/snzd/57910535.html)
+- 桥西货栈吊盘杆秤 · `props-proc-hz-cargo-scale`　两脚斜撑汇合于横梁；三股吊索共吊浅盘，游砣环套在带刻星的秤杆上。。桥西运河货栈 · 四季。[在地依据](https://www.gongshu.gov.cn/art/2024/4/30/art_1229789753_59080391.html)
+- 石驳岸系船环 · `props-proc-hz-mooring-ring`　锻铁环穿过闭合锚眼，锚眼两脚插入石体；三股捻绳贴着粗面石顶。。桥西运河河埠 · 四季。[在地依据](https://www.gongshu.gov.cn/art/2024/4/30/art_1229789753_59080391.html)
+- 拱宸桥水位标尺 · `props-proc-hz-water-staff`　分节搪瓷尺板由压条贴桩，E 形刻线和数字为独立网格，桩底设防护箍。。拱宸桥水文观察点 · 四季。[在地依据](https://www1.xinhuanet.com/local/20240112/8e5fb1f2d6014bbd96316e07c91e0284/c.html)
+- 西湖石墩木面坐凳 · `props-proc-hz-garden-seat`　同心弧木条独立分缝，弧面拼成浅弯坐面，两块外张石脚通过横向钢码连接。。西湖堤岸游步道 · 四季。[在地依据](https://westlake.hangzhou.gov.cn/attach/-1/2010091025032014399.pdf#page=163)
+- 杭州黑纸折扇 · `props-proc-hz-paper-fan`　环扇形纸面沿山折、谷折起伏，边骨加宽，金线随折面断续。。河坊街手工艺铺 · 夏季。[在地依据](https://www.ihchina.cn/project_details/14415.html)
+- 西湖展荷青釉缸 · `props-proc-hz-lotus-urn`　缸壁内外双剖面，莲叶从脐部放射出脉络；花瓣分层错位弯卷，水面留在缸沿下方。。钱王祠夏季展荷庭院 · 夏季。[在地依据](https://mdaily.hangzhou.com.cn/hzrb/2026/06/24/article_detail_1_20260624A017.html)
+
+## [天气](./weather/README.md)
+
+- 钱塘江贴水平流雾 · `weather-proc-hz-river-fog`　水平卷入的薄雾、低矮的迎岸舌与稀薄的下游丝带。。钱塘江滨江堤岸 · 春末至初夏，降雨后。[在地依据](https://photo.zjol.com.cn/202605/t20260527_31685593.shtml?v=1.0)
+- 千岛湖山坳雨后低云 · `weather-proc-hz-valley-cloud`　两列弯曲云舌汇流，靠坡端抬升，中段和背风端保留高低差。。淳安千岛湖湖湾山口 · 秋季雨后。[在地依据](https://photo.cctv.com/2025/10/17/PHOAzzNiov87vvkDK02Zamqt251017.shtml)
+- 钱塘平原午后雷雨单体 · `weather-proc-hz-shower-cell`　对流塔群、水平凝结底和偏移的含水雨柱写入同一体积。。杭州钱塘平原开阔地 · 盛夏午后。[在地依据](https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=66ad195a8285425386dcc7f5aadcefad.pdf#page=102)
+- 梅雨积水里的交叠涟漪 · `weather-proc-hz-plum-paving`　石面自身表现凹处薄膜与不同波长的交叠雨圈，低槽有独立接缝水线，湿润前缘沿地势扩散。。西湖堤岸石板步道 · 初夏梅雨期。[在地依据](https://ls.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=2faaaef3353d4f3898e04b32e76e254b.pdf#page=4)
+- 江南瓦檐雨歇悬滴 · `weather-proc-hz-tile-drip`　仰瓦和盖瓦交错搭接，水线沿凹槽汇聚，悬滴跟瓦口相接。。西湖沿岸园林廊檐 · 春末至梅雨季。[在地依据](https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=66ad195a8285425386dcc7f5aadcefad.pdf#page=102)
+- 西溪荷盘晨露 · `weather-proc-hz-lotus-dew`　偏心盾形叶、分叉叶脉、折边和有接触底面的独立水珠。。西溪湿地荷塘 · 初夏至夏季清晨。[在地依据](https://apiv4.cst123.cn/cst/news/shareDetail?id=727244350475468800)
+- 龙井茶芽辐射霜 · `weather-proc-hz-tea-frost`　互生茶叶与顶芽保持绿色轮廓，叶面和次脉间散布团簇状亚毫米霜粒与较小的晶片。。西湖龙井茶园 · 早春晴冷清晨。[在地依据](https://zjnews.zjol.com.cn/zjnews/202503/t20250315_30882019.shtml)
+- 龙坞茶园竹栏湿雪 · `weather-proc-hz-bamboo-snow`　横竹积雪迎风侧退缩，背风侧散粒越过薄边，绳圈之间的积雪和竹节两侧厚薄有别。。龙坞茶园园径 · 冬季降雪后。[在地依据](https://eng.hangzhou.gov.cn/col/col811217/art/2026/art_63d33b1af02c4e5485f46fc0b915f0fa.html)
+- 拱墅阵雹后的沟口 · `weather-proc-hz-gutter-hail`　带暗腔的排水篦承托偏心冰核、分叶透明融壳及内部裂隙，小雹下沉到篦缝，水沿铁条汇流。。拱墅街巷排水口 · 盛夏局地强对流后。[在地依据](https://www.weather.com.cn/images/zhejiang1/qhbh/yqhyxpj/2026/02/26/A1B07E0138F6784700CD8EF16766C7CB.pdf#page=37)
+- 临安山谷导线雨凇 · `weather-proc-hz-wire-glaze`　连续螺旋铝股穿过偏心冰壳，冰壳下表面与数处垂挂体共用网格，消融边及气泡群显示局部冰厚。。临安区龙岗镇桃花溪村天池方向的山谷架空线路 · 冬季冻雨过程。[在地依据](https://tidenews.com.cn/news.html?id=2709331)
+
+## [水体](./water/README.md)
+
+- 曲院荷区 · 雨珠荷浦 · `water-proc-hz-quyuan-lotus`　三簇果期莲蓬的蜂窝果孔、半卷幼叶和落雨浅湾。。西湖曲院风荷荷区 · 夏末。[在地依据](https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24)
+- 苏堤柳岸 · 扫水根湾 · `water-proc-hz-sudi-willow`　横向伸出的根盘、下垂春梢和岸侧风浪在同一水线相接。。西湖苏堤湖岸 · 春。[在地依据](https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24)
+- 秋雪庵芦滩 · 芦根静汊 · `water-proc-hz-qiuxue-reeds`　成簇节秆、分枝羽状花序和折入芦根间的窄汊。。西溪湿地秋雪庵周边 · 深秋。[在地依据](https://eng.hangzhou.gov.cn/col/col811217/art/2026/art_203b8c507e7941918e7ae0d2de550989.html)
+- 西溪塘基 · 双塘过水口 · `water-proc-hz-xixi-pond-cut`　斜向塘基、桩束护肩、两侧不同水位及贯通土基的浅口。。西溪河塘湿地 · 初夏。[在地依据](https://rsis.ramsar.org/RISapp/files/RISrep/CN1867RIS.pdf#page=4)
+- 桥西河埠 · 石阶拍水 · `water-proc-hz-qiaoxi-water-steps`　嵌入驳岸缺口的错缝踏步，前两阶没水，两侧石墙围合。。京杭大运河桥西历史街区 · 夏。[在地依据](https://www.zjdx.gov.cn/art/2021/2/19/art_1229663282_52292.html)
+- 小河泊位 · 护舷尾涡 · `water-proc-hz-xiaohe-wharf`　悬挑木平台、系缆柱、护舷与穿桩后的分叉波纹。。大运河小河公园附近泊位 · 秋。[在地依据](https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf)
+- 九溪山涧 · 双支汇流 · `water-proc-hz-jiuxi-confluence`　Y 形沟床、汇入口楔形砾洲、不同流向的两支近底波列。。九溪十八涧杨梅岭一带 · 初秋。[在地依据](https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ba38d6f8953b4e23a327c06c61d57a3e.pdf#page=8)
+- 龙井茶坡 · 雨后行间水 · `water-proc-hz-longjing-tea-runoff`　起垄茶行、锯齿茶叶、顺垄雨蚀槽与末端沉积扇。。龙井村茶园坡脚 · 春雨后。[在地依据](https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ba38d6f8953b4e23a327c06c61d57a3e.pdf#page=14)
+- 龙井泉池 · 石隙浮泉 · `water-proc-hz-longjing-spring-eye`　折角石围池、泉眼翻砂、环波与低位泄水槽相连。。龙井景区泉池环境 · 春。[在地依据](https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3c291a27ea6b4ff5be179b71b0c2b759.pdf#page=24)
+- 钱塘潮头 · 浅滩卷浪 · `water-proc-hz-qiantang-bore`　前后水位不同的弧形潮锋、破碎泡顶和前缘裸露沙纹。。钱塘江萧山段潮滩 · 秋汛。[在地依据](https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=20c5fc1c3a694bbea93c22682193f85c.pdf#page=135)
+
+## [动物](./animals/README.md)
+
+- 白鹭 · `animals-proc-hz-little-egret`　细长反曲颈连至矛状黑喙，长黑胫下分出黄色趾爪，肩部生有纤长饰羽。。西溪浅滩水缘 · 春季。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=177)
+- 夜鹭 · `animals-proc-hz-night-heron`　宽肩、短收颈和厚喙形成伏候轮廓，暗色顶冠后垂枕羽，红虹膜邻接灰色耳羽。。西溪鱼塘岸边 · 夏季。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=178)
+- 鸳鸯 · `animals-proc-hz-mandarin`　雄鸟扁喙与颊侧扇羽相接，两枚橙色帆状三级飞羽高于折翼，蹼膜连接前三趾。。西溪林荫水湾 · 冬季。[在地依据](https://www.forestry.gov.cn/u/cms/www/202312/19210325f35c.pdf#page=23)
+- 普通翠鸟 · `animals-proc-hz-kingfisher`　大头前伸长而直的喙，蓝背连短尾；胸腹棕橙、两足低矮，翼上有浅蓝覆羽斑。。西溪河汊岸边 · 夏季。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=178)
+- 白头鹎 · `animals-proc-hz-light-vented-bulbul`　小型鸣禽脑后呈白斑，深色眼线接短尖喙，橄榄折翼下伸出狭长尾羽。。西溪堤畔林缘 · 春季。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=179)
+- 赤腹松鼠 · `animals-proc-hz-pallas-squirrel`　后肢折叠承重，短前掌近胸，弓起的蓬松长尾有定向针毛，耳廓与吻垫分立。。西溪河堤林下 · 秋季。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=184)
+- 金线侧褶蛙 · `animals-proc-hz-pond-frog`　楔形吻端、外突双眼、鼓膜和两条隆起背褶连续可追踪，弯折后肢末端具趾蹼。。西溪静水塘草岸 · 夏季。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=171)
+- 鲫 · `animals-proc-hz-crucian-carp`　深侧扁躯干披覆错列圆鳞，鳃盖后有胸鳍，背鳍长且较高，尾鳍分叉。。西溪鱼塘水下 · 秋季。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=200)
+- 中华绒螯蟹 · `animals-proc-hz-mitten-crab`　前侧缘各具四齿，眼柄向前外伸，四对步足关节弯折；绒毛覆盖钳掌，两指浅色。。西溪淡水河汊泥岸 · 秋季。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=193)
+- 玉带凤蝶 · `animals-proc-hz-common-mormon`　雄蝶前翅狭尖，后翅带白色斑带与尾突；六条足、棒状触角与卷曲口器独立成形。。杭州江洋畈林缘 · 秋季。[在地依据](https://www.guandie.cn/o/59651)
+
+## [建筑](./buildings/README.md)
+
+- 龙门天井厅宅 · `buildings-proc-hz-longmen-court`　一正两厢，正厅连续穿枋与中柱支撑较高的双坡屋面。。富阳龙门古镇聚落 · 四季。[在地依据](https://www.zjsjw.gov.cn/ljdt/hzp/202610/t20261027_7785530.shtml)
+- 西湖临水六角亭 · `buildings-proc-hz-westlake-pavilion`　六柱环梁、六坡攒尖和出挑翼角共同形成开放的环湖视线。。西湖堤岸及人工岛 · 夏。[在地依据](https://whc.unesco.org/en/list/1334/)
+- 郭庄园池折廊 · `buildings-proc-hz-guozhuang-walk`　一高两低的转角节点把互相垂直的廊架接在一起。。西湖西岸园池 · 夏。[在地依据](https://iac.iacademic.info/nxxb/CN/10.11923/j.issn.2095-4050.cjas16060003)
+- 运河三孔石拱步桥 · `buildings-proc-hz-canal-arch-bridge`　主券和边券高低错落，单独的楔形券石与券腹连接。。拱宸桥一带运河支汊 · 四季。[在地依据](https://www.zjdx.gov.cn/art/2021/2/19/art_1229663282_52292.html)
+- 桥西码头转运仓 · `buildings-proc-hz-qiaoxi-godown`　仓底高台与前沿装卸台连续，轨道悬门让出完整货口。。运河桥西仓储岸线 · 四季。[在地依据](https://z.hangzhou.com.cn/2020/rwwhql/content/content_7753001.htm)
+- 小河直街河埠米行 · `buildings-proc-hz-xiaohe-rice-shop`　下店上宅的窄面宽建筑，临河柜台和二层挑台共用前柱。。小河直街水陆交接处 · 秋。[在地依据](https://www.zjdx.gov.cn/art/2021/2/19/art_1229663282_52292.html)
+- 翁家山临台茶舍 · `buildings-proc-hz-wengjiashan-teahouse`　茶舍落在高基座上，外伸木平台与展开的成对窗撑形成侧向茶席。。翁家山茶区 · 春。[在地依据](https://www.teamuseum.cn/basicInfo/basicIntroduction.htm)
+- 外桐坞炒茶作坊 · `buildings-proc-hz-longwu-roastery`　后部封闭储物间与前部通风炒制间共用一顶，锅台具有真实内凹曲面。。龙坞外桐坞村茶山 · 春。[在地依据](https://www.ihchina.cn/file2_detail/24826.html)
+- 杭罗透光织场 · `buildings-proc-hz-hangluo-weaving-hall`　双侧斜坡夹持连续脊部天窗，独立木机架与屋架分开。。杭州杭罗织造传习场景 · 四季。[在地依据](https://www.chinasilkmuseum.com/info_151.aspx?itemid=27500)
+- 钱塘八角观潮楼 · `buildings-proc-hz-qiantang-tide-tower`　八边砖芯、径向收分的木柱圈廊与两道环形腰檐承接上层。。钱塘江岸观潮视廊 · 秋。[在地依据](https://www.hzarchives.org.cn/info/1551)
+
+## [道路与地形](./roads/README.md)
+
+- 白堤意象 · 临湖曲岸步道 · `roads-proc-hz-bai-shore`　沿岸法向分别放样挡脚、错缝砌体、铺石和下方浸水带。。西湖白堤岸线 · 春。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2678/site/attach/0/88634ed1db70493b9f6b7d552c3f3829.pdf#page=6)
+- 桥西直街 · 沉降青石巷 · `roads-proc-hz-qiaoxi-lane`　逐块板面带起伏、掉角和磨蚀；碎砖侧带、门前踏步和可起取的漏水石盖分别成形。。拱墅桥西历史街区 · 梅雨季。[在地依据](https://www.gongshu.gov.cn/col/col1228919/art/2026/art_173b90428e3c4f33b37ca8c83fcdbb7d.html)
+- 桥西运河 · 踏步船埠 · `roads-proc-hz-canal-landing`　高岸墙内退形成阶梯，系船耳座和闭合铁环嵌在侧壁，石鼻下有潮湿色带。。大运河桥西船埠 · 晚秋。[在地依据](https://www.gongshu.gov.cn/art/2024/4/30/art_1229789753_59080391.html)
+- 梅家坞 · 茶垄作业道 · `roads-proc-hz-tea-contours`　梯脚石块大小、埋深各异。分叉茶枝上的互生叶片沿中脉拱起，嫩梢向上舒展。。梅家坞至十里琅珰茶山 · 清明前。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=13)
+- 九溪 · 溪石汀步 · `roads-proc-hz-jiuxi-ford`　汀步各有偏斜的磨圆石面、局部缺口与收窄的水下石脚，水线下保留深色浸湿带。。九溪十八涧山溪 · 初夏。[在地依据](https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ba38d6f8953b4e23a327c06c61d57a3e.pdf#page=8)
+- 西溪 · 分塘土埂木闸口 · `roads-proc-hz-xixi-pond-ridge`　两段土埂之间设双槽闸桩、插板、过槽短梁；两侧水位有高差，边坡露出根丛。。西溪农耕湿地鱼塘 · 夏末。[在地依据](https://www.hzrd.gov.cn/art/2023/10/31/art_1229690462_19026.html)
+- 滨江 · 海塘堤顶巡护路 · `roads-proc-hz-binjiang-crest`　挡墙采用带反弧压顶的截面；伸缩缝、外坡消浪砌面与堤后排水沟沿不同标高连接。。钱塘江滨江城市海塘 · 秋汛。[在地依据](https://ls.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=3fcf2182973d4d96bf0258b8bc44cb64.pdf)
+- 南山路 · 路内候客带 · `roads-proc-hz-nanshan-pickup`　拓宽车行边带与楔形缘石吻合，防滑候车铺面、磨损标线和落水开口单独建模。。西湖南山路路内停车点 · 深秋。[在地依据](https://zfgb.hangzhou.gov.cn/11/105220253/t117220253054/518894.shtml)
+- 良渚 · 草裹泥坝体展示剖面 · `roads-proc-hz-liangzhu-dam`　四层泥团沿受压接触面错缝咬合，剖面露出斜向草束、残茎及泥芯。。良渚老虎岭坝体构造展示 · 四季。[在地依据](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/538/2307051510367229.pdf#page=12)
+- 苏堤意象 · 石拱桥面 · `roads-proc-hz-su-arch`　楔形券石环围出贯通桥孔，拱上填体、面板和低栏分开建模。。西湖苏堤桥路 · 仲春。[在地依据](https://pwb.kcg.gov.tw/Web/FileDownLoad/FileUpload/20200109151044331903.pdf#page=41)
+

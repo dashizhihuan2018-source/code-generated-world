@@ -1,42 +1,51 @@
 # 代码生成世界
 
-[打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
+[杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **154 件三维素材**。包括 101 件作者原作整理、50 件基于扫描或测绘资料等制作的衍生模型，以及 3 件原创程序模型。站内支持分类、关键词和近景筛选，每张卡均有真实渲染、三维预览、作者授权和下载入口。模型文件以固定 Git 提交寻址，SHA-256 随目录交付。
+共 **234 件三维素材**，包括 **83 件原创程序模型**、101 件作者原作和 50 件数据重建模型。杭州新增 80 种独立构造。默认展示杭州原创近景，支持按类别和杭州地点筛选，切换「全部来源」并取消近景筛选可浏览完整馆藏。
 
-![从模型实渲的素材选页](media/selection.webp)
+![从模型实渲的素材选页](media/hangzhou-selection.webp)
 
-|类别|全部模型|近景推荐|
-|---|---:|---:|
-|树木|14|10|
-|车辆|16|12|
-|人物|12|10|
-|街道配景|14|13|
-|天气|17|12|
-|水体|20|10|
-|动物|17|13|
-|建筑|17|10|
-|道路与地形|27|13|
+| 类别 | 杭州新增原创 | 累计原创 | 全部来源 | 推荐近景 |
+|---|---:|---:|---:|---:|
+| 树木 | 10 | 10 | 24 | 20 |
+| 车辆 | 10 | 10 | 26 | 22 |
+| 人物 | 0 | 0 | 12 | 10 |
+| 街道配景 | 10 | 11 | 24 | 23 |
+| 天气 | 10 | 12 | 27 | 22 |
+| 水体 | 10 | 10 | 30 | 20 |
+| 动物 | 10 | 10 | 27 | 23 |
+| 建筑 | 10 | 10 | 27 | 20 |
+| 道路与地形 | 10 | 10 | 37 | 23 |
 
 ## 在新项目中调用
+
+### 从源码重新生成
+
+选中新版原创模型后，点击「复制重建命令」。本机 Python 工具会核对源码包的 SHA-256，并运行该模型自己的构造程序；输出目录同时保存模型、作者、许可与生成结果指纹。各类需要的运行环境见[生成器索引](generators/hangzhou/README.md)。也可以直接下载原尺寸 GLB 或 OpenVDB。
+
+```sh
+curl -fLO https://dashizhihuan2018-source.github.io/code-generated-world/world.py
+python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
+```
 
 ### Three.js
 
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-2.0.0.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-3.0.0.tgz three@0.180.0
 ```
 
 ```js
 import { loadAsset, populate } from 'code-generated-world';
 
-const { scene: car } = await loadAsset('vehicles-hq-mustang-mach1');
-scene.add(car);
+const { scene: teaTray } = await loadAsset('props-proc-hz-tea-tray');
+scene.add(teaTray);
 
 // 在 32 × 24 米的地块生成树群，留出中间通道。
 const grove = await populate({
-  ids: ['trees-hq-silver-birch', 'trees-hq-jacaranda-tree'],
+  ids: ['trees-proc-hz-camphor', 'trees-proc-hz-tallow'],
   count: 9, width: 32, depth: 24, spacing: 5, seed: 42,
   excluded: [[-2, -12, 2, 12]]
 });
@@ -51,7 +60,7 @@ scene.add(grove);
 
 ```sh
 curl -fLO https://dashizhihuan2018-source.github.io/code-generated-world/world.py
-python3 world.py vehicles-hq-mustang-mach1 --out ./assets
+python3 world.py props-proc-hz-tea-tray --out ./assets
 ```
 
 在可导入 `world.py` 的 Blender Python 环境中，可用 `from world import add_to_blender` 后调用 `add_to_blender('weather-hq-cumulus-01')`。未安装 Python 的项目也可直接使用图鉴的下载按钮。
