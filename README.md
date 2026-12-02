@@ -18,6 +18,17 @@
 | 建筑 | 10 | 10 | 27 | 20 |
 | 道路与地形 | 10 | 10 | 37 | 23 |
 
+## 查询素材数据库
+
+[下载 SQLite 数据库](https://dashizhihuan2018-source.github.io/code-generated-world/downloads/catalog.sqlite)。按分类查询数量、镜头评级和可从源码重建的数量，可在本地使用 SQLite 浏览器，或运行以下命令。
+
+```sh
+sqlite3 -header -column catalog.sqlite 'SELECT * FROM inventory ORDER BY category;'
+sqlite3 -header -column catalog.sqlite "SELECT name, scene, file FROM asset WHERE category='trees' AND city='杭州';"
+```
+
+每条记录保存完整 JSON、不可变模型地址和 SHA-256。图片路径相对于图鉴网站根目录。更新 `catalog.json` 后运行 `python3 tools/build_database.py` 即可重建数据库。
+
 ## 在新项目中调用
 
 ### 从源码重新生成
