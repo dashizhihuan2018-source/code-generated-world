@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "e7e4eb927a360b23ae274c7e587846e98b512893782dbf7381e45c40d8570bbf",
+  "catalog_sha256": "24e97a1e64675781cdcdbc4ee59eb551092daef94eec11dab5c8ff97ff88bfde",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -2522,20 +2522,21 @@
       "maxTextureEdge": 1024
     },
     "trees-proc-hz-osmanthus": {
-      "sha256": "9a879b243f195f0f2b7966fcdca24014e79f4fadb218fc1c90beb428246a3afe",
-      "bytes": 28665364,
+      "sha256": "39634987def403d38da0db5f2600977530e12566871c9ea03ee5ab4664d67077",
+      "bytes": 30315536,
       "format": "GLB",
-      "trianglesAllMeshes": 633534,
-      "meshes": 1,
-      "primitives": 5,
-      "materials": 5,
+      "trianglesAllMeshes": 1035496,
+      "meshes": 16,
+      "primitives": 57,
+      "materials": 9,
       "animations": 0,
       "skins": 0,
       "extensions": [
         "KHR_materials_transmission",
-        "KHR_materials_ior"
+        "KHR_materials_ior",
+        "EXT_mesh_gpu_instancing"
       ],
-      "embeddedImages": 8,
+      "embeddedImages": 6,
       "imageDimensions": [
         [
           1024,
@@ -2554,20 +2555,12 @@
           384
         ],
         [
-          256,
-          512
+          768,
+          1024
         ],
         [
-          256,
-          512
-        ],
-        [
-          384,
-          384
-        ],
-        [
-          384,
-          384
+          768,
+          1024
         ]
       ],
       "maxTextureEdge": 1024

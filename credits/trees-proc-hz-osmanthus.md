@@ -1,12 +1,17 @@
 # 满觉陇桂花
 
-约 3.5 米高的满觉陇桂花，表现秋季，桂花开放的树相。
+满觉陇秋季桂花设计样树。枝叶、四裂花冠和花药使用独立网格，实拍叶表网脉随 GLB 内嵌。
 
-近地多干、革质叶对生，叶腋短梗聚着细小四裂金黄色花。
+- 素材 ID `trees-proc-hz-osmanthus`
+- 作者或数据提供方　代码生成世界 contributors；叶片影像 Juni (jam343)
+- 使用许可　[MIT（源码和原创几何）；CC BY 2.0（叶片衍生贴图）](https://creativecommons.org/licenses/by/2.0/)
+- [原作或数据记录](https://commons.wikimedia.org/wiki/File:Osmanthus_fragrans.jpg)
+- 署名　桂花原始叶面照片：Juni（jam343），Osmanthus fragrans，京都，2004-10-17；CC BY 2.0。已裁切、重投影、转换色彩与法线。几何与代码：代码生成世界 contributors，MIT。
+- 处理　原创程序生成。
+- SHA-256　`39634987def403d38da0db5f2600977530e12566871c9ea03ee5ab4664d67077`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/trees/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/source-trees-268c9c2438dc.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/trees-proc-hz-osmanthus.glb)
-- 最终文件 SHA-256 为 `9a879b243f195f0f2b7966fcdca24014e79f4fadb218fc1c90beb428246a3afe`。
-- 近景复核意见　浓密冠层内，数朵小花从叶腋探出，花、柄与较厚绿叶各有轮廓。适合西湖桂花季的叶腋局部。
+[分类制作记录](../guide/trees.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild trees-proc-hz-osmanthus`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/484c788b4e9be11c4f9c4307e9f385f8d6069d55/source-trees-2a29f646af206f65c5b3.zip)
+
+推荐近景复核　桂花叶腋几处可辨四瓣小花、花苞与短花梗，附近叶片可读主侧脉和细网纹，成树多干伸展，适合有花叶同框的枝段近景。
