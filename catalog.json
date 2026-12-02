@@ -1071,37 +1071,61 @@
     }
   },
   {
+    "id": "water-proc-hz-xixi-pond-cut",
+    "name": "西溪塘基 · 双塘过水口",
+    "category": "water",
+    "description": "塘壁分出细砂层和局部掏蚀，裸根穿过泥面；止冲石半嵌在湿泥里，碎泡沿缺口偏流。",
+    "structure": "塘壁分出细砂层和局部掏蚀，裸根穿过泥面；止冲石半嵌在湿泥里，碎泡沿缺口偏流。",
+    "origin": "derived",
+    "author": "代码生成世界 contributors；扫描 Dimitrios Savva, Kless Gyzen, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（使用的扫描网格或材质）",
+    "licenseUrl": "https://polyhaven.com/license",
     "city": "杭州",
     "scene": "西溪河塘湿地",
     "season": "初夏",
     "localSource": "https://rsis.ramsar.org/RISapp/files/RISrep/CN1867RIS.pdf#page=4",
     "localNote": "杭州西溪湿地申报表记录河流与池塘组成的复合湿地。塘基、束桩和水位差为原创的局部塘口。",
-    "id": "water-proc-hz-xixi-pond-cut",
-    "name": "西溪塘基 · 双塘过水口",
-    "description": "窄土塘基分隔两片水，漫过石底缺口的细流在低塘展开。",
-    "structure": "斜向塘基、桩束护肩、两侧不同水位及贯通土基的浅口。",
-    "category": "water",
-    "origin": "generated",
-    "author": "代码生成世界 contributors",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
-    "hash": "80ee9d095c75ce41bbd2d3997141445895093ea8c5994dec1f48445af406845d",
+    "use": "米制水岸近景预制件",
+    "attribution": "原创几何、湿色与水形为代码生成世界 contributors。brown_mud — Rob Tuytel (CC0-1.0). damp_beach_sand_02 — Dimitrios Savva (CC0-1.0). rock_moss_set_01 — Kless Gyzen (CC0-1.0).",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "damp_beach_sand_02",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/brown_mud",
+    "hash": "bc5888927048146ab86ef42842ba807fa2f7753471968dac1962f119fd56e474",
     "format": "GLB",
-    "bytes": 9730736,
+    "bytes": 32208932,
     "review": "推荐近景",
-    "viewNote": "新版两侧塘基一高一低，高岸断面有松石和外露根系，低岸缺口留出木桩，细水从中间碎石床穿过。俯视可辨两塘，平视局部可辨冲刷方向。",
-    "use": "原创程序建模 · 近景",
-    "triangles": 151773,
+    "viewNote": "贴水近图可看见缺岸露出的木桩、泥壁坍块与水下碎枝，冲出的小泡沿流线分散，边界层次清楚。",
+    "preview": "media/water-proc-hz-xixi-pond-cut-bc5888927048146a-full-9b4ac4fc.webp",
+    "detail": "media/water-proc-hz-xixi-pond-cut-bc5888927048146a-detail-b80bcaeb.webp",
+    "triangles": 239503,
     "extensions": [],
-    "imageCount": 15,
-    "preview": "media/water-proc-hz-xixi-pond-cut.webp",
-    "detail": "media/water-proc-hz-xixi-pond-cut-detail.webp",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/water-proc-hz-xixi-pond-cut.glb",
-    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/source-water-830ce7f787dd.zip",
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/water",
+    "imageCount": 25,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/37466615345f533d97389b91b317170c4f6960cf/water-proc-hz-xixi-pond-cut-bc5888927048146a.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/37466615345f533d97389b91b317170c4f6960cf/source-water-ee6172b35f357a04b136.zip",
     "generator": {
-      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/source-water-830ce7f787dd.zip",
-      "sha256": "830ce7f787dd347da56ed6809318070baf9bca57f32f0dcf4b94a23e1577248d",
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/37466615345f533d97389b91b317170c4f6960cf/source-water-ee6172b35f357a04b136.zip",
+      "sha256": "ee6172b35f357a04b1368c8b0539e3444707f7c70772678f89c914544823ebf8",
       "entry": "build_one.py",
       "id": "water-proc-hz-xixi-pond-cut"
     }
@@ -20093,6 +20117,228 @@
       "sha256": "25d1d81695f60dc70f125c92ab0523413ae5687fb8736d706c502c760b475c23",
       "entry": "build_one.py",
       "id": "roads-v4-hz-trench-plate"
+    }
+  },
+  {
+    "id": "trees-proc-hz-somei-yoshino",
+    "name": "太子湾染井吉野樱",
+    "category": "trees",
+    "description": "春季满花期的公园乔木。开张的伞形树冠下，三到四朵花从短枝分出，可看见弯曲花梗、细萼筒和带缺口的淡粉五瓣。",
+    "structure": "弓形骨架枝托起侧枝和着花短枝。开放花呈五瓣单轮，花蕾和开放花共存，管状萼筒、分离萼片、花丝和花药均为几何。",
+    "origin": "generated",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "city": "杭州",
+    "scene": "太子湾公园春季樱花区",
+    "season": "春季",
+    "localSource": "https://hznews.hangzhou.com.cn/wghz/content/2019-04/01/content_7170127.htm",
+    "localNote": "杭州花港园方记载园内主要品种包含染井吉野。此树按品种形态与公园用途创作，树形与位置自拟。",
+    "url": "https://www.nju.edu.cn/ysl/info/1361/9941.htm",
+    "hash": "ada18f81cbdce4ce8aef04cd241a42a22da57e105a28a3c2f2040375644a887f",
+    "format": "GLB",
+    "bytes": 35927916,
+    "review": "推荐近景",
+    "viewNote": "沿新版实际花簇对准同一方向和距离，弯曲短梗从枝节连续收细并分出花蕾和五瓣花；上版两朵花间抢眼的粗截口已消除，花簇侧缘可见萼筒，推荐拍枝花同框。花瓣偏亮、粉色花蕾较光滑，单花微距宜避免正面强光。",
+    "preview": "media/trees-proc-hz-somei-yoshino-ada18f81cbdce4ce-full-3059558f.webp",
+    "detail": "media/trees-proc-hz-somei-yoshino-ada18f81cbdce4ce-detail-dcece001.webp",
+    "triangles": 843260,
+    "extensions": [
+      "EXT_mesh_gpu_instancing"
+    ],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/93399c7c15164ce0215f9c16200ec0fc5afe8b07/trees-proc-hz-somei-yoshino-ada18f81cbdce4ce.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/93399c7c15164ce0215f9c16200ec0fc5afe8b07/source-trees-8ec2ea01122a404ca63f.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/93399c7c15164ce0215f9c16200ec0fc5afe8b07/source-trees-8ec2ea01122a404ca63f.zip",
+      "sha256": "8ec2ea01122a404ca63f5505a9562be59e2fa25edf396601493552d309a3e673",
+      "entry": "build_one.py",
+      "id": "trees-proc-hz-somei-yoshino"
+    }
+  },
+  {
+    "id": "trees-proc-hz-longjing-tea",
+    "name": "西湖龙井春茶树",
+    "category": "trees",
+    "description": "西湖茶园采摘前的低矮茶丛。深绿老叶间立着浅绿春梢，局部可见嫩芽卷折、芽面绒毛和老叶细锯齿。",
+    "structure": "基部多个更新枝托起采摘冠面。节上互生的叶片带独立叶柄和七到九对侧脉；顶芽包合，卷芽表面的细绒毛有单独几何。",
+    "origin": "generated",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "city": "杭州",
+    "scene": "西湖茶区春季采摘面",
+    "season": "春季",
+    "localSource": "https://www.hzrd.gov.cn/art/2021/11/26/art_1229690503_14272.html",
+    "localNote": "杭州资料记录西湖产区的龙井群体种与多个栽培品种。本模型以茶树物种特征和采摘场景构造，具体树位自拟。",
+    "url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200014043",
+    "hash": "09f5a9e1ad552b2fd17f5d9c4a987612dcff2108eb2bccf5422a2a423db36814",
+    "format": "GLB",
+    "bytes": 7433140,
+    "review": "推荐近景",
+    "viewNote": "老叶深绿，叶面有革质高光、锯缘和自中脉分出的侧脉；短梗在两侧错开，浅色春梢抱合上伸，与摊开的老叶轮廓清楚。可拍采摘面和带一芽数叶的枝簇，网页强光会冲淡芽面细绒。",
+    "preview": "media/trees-proc-hz-longjing-tea-09f5a9e1ad552b2f-full-36a49fda.webp",
+    "detail": "media/trees-proc-hz-longjing-tea-09f5a9e1ad552b2f-detail-2feb940c.webp",
+    "triangles": 177380,
+    "extensions": [
+      "EXT_mesh_gpu_instancing"
+    ],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/93399c7c15164ce0215f9c16200ec0fc5afe8b07/trees-proc-hz-longjing-tea-09f5a9e1ad552b2f.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/93399c7c15164ce0215f9c16200ec0fc5afe8b07/source-trees-db19eb7a545d6741b72c.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/93399c7c15164ce0215f9c16200ec0fc5afe8b07/source-trees-db19eb7a545d6741b72c.zip",
+      "sha256": "db19eb7a545d6741b72c6e595dc5ac924e1de865ab16210c39e65de39752b30f",
+      "entry": "build_one.py",
+      "id": "trees-proc-hz-longjing-tea"
+    }
+  },
+  {
+    "id": "water-v4-hz-revetment",
+    "name": "钱塘江 · 抛石护脚",
+    "category": "water",
+    "description": "护脚由不同尺度的断石和扫描岩块咬合，半浸石面沿当前水位变暗，压顶按错缝石块搭接。",
+    "structure": "护脚由不同尺度的断石和扫描岩块咬合，半浸石面沿当前水位变暗，压顶按错缝石块搭接。",
+    "origin": "derived",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（使用的扫描网格或材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "钱塘江萧山段潮滩",
+    "season": "秋汛",
+    "localSource": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=20c5fc1c3a694bbea93c22682193f85c.pdf#page=135",
+    "localNote": "地方资料用于确定适用水域和地貌背景；本件构造、水位、配件与用途为原创类型设计。",
+    "use": "米制水岸近景预制件",
+    "attribution": "原创几何、湿色与水形为代码生成世界 contributors。damp_beach_sand_02 — Dimitrios Savva (CC0-1.0). river_small_rocks — Rob Tuytel, Rico Cilliers (CC0-1.0). rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0-1.0). rock_face_03 — Dario Barresi, Rico Cilliers (CC0-1.0). rock_moss_set_01 — Kless Gyzen (CC0-1.0).",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_face_03",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "hash": "8e66b6b67cbd621196cd556340efd5f461e1364314efc2009ec9f4497fa946fe",
+    "format": "GLB",
+    "bytes": 62038172,
+    "review": "推荐近景",
+    "viewNote": "护岸石现在有多种棱角、岩色和埋置深度，局部破口在压顶与块石间可读，前景还能见水下圆石。",
+    "preview": "media/water-v4-hz-revetment-8e66b6b67cbd6211-full-a59a9109.webp",
+    "detail": "media/water-v4-hz-revetment-8e66b6b67cbd6211-detail-fc002506.webp",
+    "triangles": 439612,
+    "extensions": [],
+    "imageCount": 16,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/37466615345f533d97389b91b317170c4f6960cf/water-v4-hz-revetment-8e66b6b67cbd6211.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/37466615345f533d97389b91b317170c4f6960cf/source-water-ee6172b35f357a04b136.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/37466615345f533d97389b91b317170c4f6960cf/source-water-ee6172b35f357a04b136.zip",
+      "sha256": "ee6172b35f357a04b1368c8b0539e3444707f7c70772678f89c914544823ebf8",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-revetment"
+    }
+  },
+  {
+    "id": "water-v4-hz-weirbreach",
+    "name": "溪口 · 冲豁卵石堰",
+    "category": "water",
+    "description": "豁口两肩由扫描块石和薄层夹砾压住，下游有深冲槽、沉砂舌和避开迎流面的碎泡带。",
+    "structure": "豁口两肩由扫描块石和薄层夹砾压住，下游有深冲槽、沉砂舌和避开迎流面的碎泡带。",
+    "origin": "derived",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（使用的扫描网格或材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "九溪十八涧杨梅岭一带",
+    "season": "初秋",
+    "localSource": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ba38d6f8953b4e23a327c06c61d57a3e.pdf#page=8",
+    "localNote": "地方资料用于确定适用水域和地貌背景；本件构造、水位、配件与用途为原创类型设计。",
+    "use": "米制水岸近景预制件",
+    "attribution": "原创几何、湿色与水形为代码生成世界 contributors。damp_beach_sand_02 — Dimitrios Savva (CC0-1.0). river_small_rocks — Rob Tuytel, Rico Cilliers (CC0-1.0). rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0-1.0). rock_face_03 — Dario Barresi, Rico Cilliers (CC0-1.0). rock_moss_set_01 — Kless Gyzen (CC0-1.0).",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_face_03",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "hash": "7f5d06842dce7d7302d841b3e81429ae9dfb0916fc8a4c814de9b21dba53bad2",
+    "format": "GLB",
+    "bytes": 60532116,
+    "review": "推荐近景",
+    "viewNote": "石坝断口两侧换成大小不一的嶙峋块石，水下砾床贯通，流经狭口的散泡有前后层次，可近拍。",
+    "preview": "media/water-v4-hz-weirbreach-7f5d06842dce7d73-full-e671c5ab.webp",
+    "detail": "media/water-v4-hz-weirbreach-7f5d06842dce7d73-detail-0182c111.webp",
+    "triangles": 381036,
+    "extensions": [],
+    "imageCount": 19,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/37466615345f533d97389b91b317170c4f6960cf/water-v4-hz-weirbreach-7f5d06842dce7d73.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/37466615345f533d97389b91b317170c4f6960cf/source-water-ee6172b35f357a04b136.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/37466615345f533d97389b91b317170c4f6960cf/source-water-ee6172b35f357a04b136.zip",
+      "sha256": "ee6172b35f357a04b1368c8b0539e3444707f7c70772678f89c914544823ebf8",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-weirbreach"
     }
   }
 ]
