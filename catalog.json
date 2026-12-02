@@ -21434,5 +21434,805 @@
     "extensions": [],
     "imageCount": 3,
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3bf572f54a0f9aa97717e0db7ef71541d9afe47e/trees-scan-polyhaven-forest-stump-b98e8a8962e44fe0.glb"
+  },
+  {
+    "id": "trees-scan-2a3ca140b058",
+    "name": "京都立命馆大学绣球花序与枝叶",
+    "category": "trees",
+    "description": "数团浅紫花序聚在宽叶之间，枝叶和花团的朝向各异。单面灌丛采样，适合从有花一侧近看。背面为截断的扫描边界。",
+    "structure": "数团浅紫花序聚在宽叶之间，枝叶和花团的朝向各异。",
+    "origin": "collected",
+    "author": "Yu",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "scene": "单面灌丛采样，适合从有花一侧近看。背面为截断的扫描边界。",
+    "use": "单面灌丛采样，适合从有花一侧近看。背面为截断的扫描边界。",
+    "direction": [
+      -1.15,
+      0.65,
+      1
+    ],
+    "attribution": "Hydrangea macrophylla (Ajisai) — Yu (https://sketchfab.com/FFT_kedar). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). https://sketchfab.com/3d-models/hydrangea-macrophylla-ajisai-2a3ca140b058409992ac72b30564cbcf",
+    "sources": [
+      {
+        "label": "原作者模型及授权",
+        "url": "https://sketchfab.com/3d-models/hydrangea-macrophylla-ajisai-2a3ca140b058409992ac72b30564cbcf"
+      },
+      {
+        "label": "固定版本归档 GLB",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-137/2a3ca140b058409992ac72b30564cbcf.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/hydrangea-macrophylla-ajisai-2a3ca140b058409992ac72b30564cbcf",
+    "hash": "cf8f7933150f9c2e93e880dedfe50d89201d73c3ab863f7fbd8f8c0a56f287b1",
+    "format": "GLB",
+    "bytes": 18662508,
+    "review": "推荐近景",
+    "viewNote": "绣球叶片主侧脉、细齿与层层紫花可区分，一个花球内部还有色调和大小差异。可取花与叶的枝段近景。",
+    "preview": "media/trees-scan-2a3ca140b058-cf8f7933150f9c2e-full-903521dd.webp",
+    "detail": "media/trees-scan-2a3ca140b058-cf8f7933150f9c2e-detail-ba3c5602.webp",
+    "triangles": 349990,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/829175b1dbec941f7f6a4507c84b2399f927541d/trees-scan-2a3ca140b058-cf8f7933150f9c2e.glb"
+  },
+  {
+    "id": "weather-scan-vosges-ventifact",
+    "name": "孚日山多面风棱石",
+    "category": "weather",
+    "description": "风携颗粒反复撞击石面，形成宽阔的磨蚀面、圆钝转折与凹坑。 用于杭州自然教育展柜中的外地风蚀标本。",
+    "structure": "风携颗粒反复撞击石面，形成宽阔的磨蚀面、圆钝转折与凹坑。",
+    "origin": "collected",
+    "author": "Ecole Nationale Supérieure de Géologie / Yann Hautevelle",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "scene": "法国孚日山",
+    "localNote": "用于杭州自然教育展柜中的外地风蚀标本。",
+    "use": "用于杭州自然教育展柜中的外地风蚀标本。",
+    "direction": [
+      1,
+      0.65,
+      1.45
+    ],
+    "attribution": "孚日山多面风棱石 | Ecole Nationale Supérieure de Géologie / Yann Hautevelle | https://sketchfab.com/3d-models/galet-eolise-ventifact-7f86615ce94e4ac09d31f191e746534a | CC BY 4.0 | 增加落地变换，原始网格与照片纹理保留。",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://sketchfab.com/3d-models/galet-eolise-ventifact-7f86615ce94e4ac09d31f191e746534a"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-025/7f86615ce94e4ac09d31f191e746534a.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/galet-eolise-ventifact-7f86615ce94e4ac09d31f191e746534a",
+    "hash": "d5a876e767fa8c7a92eca4e8fcd80c1df614002ec2c142312e0462aae07caf2e",
+    "format": "GLB",
+    "bytes": 6167344,
+    "review": "推荐近景",
+    "viewNote": "风磨大面与转折棱、石皮斑纹及散布的凹点可循；适合外地风蚀标本展示，不宜作为杭州本地石样。",
+    "preview": "media/weather-scan-vosges-ventifact-d5a876e767fa8c7a-full-f7173817.webp",
+    "detail": "media/weather-scan-vosges-ventifact-d5a876e767fa8c7a-detail-ed79907d.webp",
+    "triangles": 162742,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/24246f4369e530339573db7f9df948856e78f634/weather-scan-vosges-ventifact-d5a876e767fa8c7a.glb"
+  },
+  {
+    "id": "weather-scan-magdeburg-rock-snow",
+    "name": "马格德堡公园岩群残雪",
+    "category": "weather",
+    "description": "92 张地面照片重建岩顶、低洼处的残雪以及中间露出的岩面。 可类比杭州园林石组雪后积留的位置。",
+    "structure": "92 张地面照片重建岩顶、低洼处的残雪以及中间露出的岩面。",
+    "origin": "collected",
+    "author": "insomnia333",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "scene": "德国马格德堡 Rotehornpark",
+    "localNote": "可类比杭州园林石组雪后积留的位置。",
+    "use": "可类比杭州园林石组雪后积留的位置。",
+    "direction": [
+      -1.15,
+      0.65,
+      1
+    ],
+    "attribution": "马格德堡公园岩群残雪 | insomnia333 | https://sketchfab.com/3d-models/3d-scan-snow-rocks-b884fcae69bc44af9114e827ce680dbc | CC BY 4.0 | 增加落地变换，原始网格与照片纹理保留。",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://sketchfab.com/3d-models/3d-scan-snow-rocks-b884fcae69bc44af9114e827ce680dbc"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-028/b884fcae69bc44af9114e827ce680dbc.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/3d-scan-snow-rocks-b884fcae69bc44af9114e827ce680dbc",
+    "hash": "8a8cf1e57fe0d99b0a67428173dcd706acd0346117d7469e6afea1484b1d5554",
+    "format": "GLB",
+    "bytes": 18754712,
+    "review": "推荐近景",
+    "viewNote": "大石顶部与底部各有积雪，苔色、裸石裂面、薄雪边和小枝清楚，适合取积雪岩簇的局部；避开地面裁边。",
+    "preview": "media/weather-scan-magdeburg-rock-snow-8a8cf1e57fe0d99b-full-4c838848.webp",
+    "detail": "media/weather-scan-magdeburg-rock-snow-8a8cf1e57fe0d99b-detail-84015aef.webp",
+    "triangles": 407361,
+    "extensions": [],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/24246f4369e530339573db7f9df948856e78f634/weather-scan-magdeburg-rock-snow-8a8cf1e57fe0d99b.glb"
+  },
+  {
+    "id": "weather-scan-thin-ventifact",
+    "name": "薄刃状风蚀砾石",
+    "category": "weather",
+    "description": "独立标本经 165 张照片重建，迎风磨面汇聚为薄刃状边缘。 适用于比较风沙磨蚀后的边棱截面。",
+    "structure": "独立标本经 165 张照片重建，迎风磨面汇聚为薄刃状边缘。",
+    "origin": "collected",
+    "author": "Ecole Nationale Supérieure de Géologie / Yann Hautevelle",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "scene": "采集地不详；法国南锡地质学院制作",
+    "localNote": "适用于比较风沙磨蚀后的边棱截面。",
+    "use": "适用于比较风沙磨蚀后的边棱截面。",
+    "direction": [
+      1.15,
+      0.65,
+      -1
+    ],
+    "attribution": "薄刃状风蚀砾石 | Ecole Nationale Supérieure de Géologie / Yann Hautevelle | https://sketchfab.com/3d-models/galet-eolise-09f7eca91e3e4752b81c10f716fc3610 | CC BY 4.0 | 增加落地变换，原始网格与照片纹理保留。",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://sketchfab.com/3d-models/galet-eolise-09f7eca91e3e4752b81c10f716fc3610"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-009/09f7eca91e3e4752b81c10f716fc3610.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/galet-eolise-09f7eca91e3e4752b81c10f716fc3610",
+    "hash": "de159a8f48c76a2841c869cb693ef62ac4bb4aa23c4c9e42de46e7b5521c39b2",
+    "format": "GLB",
+    "bytes": 6312640,
+    "review": "推荐近景",
+    "viewNote": "扁薄侧边与宽面形成清楚的几何差，褐色磨面能见多条不平行纹理和粗糙斑块；适合展柜中展示轮廓及蚀纹。",
+    "preview": "media/weather-scan-thin-ventifact-de159a8f48c76a28-full-199ef3ee.webp",
+    "detail": "media/weather-scan-thin-ventifact-de159a8f48c76a28-detail-e78a70b8.webp",
+    "triangles": 180748,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/24246f4369e530339573db7f9df948856e78f634/weather-scan-thin-ventifact-de159a8f48c76a28.glb"
+  },
+  {
+    "id": "weather-scan-hail-section-03",
+    "name": "墨尔本同心层冰雹切片",
+    "category": "weather",
+    "description": "交替的透明与混浊冰层围绕雹核，剖面上能沿外缘追踪多圈生长层。 用于俯视研学展示真实雹样内部。只观测了切面；背面与边厚用于展示。",
+    "structure": "交替的透明与混浊冰层围绕雹核，剖面上能沿外缘追踪多圈生长层。",
+    "origin": "derived",
+    "author": "Joshua Soderholm, Matthew Kumjian",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "scene": "澳大利亚墨尔本，2020-01-19 雹暴",
+    "localNote": "用于俯视研学展示真实雹样内部。只观测了切面；背面与边厚用于展示。",
+    "use": "用于俯视研学展示真实雹样内部。只观测了切面；背面与边厚用于展示。",
+    "direction": [
+      -0.3,
+      1.6,
+      0.25
+    ],
+    "attribution": "墨尔本同心层冰雹切片 | Joshua Soderholm, Matthew Kumjian | https://doi.org/10.5281/zenodo.6831306 | CC BY 4.0 | 按作者标尺线与长度校准切面照片，网格边界取自实拍外缘。单面照片保留原有明暗，补 0.65 mm 中性展示边。",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://doi.org/10.5281/zenodo.6831306"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://zenodo.org/api/records/6831306/files/photos.zip/content"
+      }
+    ],
+    "url": "https://doi.org/10.5281/zenodo.6831306",
+    "hash": "e0967a5ed633f9aa3a58a514eed9df14a89c86add16b91a07fa09cc14d236ef7",
+    "format": "GLB",
+    "bytes": 1187960,
+    "review": "推荐近景",
+    "viewNote": "同心明暗生长层围绕偏心雹核，近图可辨不同层厚、裂线和边缘形状；仅作实验薄切片正面展示。",
+    "preview": "media/weather-scan-hail-section-03-e0967a5ed633f9aa-full-c09610e9.webp",
+    "detail": "media/weather-scan-hail-section-03-e0967a5ed633f9aa-detail-87098e61.webp",
+    "triangles": 600,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/24246f4369e530339573db7f9df948856e78f634/weather-scan-hail-section-03-e0967a5ed633f9aa.glb"
+  },
+  {
+    "id": "weather-scan-hail-section-10",
+    "name": "墨尔本分叶状冰雹切片",
+    "category": "weather",
+    "description": "不规则外缘分成数个突起，偏心内核周围可见向不同方向延伸的层纹。 用于俯视研学展示真实雹样内部。只观测了切面；背面与边厚用于展示。",
+    "structure": "不规则外缘分成数个突起，偏心内核周围可见向不同方向延伸的层纹。",
+    "origin": "derived",
+    "author": "Joshua Soderholm, Matthew Kumjian",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "scene": "澳大利亚墨尔本，2020-01-19 雹暴",
+    "localNote": "用于俯视研学展示真实雹样内部。只观测了切面；背面与边厚用于展示。",
+    "use": "用于俯视研学展示真实雹样内部。只观测了切面；背面与边厚用于展示。",
+    "direction": [
+      0.21,
+      1.65,
+      0.61
+    ],
+    "attribution": "墨尔本分叶状冰雹切片 | Joshua Soderholm, Matthew Kumjian | https://doi.org/10.5281/zenodo.6831306 | CC BY 4.0 | 按作者标尺线与长度校准切面照片，网格边界取自实拍外缘。单面照片保留原有明暗，补 0.65 mm 中性展示边。",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://doi.org/10.5281/zenodo.6831306"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://zenodo.org/api/records/6831306/files/photos.zip/content"
+      }
+    ],
+    "url": "https://doi.org/10.5281/zenodo.6831306",
+    "hash": "469f1c504af0ddf3e2f6134578fdceb3ff957e3aab74adacf69bc7e1f1f8a950",
+    "format": "GLB",
+    "bytes": 1043444,
+    "review": "推荐近景",
+    "viewNote": "分叶状外缘和内部放射痕、环层终止位置同时可辨，能区别同心型；用于雹石实物切片正面特写。",
+    "preview": "media/weather-scan-hail-section-10-469f1c504af0ddf3-full-3e6ad4ea.webp",
+    "detail": "media/weather-scan-hail-section-10-469f1c504af0ddf3-detail-f07efdd8.webp",
+    "triangles": 568,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/24246f4369e530339573db7f9df948856e78f634/weather-scan-hail-section-10-469f1c504af0ddf3.glb"
+  },
+  {
+    "id": "water-v4-hz-mooring-dolphin",
+    "name": "三斜桩系船墩分流",
+    "category": "water",
+    "description": "三根斜钢桩会合于三角承台，桩间过水，斜悬锚链没入下游冲坑。",
+    "structure": "三根斜钢桩会合于三角承台，桩间过水，斜悬锚链没入下游冲坑。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "渌渚江口作业水域",
+    "season": "常水位",
+    "localSource": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2754/site/attach/0/8104050a58664ea3bb706f45c418583c.pdf#page=5",
+    "localNote": "河口码头工程资料提供航运岸线语境。几何尺寸和瞬时水位为创作值。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0)",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "hash": "6eb6b265d585df48a37097fe946c8f019278166f550f0f2063fe8c7d7cce1678",
+    "format": "GLB",
+    "bytes": 26127404,
+    "review": "推荐近景",
+    "viewNote": "斜桩入水线、桩箍、横梁到吊链都可追踪，近镜金属湿面与水下链节清晰，可作系船墩近景。",
+    "preview": "media/water-v4-hz-mooring-dolphin-6eb6b265d585df48-full-e3d6161a.webp",
+    "detail": "media/water-v4-hz-mooring-dolphin-6eb6b265d585df48-detail-4ed0590b.webp",
+    "triangles": 214427,
+    "extensions": [],
+    "imageCount": 22,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-v4-hz-mooring-dolphin-6eb6b265d585df48.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-mooring-dolphin"
+    }
+  },
+  {
+    "id": "water-v4-hz-cone-fender",
+    "name": "锥筒护舷板缘回洗",
+    "category": "water",
+    "description": "两座空心弹性锥筒支承共用耐磨面板，波浪从板底和两端回灌，斜链穿过湿痕。",
+    "structure": "两座空心弹性锥筒支承共用耐磨面板，波浪从板底和两端回灌，斜链穿过湿痕。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "渌渚江口作业水域",
+    "season": "常水位",
+    "localSource": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2754/site/attach/0/8104050a58664ea3bb706f45c418583c.pdf#page=5",
+    "localNote": "河口码头工程资料提供航运岸线语境。几何尺寸和瞬时水位为创作值。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0) / rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0)",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "hash": "01ba3476e9989b4568ac9146c74db0316af0145a0d0eacfeb8ef5262ff4d8a80",
+    "format": "GLB",
+    "bytes": 36843664,
+    "review": "推荐近景",
+    "viewNote": "靠墙可辨锥形橡胶轮廓、面板与分段木护面，出露及淹水厚度清晰，适合以护舷和水线作近景。",
+    "preview": "media/water-v4-hz-cone-fender-01ba3476e9989b45-full-97fd8540.webp",
+    "detail": "media/water-v4-hz-cone-fender-01ba3476e9989b45-detail-ed66ec38.webp",
+    "triangles": 227864,
+    "extensions": [],
+    "imageCount": 34,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-v4-hz-cone-fender-01ba3476e9989b45.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-cone-fender"
+    }
+  },
+  {
+    "id": "water-v4-hz-fish-hoist",
+    "name": "鱼斗提升井透笼水面",
+    "category": "water",
+    "description": "四点悬吊鱼斗、导向柱与透水笼身跨越水面，斗底在水下接鱼。",
+    "structure": "四点悬吊鱼斗、导向柱与透水笼身跨越水面，斗底在水下接鱼。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "富春江鱼类洄游水域",
+    "season": "常水位",
+    "localSource": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=11c86c9bb08a4cb9bdba39f05e7eb8cd.pdf#page=60",
+    "localNote": "环评提及富春江既有鱼道和历史过鱼问题。本件为原创生态通道类型。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0) / rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0)",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "hash": "c94550be6e8339d9a0bf45f37db44bda773956d5820e51270bb840ea93c1d498",
+    "format": "GLB",
+    "bytes": 34152524,
+    "review": "推荐近景",
+    "viewNote": "吊环、斜索、笼口及过水栏杆形成完整受力关系，竖杆在浸水线下仍有层次，可近拍鱼斗提升构件。",
+    "preview": "media/water-v4-hz-fish-hoist-c94550be6e8339d9-full-c45c59d7.webp",
+    "detail": "media/water-v4-hz-fish-hoist-c94550be6e8339d9-detail-40dbf1d8.webp",
+    "triangles": 209092,
+    "extensions": [],
+    "imageCount": 28,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-v4-hz-fish-hoist-c94550be6e8339d9.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-fish-hoist"
+    }
+  },
+  {
+    "id": "water-v4-hz-lift-net",
+    "name": "塘口四角罾网浸水",
+    "category": "water",
+    "description": "下凹方网由四根弯竹梢挑起，网心没入水下，水面在四角穿过网目。",
+    "structure": "下凹方网由四根弯竹梢挑起，网心没入水下，水面在四角穿过网目。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西溪塘基水域",
+    "season": "常水位",
+    "localSource": "https://www.hzrd.gov.cn/art/2023/10/31/art_1229690462_19026.html",
+    "localNote": "西溪保护条例第三十条载有农耕渔事、基塘和河港格局。局部构造为类型化创作。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。brown_mud — Rob Tuytel (CC0)",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/brown_mud",
+    "hash": "a35340daca898ebed3a6a1a9480650b00f0f8f90286cd84c1c2d07504f648992",
+    "format": "GLB",
+    "bytes": 23159604,
+    "review": "推荐近景",
+    "viewNote": "四面兜网自顶端竹骨向下收束，网角、网底与水下阴影可追踪；适合塘口罾网近景。",
+    "preview": "media/water-v4-hz-lift-net-a35340daca898ebe-full-62e89392.webp",
+    "detail": "media/water-v4-hz-lift-net-a35340daca898ebe-detail-46640b26.webp",
+    "triangles": 233811,
+    "extensions": [],
+    "imageCount": 31,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-v4-hz-lift-net-a35340daca898ebe.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-lift-net"
+    }
+  },
+  {
+    "id": "water-v4-hz-fyke-mouth",
+    "name": "浅水倒须鱼笼入流",
+    "category": "water",
+    "description": "竹箍由大至小收向袋尾，笼口内另有倒须漏斗，水流能穿过两层网。",
+    "structure": "竹箍由大至小收向袋尾，笼口内另有倒须漏斗，水流能穿过两层网。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西溪塘基水域",
+    "season": "常水位",
+    "localSource": "https://www.hzrd.gov.cn/art/2023/10/31/art_1229690462_19026.html",
+    "localNote": "西溪保护条例第三十条载有农耕渔事、基塘和河港格局。局部构造为类型化创作。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。brown_mud — Rob Tuytel (CC0)",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/brown_mud",
+    "hash": "138689fc8df5fdc0059c719727317b679a4953ad09dd8ecc615f8b83349d1369",
+    "format": "GLB",
+    "bytes": 24203600,
+    "review": "推荐近景",
+    "viewNote": "倒须鱼笼的粗环、编条与内缩入口在水下仍可分辨，网格遮挡及前后层次清楚，可作浅水鱼具近景。",
+    "preview": "media/water-v4-hz-fyke-mouth-138689fc8df5fdc0-full-70d09d5a.webp",
+    "detail": "media/water-v4-hz-fyke-mouth-138689fc8df5fdc0-detail-b81b2c95.webp",
+    "triangles": 259667,
+    "extensions": [],
+    "imageCount": 31,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-v4-hz-fyke-mouth-138689fc8df5fdc0.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-fyke-mouth"
+    }
+  },
+  {
+    "id": "water-v4-hz-nursery-netpen",
+    "name": "塘边育苗软网箱",
+    "category": "water",
+    "description": "水下网衣在四边之间鼓出，浮纲和软木漂悬挂在湿桩间。",
+    "structure": "水下网衣在四边之间鼓出，浮纲和软木漂悬挂在湿桩间。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西溪塘基水域",
+    "season": "常水位",
+    "localSource": "https://www.hzrd.gov.cn/art/2023/10/31/art_1229690462_19026.html",
+    "localNote": "西溪保护条例第三十条载有农耕渔事、基塘和河港格局。局部构造为类型化创作。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。brown_mud — Rob Tuytel (CC0)",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/brown_mud",
+    "hash": "d5b9608382c787347ca02674a7757f71b2cac1fd84f571aeb4b82a1f6e827a7a",
+    "format": "GLB",
+    "bytes": 23966984,
+    "review": "推荐近景",
+    "viewNote": "木桩、串浮子和软网的弧形下垂可读，网面过水后仍能辨出层次，可用于网箱局部。",
+    "preview": "media/water-v4-hz-nursery-netpen-d5b9608382c78734-full-a45f4306.webp",
+    "detail": "media/water-v4-hz-nursery-netpen-d5b9608382c78734-detail-d27e69ca.webp",
+    "triangles": 274705,
+    "extensions": [],
+    "imageCount": 28,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-v4-hz-nursery-netpen-d5b9608382c78734.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-nursery-netpen"
+    }
+  },
+  {
+    "id": "water-v4-hz-living-wattle",
+    "name": "塘基活柳编篱水线",
+    "category": "water",
+    "description": "柳条交替绕过顺岸木桩，塘泥被束在篱后，水从透空编带间浸入根层。",
+    "structure": "柳条交替绕过顺岸木桩，塘泥被束在篱后，水从透空编带间浸入根层。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西溪塘基水域",
+    "season": "常水位",
+    "localSource": "https://www.hzrd.gov.cn/art/2023/10/31/art_1229690462_19026.html",
+    "localNote": "西溪保护条例第三十条载有农耕渔事、基塘和河港格局。局部构造为类型化创作。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。brown_mud — Rob Tuytel (CC0)",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/brown_mud",
+    "hash": "b834b71fed4115d19597ab118e4dc5026113eed7c1537d8e36414659700f2415",
+    "format": "GLB",
+    "bytes": 22529020,
+    "review": "推荐近景",
+    "viewNote": "曲线木桩上柳条交错穿编，逐桩的水线、根部露出及岸边湿土清楚，适合近看活柳编护岸。",
+    "preview": "media/water-v4-hz-living-wattle-b834b71fed4115d1-full-d99abd88.webp",
+    "detail": "media/water-v4-hz-living-wattle-b834b71fed4115d1-detail-139e7303.webp",
+    "triangles": 240237,
+    "extensions": [],
+    "imageCount": 31,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-v4-hz-living-wattle-b834b71fed4115d1.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-living-wattle"
+    }
+  },
+  {
+    "id": "water-v4-hz-slip-cradle",
+    "name": "入水船架轨端退浪",
+    "category": "water",
+    "description": "横枕托起两条带轮船架轨，湿木托架在斜床跨过水线，低端沉入泊位。",
+    "structure": "横枕托起两条带轮船架轨，湿木托架在斜床跨过水线，低端沉入泊位。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "渌渚江口作业水域",
+    "season": "常水位",
+    "localSource": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2754/site/attach/0/8104050a58664ea3bb706f45c418583c.pdf#page=5",
+    "localNote": "河口码头工程资料提供航运岸线语境。几何尺寸和瞬时水位为创作值。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0)",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "hash": "a2503eb96fe3cc67ea4ab9cbab2c8d89a3ee682c0c00aa1277c1e85a1daed0b9",
+    "format": "GLB",
+    "bytes": 27593712,
+    "review": "推荐近景",
+    "viewNote": "近图能分辨船架横木、圆形托座、轮与轨间接触，入水后轨道延续到碎石浅床，可拍船台局部。",
+    "preview": "media/water-v4-hz-slip-cradle-a2503eb96fe3cc67-full-a90f87b1.webp",
+    "detail": "media/water-v4-hz-slip-cradle-a2503eb96fe3cc67-detail-1b435c60.webp",
+    "triangles": 186988,
+    "extensions": [],
+    "imageCount": 31,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-v4-hz-slip-cradle-a2503eb96fe3cc67.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-slip-cradle"
+    }
+  },
+  {
+    "id": "water-scan-2672ab3b88ab",
+    "name": "英吉利海峡莱姆湾海绵礁脊",
+    "category": "water",
+    "description": "两列附有海绵的岩脊之间留有沙质浅槽，脊顶粗石和局部黄色附着生物可单独查看。 水下原位静态地貌。潜水员在23–25米水深拍摄1844张原始照片。 近似实际尺度。原作者注明海床比例杆长0.50米；1800×1500正射图中循近直线的杆端间距约43像素。",
+    "structure": "两列附有海绵的岩脊之间留有沙质浅槽，脊顶粗石和局部黄色附着生物可单独查看。",
+    "origin": "collected",
+    "author": "Matt Doggett",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "英国多塞特莱姆湾",
+    "scene": "现场摄影测量",
+    "localSource": "https://sketchfab.com/3d-models/none-2672ab3b88ab41099f0405c1a05dafbe",
+    "localNote": "近似实际尺度。原作者注明海床比例杆长0.50米；1800×1500正射图中循近直线的杆端间距约43像素。",
+    "use": "水下原位静态地貌。潜水员在23–25米水深拍摄1844张原始照片。",
+    "dimensionsMeters": [
+      20.2333,
+      2.9203,
+      14.2751
+    ],
+    "attribution": "Matt Doggett (https://sketchfab.com/mattdoggett) — Long Ledges, Lyme Bay (CC BY 4.0). https://sketchfab.com/3d-models/long-ledges-lyme-bay-2672ab3b88ab41099f0405c1a05dafbe",
+    "sources": [
+      {
+        "label": "原始现场扫描与许可",
+        "url": "https://sketchfab.com/3d-models/long-ledges-lyme-bay-2672ab3b88ab41099f0405c1a05dafbe"
+      },
+      {
+        "label": "尺度参照",
+        "url": "https://sketchfab.com/3d-models/none-2672ab3b88ab41099f0405c1a05dafbe"
+      },
+      {
+        "label": "不可变档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-003/2672ab3b88ab41099f0405c1a05dafbe.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/long-ledges-lyme-bay-2672ab3b88ab41099f0405c1a05dafbe",
+    "hash": "a979f6191e8f2253892de65c79b54b8c7da73610b3370840240e6a9d068de275",
+    "format": "GLB",
+    "bytes": 80097544,
+    "review": "推荐近景",
+    "viewNote": "莱姆湾两侧海绵附着礁脊与中间浅沙槽有明显起伏差，礁面附着物大小不一，可作斜俯海床近景。画面宜停在礁脊内，避开薄片状采集边缘。",
+    "preview": "media/water-scan-2672ab3b88ab-a979f6191e8f2253-full-6fde90a0.webp",
+    "detail": "media/water-scan-2672ab3b88ab-a979f6191e8f2253-detail-902d3b26.webp",
+    "triangles": 2059181,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-scan-2672ab3b88ab-a979f6191e8f2253.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-6cacd3e7d2e21c6e46f6.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-6cacd3e7d2e21c6e46f6.zip",
+      "sha256": "6cacd3e7d2e21c6e46f6a90fad37010adf7f07487bec899491bf886903cec647",
+      "entry": "build_one.py",
+      "id": "water-scan-2672ab3b88ab"
+    }
+  },
+  {
+    "id": "water-scan-71994bced633",
+    "name": "爱尔兰库利半岛的抬升海滩剖面",
+    "category": "water",
+    "description": "海蚀剖面切穿多层砂砾和冰水沉积，砾石层夹在浅色砂带之间，顶部可见现代土层。 从海滩向陆地观察，背面为测绘边界。作者给出古滩面高出现海面约10米，数字网格原始高9.39米。 近似实际尺度。保留原测量比例。作者记载现场抬升古滩面约高出现海面10米，模型的采集窗口垂直范围9.39米；潮位与裁切边界会影响比较。",
+    "structure": "海蚀剖面切穿多层砂砾和冰水沉积，砾石层夹在浅色砂带之间，顶部可见现代土层。",
+    "origin": "collected",
+    "author": "MCG 3D",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "爱尔兰坦普尔敦海滩",
+    "scene": "现场摄影测量",
+    "localSource": "https://sketchfab.com/3d-models/none-71994bced6334251ace518ff8b09ecb3",
+    "localNote": "近似实际尺度。保留原测量比例。作者记载现场抬升古滩面约高出现海面10米，模型的采集窗口垂直范围9.39米；潮位与裁切边界会影响比较。",
+    "use": "从海滩向陆地观察，背面为测绘边界。作者给出古滩面高出现海面约10米，数字网格原始高9.39米。",
+    "dimensionsMeters": [
+      40.5765,
+      9.39,
+      24.9816
+    ],
+    "attribution": "MCG 3D (https://sketchfab.com/mcg3d) — Glacial Sediments. Templetown Beach, Cooley. (CC BY 4.0). https://sketchfab.com/3d-models/glacial-sediments-templetown-beach-cooley-71994bced6334251ace518ff8b09ecb3",
+    "sources": [
+      {
+        "label": "原始现场扫描与许可",
+        "url": "https://sketchfab.com/3d-models/glacial-sediments-templetown-beach-cooley-71994bced6334251ace518ff8b09ecb3"
+      },
+      {
+        "label": "尺度参照",
+        "url": "https://sketchfab.com/3d-models/none-71994bced6334251ace518ff8b09ecb3"
+      },
+      {
+        "label": "不可变档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-065/71994bced6334251ace518ff8b09ecb3.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/glacial-sediments-templetown-beach-cooley-71994bced6334251ace518ff8b09ecb3",
+    "hash": "69a2fce67d2c7dfa5fa81d5a9546c25f2728a5de1e08f2875c1d90c471fef2d9",
+    "format": "GLB",
+    "bytes": 6202088,
+    "review": "推荐近景",
+    "viewNote": "库利半岛抬升海滩的砂层、暗色砾层及顶部土壤在正面形成连续层理，层间冲刷接触线可沿岸追踪。适合地貌剖面近景，只覆盖临海一面。",
+    "preview": "media/water-scan-71994bced633-69a2fce67d2c7dfa-full-a9adeb47.webp",
+    "detail": "media/water-scan-71994bced633-69a2fce67d2c7dfa-detail-9b9e4313.webp",
+    "triangles": 143973,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-scan-71994bced633-69a2fce67d2c7dfa.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-6cacd3e7d2e21c6e46f6.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-6cacd3e7d2e21c6e46f6.zip",
+      "sha256": "6cacd3e7d2e21c6e46f6a90fad37010adf7f07487bec899491bf886903cec647",
+      "entry": "build_one.py",
+      "id": "water-scan-71994bced633"
+    }
+  },
+  {
+    "id": "water-scan-c21bcda1a2c0",
+    "name": "加州外海D1246海底热液喷口",
+    "category": "water",
+    "description": "沉积基面穿出成组的热液喷口，主体突起、分散的副喷口与表面的浅色附着带相连。 MBARI在2020年由Doc Ricketts潜水器现场记录。模型重现静态地貌。 近似实际尺度。作者给出喷口约1.5米高，原作含平坦海床的整体高1.424个单位；依据整体高作近似标定。",
+    "structure": "沉积基面穿出成组的热液喷口，主体突起、分散的副喷口与表面的浅色附着带相连。",
+    "origin": "collected",
+    "author": "MBARI",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "美国加利福尼亚州圣迭戈外海",
+    "scene": "现场摄影测量",
+    "localSource": "https://sketchfab.com/3d-models/none-c21bcda1a2c04452a72ea4bf5c525dab",
+    "localNote": "近似实际尺度。作者给出喷口约1.5米高，原作含平坦海床的整体高1.424个单位；依据整体高作近似标定。",
+    "use": "MBARI在2020年由Doc Ricketts潜水器现场记录。模型重现静态地貌。",
+    "dimensionsMeters": [
+      8.6669,
+      1.5,
+      8.5932
+    ],
+    "attribution": "MBARI (https://sketchfab.com/mbari) — D1246 - Miniature deep sea hydrothermal vent (CC BY 4.0). https://sketchfab.com/3d-models/d1246-miniature-deep-sea-hydrothermal-vent-c21bcda1a2c04452a72ea4bf5c525dab",
+    "sources": [
+      {
+        "label": "原始现场扫描与许可",
+        "url": "https://sketchfab.com/3d-models/d1246-miniature-deep-sea-hydrothermal-vent-c21bcda1a2c04452a72ea4bf5c525dab"
+      },
+      {
+        "label": "尺度参照",
+        "url": "https://sketchfab.com/3d-models/none-c21bcda1a2c04452a72ea4bf5c525dab"
+      },
+      {
+        "label": "不可变档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-043/c21bcda1a2c04452a72ea4bf5c525dab.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/d1246-miniature-deep-sea-hydrothermal-vent-c21bcda1a2c04452a72ea4bf5c525dab",
+    "hash": "9e0f97026917f8f20c9db360cc4c7b48cdf42c7e96002108d65a906f01945890",
+    "format": "GLB",
+    "bytes": 99242940,
+    "review": "推荐近景",
+    "viewNote": "圣迭戈外海热液海床中央凸出的浅色喷口、周边较低突起及白色附着带有连续空间关系。适合拍喷口与沉积基面同框，圆形黑边为采集边界，应埋入床面。",
+    "preview": "media/water-scan-c21bcda1a2c0-9e0f97026917f8f2-full-3ae9c30e.webp",
+    "detail": "media/water-scan-c21bcda1a2c0-9e0f97026917f8f2-detail-a37861b3.webp",
+    "triangles": 3995468,
+    "extensions": [
+      "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/water-scan-c21bcda1a2c0-9e0f97026917f8f2.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-6cacd3e7d2e21c6e46f6.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a0af803294ca0f1d3fbefa5e3684a3af00567bac/source-water-6cacd3e7d2e21c6e46f6.zip",
+      "sha256": "6cacd3e7d2e21c6e46f6a90fad37010adf7f07487bec899491bf886903cec647",
+      "entry": "build_one.py",
+      "id": "water-scan-c21bcda1a2c0"
+    }
   }
 ]
