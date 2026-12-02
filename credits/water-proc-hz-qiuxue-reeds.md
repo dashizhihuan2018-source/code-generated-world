@@ -1,12 +1,17 @@
 # 秋雪庵芦滩 · 芦根静汊
 
-斜向芦滩伸入浅水，花序迎风下垂，芦秆背流面形成静水袋。
-
 成簇节秆、分枝羽状花序和折入芦根间的窄汊。
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/water/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/source-water-830ce7f787dd.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/water-proc-hz-qiuxue-reeds.glb)
-- 最终文件 SHA-256 为 `33c3b37c860096632d6f4a202781dab81f14d726edb6b629ebdfd5fb4d674e01`。
-- 近景复核意见　斜岸与背流静水之间的边界清楚。局部能辨前后错开的秆节、下垂花序和探水叶尖，细秆的倒影与岸边暗部有层次，适合沿芦滩取近景。
+- 素材 ID `water-proc-hz-qiuxue-reeds`
+- 作者或数据提供方　代码生成世界 contributors；扫描 Rob Tuytel
+- 使用许可　[MIT（源码和原创几何）；CC0-1.0（扫描材质）](https://polyhaven.com/license)
+- [原作或数据记录](https://polyhaven.com/a/brown_mud)
+- 署名　原创几何与构造为代码生成世界 contributors。brown_mud — Rob Tuytel (CC0-1.0).
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`1eab886fdcf3d63cb59dfe3a697ccc5dfe8cb9fc62e47d14a83491705c97bbbf`
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild water-proc-hz-qiuxue-reeds`。生成器按固定参数写入模型，并保存来源与校验记录。
+[分类制作记录](../guide/water.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b81352277dd6805d2ccd5ad799d6a08e8d13c07a/source-water-a5469ff5b914db4b6322.zip)
+
+近景复核　池水下不再出现圆石格网，芦穗、分节茎与根际断苇清楚，岸上土到茎根的交接可近拍。

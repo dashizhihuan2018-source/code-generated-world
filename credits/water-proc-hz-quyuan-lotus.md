@@ -1,12 +1,17 @@
 # 曲院荷区 · 雨珠荷浦
 
-挺水莲蓬、卷叶与残瓣从湖泥生起，雨滴在叶间明水留下细小圆波。
-
 三簇果期莲蓬的蜂窝果孔、半卷幼叶和落雨浅湾。
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/water/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/source-water-830ce7f787dd.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/water-proc-hz-quyuan-lotus.glb)
-- 最终文件 SHA-256 为 `02c91554865a5c0119011193caab560f9f49fdc173d4b31889078bf3bf6e3b6a`。
-- 近景复核意见　全貌能分辨浮叶、卷叶和挺水莲蓬三层。近看叶缘有起伏与缺口，叶脉收向叶柄，茎旁细雨圈透出水下淤泥，适合荷浦水面近景。
+- 素材 ID `water-proc-hz-quyuan-lotus`
+- 作者或数据提供方　代码生成世界 contributors；扫描 Rob Tuytel
+- 使用许可　[MIT（源码和原创几何）；CC0-1.0（扫描材质）](https://polyhaven.com/license)
+- [原作或数据记录](https://polyhaven.com/a/brown_mud)
+- 署名　原创几何与构造为代码生成世界 contributors。brown_mud — Rob Tuytel (CC0-1.0).
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`1741ca6deb1c403f798a295b1120cae848ee8aed1c8bc887f3c825b85ee94fd5`
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild water-proc-hz-quyuan-lotus`。生成器按固定参数写入模型，并保存来源与校验记录。
+[分类制作记录](../guide/water.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b81352277dd6805d2ccd5ad799d6a08e8d13c07a/source-water-a5469ff5b914db4b6322.zip)
+
+近景复核　荷叶边缘有微卷、叶脉与茎的透水层次可读，之前抢眼的同心环已退去，近图叶托和水底层次清楚。

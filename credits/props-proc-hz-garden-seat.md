@@ -2,11 +2,16 @@
 
 弧形木座顺步道展开，两端搁置在凿面石墩上。
 
-同心弧木条独立分缝，弧面拼成浅弯坐面，两块外张石脚通过横向钢码连接。
+- 素材 ID `props-proc-hz-garden-seat`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/props)
+- 署名　代码生成世界 contributors
+- 处理　原创程序生成。
+- SHA-256　`d68a59e7202dc0cd968b3da876174974e2490909618726835f9e33bd01719979`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/props/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bcfd7dd108ffb3af440b3a842921b515eb15eedf/source-props-92dc84b22017.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/bcfd7dd108ffb3af440b3a842921b515eb15eedf/props-proc-hz-garden-seat.glb)
-- 最终文件 SHA-256 为 `67628fef2d8c27e10e5560b101e8899aa1ff9dcf4ff3d25e42a09c8d723dfc28`。
-- 近景复核意见　沿湖坐凳的木条顺弧留缝，面钉位置对应下方支承，石脚与夹件可在斜侧近景读出。
+[分类制作记录](../guide/props.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild props-proc-hz-garden-seat`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8e133e8e19669e5ae02c03ca74507c01f2d722e4/source-props-3c2e5fafe1d365c2d3dd.zip)
+
+近景复核　弧形坐板的接缝、螺头槽和板前边分开，坐面与两个粗粒石支墩通过独立托片连接，近图能追踪受力位置。

@@ -2,21 +2,21 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **470 件三维素材**，包括 143 件原创程序模型、266 件作者原作、61 件经数据处理的模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选。
+共 **504 件三维素材**，包括 145 件原创程序模型、289 件作者原作、70 件经数据处理的模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选。
 
 ![从模型实渲的素材选页](media/hangzhou-selection.webp)
 
 | 类别 | 全部来源 | 推荐近景 | 可从源文件重建 | 杭州场景 |
 |---|---:|---:|---:|---:|
-| 树木 | 29 | 25 | 15 | 10 |
-| 车辆 | 52 | 48 | 19 | 27 |
+| 树木 | 29 | 23 | 15 | 10 |
+| 车辆 | 70 | 65 | 19 | 45 |
 | 人物 | 12 | 10 | 0 | 0 |
 | 街道配景 | 102 | 102 | 20 | 92 |
-| 天气 | 37 | 32 | 20 | 16 |
-| 水体 | 41 | 31 | 21 | 18 |
-| 动物 | 87 | 83 | 15 | 65 |
-| 建筑 | 37 | 30 | 20 | 10 |
-| 道路与地形 | 73 | 59 | 49 | 38 |
+| 天气 | 37 | 31 | 20 | 16 |
+| 水体 | 45 | 33 | 25 | 22 |
+| 动物 | 87 | 81 | 15 | 65 |
+| 建筑 | 41 | 34 | 20 | 10 |
+| 道路与地形 | 81 | 67 | 58 | 46 |
 
 ## 查询素材数据库
 
@@ -24,10 +24,11 @@
 
 ```sh
 sqlite3 -header -column catalog.sqlite 'SELECT * FROM inventory ORDER BY category;'
+sqlite3 -header -column catalog.sqlite "SELECT name, triangles_all_meshes, embedded_images, max_known_texture_edge FROM asset JOIN model_spec ON asset.id=asset_id WHERE category='trees';"
 sqlite3 -header -column catalog.sqlite "SELECT name, scene, file FROM asset WHERE category='trees' AND city='杭州';"
 ```
 
-每条记录保存完整 JSON、不可变模型地址和 SHA-256。图片路径相对于图鉴网站根目录。更新 `catalog.json` 后运行 `python3 tools/build_database.py` 即可重建数据库。
+三角面统计覆盖文件内全部网格及 LOD。VDB 体积模型的网格规格留空。每条记录保存完整 JSON、不可变模型地址和 SHA-256。图片路径相对于图鉴网站根目录。下载同版 [模型规格 JSON](https://dashizhihuan2018-source.github.io/code-generated-world/downloads/model-facts.json) 至 `downloads/model-facts.json`，与 `catalog.json` 一起运行 `python3 tools/build_database.py` 即可重建数据库。
 
 ## 在新项目中调用
 
@@ -45,7 +46,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.5.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.6.tgz three@0.180.0
 ```
 
 ```js

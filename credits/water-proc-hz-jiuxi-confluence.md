@@ -1,12 +1,17 @@
 # 九溪山涧 · 双支汇流
 
-两支浅水绕过砾石舌汇合，石后留有水舌和深潭。
-
 Y 形沟床、汇入口楔形砾洲、不同流向的两支近底波列。
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/water/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/source-water-830ce7f787dd.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/0213a8ef2eca19c0e9d112c3b08b69c446e02d82/water-proc-hz-jiuxi-confluence.glb)
-- 最终文件 SHA-256 为 `940f847921f9ef5ca46bbddd6ff1a28445adfcc84e218bf240230417926f3e10`。
-- 近景复核意见　新版浅褐色岸坡与深色溪床分开，两支水道交会处能辨细砾、露水大石与水下石三层。原来的等距横纹已消退，汇口近景中流向清楚。
+- 素材 ID `water-proc-hz-jiuxi-confluence`
+- 作者或数据提供方　代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel
+- 使用许可　[MIT（源码和原创几何）；CC0-1.0（扫描材质）](https://polyhaven.com/license)
+- [原作或数据记录](https://polyhaven.com/a/river_small_rocks)
+- 署名　原创几何与构造为代码生成世界 contributors。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0-1.0). rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0-1.0). rock_moss_set_01 — Kless Gyzen (CC0-1.0).
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`bb0914863fff4c46ccb4c73118ba14df5fc133ef24b4e43b0c045bdf11238ce9`
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild water-proc-hz-jiuxi-confluence`。生成器按固定参数写入模型，并保存来源与校验记录。
+[分类制作记录](../guide/water.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b81352277dd6805d2ccd5ad799d6a08e8d13c07a/source-water-a5469ff5b914db4b6322.zip)
+
+近景复核　新石块有棱角与湿面，浅床砾石、水纹和汇流口离散白沫可同时辨认，溪流与两岸衔接可近拍。

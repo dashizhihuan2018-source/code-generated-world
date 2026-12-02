@@ -1,0 +1,17 @@
+# 运河排口 · 铰盖吐水
+
+圆涵端口上悬止回拍门，抬起的门盘下有局部跌流。
+
+- 素材 ID `water-v4-hz-flap`
+- 作者或数据提供方　代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rob Tuytel
+- 使用许可　[MIT（源码和原创几何）；CC0-1.0（扫描材质）](https://polyhaven.com/license)
+- [原作或数据记录](https://polyhaven.com/a/brown_mud)
+- 署名　原创几何与构造为代码生成世界 contributors。brown_mud — Rob Tuytel (CC0-1.0). rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0-1.0).
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`716cbccccf9cd3f3348ef661af898b5438f4ff5385a7899c722a698b5bb84ea9`
+
+[分类制作记录](../guide/water.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b81352277dd6805d2ccd5ad799d6a08e8d13c07a/source-water-a5469ff5b914db4b6322.zip)
+
+近景复核　本体近图已清楚给出双铰、轴销、圆盖压边与出水点，门体厚度和背墙前后关系可读。
