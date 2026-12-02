@@ -2,11 +2,16 @@
 
 低船身配密列横凳、木桨、鼓和有须角的彩绘龙首。
 
-多人并排划桨的长窄木船，艏设鼓座，艉有独立掌舵区。
+- 素材 ID `vehicles-proc-hz-festival-dragon`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles)
+- 署名　代码生成世界 contributors · MIT
+- 处理　龙首两侧以宽窄和厚度渐变的回卷漆木鬃片取代直刺，每片有凸起金脊，颈部叠加错位的铜色浮雕鳞线。
+- SHA-256　`49e885cc8476ec20a62f1a425770e3e6fed37b5b926bfd2d4be69861c216f5cb`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/vehicles/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/source-vehicles-b09412d7af3a.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/vehicles-proc-hz-festival-dragon.glb)
-- 最终文件 SHA-256 为 `dc0922acefa12d8ba53830238939e77343ffa91ce45b2a990b718c17f059ffbd`。
-- 近景复核意见　龙舟首部龙头、战鼓与成排横座有清楚位置关系；从鼓位近看可辨鼓箍、两舷与桨手空间，适合节庆船首构件。
+[分类制作记录](../guide/vehicles.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild vehicles-proc-hz-festival-dragon`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/16b5d6544262d72458e174a5cbb68da5cd6835a1/source-vehicles-77a8a18c375c35254f83.zip)
+
+推荐近景复核　龙首新增层叠鬃束、金色线饰和颈部饰纹，确信与鼓、舷边及船端有各自层次。适合节庆彩绘船首近景。

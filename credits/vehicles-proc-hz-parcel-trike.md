@@ -2,11 +2,16 @@
 
 单前轮带驾驶挡雨棚，双后轮托独立封闭货厢。
 
-前叉转向、后桥驱动、货厢门铰链与竖向锁杆。
+- 素材 ID `vehicles-proc-hz-parcel-trike`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles)
+- 署名　代码生成世界 contributors · MIT
+- 处理　三轮增加分段斜向胎块，前叉有下滑筒、叠套防尘罩、轴帽和刹车油管，箱角与座下通风面板分别装配。
+- SHA-256　`8b70b94f42f4a084251aaf03e767826d44329a6a1ba5ef7c617971e24a82791b`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/vehicles/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/source-vehicles-b09412d7af3a.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/vehicles-proc-hz-parcel-trike.glb)
-- 最终文件 SHA-256 为 `10702787a03f15a05e2ecb15fd7675c80c2a9a3ab47e33ff05a11fb127e9a863`。
-- 近景复核意见　三轮底盘与封闭货厢有独立支承，双后门的长锁杆、合页和尾灯清楚，适合街巷配送的装卸口近景。
+[分类制作记录](../guide/vehicles.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild vehicles-proc-hz-parcel-trike`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/16b5d6544262d72458e174a5cbb68da5cd6835a1/source-vehicles-77a8a18c375c35254f83.zip)
+
+推荐近景复核　车头灯罩与壳体有独立压边，近图可见座垫缝线、横向散热槽和铆接点，货厢边条及车轮间能读出间隙。

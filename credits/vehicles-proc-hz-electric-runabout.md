@@ -2,11 +2,16 @@
 
 舷缘包胶的小型电动游艇设前后两排双座。
 
-圆舭船壳、方向盘、分体风挡与艉部推进舱。
+- 素材 ID `vehicles-proc-hz-electric-runabout`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles)
+- 署名　代码生成世界 contributors · MIT
+- 处理　驾驶台装有可辨的翘板开关、指示灯、双小表、带主轴的油门象限与卷曲熄火绳。四张座背重新加装分段软包及双侧缝线。
+- SHA-256　`2cacb7e0c61c6fca0baf23bc94353684b8fa61a6595a6cdd9d4526b395e0f3b0`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/vehicles/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/source-vehicles-b09412d7af3a.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/vehicles-proc-hz-electric-runabout.glb)
-- 最终文件 SHA-256 为 `c3fbfcab269c399dff625e0f4e6abe7f0fd035d53f91d36daf0c67f1cc9f034e`。
-- 近景复核意见　敞开驾驶舱、两排座椅和前甲板区分清楚，近看挡风玻璃边框、方向盘和舷边有各自厚度。
+[分类制作记录](../guide/vehicles.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild vehicles-proc-hz-electric-runabout`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/16b5d6544262d72458e174a5cbb68da5cd6835a1/source-vehicles-77a8a18c375c35254f83.zip)
+
+推荐近景复核　电动艇新增分块仪表、防滑扶手与有缝的靠背软垫；从反向看舱框、操纵台和舷侧仍连续，适合驾驶舱近景。

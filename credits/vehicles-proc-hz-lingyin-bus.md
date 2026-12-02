@@ -2,11 +2,16 @@
 
 宽前风挡、双扇乘客门、顶置设备与分排座位。
 
-低地板城巴的侧墙绕过车轮，车门由玻璃、门柱与门槛围合。
+- 素材 ID `vehicles-proc-hz-lingyin-bus`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles)
+- 署名　代码生成世界 contributors · MIT
+- 处理　拆除两侧平圆灯，在嵌装灯匣内重建分瓣反射碗、灯芯、凸面玻罩、压圈与下沿转向灯。前围检修门有胶边和掀手。
+- SHA-256　`f9adf8e2e9a4d611d5cdf31fec990902da05e601e33933dfca3f9d3667820850`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/vehicles/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/source-vehicles-b09412d7af3a.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/vehicles-proc-hz-lingyin-bus.glb)
-- 最终文件 SHA-256 为 `8a58511dc893ac9bfbc34c179723a7997e830d3beb319f6d3c8e6d765905f056`。
-- 近景复核意见　灵隐线路标识、低入口和连续侧窗交代景区公交用途，近看能透过车门见内排座椅，门缝、后视镜与雨刷可分。
+[分类制作记录](../guide/vehicles.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild vehicles-proc-hz-lingyin-bus`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/16b5d6544262d72458e174a5cbb68da5cd6835a1/source-vehicles-77a8a18c375c35254f83.zip)
+
+推荐近景复核　新版前窗可看见雨刷与驾驶区，前围面板、进风口和独立双灯腔都有尺寸层次，侧门透明层亦正常，适合到站外观近景。
