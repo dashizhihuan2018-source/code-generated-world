@@ -2,11 +2,16 @@
 
 多排连座、开敞上客侧、长顶篷与向外伸出的踏板。
 
-四轮长轴距车架上跨设四排座位，逐跨连接车柱与上方纵梁。
+- 素材 ID `vehicles-proc-hz-xianghu-roadtrain`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles)
+- 署名　代码生成世界 contributors · MIT
+- 处理　两侧登车踏板增加逐条防滑嵌条、折边警示鼻口，座椅扶手与底座的背板有可见紧固件。
+- SHA-256　`90a6c42227d16be01736499939ffcaf97f5474f2b0fabcb6539f455d93e5ba67`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/vehicles/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/source-vehicles-b09412d7af3a.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/vehicles-proc-hz-xianghu-roadtrain.glb)
-- 最终文件 SHA-256 为 `13066bed68eb1846d0dc975282e6e9e77f9be1e02523dd15516c54e518bb6fed`。
-- 近景复核意见　湘湖敞开观光车的三排乘位、逐排踏步和车顶立柱构成连续上下客区，近看座面压纹、扶手与底架接点可读。
+[分类制作记录](../guide/vehicles.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild vehicles-proc-hz-xianghu-roadtrain`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c64d84965dab76845a9f7e7aea750ed036c937f2/source-vehicles-a8484e83e559dcadee79.zip)
+
+近景复核　开放观光车的踏板格栅、座垫、独立扶手与顶棚立柱有明确连接，近图可辨不同材料，适合车厢及乘客视角。

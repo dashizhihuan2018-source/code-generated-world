@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "2b63a85c0ffa38e318556d277bb30bbf901f89ee03458d135e7ee71030b4c13c",
+  "catalog_sha256": "3237bf9dfa5d528cdc87f7e0de854ea43a05a861f634a007417860435b9a2511",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -45,13 +45,13 @@
       "maxTextureEdge": 1024
     },
     "vehicles-proc-hz-sculling-awning": {
-      "sha256": "d28c01b0035c1eed75b648a11c7beb48b66daa410c5806e3d9d12b75b2b1fd85",
-      "bytes": 1029804,
+      "sha256": "80f2ca1a4b12f5d8546160f6661a886d40c44d310bc26306410df8c81043e225",
+      "bytes": 1882248,
       "format": "GLB",
-      "trianglesAllMeshes": 31744,
-      "meshes": 25,
-      "primitives": 25,
-      "materials": 7,
+      "trianglesAllMeshes": 62332,
+      "meshes": 36,
+      "primitives": 36,
+      "materials": 9,
       "animations": 0,
       "skins": 0,
       "extensions": [],
@@ -488,13 +488,13 @@
       "maxTextureEdge": 1024
     },
     "vehicles-proc-hz-pavilion-barge": {
-      "sha256": "b4724eaaf545b0382860d642ff1dd9001e02a10d3c33ba5ea34ffad2c0fcd74a",
-      "bytes": 3439040,
+      "sha256": "70be74864501fff797e105171ba289ce223b4cb5c7d2c1d715254c0c12e9082d",
+      "bytes": 3673816,
       "format": "GLB",
-      "trianglesAllMeshes": 133154,
-      "meshes": 29,
-      "primitives": 29,
-      "materials": 9,
+      "trianglesAllMeshes": 142034,
+      "meshes": 32,
+      "primitives": 32,
+      "materials": 10,
       "animations": 0,
       "skins": 0,
       "extensions": [],
@@ -2572,13 +2572,13 @@
       "maxTextureEdge": 1024
     },
     "vehicles-proc-hz-racing-single": {
-      "sha256": "08602edad1197bccb8650ede51f95dfdfa3fc1e3ea0fce8cce1ad43b38fc68b4",
-      "bytes": 486772,
+      "sha256": "c39fc66e39c86fa8e025f79c794f8e1ae6a727ccab9f7f9bcb67a5858a9ed2a1",
+      "bytes": 557156,
       "format": "GLB",
-      "trianglesAllMeshes": 15582,
-      "meshes": 23,
-      "primitives": 23,
-      "materials": 13,
+      "trianglesAllMeshes": 18206,
+      "meshes": 27,
+      "primitives": 27,
+      "materials": 15,
       "animations": 0,
       "skins": 0,
       "extensions": [
@@ -3490,13 +3490,13 @@
       "maxTextureEdge": 1024
     },
     "vehicles-proc-hz-red-sharebike": {
-      "sha256": "be5f1bc8706a7f3849e8653f890637c671429a3a467e3719a73079d77c33dbfa",
-      "bytes": 1180056,
+      "sha256": "8c630c0a74bf433da832af46edce2639d8a58f4ad16b36affa62f28198629a11",
+      "bytes": 1250200,
       "format": "GLB",
-      "trianglesAllMeshes": 45536,
-      "meshes": 49,
-      "primitives": 49,
-      "materials": 11,
+      "trianglesAllMeshes": 48244,
+      "meshes": 58,
+      "primitives": 58,
+      "materials": 13,
       "animations": 0,
       "skins": 0,
       "extensions": [
@@ -4388,12 +4388,12 @@
       "maxTextureEdge": 1024
     },
     "vehicles-proc-hz-xianghu-roadtrain": {
-      "sha256": "13066bed68eb1846d0dc975282e6e9e77f9be1e02523dd15516c54e518bb6fed",
-      "bytes": 3311736,
+      "sha256": "90a6c42227d16be01736499939ffcaf97f5474f2b0fabcb6539f455d93e5ba67",
+      "bytes": 3941624,
       "format": "GLB",
-      "trianglesAllMeshes": 116738,
-      "meshes": 55,
-      "primitives": 55,
+      "trianglesAllMeshes": 143522,
+      "meshes": 58,
+      "primitives": 58,
       "materials": 19,
       "animations": 0,
       "skins": 0,
@@ -23302,6 +23302,218 @@
         ]
       ],
       "maxTextureEdge": 512
+    },
+    "props-v4-security-camera-01": {
+      "sha256": "f8d1924abbd5ba362e4e9b409ca783f53d7077aa0d7f3d33094b165d61e8af05",
+      "bytes": 5319332,
+      "format": "GLB",
+      "trianglesAllMeshes": 16609,
+      "meshes": 12,
+      "primitives": 13,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_transmission",
+        "KHR_materials_volume"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-retro-multimeter": {
+      "sha256": "9c60f63ec73ef8cf9abd9822da563c65deb854fa5531f0650c1a90aaea0d0dc6",
+      "bytes": 4352932,
+      "format": "GLB",
+      "trianglesAllMeshes": 8948,
+      "meshes": 7,
+      "primitives": 8,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_transmission"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-filmstrip-projector-8mm": {
+      "sha256": "01e26f69304f0c2cadac969304b5dfa0f7b6462b1fa96f1f8c9947e519ccd66a",
+      "bytes": 8103628,
+      "format": "GLB",
+      "trianglesAllMeshes": 33521,
+      "meshes": 20,
+      "primitives": 20,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-vintage-stapler": {
+      "sha256": "e08df7eb6496a62f1051fca70d6729c168f91245afcb8894982a08f4e8666e2d",
+      "bytes": 8431416,
+      "format": "GLB",
+      "trianglesAllMeshes": 4342,
+      "meshes": 3,
+      "primitives": 3,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-magnifying-glass-01": {
+      "sha256": "cdb080687997a09e1a10ad7d9cf2e53f4a28c746112c741a4a9b49eb563a393d",
+      "bytes": 853300,
+      "format": "GLB",
+      "trianglesAllMeshes": 7240,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_transmission",
+        "KHR_materials_volume"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-projector-screen": {
+      "sha256": "345f07745a7d6d35d061b72331753d3c9418fcd3338f88409c10ed11d1065e1e",
+      "bytes": 6201880,
+      "format": "GLB",
+      "trianglesAllMeshes": 7945,
+      "meshes": 2,
+      "primitives": 5,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-vintage-oil-lamp": {
+      "sha256": "d91a42b1967e70af6e67b244c8a3526b60b5230c83a50e2e7a7be684cca75ab2",
+      "bytes": 5099040,
+      "format": "GLB",
+      "trianglesAllMeshes": 7358,
+      "meshes": 3,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_specular",
+        "KHR_materials_transmission",
+        "KHR_materials_volume"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
     }
   }
 }

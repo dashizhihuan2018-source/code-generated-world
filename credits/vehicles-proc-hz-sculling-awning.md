@@ -2,11 +2,16 @@
 
 弧面布篷覆在深色木壳上，船尾留出船工站位。
 
-偏置橹支点、长橹、可见肋骨与四道篷弓。
+- 素材 ID `vehicles-proc-hz-sculling-awning`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles)
+- 署名　代码生成世界 contributors · MIT
+- 处理　橹支点上新做皮套与螺旋缠线，甲板盘索连至系缆处，篷柱增加绑扎，座垫有包边和压扣。
+- SHA-256　`80f2ca1a4b12f5d8546160f6661a886d40c44d310bc26306410df8c81043e225`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/vehicles/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/source-vehicles-b09412d7af3a.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/vehicles-proc-hz-sculling-awning.glb)
-- 最终文件 SHA-256 为 `d28c01b0035c1eed75b648a11c7beb48b66daa410c5806e3d9d12b75b2b1fd85`。
-- 近景复核意见　篷船的木板缝、竹篷肋与座凳可辨，长橹在艉部支点上与船身成角，近看能交代摇橹的力臂。
+[分类制作记录](../guide/vehicles.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild vehicles-proc-hz-sculling-awning`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c64d84965dab76845a9f7e7aea750ed036c937f2/source-vehicles-a8484e83e559dcadee79.zip)
+
+近景复核　船身内侧肋骨、左右坐席、篷布包边和弓架分开。船尾长橹斜穿支点，甲板卷绳在近处可读，合适拍乘客视角。

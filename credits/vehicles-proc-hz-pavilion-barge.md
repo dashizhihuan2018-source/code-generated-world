@@ -2,11 +2,16 @@
 
 檐角起翘的舱亭立在宽甲板上，两侧设格扇与栏凳。
 
-灰瓦歇山式舱顶、木柱梁架、格栅与艏部露台。
+- 素材 ID `vehicles-proc-hz-pavilion-barge`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles)
+- 署名　代码生成世界 contributors · MIT
+- 处理　木柱脚增设铜箍、紧固件与柱座结合，上部横窗增加菱形透空花格。
+- SHA-256　`70be74864501fff797e105171ba289ce223b4cb5c7d2c1d715254c0c12e9082d`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/vehicles/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/source-vehicles-b09412d7af3a.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/vehicles-proc-hz-pavilion-barge.glb)
-- 最终文件 SHA-256 为 `b4724eaaf545b0382860d642ff1dd9001e02a10d3c33ba5ea34ffad2c0fcd74a`。
-- 近景复核意见　游船的亭式挑檐、分开座排与木栏杆沿船身排布。近景瓦垄、檐梁与廊柱连接可辨，适合侧舷看客舱。
+[分类制作记录](../guide/vehicles.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild vehicles-proc-hz-pavilion-barge`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c64d84965dab76845a9f7e7aea750ed036c937f2/source-vehicles-a8484e83e559dcadee79.zip)
+
+近景复核　画舫屋面密排瓦垄，檐角、红柱、栏杆和客座各成一层，近图的船舷木板及柱脚可读，适合靠岸外观。
