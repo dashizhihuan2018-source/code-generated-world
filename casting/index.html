@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>杭州人物选角 · 代码生成世界</title><meta name="description" content="查看杭州场景可试用的成年男女角色、模型实渲、作者授权与接入方式。">
+<link rel="stylesheet" href="casting.css">
+<script type="importmap">{"imports":{"three":"../site/vendor/three.module.min.js"}}</script>
+</head><body>
+<header><nav><a href="../">← 代码生成世界</a><a href="../#library">素材图鉴</a></nav></header>
+<main>
+<h1>杭州人物选角</h1>
+<p class="intro">为杭州街景、室内陈设与古装场景试选成年角色。这里保留原作设定，按交付文件和可用镜头说明用途。</p>
+<section aria-labelledby="lady">
+<div class="role"><div><span>上海 · 1930 年代</span><h2 id="lady">戴眼镜的民国上海女郎</h2></div><a href="https://sketchfab.com/RiceBeBe">角色作者 aribb ↗</a></div>
+<div class="photos"><figure><img src="media/shanghai-silhouette.webp" width="690" height="870" alt="作者角色模型的斜前方坐姿实渲，全身可见旗袍、黑外套与高跟鞋"><figcaption>斜前方全身 · 角色保持扶镜坐姿</figcaption></figure><figure><img src="media/shanghai-details.webp" width="692" height="650" alt="模型正面实渲，眼镜、手部、双发髻与旗袍领口"><figcaption>面部与手部 · 交付 GLB 的原始材质</figcaption></figure></div>
+<div class="facts"><div><h3>放进杭州场景</h3><p>原作者设定为 1930 年代上海女性。可在杭州民国风格的茶室、咖啡馆或照相馆内试摆；放置时另配座椅，调准坐面与鞋跟高度。建议用于风格化中景。</p></div><div><h3>姿态与动作</h3><p>模型带蒙皮、指骨和面部形变。随附片段 W4 的关键帧均在第 0 秒，用于还原扶镜坐姿。行走、起身等连续动作需要另行制作。</p></div></div>
+<div class="actions"><a class="primary" href="media/shanghai-817f7cde.glb" download>下载 GLB · 5.45 MiB</a><button data-view="lady">旋转查看模型</button><button data-copy>复制 Three.js 调用</button><a href="attribution.txt" download>下载署名</a></div>
+<p class="status" aria-live="polite" id="message"></p>
+<div class="viewer" id="lady-view" hidden><canvas aria-label="可旋转的女角模型"></canvas></div>
+<details><summary>查看调用代码</summary><p>在安装了 Three.js 的项目中，把已创建的场景传给此函数。</p><pre><code id="example"></code></pre></details>
+<p class="credit"><em>Shang Hai Style Lady in glasses</em>，aribb。本站沿用分发版 GLB，本页两张图片由该文件重新布光渲染。复用请保留作者、来源和许可，注明自己的修改。<a href="https://sketchfab.com/3d-models/shang-hai-style-lady-in-glasses-2e4260a3cdd5402f954ed2d932536e7d">作者原作</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://assets.keeno.dev/asset/2e4260a3cdd5402f954ed2d932536e7d">分发记录</a></p>
+</section>
+<section aria-labelledby="zhou"><div class="role"><div><span>汉服 · 角色造型参考</span><h2 id="zhou">周黎輝</h2></div><a href="https://sketchfab.com/a5533809">三维作者 Puzzle ↗</a></div>
+<div class="reference"><figure><a href="https://sketchfab.com/3d-models/zhou-lihui-handsome-man-in-hanfu-7d9cf13e036e45a09cc97e49f12a3f0b"><img src="https://media.sketchfab.com/models/7d9cf13e036e45a09cc97e49f12a3f0b/thumbnails/5ff45bae3bea4837bcf750e1c27ffc68/1a443c6f9e374eb087d5831d4b695cc7.jpeg" width="720" height="405" alt="周黎輝的汉服全身造型，Puzzle 发布的官方作品封面"></a><figcaption>Puzzle 的作品封面 · 设计来自郇淵</figcaption></figure><div><h3>郇淵设计，Puzzle 建模</h3><p>原作以周黎輝的角色设定制作服饰与人物。为杭州古装叙事选角时，可从作者的交互视图放大观察面部、衣领与袖形。当前提供作者原作视图，本库尚未取得可复核的男角交付文件。</p>
+<div class="actions"><button class="primary" data-view="zhou">在本页打开作者 3D 视图</button><a href="https://sketchfab.com/3d-models/zhou-lihui-handsome-man-in-hanfu-7d9cf13e036e45a09cc97e49f12a3f0b">到作者作品页查看 ↗</a></div>
+<p class="credit"><em>Zhou Lihui Handsome man in Hanfu</em> · 原画角色设计 郇淵 · 三维模型 Puzzle · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></div></div>
+<div class="viewer" id="zhou-view" hidden></div></section>
+<section class="research"><h2>近看人物时看什么</h2><p>Unity Demo Team 的数字人眼球实现把角膜、虹膜和眼睑遮蔽分开控制。可转到侧光下看眼球和上下眼睑的交界，再检查发际线与手指边缘。<a href="https://github.com/Unity-Technologies/com.unity.demoteam.digital-human/blob/8d61864050277f2c4574df7b31beb70093a8c263/Runtime/EyeRenderer.cs">查看眼球着色实现 ↗</a></p>
+<p>MakeHuman 的 MPFB2 从成形的人体网格加载骨架、眼睛与衣物。挑选需要活动的角色时，除了静帧，还要检验抬臂和屈肘时肩颈、袖笼和手腕的衔接。<a href="https://github.com/makehumancommunity/mpfb2/blob/d9648f3257a0b9712281d466245f30d656250154/src/mpfb/services/humanservice.py">查看角色装配源码 ↗</a></p></section>
+</main><footer><a href="../#library">返回素材图鉴 ↑</a></footer><script type="module" src="casting.js"></script></body></html>

@@ -1,0 +1,7 @@
+Shang Hai Style Lady in glasses — aribb
+Author: https://sketchfab.com/RiceBeBe
+Original work: https://sketchfab.com/3d-models/shang-hai-style-lady-in-glasses-2e4260a3cdd5402f954ed2d932536e7d
+License: Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Distributed GLB record: https://assets.keeno.dev/asset/2e4260a3cdd5402f954ed2d932536e7d
+GLB SHA-256: 817f7cde0697ed2404b35b8433eb445f0c71e94b542aa6af8f63156eb38b2d80
+The distributed GLB was copied without modification. Model photographs on this page were rendered from this GLB by 代码生成世界. The seated pose uses frame 0 of W4.
