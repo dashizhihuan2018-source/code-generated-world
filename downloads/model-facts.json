@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "285900ca7b33064a3f05cd641bccc223374ecd87ca74430e4bffdcffdb53aaa9",
+  "catalog_sha256": "775b6b935e7e9f10fc6817a0caf33f890d5bd1b9aa0be86829ed5f01d687ea8e",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "b6fe4dbf243106ca6cd75cb6c3e74394714a95a8dd521543a4c5a45d87c9796f",
@@ -40297,6 +40297,16 @@
         ]
       ],
       "maxTextureEdge": 2048
+    },
+    "weather-survey-hz-infa-20210725": {
+      "sha256": "12574a04284712ab3bd05f2f70023af72a6aae59e193ba416a8856c3e583f7a7",
+      "bytes": 110243,
+      "format": "VDB"
+    },
+    "weather-survey-hz-winter-20240122": {
+      "sha256": "8d67e0a1876c1db7dd4519c047d77d2b989f20a8409a935622b1c595ea625153",
+      "bytes": 76395,
+      "format": "VDB"
     }
   }
 }

@@ -32782,5 +32782,175 @@
       "id": "water-v4-hz-canal-bank-passing-wake"
     },
     "number": "ST0101"
+  },
+  {
+    "id": "weather-survey-hz-infa-20210725",
+    "name": "台风烟花 · 杭州湾雨水场",
+    "category": "weather",
+    "description": "2021-07-25 18:00 UTC，台风在杭州湾活动时的雨水混合比分布。",
+    "structure": "杭州湾雨水混合比在平面上形成环绕台风的弧带，主要雨带外有零散雨区。杭州附近格点峰值为0.479 g/kg。采自19个独立气压面及对应位势高度，按真实每柱高度转为250米垂直坐标；原生经纬网格为0.25°，雨或雪混合比以g/kg保存。",
+    "origin": "derived",
+    "author": "NOAA/NCEP GFS",
+    "license": "NOAA open data (U.S. Government work)",
+    "licenseUrl": "https://registry.opendata.aws/noaa-gfs-bdp-pds/",
+    "city": "杭州",
+    "scene": "杭州湾与浙江东北部",
+    "season": "夏季",
+    "localSource": "https://z.hangzhou.com.cn/2021/202107tfyh/content/content_8016640.htm",
+    "localNote": "2021-07-26 02:00 北京时间。天气系统的区域航拍与科学剖面，水平网格约24至28千米。",
+    "dimensionsMeters": [
+      867653.5,
+      750141.0,
+      7750.0
+    ],
+    "viewRange": "天气系统的区域航拍与科学剖面，水平网格约24至28千米。",
+    "attribution": "NOAA/NCEP GFS, U.S. government weather data. Derived dataset and new plots by code-generated-world. No affiliation or endorsement by NOAA.",
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20210725/18/atmos/gfs.t18z.pgrb2.0p25.f000",
+    "hash": "12574a04284712ab3bd05f2f70023af72a6aae59e193ba416a8856c3e583f7a7",
+    "format": "VDB",
+    "bytes": 110243,
+    "review": "区域天气体积",
+    "viewNote": "2021-07-25 18 UTC 烟花个例。原19层雨水场在平面呈弧带环绕，斜视能区分主要高值弧与外围碎雨区；杭州格点峰值0.479 g/kg。可用于台风系统尺度展示。",
+    "preview": "media/weather-survey-hz-infa-20210725-12574a04284712ab-full-9cf58987.webp",
+    "detail": "media/weather-survey-hz-infa-20210725-12574a04284712ab-detail-2de9190d.webp",
+    "volume": {
+      "file": "media/density/weather-survey-hz-infa-20210725-12574a04284712ab.gz",
+      "shape": [
+        36,
+        31,
+        27
+      ],
+      "extent": [
+        1.0,
+        0.008932136755339161,
+        0.8645628384241127
+      ]
+    },
+    "survey": {
+      "method": "operational-analysis",
+      "producer": "NOAA/NCEP GFS",
+      "time": "2021-07-26 02:00 北京时间",
+      "site": "杭州湾与浙江东北部",
+      "source": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20210725/18/atmos/gfs.t18z.pgrb2.0p25.f000",
+      "context": "https://z.hangzhou.com.cn/2021/202107tfyh/content/content_8016640.htm",
+      "scalarGrid": "rain_mixing_ratio_g_kg",
+      "unit": "g/kg",
+      "bounds": [
+        115.5,
+        124.5,
+        26.5,
+        33.5
+      ],
+      "nativeVerticalLevels": 19,
+      "nativeHorizontal": "0.25 degree pressure analysis",
+      "inputs": "hz-infa-20210725.npz",
+      "inputSHA256": "51f19ee50f619d624ba0234f4b106309673ab818e401ed3db931587f60c59add",
+      "sourceParameters": "hz-infa-20210725.json",
+      "grid": "rain_mixing_ratio_g_kg",
+      "sourceLevels": 19,
+      "physicalRange": [
+        0.0030006696470081806,
+        1.884236454963684
+      ],
+      "voxelSpacingMeters": [
+        24101.486987320928,
+        27783.0,
+        250.0
+      ]
+    },
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/cae641932c96c4b43831ff7451676cd93e000bd9/weather-survey-hz-infa-20210725-12574a04284712ab.vdb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/cae641932c96c4b43831ff7451676cd93e000bd9/source-weather-52a3c9d1f0f0ea203db3.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/cae641932c96c4b43831ff7451676cd93e000bd9/source-weather-52a3c9d1f0f0ea203db3.zip",
+      "sha256": "52a3c9d1f0f0ea203db3dd4e5be07866e17cda9c8692bde6851cfbeb0a47351f",
+      "entry": "build_one.py",
+      "id": "weather-survey-hz-infa-20210725"
+    },
+    "number": "TQ0078"
+  },
+  {
+    "id": "weather-survey-hz-winter-20240122",
+    "name": "杭州初雪寒潮 · 高空雪水场",
+    "category": "weather",
+    "description": "2024-01-21 18:00 UTC，杭州当年初雪发生日清晨，雪混合比随高度变化。",
+    "structure": "北纬30.25°剖面上的雪水场呈断续高空带。东经120.25°附近格点在1.75至5.50千米高度有信号，峰值为0.0924 g/kg。采自19个独立气压面及对应位势高度，按真实每柱高度转为250米垂直坐标；原生经纬网格为0.25°，雨或雪混合比以g/kg保存。",
+    "origin": "derived",
+    "author": "NOAA/NCEP GFS",
+    "license": "NOAA open data (U.S. Government work)",
+    "licenseUrl": "https://registry.opendata.aws/noaa-gfs-bdp-pds/",
+    "city": "杭州",
+    "scene": "杭州及浙中北冬季锋区",
+    "season": "冬季",
+    "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2024-01/23/content_8678644.htm",
+    "localNote": "2024-01-22 02:00 北京时间。天气系统的区域航拍与科学剖面，水平网格约24至28千米。",
+    "dimensionsMeters": [
+      891755.0,
+      639009.0,
+      7750.0
+    ],
+    "viewRange": "天气系统的区域航拍与科学剖面，水平网格约24至28千米。",
+    "attribution": "NOAA/NCEP GFS, U.S. government weather data. Derived dataset and new plots by code-generated-world. No affiliation or endorsement by NOAA.",
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20240121/18/atmos/gfs.t18z.pgrb2.0p25.f000",
+    "hash": "8d67e0a1876c1db7dd4519c047d77d2b989f20a8409a935622b1c595ea625153",
+    "format": "VDB",
+    "bytes": 76395,
+    "review": "区域天气体积",
+    "viewNote": "北京时间2024-01-22 02时。19层雪混合比的30.25°N剖面显示断续高空带；120.25°E城区附近格点1.75至5.50千米有信号，峰值0.0924 g/kg。适合浙北高空雪水剖面，地面积雪需另有观测。",
+    "preview": "media/weather-survey-hz-winter-20240122-8d67e0a1876c1db7-full-710cebec.webp",
+    "detail": "media/weather-survey-hz-winter-20240122-8d67e0a1876c1db7-detail-c853fdd7.webp",
+    "volume": {
+      "file": "media/density/weather-survey-hz-winter-20240122-8d67e0a1876c1db7.gz",
+      "shape": [
+        37,
+        31,
+        23
+      ],
+      "extent": [
+        1.0,
+        0.008690727653843508,
+        0.7165746048199854
+      ]
+    },
+    "survey": {
+      "method": "operational-analysis",
+      "producer": "NOAA/NCEP GFS",
+      "time": "2024-01-22 02:00 北京时间",
+      "site": "杭州及浙中北冬季锋区",
+      "source": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20240121/18/atmos/gfs.t18z.pgrb2.0p25.f000",
+      "context": "https://hznews.hangzhou.com.cn/chengshi/content/2024-01/23/content_8678644.htm",
+      "scalarGrid": "snow_mixing_ratio_g_kg",
+      "unit": "g/kg",
+      "bounds": [
+        115.5,
+        124.5,
+        26.5,
+        33.5
+      ],
+      "nativeVerticalLevels": 19,
+      "nativeHorizontal": "0.25 degree pressure analysis",
+      "inputs": "hz-winter-20240122.npz",
+      "inputSHA256": "451c4b9dc6a7685c48468c1a67ee701e36822f6a8105b46f9df1d739de2ba210",
+      "sourceParameters": "hz-winter-20240122.json",
+      "grid": "snow_mixing_ratio_g_kg",
+      "sourceLevels": 19,
+      "physicalRange": [
+        0.0030005862936377525,
+        0.5638501048088074
+      ],
+      "voxelSpacingMeters": [
+        24101.486987320928,
+        27783.0,
+        250.0
+      ]
+    },
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/cae641932c96c4b43831ff7451676cd93e000bd9/weather-survey-hz-winter-20240122-8d67e0a1876c1db7.vdb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/cae641932c96c4b43831ff7451676cd93e000bd9/source-weather-f72daf7eab2bbd581806.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/cae641932c96c4b43831ff7451676cd93e000bd9/source-weather-f72daf7eab2bbd581806.zip",
+      "sha256": "f72daf7eab2bbd581806f1b9fd19267550cfe9adcd4485fd29d67401dbff0eb0",
+      "entry": "build_one.py",
+      "id": "weather-survey-hz-winter-20240122"
+    },
+    "number": "TQ0079"
   }
 ]

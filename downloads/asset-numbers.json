@@ -828,6 +828,8 @@
     "trees-v4-hz-glossy-privet": "SM0058",
     "vehicles-proc-hz-neighbourhood-stroller": "CL0109",
     "water-v4-hz-fenshui-riffle-pool": "ST0100",
-    "water-v4-hz-canal-bank-passing-wake": "ST0101"
+    "water-v4-hz-canal-bank-passing-wake": "ST0101",
+    "weather-survey-hz-infa-20210725": "TQ0078",
+    "weather-survey-hz-winter-20240122": "TQ0079"
   }
 }
