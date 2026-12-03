@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "71786841ce1946bc412ff48b92ce521790de076146db319ba612062faa21f32a",
+  "catalog_sha256": "285900ca7b33064a3f05cd641bccc223374ecd87ca74430e4bffdcffdb53aaa9",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "b6fe4dbf243106ca6cd75cb6c3e74394714a95a8dd521543a4c5a45d87c9796f",
@@ -40101,6 +40101,202 @@
         ]
       ],
       "maxTextureEdge": 1024
+    },
+    "trees-v4-hz-glossy-privet": {
+      "sha256": "b489c0133ad33681f79d8f4e0e3a0def9bcbc1dc72f68e0b25ed0d7ec5c7bb89",
+      "bytes": 52401976,
+      "format": "GLB",
+      "sceneTriangles": 1520212,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 1520212,
+      "meshes": 1,
+      "primitives": 18,
+      "materials": 5,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "maxTextureEdge": 768
+    },
+    "vehicles-proc-hz-neighbourhood-stroller": {
+      "sha256": "53dacf329efbde4969e9ed5ddecacd56f93cf374d3ae275894616bc3b12a9f14",
+      "bytes": 1648048,
+      "format": "GLB",
+      "sceneTriangles": 49516,
+      "sceneMeshInstances": 50,
+      "trianglesAllMeshes": 49516,
+      "meshes": 50,
+      "primitives": 50,
+      "materials": 14,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "maxTextureEdge": 256
+    },
+    "water-v4-hz-fenshui-riffle-pool": {
+      "sha256": "f46679a4e300477ad8759ed84a0870c022fda47e77ab36cf07f2375e742927f1",
+      "bytes": 32187552,
+      "format": "GLB",
+      "sceneTriangles": 296498,
+      "sceneMeshInstances": 6,
+      "trianglesAllMeshes": 296498,
+      "meshes": 6,
+      "primitives": 6,
+      "materials": 5,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat",
+        "KHR_materials_volume",
+        "KHR_materials_transmission"
+      ],
+      "embeddedImages": 7,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-canal-bank-passing-wake": {
+      "sha256": "61fbc7a15b14341bf5d25c8ed26b34f7a9521c16bcd1b10a530a001338eb20db",
+      "bytes": 44070616,
+      "format": "GLB",
+      "sceneTriangles": 465172,
+      "sceneMeshInstances": 11,
+      "trianglesAllMeshes": 465172,
+      "meshes": 11,
+      "primitives": 11,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 13,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
     }
   }
 }

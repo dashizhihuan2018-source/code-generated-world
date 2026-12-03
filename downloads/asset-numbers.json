@@ -824,6 +824,10 @@
     "roads-v4-hz-escape-chute": "DL0137",
     "roads-v4-hz-gabion-apron": "DL0138",
     "roads-v4-hz-scale-bond": "DL0139",
-    "roads-v4-hz-spine-transfer": "DL0140"
+    "roads-v4-hz-spine-transfer": "DL0140",
+    "trees-v4-hz-glossy-privet": "SM0058",
+    "vehicles-proc-hz-neighbourhood-stroller": "CL0109",
+    "water-v4-hz-fenshui-riffle-pool": "ST0100",
+    "water-v4-hz-canal-bank-passing-wake": "ST0101"
   }
 }
