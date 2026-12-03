@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "fa388713d7f311b674bd3a28f2dfc5ba89d38353effcb7394a483acf2cb15d13",
+  "catalog_sha256": "d32eed9a9da2a2c6e25fa846702de33a6cc822665fdd96776646540121d88ba2",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -15457,8 +15457,8 @@
       "maxTextureEdge": 2048
     },
     "props-v4-chinese-cabinet": {
-      "sha256": "cd251c9d93b6b60fabe154ae7a882d208873724639a63a278d89fc4bdb9efd35",
-      "bytes": 7416580,
+      "sha256": "ae40a736e922fb7cf17c5740544aa6aaca9e6b10754c61ef6319e9ac43f794b5",
+      "bytes": 7418104,
       "format": "GLB",
       "sceneTriangles": 15668,
       "sceneMeshInstances": 5,
@@ -15466,7 +15466,7 @@
       "meshes": 5,
       "primitives": 5,
       "materials": 1,
-      "animations": 0,
+      "animations": 4,
       "skins": 0,
       "extensions": [],
       "embeddedImages": 3,
@@ -15577,14 +15577,14 @@
       "maxTextureEdge": 2048
     },
     "props-v4-chinese-tea-table": {
-      "sha256": "4d285c4d16a08ef63207d161a25512e9f25a7b2099396bbebcb17bf38d562284",
-      "bytes": 6060948,
+      "sha256": "98383578ad5c6f7e0afee800bb3d1669e6c69f4dd213a36b56fb1da588a118d0",
+      "bytes": 6074104,
       "format": "GLB",
       "sceneTriangles": 2508,
-      "sceneMeshInstances": 1,
+      "sceneMeshInstances": 17,
       "trianglesAllMeshes": 2508,
-      "meshes": 1,
-      "primitives": 1,
+      "meshes": 17,
+      "primitives": 17,
       "materials": 1,
       "animations": 0,
       "skins": 0,

@@ -1,15 +1,17 @@
 # 传统对门木柜
 
-门扇、柜体和抬高的底脚构成直立储物柜。
+两扇门保留独立铰轴，上方双抽沿柜深方向滑移，四段开合动画可单独调用。
 
 - 素材 ID `props-v4-chinese-cabinet`
 - 作者或数据提供方　Kirill Sannikov
 - 使用许可　[CC0-1.0](https://polyhaven.com/license)
 - [原作或数据记录](https://polyhaven.com/a/chinese_cabinet)
-- 署名　Kirill Sannikov / Poly Haven
-- 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
-- SHA-256　`cd251c9d93b6b60fabe154ae7a882d208873724639a63a278d89fc4bdb9efd35`
+- 署名　Kirill Sannikov / Poly Haven，CC0-1.0。代码生成世界完成门抽开合动画与展示装配。
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`ae40a736e922fb7cf17c5740544aa6aaca9e6b10754c61ef6319e9ac43f794b5`
 
 [分类制作记录](../guide/props.md)
 
-近景复核　柜门、双抽和上部搁架层次明确，近看铜环与卷纹格板都和木框分开。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6644bcbda546c164ad41114cffe997cb379c02ef/source-props-2cbf173c81a383baf64b.zip)
+
+推荐近景复核　抽屉和柜门半开，能看到侧壁厚度与柜体间隙；环形拉手、门面木纹及上架透雕在斜近图中可分辨。
