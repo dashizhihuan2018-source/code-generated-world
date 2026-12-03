@@ -779,6 +779,8 @@
     "buildings-v4-hz-gongchen-customs-arcade": "JZ0086",
     "buildings-v4-hz-qiushi-academy-porch": "JZ0087",
     "roads-v4-hz-gate-passage": "DL0114",
-    "roads-v4-hz-piled-approach": "DL0115"
+    "roads-v4-hz-piled-approach": "DL0115",
+    "props-v4-birding-binoculars": "PJ0115",
+    "props-v4-workshop-drill-press": "PJ0116"
   }
 }

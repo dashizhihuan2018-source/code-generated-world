@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "6b6aea8a9eb8c418e7569e2c577b826ed7c653864800b943cb76c5ab288e2c25",
+  "catalog_sha256": "6ab17a3ee984bf630e2d839d2185e14f7edaf1fcd8c27d863cb8260a63b1dfae",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -37326,6 +37326,66 @@
         ]
       ],
       "maxTextureEdge": 1024
+    },
+    "props-v4-birding-binoculars": {
+      "sha256": "7d95ea18ade6524a2c915d724daffb862211dfa322625a5e7522f23cda7a2dbf",
+      "bytes": 5434644,
+      "format": "GLB",
+      "sceneTriangles": 19248,
+      "sceneMeshInstances": 4,
+      "trianglesAllMeshes": 19248,
+      "meshes": 4,
+      "primitives": 6,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-workshop-drill-press": {
+      "sha256": "0c0a387750f3cc525fba6f59d8efa20facc3cb7795694d55952fa93101c6761c",
+      "bytes": 6700808,
+      "format": "GLB",
+      "sceneTriangles": 21842,
+      "sceneMeshInstances": 2,
+      "trianglesAllMeshes": 21842,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
     }
   }
 }

@@ -57,6 +57,12 @@ CREATE TABLE texture_size (
 );
 CREATE INDEX by_category_review ON asset(category, review);
 CREATE INDEX by_scene ON asset(city, scene);
+CREATE VIEW hangzhou_rebuildable AS
+    SELECT asset.number, asset.id, asset.name, asset.category, asset.scene, asset.file,
+           generator.archive, generator.sha256 AS source_sha256
+    FROM asset JOIN generator ON generator.asset_id=asset.id
+    WHERE asset.city='杭州' AND asset.review='推荐近景'
+      AND coalesce(json_extract(asset.record_json,'$.structureReview.countsIndependently'),1)=1;
 CREATE VIEW inventory AS SELECT category.id AS category, category.name,
     count(asset.id) AS total,
     count(CASE WHEN asset.review='推荐近景' THEN 1 END) AS close_up,

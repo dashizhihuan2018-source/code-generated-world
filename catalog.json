@@ -30227,7 +30227,25 @@
       "entry": "build_one.py",
       "id": "trees-v4-hz-horned-holly"
     },
-    "number": "SM0055"
+    "number": "SM0055",
+    "streetLOD": {
+      "levels": [
+        {
+          "lod": 0,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a4bb51a04466a673afaa584a95786a48607210d8/trees-v4-hz-horned-holly-2295eaadd97e293e.glb",
+          "hash": "2295eaadd97e293ecf359d624868163622a32f1a2cf32cb6d616b3c68d5840d0",
+          "bytes": 19997900,
+          "drawnTriangles": 533736
+        },
+        {
+          "lod": 1,
+          "file": "lod/trees/horned-holly/models/street-46ad76a30de91c3b3c46.glb",
+          "hash": "46ad76a30de91c3b3c4636ba049842cca2dc0a30d19c0db4cf063f5450e7e110",
+          "bytes": 2006440,
+          "drawnTriangles": 39060
+        }
+      ]
+    }
   },
   {
     "id": "buildings-v4-hz-gongchen-customs-arcade",
@@ -30382,5 +30400,105 @@
       "id": "roads-v4-hz-piled-approach"
     },
     "number": "DL0115"
+  },
+  {
+    "id": "props-v4-birding-binoculars",
+    "name": "湿地观鸟双筒望远镜",
+    "category": "props",
+    "description": "可单独取用双筒光学组件或连背带布置在导赏桌。 近摄对准双镜筒、中央调焦轮与蒙皮纹理。",
+    "structure": "双镜筒通过中央铰桥连接，目镜与物镜分列两端，卷曲背带独立成件。",
+    "origin": "derived",
+    "author": "Derek Wight",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西溪湿地莲花滩观鸟科普小径",
+    "season": "四季",
+    "localSource": "https://zj.people.com.cn/n2/2024/0601/c370990-40865214.html",
+    "localNote": "现场活动报道记载西溪导师向青少年讲解并发放双筒望远镜。此模型供西溪同类导赏活动布景。 杭州资料提供使用场景，几何与贴图来自 Poly Haven。",
+    "use": "可单独取用双筒光学组件或连背带布置在导赏桌。",
+    "subtype": "街景配景",
+    "attribution": "Derek Wight / Poly Haven, CC0-1.0。代码生成世界整理放置原点、切线和单体 GLB，打包代码 MIT。",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/binoculars"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://zj.people.com.cn/n2/2024/0601/c370990-40865214.html"
+      }
+    ],
+    "maxTexture": 2048,
+    "url": "https://polyhaven.com/a/binoculars",
+    "hash": "7d95ea18ade6524a2c915d724daffb862211dfa322625a5e7522f23cda7a2dbf",
+    "format": "GLB",
+    "bytes": 5434644,
+    "review": "推荐近景",
+    "viewNote": "双筒之间的调距铰链、中心轴端和镜筒包皮颗粒在斜视中清晰，配带从镜身后方穿出。适合手持器具近景，当前镜头不用于说明内部光路。",
+    "preview": "media/props-v4-birding-binoculars-7d95ea18ade6524a-full-d1d8035a.webp",
+    "detail": "media/props-v4-birding-binoculars-7d95ea18ade6524a-detail-4c239e71.webp",
+    "triangles": 19248,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5a5aedeeba3634302670b9aa7e728076287f23f6/props-v4-birding-binoculars-7d95ea18ade6524a.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5a5aedeeba3634302670b9aa7e728076287f23f6/source-props-ebf70d486e31a0ad5c91.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5a5aedeeba3634302670b9aa7e728076287f23f6/source-props-ebf70d486e31a0ad5c91.zip",
+      "sha256": "ebf70d486e31a0ad5c91710d47ecee4a60f885f6ef13cc0b01c47dd9fae9c3e7",
+      "entry": "build_one.py",
+      "id": "props-v4-birding-binoculars"
+    },
+    "number": "PJ0115"
+  },
+  {
+    "id": "props-v4-workshop-drill-press",
+    "name": "老工坊立柱台式钻床",
+    "category": "props",
+    "description": "可将钻床安放在维修台或工业展示工位，单独选择电源线。 近摄记录主轴夹头、铸件漆层和工作台。",
+    "structure": "铸座和立柱托起机头，工作台位于主轴正下方，进给手柄从头部侧面伸出，电源线为独立节点。",
+    "origin": "derived",
+    "author": "Harsh Vardhan Singh",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "杭州拱墅机加工老厂展示工位",
+    "season": "四季",
+    "localSource": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/3017714de2624a0cb915dcc323c6cfd7.pdf#page=89",
+    "localNote": "香积寺路西延工程环评记载杭州西湖台钻厂及其金属机械加工工艺。此件用来布置同类工位，原模型号与本地厂牌无对应记录。 杭州资料提供使用场景，几何与贴图来自 Poly Haven。",
+    "use": "可将钻床安放在维修台或工业展示工位，单独选择电源线。",
+    "subtype": "街景配景",
+    "attribution": "Harsh Vardhan Singh / Poly Haven, CC0-1.0。代码生成世界整理放置原点、切线和单体 GLB，打包代码 MIT。",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/old_drill_press"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/3017714de2624a0cb915dcc323c6cfd7.pdf#page=89"
+      }
+    ],
+    "maxTexture": 2048,
+    "url": "https://polyhaven.com/a/old_drill_press",
+    "hash": "0c0a387750f3cc525fba6f59d8efa20facc3cb7795694d55952fa93101c6761c",
+    "format": "GLB",
+    "bytes": 6700808,
+    "review": "推荐近景",
+    "viewNote": "近摄可从进给手柄追到主轴夹头，立柱、开槽工作台与升降曲柄各自可辨，漆层磨损集中在棱边。适合车间同类工位。",
+    "preview": "media/props-v4-workshop-drill-press-0c0a387750f3cc52-full-4a2d87b0.webp",
+    "detail": "media/props-v4-workshop-drill-press-0c0a387750f3cc52-detail-0997384e.webp",
+    "triangles": 21842,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5a5aedeeba3634302670b9aa7e728076287f23f6/props-v4-workshop-drill-press-0c0a387750f3cc52.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5a5aedeeba3634302670b9aa7e728076287f23f6/source-props-698d82a4a263f103a6fe.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5a5aedeeba3634302670b9aa7e728076287f23f6/source-props-698d82a4a263f103a6fe.zip",
+      "sha256": "698d82a4a263f103a6fe66d445983a49d092d516157d3d28aea4a0a67a9f83ac",
+      "entry": "build_one.py",
+      "id": "props-v4-workshop-drill-press"
+    },
+    "number": "PJ0116"
   }
 ]

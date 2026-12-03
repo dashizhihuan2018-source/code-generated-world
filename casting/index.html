@@ -27,6 +27,13 @@
 <div class="actions"><button class="primary" data-view="zhou">在本页打开作者 3D 视图</button><a href="https://sketchfab.com/3d-models/zhou-lihui-handsome-man-in-hanfu-7d9cf13e036e45a09cc97e49f12a3f0b">到作者作品页查看 ↗</a></div>
 <p class="credit"><em>Zhou Lihui Handsome man in Hanfu</em> · 原画角色设计 郇淵 · 三维模型 Puzzle · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></div></div>
 <div class="viewer" id="zhou-view" hidden></div></section>
+<section class="research" id="local-recipes"><h2>在本机重建杭州人物</h2>
+<p>这三位虚构成年角色用于当代杭州街拍试镜。配方输出静态 GLB，需在 Mac 上安装 Python 3.12 及压缩包中列出的依赖。</p>
+<ul><li><strong>林蓉</strong> · 短发、条纹衬衫。从装有 MetaHuman Creator Core Data 的 UE 5.8 空工程生成。首次运行需取得 Shopify 的鞋模型，配方会校验文件。</li>
+<li><strong>乔语</strong> · 低马尾、背带工装。从装有同一套 Core Data 的 UE 5.8 空工程生成。</li>
+<li><strong>陆川</strong> · 牛仔夹克、步行姿态。需要原 Kelvin 工程导出的头身、毛发、服装和指定动作数据，各文件指纹见包内清单。</li></ul>
+<p>解压后按 README 安装环境并选择角色。已在制作机上完成五次重建，成品与各自送审文件逐字节一致；两次从空工程构建使用了已有的本机派生数据缓存。</p>
+<p><a href="./recipes/hangzhou-local-cast-f6bb9359a546.zip" download>下载三人本机重建配方 ↧</a>　<a href="./recipes/hangzhou-local-inputs.md">查看自备输入、来源与署名 ↗</a></p></section>
 <section class="research" id="lin-rong"><h2>林蓉 · 杭州服装企划</h2><p>31 岁的虚构中国女性，按当代杭州街拍设定制作。这里提供本地试镜配方。Mac 需预装 Unreal Engine 5.8、MetaHuman Creator Core Data、Python 3.11 或以上及 uv。解压后运行 <code>python3 build.py</code>，可在自己的工作目录生成角色 GLB。</p><p>配方含 MIT 脚本及 MakeHuman 的 CC0 衣服、长发和眉毛。鞋由构建程序下载，作者为 Shopify，许可为 CC BY 4.0。角色母本和皮肤从本机已获许可的 Epic 安装读取。换空缓存重新烘焙，部分脸部纹理的文件指纹可能不同。</p><p><a href="./recipes/lin-rong-4fb73ff7.zip" download>下载林蓉本机构建配方 ↧</a>　<a href="https://www.metahuman.com/license">MetaHuman 使用条款 ↗</a></p></section>
 <section class="research"><h2>近看人物时看什么</h2><p>Unity Demo Team 的数字人眼球实现把角膜、虹膜和眼睑遮蔽分开控制。可转到侧光下看眼球和上下眼睑的交界，再检查发际线与手指边缘。<a href="https://github.com/Unity-Technologies/com.unity.demoteam.digital-human/blob/8d61864050277f2c4574df7b31beb70093a8c263/Runtime/EyeRenderer.cs">查看眼球着色实现 ↗</a></p>
 <p>MakeHuman 的 MPFB2 从成形的人体网格加载骨架、眼睛与衣物。挑选需要活动的角色时，除了静帧，还要检验抬臂和屈肘时肩颈、袖笼和手腕的衔接。<a href="https://github.com/makehumancommunity/mpfb2/blob/d9648f3257a0b9712281d466245f30d656250154/src/mpfb/services/humanservice.py">查看角色装配源码 ↗</a></p></section>

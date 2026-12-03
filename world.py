@@ -59,64 +59,149 @@ def checksum(path):
     return digest.hexdigest()
 
 
-def fetch(asset_id, out="world-assets", catalog_url=CATALOG):
-    asset = lookup(asset_id, catalog_url)
+LOD_NAMES = ("detail", "street", "far")
+# Public recipe commit used to build the four baked tree pairs in the catalogue.
+BAKED_ASSET_REVISION = "262d768f3e3b8aee6b92190668bc8104e713b1a4"
+BAKE_SOURCE = ("https://raw.githubusercontent.com/dashizhihuan2018-source/"
+               "code-generated-world/25ce7c6d82c9faac5ff6f5198df250076a3c8d0c/lod/trees/source/")
+BAKE_HASHES = {
+    "build_lod.py": "c5be1f3b0257d625425bc0d452e06336533260a95259d6ecf39b1cdef224d35e",
+    "requirements.txt": "5e87809a3c09149455f93e7db3108a6e363840c775a249ac4e7c6e69d6feb7c5",
+}
+
+
+def select_level(asset, lod):
+    if lod not in LOD_NAMES:
+        raise ValueError(f"未知模型精度 {lod}，可选 detail、street、far")
+    if lod == "detail":
+        return asset
+    levels = asset.get("streetLOD", {}).get("levels", [])
+    level = next((entry for entry in levels if entry["lod"] == LOD_NAMES.index(lod)), None)
+    if not level:
+        available = ["detail"] + [name for idx, name in enumerate(LOD_NAMES[1:], 1)
+                                  if any(entry["lod"] == idx for entry in levels)]
+        raise ValueError(f"{asset.get('number') or asset['id']} 没有 {lod} 档，可用档位为 {', '.join(available)}")
+    selected = dict(asset, lod=lod, masterSHA256=asset["hash"], file=level["file"],
+                    hash=level["hash"], bytes=level["bytes"], drawnTriangles=level["drawnTriangles"])
+    for field in ("triangles", "imageCount", "extensions"):
+        selected.pop(field, None)  # These measurements describe the detail master.
+    return selected
+
+
+def model_name(asset, lod):
+    suffix = "" if lod == "detail" else "-" + lod
+    return asset["id"] + suffix + "." + asset["format"].lower()
+
+
+def download_verified(url, path, expected):
+    with request(url) as stream, path.open("wb") as writer:
+        shutil.copyfileobj(stream, writer)
+    if checksum(path) != expected:
+        raise ValueError(f"下载文件指纹不符 {path.name}")
+
+
+def bake_tree(master, selected, catalog_url, work, output):
+    for name, expected in BAKE_HASHES.items():
+        download_verified(urljoin(BAKE_SOURCE, name), work / name, expected)
+    original = work / "master.glb"
+    download_verified(urljoin(catalog_url, master["file"]), original, master["hash"])
+    requirements = work / "requirements.txt"
+    verify = ("import importlib.metadata as m,sys; "
+              "pkgs=(s.split('==') for s in open(sys.argv[1]).read().splitlines() if s.strip()); "
+              "sys.exit(not all(m.version(k)==v for k,v in pkgs))")
+    candidates = [sys.executable, shutil.which("python3.12")]
+    for exe in dict.fromkeys(x for x in candidates if x):
+        if subprocess.run([exe, "-c", verify, str(requirements)], capture_output=True).returncode == 0:
+            runner = [exe]
+            break
+    else:
+        if shutil.which("uv"):
+            runner = ["uv", "run", "--no-project", "--python", "3.12",
+                      "--with-requirements", str(requirements), "python"]
+        else:
+            # Keep recipe dependencies isolated from site-packages and Blender.
+            exe = shutil.which("python3.12")
+            if not exe:
+                raise RuntimeError("树冠精简配方需要 Python 3.12 或 uv，请安装其一后重试。")
+            environment = work / "venv"
+            subprocess.run([exe, "-m", "venv", str(environment)], check=True)
+            python = environment / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
+            subprocess.run([str(python), "-m", "pip", "install", "-r", str(requirements)], check=True)
+            runner = [str(python)]
+    subprocess.run([*runner, str(work / "build_lod.py"), str(original), str(output),
+                    "--level", str(LOD_NAMES.index(selected["lod"]))], cwd=work, check=True)
+
+
+def fetch(asset_id, out="world-assets", catalog_url=CATALOG, lod="detail"):
+    asset = select_level(lookup(asset_id, catalog_url), lod)
     root = Path(out)
     root.mkdir(parents=True, exist_ok=True)
-    target = root / (asset["id"] + "." + asset["format"].lower())
+    target = root / model_name(asset, lod)
     if not target.exists() or checksum(target)!=asset["hash"]:
         with tempfile.NamedTemporaryFile(dir=root,delete=False) as handle:
             temporary = Path(handle.name)
         try:
-            with request(urljoin(catalog_url,asset["file"])) as response, temporary.open("wb") as writer:
-                shutil.copyfileobj(response,writer)
-            if checksum(temporary)!=asset["hash"]:
-                raise ValueError("下载文件与清单哈希不一致")
+            download_verified(urljoin(catalog_url, asset["file"]), temporary, asset["hash"])
             temporary.replace(target)
         finally:
             temporary.unlink(missing_ok=True)
-    target.with_suffix(".json").write_text(json.dumps(asset,ensure_ascii=False,indent=2),encoding="utf-8")
+    with tempfile.NamedTemporaryFile(dir=root, mode="w", encoding="utf-8", delete=False) as sidecar:
+        json.dump(asset, sidecar, ensure_ascii=False, indent=2)
+    Path(sidecar.name).replace(target.with_suffix(".json"))
     return target
 
 
-def rebuild(asset_id, out="world-assets", catalog_url=CATALOG):
+def run_kit(recipe, catalog_url, work, output, lod):
+    archive = work / "source.zip"
+    with request(urljoin(catalog_url, recipe["archive"])) as stream, archive.open("wb") as writer:
+        shutil.copyfileobj(stream, writer)
+    if checksum(archive) != recipe["sha256"]:
+        raise ValueError("生成器源码与目录指纹不一致")
+    source = work / "source"
+    source.mkdir()
+    with zipfile.ZipFile(archive) as bundle:
+        for member in bundle.infolist():
+            full = (source / member.filename).resolve()
+            if source not in full.parents:
+                raise ValueError("源码包含无效路径")
+        bundle.extractall(source)
+    if (source / "package-lock.json").is_file() and (source / "package.json").is_file():
+        npm = shutil.which("npm")
+        if not npm:
+            raise RuntimeError("此源包需要 Node.js 和 npm，请安装后重试。")
+        subprocess.run([npm, "ci", "--ignore-scripts", "--no-audit", "--no-fund", "--prefer-offline"],
+                       cwd=source, check=True)
+    extra = [] if lod == "detail" else ["--lod", lod]
+    subprocess.run([sys.executable, str(source / "build_one.py"), recipe["id"], str(output), *extra],
+                   cwd=source, check=True)
+
+
+def rebuild(asset_id, out="world-assets", catalog_url=CATALOG, lod="detail"):
     """Run the versioned source recipe locally and write its output and attribution."""
-    asset = lookup(asset_id, catalog_url)
+    master = lookup(asset_id, catalog_url)
+    asset = select_level(master, lod)
+    use_bake = lod != "detail" and master.get("streetLOD", {}).get("revision") == BAKED_ASSET_REVISION
     recipe = asset.get("generator")
-    if not recipe:
+    if not recipe and not use_bake:
         raise ValueError("此素材没有独立重建入口，已有模型可用普通下载命令获取")
     root = Path(out).resolve()
     root.mkdir(parents=True, exist_ok=True)
-    target = root / (asset["id"] + "." + asset["format"].lower())
+    target = root / model_name(asset, lod)
     with tempfile.TemporaryDirectory(dir=root, prefix=".world-build-") as work:
         work = Path(work)
-        archive = work / "source.zip"
-        with request(urljoin(catalog_url, recipe["archive"])) as stream, archive.open("wb") as writer:
-            shutil.copyfileobj(stream, writer)
-        if checksum(archive) != recipe["sha256"]:
-            raise ValueError("生成器源码与目录指纹不一致")
-        source = work / "source"
-        source.mkdir()
-        with zipfile.ZipFile(archive) as bundle:
-            for member in bundle.infolist():
-                full = (source / member.filename).resolve()
-                if source not in full.parents:
-                    raise ValueError("源码包含无效路径")
-            bundle.extractall(source)
-        if (source / "package-lock.json").is_file() and (source / "package.json").is_file():
-            npm = shutil.which("npm")
-            if not npm:
-                raise RuntimeError("此源包需要 Node.js 和 npm，请安装后重试。")
-            subprocess.run([npm, "ci", "--ignore-scripts", "--no-audit", "--no-fund", "--prefer-offline"],
-                           cwd=source, check=True)
         output = work / target.name
-        subprocess.run([sys.executable, str(source / "build_one.py"), recipe["id"], str(output)],
-                       cwd=source, check=True)
+        if use_bake:
+            bake_tree(master, asset, catalog_url, work, output)
+        else:
+            run_kit(recipe, catalog_url, work, output, lod)
         with output.open("rb") as reader:
             magic = reader.read(4)
         if magic != {"GLB": b"glTF", "VDB": b" BDV"}[asset["format"]]:
             raise ValueError("生成器输出格式错误")
-        receipt = dict(asset, rebuiltSHA256=checksum(output))
+        rebuilt = checksum(output)
+        if lod != "detail" and rebuilt != asset["hash"]:
+            raise ValueError(f"{lod} 档重建指纹与目录不一致")
+        receipt = dict(asset, rebuiltSHA256=rebuilt)
         receipt_path = work / "receipt.json"
         receipt_path.write_text(json.dumps(receipt, ensure_ascii=False, indent=2), encoding="utf-8")
         output.replace(target)
@@ -124,9 +209,9 @@ def rebuild(asset_id, out="world-assets", catalog_url=CATALOG):
     return target
 
 
-def add_to_blender(asset_id, out="world-assets", catalog_url=CATALOG):
+def add_to_blender(asset_id, out="world-assets", catalog_url=CATALOG, lod="detail"):
     import bpy
-    path = fetch(asset_id,out,catalog_url).resolve()
+    path = fetch(asset_id, out, catalog_url, lod=lod).resolve()
     if path.suffix == ".vdb":
         bpy.ops.object.volume_import(filepath=str(path))
         obj = bpy.context.object
@@ -153,6 +238,10 @@ if __name__ == "__main__":
     parser.add_argument("--out",default="world-assets")
     parser.add_argument("--catalog",default=CATALOG)
     parser.add_argument("--rebuild", action="store_true", help="运行此素材附带的已校验重建配方")
+    parser.add_argument("--lod", choices=LOD_NAMES, default="detail", help="特写母本、街景或远景")
     options=parser.parse_args()
     operation = rebuild if options.rebuild else fetch
-    print(operation(options.id,options.out,options.catalog))
+    try:
+        print(operation(options.id, options.out, options.catalog, lod=options.lod))
+    except ValueError as exc:
+        parser.exit(2, f"{exc}\n")
