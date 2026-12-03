@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "5a6ed9efb952d704132001edd30b15bb75593ed703794cf391218d8cf294ec6d",
+  "catalog_sha256": "a9f01f39740a2fef3596c4b3c9300fe074faf16c8e322e24d3c04b2314f09150",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "b6fe4dbf243106ca6cd75cb6c3e74394714a95a8dd521543a4c5a45d87c9796f",
@@ -40448,6 +40448,36 @@
         ]
       ],
       "maxTextureEdge": 1024
+    },
+    "animals-v4-domestic-bengal-cat-davidos": {
+      "sha256": "668aa8d342999a8a89e1553c87a54eb8e7cacd42d1944d299f4835de1f3701a6",
+      "bytes": 6297604,
+      "format": "GLB",
+      "sceneTriangles": 16136,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 16136,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ]
+      ],
+      "maxTextureEdge": 4096
     }
   }
 }

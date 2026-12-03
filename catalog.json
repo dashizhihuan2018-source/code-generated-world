@@ -33189,5 +33189,42 @@
       "id": "animals-v4-domestic-sleeping-sphynx-abra"
     },
     "number": "DW0111"
+  },
+  {
+    "id": "animals-v4-domestic-bengal-cat-davidos",
+    "name": "孟加拉猫（卧毯）",
+    "category": "animals",
+    "description": "侧仰卧，腹部斑点、腿侧横纹与耳廓。原作标注孟加拉猫。卧姿腹斑、后腿横纹和收拢足趾可见，眼面贴近毯面；只用于带毯休息场景。",
+    "structure": "侧仰卧，腹部斑点、腿侧横纹与耳廓",
+    "origin": "derived",
+    "author": "Davidos",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州住宅地毯",
+    "season": "全年布景",
+    "localNote": "杭州住宅布景；未核实该品种在杭州的数量或排名。 模型个体产地未确认。",
+    "use": "家养布景",
+    "attribution": "Davidos — bengal-cat-davidos（CC BY 4.0）。动物组负责米制落地及交付。",
+    "url": "https://poly.cam/explore/capture/0858ec46-c681-4911-851b-1588bb612c47/Bengal%2BCat",
+    "hash": "668aa8d342999a8a89e1553c87a54eb8e7cacd42d1944d299f4835de1f3701a6",
+    "format": "GLB",
+    "bytes": 6297604,
+    "review": "推荐近景",
+    "viewNote": "仅推荐保留原毯的卧姿俯拍近景。鼻镜、闭眼、顺着耳根走的短毛和从腹斑转为腿纹的边界自然，前后肢能与躯干区分。露足的趾端偏软，猫与毯相接；足底特写及拆毯独立站姿不适用。",
+    "preview": "media/animals-v4-domestic-bengal-cat-davidos-668aa8d342999a8a-full-8ea5f6d4.webp",
+    "detail": "media/animals-v4-domestic-bengal-cat-davidos-668aa8d342999a8a-detail-196842eb.webp",
+    "triangles": 16136,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/99a18a515be0feb0b362e5fe7f697b8355438110/animals-v4-domestic-bengal-cat-davidos-668aa8d342999a8a.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/99a18a515be0feb0b362e5fe7f697b8355438110/source-animals-469201dbf16eac27eb18.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/99a18a515be0feb0b362e5fe7f697b8355438110/source-animals-469201dbf16eac27eb18.zip",
+      "sha256": "469201dbf16eac27eb186aa01c336f0ea8fcd656be2c6221959f8ed148420b8a",
+      "entry": "build_one.py",
+      "id": "animals-v4-domestic-bengal-cat-davidos"
+    },
+    "number": "DW0112"
   }
 ]
