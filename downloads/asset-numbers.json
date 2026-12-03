@@ -802,6 +802,12 @@
     "roads-v4-hz-porous-threshold": "DL0125",
     "roads-v4-hz-precast-socket": "DL0126",
     "roads-v4-hz-rammer-pits": "DL0127",
-    "roads-v4-hz-shield-keystone": "DL0128"
+    "roads-v4-hz-shield-keystone": "DL0128",
+    "weather-v4-hz-jib-telltale": "TQ0077",
+    "buildings-v4-hz-longxing-octagonal-pillar": "JZ0089",
+    "roads-v4-hz-double-fall-floor": "DL0129",
+    "roads-v4-hz-open-timber-deck": "DL0130",
+    "roads-v4-hz-velodrome-apron": "DL0131",
+    "roads-v4-hz-wood-round-path": "DL0132"
   }
 }
