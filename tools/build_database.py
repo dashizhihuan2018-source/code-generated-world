@@ -16,7 +16,7 @@ GROUPS = {
 FIELDS = (
     "id", "category", "name", "description", "origin", "author", "license",
     "licenseUrl", "url", "format", "bytes", "hash", "file", "review", "viewNote",
-    "city", "scene", "season", "structure", "triangles", "imageCount", "preview", "detail",
+    "city", "scene", "season", "structure", "triangles", "imageCount", "preview", "detail", "number",
 )
 
 SCHEMA = """
@@ -28,7 +28,15 @@ CREATE TABLE asset (
     bytes INTEGER NOT NULL CHECK(bytes > 0), hash TEXT NOT NULL UNIQUE CHECK(length(hash)=64),
     file TEXT NOT NULL, review TEXT NOT NULL, viewNote TEXT, city TEXT, scene TEXT,
     season TEXT, structure TEXT, triangles INTEGER, imageCount INTEGER,
-    preview TEXT NOT NULL, detail TEXT, record_json TEXT NOT NULL CHECK(json_valid(record_json))
+    preview TEXT NOT NULL, detail TEXT,
+    number TEXT NOT NULL UNIQUE CHECK (
+        length(number)=6 AND substr(number,3) GLOB '[0-9][0-9][0-9][0-9]'
+        AND substr(number,3)<>'0000' AND substr(number,1,2)=CASE category
+            WHEN 'trees' THEN 'SM' WHEN 'vehicles' THEN 'CL' WHEN 'people' THEN 'RW'
+            WHEN 'props' THEN 'PJ' WHEN 'weather' THEN 'TQ' WHEN 'water' THEN 'ST'
+            WHEN 'animals' THEN 'DW' WHEN 'buildings' THEN 'JZ' WHEN 'roads' THEN 'DL' ELSE '' END
+    ),
+    record_json TEXT NOT NULL CHECK(json_valid(record_json))
 );
 CREATE TABLE generator (
     asset_id TEXT PRIMARY KEY REFERENCES asset(id), archive TEXT NOT NULL,
@@ -103,7 +111,7 @@ def build(catalog, output, facts_path):
             connection.executescript(SCHEMA)
             connection.executemany("INSERT INTO category VALUES (?, ?)", GROUPS.items())
             connection.executemany("INSERT INTO metadata VALUES (?, ?)", [
-                ("schema_version", "4"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
+                ("schema_version", "5"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
                 ("relative_url_base", "https://dashizhihuan2018-source.github.io/code-generated-world/"),
             ])
             placeholders = ",".join("?" for _ in range(len(FIELDS) + 1))

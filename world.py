@@ -3,6 +3,7 @@ import argparse
 from contextlib import contextmanager
 import hashlib
 import json
+import re
 from pathlib import Path
 import shutil
 import tempfile
@@ -38,11 +39,15 @@ def request(url):
 
 
 def lookup(asset_id, catalog_url):
+    if isinstance(asset_id, (int, float)) or (isinstance(asset_id, str) and re.fullmatch(r"[0-9]+", asset_id)):
+        raise ValueError("素材编号需要类别前缀，例如 JZ0001")
+    number = asset_id.upper() if isinstance(asset_id, str) and re.fullmatch(r"[A-Za-z]{2}[0-9]{4}", asset_id) else None
     with request(catalog_url) as response:
         catalog = json.load(response)
-    asset = next((entry for entry in catalog if entry["id"] == asset_id), None)
+    key, value = ("number", number) if number else ("id", asset_id)
+    asset = next((entry for entry in catalog if entry.get(key) == value), None)
     if not asset:
-        raise ValueError("未找到素材 " + asset_id)
+        raise ValueError(f"未找到素材 {asset_id}")
     return asset
 
 
@@ -58,7 +63,7 @@ def fetch(asset_id, out="world-assets", catalog_url=CATALOG):
     asset = lookup(asset_id, catalog_url)
     root = Path(out)
     root.mkdir(parents=True, exist_ok=True)
-    target = root / (asset_id + "." + asset["format"].lower())
+    target = root / (asset["id"] + "." + asset["format"].lower())
     if not target.exists() or checksum(target)!=asset["hash"]:
         with tempfile.NamedTemporaryFile(dir=root,delete=False) as handle:
             temporary = Path(handle.name)
@@ -82,7 +87,7 @@ def rebuild(asset_id, out="world-assets", catalog_url=CATALOG):
         raise ValueError("此素材没有独立重建入口，已有模型可用普通下载命令获取")
     root = Path(out).resolve()
     root.mkdir(parents=True, exist_ok=True)
-    target = root / (asset_id + "." + asset["format"].lower())
+    target = root / (asset["id"] + "." + asset["format"].lower())
     with tempfile.TemporaryDirectory(dir=root, prefix=".world-build-") as work:
         work = Path(work)
         archive = work / "source.zip"
@@ -105,7 +110,7 @@ def rebuild(asset_id, out="world-assets", catalog_url=CATALOG):
             subprocess.run([npm, "ci", "--ignore-scripts", "--no-audit", "--no-fund", "--prefer-offline"],
                            cwd=source, check=True)
         output = work / target.name
-        subprocess.run([sys.executable, str(source / "build_one.py"), asset_id, str(output)],
+        subprocess.run([sys.executable, str(source / "build_one.py"), recipe["id"], str(output)],
                        cwd=source, check=True)
         with output.open("rb") as reader:
             magic = reader.read(4)
@@ -144,7 +149,7 @@ def add_to_blender(asset_id, out="world-assets", catalog_url=CATALOG):
 
 if __name__ == "__main__":
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("id",help="图鉴中的素材 ID")
+    parser.add_argument("id",help="图鉴素材编号（如 JZ0001）或英文 ID")
     parser.add_argument("--out",default="world-assets")
     parser.add_argument("--catalog",default=CATALOG)
     parser.add_argument("--rebuild", action="store_true", help="运行此素材附带的已校验重建配方")

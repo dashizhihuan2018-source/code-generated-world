@@ -38,9 +38,10 @@ function render() {
   const vehicleFilter=vehicleMenu.hidden ? '' : vehicleMenu.value;
   const animalMenu=$('#animal-use');
   animalMenu.hidden=category!=='animals';
-  const items = catalog.filter(a => (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (source==='hangzhou' ? a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
+  const numbered=/^[a-z]{2}[0-9]{4}$/i.test(query);
+  const items = numbered ? catalog.filter(a=>a.number===query.toUpperCase()) : catalog.filter(a => (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (source==='hangzhou' ? a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
     [a.id,a.name,a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
-  $('#count').textContent = items.length ? items.length + ($('#closeOnly').checked?' 件近景推荐':' 件素材')+' · 全库 '+catalog.length+' 件' : '没有匹配的素材，可清除搜索、切换分类或取消近景筛选。';
+  $('#count').textContent = numbered ? (items.length ? '找到编号 '+items[0].number+' · '+items[0].name : '没有这个素材编号') : items.length ? items.length + ($('#closeOnly').checked?' 件近景推荐':' 件素材')+' · 全库 '+catalog.length+' 件' : '没有匹配的素材，可清除搜索、切换分类或取消近景筛选。';
   $('#categories').querySelectorAll('button').forEach(b => {
     const active=b.dataset.value===category;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active);
   });
@@ -52,7 +53,7 @@ function render() {
     img.src = a.preview; img.alt = ''; img.loading = i<4?'eager':'lazy';
     art.append(img,el('span',sourceNames[a.origin],'type'));
     const head = el('span',null,'cardhead');
-    head.append(el('strong',a.name),el('small',labels[a.category]+' / '+a.format));
+    head.append(el('strong',a.name),el('small',(a.number ? a.number+' · ' : '')+labels[a.category]+' / '+a.format));
     card.append(art,head,el('span',a.description,'summary'));
     card.onclick = () => inspect(a);
     return card;
@@ -80,7 +81,7 @@ function inspect(asset, updateURL=true) {
   $('#focus3d').textContent='查看三维局部';
   if (updateURL) {
     const url=new URL(location.href);
-    url.searchParams.set('asset',asset.id);
+    url.searchParams.set('asset',asset.number || asset.id);
     history.replaceState(null,'',url);
   }
   $('#kind').textContent=labels[asset.category]+' / '+sourceNames[asset.origin];
@@ -89,6 +90,8 @@ function inspect(asset, updateURL=true) {
   $('#poster').src=asset.preview;$('#poster').alt=asset.name+'模型渲染';
   const specs = [['素材 ID',asset.id],['格式',asset.format+' · '+(asset.bytes/1048576).toFixed(1)+' MiB']];
 
+  if(asset.number)specs.unshift(['素材编号',asset.number]);
+  $('#copy-number').hidden=!asset.number;
   if(asset.scene)specs.push(['适用场景',asset.scene]);
   if(asset.season)specs.push(['适用时节',asset.season]);
   const vehicle=asset.vehicleUse;
@@ -205,12 +208,13 @@ async function copy(text) {
   try {await navigator.clipboard.writeText(text);$('#status').textContent='已复制。安装和使用说明见「接入新项目」。';}
   catch {$('#status').textContent=text;}
 }
+$('#copy-number').onclick=()=>copy(selected.number);
 $('#copy').onclick=()=>{
   const lod=$('#tree-lod')?.selectedOptions[0]?.dataset.lod;
   const options=lod ? ", { lod: '"+lod+"' }" : '';
   return copy(selected.format==='VDB'
-  ? "from world import add_to_blender\nadd_to_blender('"+selected.id+"')"
-  : "import { loadAsset } from 'code-generated-world';\nconst { scene: model } = await loadAsset('"+selected.id+"'"+options+");\nscene.add(model);");
+  ? "from world import add_to_blender\nadd_to_blender('"+(selected.number || selected.id)+"')"
+  : "import { loadAsset } from 'code-generated-world';\nconst { scene: model } = await loadAsset('"+(selected.number || selected.id)+"'"+options+");\nscene.add(model);");
 };
 async function showModelProfile(asset) {
   try {
@@ -237,7 +241,7 @@ async function showModelProfile(asset) {
     modelProfiles=undefined;
   }
 }
-$('#rebuild').onclick=()=>copy("curl -fLsS 'https://dashizhihuan2018-source.github.io/code-generated-world/world.py' -o world.py && python3 world.py --rebuild '"+selected.id+"' --out ./world-assets");
+$('#rebuild').onclick=()=>copy("curl -fLsS 'https://dashizhihuan2018-source.github.io/code-generated-world/world.py' -o world.py && python3 world.py --rebuild '"+(selected.number || selected.id)+"' --out ./world-assets");
 $('#command').onclick=()=>{
   const level=$('#tree-lod')?.selectedOptions[0]?.dataset.lod;
   const suffix=level && level!=='detail' ? '-'+level : '';
@@ -250,6 +254,6 @@ try {
   catalog=await response.json();
   render();
   const shared=new URLSearchParams(location.search).get('asset');
-  const linked=catalog.find(asset=>asset.id===shared);
+  const linked=catalog.find(asset=>asset.id===shared || (shared && asset.number===shared.toUpperCase()));
   if (linked) inspect(linked,false);
 }catch(e){$('#count').textContent='素材目录加载失败，请刷新页面。';}

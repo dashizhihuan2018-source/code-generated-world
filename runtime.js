@@ -14,7 +14,11 @@ export async function getCatalog(url = publicCatalog) {
   return catalogs.get(url);
 }
 export async function findAsset(id, catalogURL = publicCatalog) {
-  const entry=(await getCatalog(catalogURL)).find(asset=>asset.id===id);
+  if (typeof id === 'number' || (typeof id === 'string' && /^[0-9]+$/.test(id))) {
+    throw new RangeError('素材编号需要类别前缀，例如 JZ0001');
+  }
+  const number = typeof id === 'string' && /^[a-z]{2}[0-9]{4}$/i.test(id) ? id.toUpperCase() : null;
+  const entry = (await getCatalog(catalogURL)).find(asset => number ? asset.number === number : asset.id === id);
   if (!entry) throw new RangeError('未找到素材 ' + id);
   return entry;
 }

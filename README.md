@@ -18,6 +18,27 @@
 | 建筑 | 82 | 75 | 75 | 33 | 23 | 23 |
 | 道路与地形 | 113 | 101 | 101 | 96 | 76 | 76 |
 
+## 按编号调用
+
+每件素材都有固定编号。前两位表示类型，后四位在该类型内顺序分配，从 `0001` 起。模型精修沿用原号，撤下的编号保留。网站搜索框可直接输入完整编号，详情页可复制编号或调用代码。
+
+| 树木 | 车辆 | 人物 | 配景 | 天气 | 水体 | 动物 | 建筑 | 道路与地形 |
+|---|---|---|---|---|---|---|---|---|
+| SM | CL | RW | PJ | TQ | ST | DW | JZ | DL |
+
+```js
+import { loadAsset } from 'code-generated-world';
+const { scene: building } = await loadAsset('JZ0001');
+scene.add(building);
+```
+
+```sh
+python3 world.py JZ0001
+python3 world.py --rebuild SM0001
+```
+
+[按编号打开建筑 JZ0001](https://dashizhihuan2018-source.github.io/code-generated-world/?asset=JZ0001) · [查看永久编号表](downloads/asset-numbers.json)
+
 ## 查询素材数据库
 
 [下载 SQLite 数据库](https://dashizhihuan2018-source.github.io/code-generated-world/downloads/catalog.sqlite)。按分类查询数量、镜头评级和可从源码重建的数量，可在本地使用 SQLite 浏览器，或运行以下命令。
@@ -46,7 +67,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.30.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.31.tgz three@0.180.0
 ```
 
 ```js
