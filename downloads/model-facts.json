@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "775b6b935e7e9f10fc6817a0caf33f890d5bd1b9aa0be86829ed5f01d687ea8e",
+  "catalog_sha256": "ee2839271cf6c4dc3dbd9363e278ce7900fb35d9c8598c603cee3559147324b8",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "b6fe4dbf243106ca6cd75cb6c3e74394714a95a8dd521543a4c5a45d87c9796f",
@@ -21954,15 +21954,15 @@
       "maxTextureEdge": 1024
     },
     "vehicles-v4-tandem-roller": {
-      "sha256": "0300b48971fd60ee4b513ece0d022012c75d1b59b61cc9e15ea203b71b115164",
-      "bytes": 20734344,
+      "sha256": "57dacd0ff48ab0605d1367805d5069790b6c33fb185a1e3fa554e5a0b2165935",
+      "bytes": 20844760,
       "format": "GLB",
-      "sceneTriangles": 445124,
-      "sceneMeshInstances": 5,
-      "trianglesAllMeshes": 445124,
-      "meshes": 5,
-      "primitives": 5,
-      "materials": 1,
+      "sceneTriangles": 447384,
+      "sceneMeshInstances": 16,
+      "trianglesAllMeshes": 447384,
+      "meshes": 16,
+      "primitives": 16,
+      "materials": 9,
       "animations": 0,
       "skins": 0,
       "extensions": [],
@@ -28548,15 +28548,15 @@
       "maxTextureEdge": 1024
     },
     "vehicles-v4-racing-bicycle": {
-      "sha256": "196418417e08d687d4173a24dd5a8f4248d503449ca746e3d0891e47d84aa1ff",
-      "bytes": 11923864,
+      "sha256": "69308e58ee57a3406a8d66c04bd90813989f2c4fb47e34cdf09741e346449923",
+      "bytes": 12078516,
       "format": "GLB",
-      "sceneTriangles": 189778,
-      "sceneMeshInstances": 11,
-      "trianglesAllMeshes": 189778,
-      "meshes": 11,
-      "primitives": 11,
-      "materials": 1,
+      "sceneTriangles": 194918,
+      "sceneMeshInstances": 22,
+      "trianglesAllMeshes": 194918,
+      "meshes": 22,
+      "primitives": 22,
+      "materials": 10,
       "animations": 0,
       "skins": 0,
       "extensions": [],
@@ -40307,6 +40307,123 @@
       "sha256": "8d67e0a1876c1db7dd4519c047d77d2b989f20a8409a935622b1c595ea625153",
       "bytes": 76395,
       "format": "VDB"
+    },
+    "vehicles-proc-hz-metro-parcel-cage": {
+      "sha256": "3b6174e9208cd4ec4d30d1e4d96a2d90c14809caa7fdcc5d5ae9a049edcd2d02",
+      "bytes": 844628,
+      "format": "GLB",
+      "sceneTriangles": 27204,
+      "sceneMeshInstances": 41,
+      "trianglesAllMeshes": 27204,
+      "meshes": 41,
+      "primitives": 41,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "maxTextureEdge": 256
+    },
+    "props-proc-hz-park-table-tennis": {
+      "sha256": "563aeccb7023017716135533d115bff155b32478557bb8b4737fc4fe284010e7",
+      "bytes": 729704,
+      "format": "GLB",
+      "sceneTriangles": 12696,
+      "sceneMeshInstances": 50,
+      "trianglesAllMeshes": 12696,
+      "meshes": 50,
+      "primitives": 50,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          256,
+          128
+        ],
+        [
+          256,
+          128
+        ]
+      ],
+      "maxTextureEdge": 256
+    },
+    "props-proc-hz-palm-wheels": {
+      "sha256": "4f5524349986a76e2ee6c7517bc7ec425015e729e371959daa1575512e7b8489",
+      "bytes": 2240724,
+      "format": "GLB",
+      "sceneTriangles": 56776,
+      "sceneMeshInstances": 44,
+      "trianglesAllMeshes": 56776,
+      "meshes": 44,
+      "primitives": 44,
+      "materials": 5,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          256,
+          128
+        ],
+        [
+          256,
+          128
+        ]
+      ],
+      "maxTextureEdge": 256
+    },
+    "water-v4-hz-qiandao-drawdown-bench": {
+      "sha256": "a4bacea81fc421a5ce1785b8fa6a0aff042c74a26767f8d981e83c61bc1e3086",
+      "bytes": 18798136,
+      "format": "GLB",
+      "sceneTriangles": 185127,
+      "sceneMeshInstances": 4,
+      "trianglesAllMeshes": 185127,
+      "meshes": 4,
+      "primitives": 4,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat",
+        "KHR_materials_volume",
+        "KHR_materials_transmission"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
     }
   }
 }
