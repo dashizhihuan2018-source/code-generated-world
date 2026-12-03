@@ -157,6 +157,9 @@ async function showModelProfile(asset) {
     const facts=data.profiles[asset.id];
     if(selected!==asset || facts?.sha256!==asset.hash) return;
     const fields=[['三角面（全部网格）',facts.trianglesAllMeshes.toLocaleString()],['内嵌贴图',facts.embeddedImages+' 张']];
+    if(Number.isInteger(facts.sceneTriangles) && facts.sceneTriangles!==facts.trianglesAllMeshes) {
+      fields.push(['默认场景三角面（含实例）',facts.sceneTriangles.toLocaleString()]);
+    }
     if(facts.maxTextureEdge)fields.push(['最大已知贴图边长',facts.maxTextureEdge+' px']);
     if(facts.skins)fields.push(['蒙皮',facts.skins+' 套']);
     if(facts.animations)fields.push(['动画',facts.animations+' 段']);

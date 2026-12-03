@@ -39,7 +39,8 @@ CREATE TABLE model_spec (
     asset_id TEXT PRIMARY KEY REFERENCES asset(id),
     triangles_all_meshes INTEGER, meshes INTEGER, primitives INTEGER, materials INTEGER,
     animations INTEGER, skins INTEGER, embedded_images INTEGER, max_known_texture_edge INTEGER,
-    gltf_extensions TEXT CHECK(gltf_extensions IS NULL OR json_valid(gltf_extensions))
+    gltf_extensions TEXT CHECK(gltf_extensions IS NULL OR json_valid(gltf_extensions)),
+    scene_triangles INTEGER, scene_mesh_instances INTEGER
 );
 CREATE TABLE texture_size (
     asset_id TEXT NOT NULL REFERENCES model_spec(asset_id),
@@ -77,8 +78,9 @@ def write_specs(connection, records, raw, facts_path):
         if sum(sizes.values()) > facts["embeddedImages"]:
             raise ValueError("已知纹理尺寸数量超出实际纹理数 " + asset_id)
         edge = max((max(size) for size in sizes), default=None)
-        connection.execute("INSERT INTO model_spec VALUES (?,?,?,?,?,?,?,?,?,?)", (
+        connection.execute("INSERT INTO model_spec VALUES (?,?,?,?,?,?,?,?,?,?,?,?)", (
             asset_id, *(facts[key] for key in fields), edge, json.dumps(facts["extensions"]),
+            facts.get("sceneTriangles"), facts.get("sceneMeshInstances"),
         ))
         connection.executemany("INSERT INTO texture_size VALUES (?,?,?,?)", (
             (asset_id, width, height, count) for (width, height), count in sorted(sizes.items())
@@ -98,7 +100,7 @@ def build(catalog, output, facts_path):
             connection.executescript(SCHEMA)
             connection.executemany("INSERT INTO category VALUES (?, ?)", GROUPS.items())
             connection.executemany("INSERT INTO metadata VALUES (?, ?)", [
-                ("schema_version", "2"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
+                ("schema_version", "3"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
                 ("relative_url_base", "https://dashizhihuan2018-source.github.io/code-generated-world/"),
             ])
             placeholders = ",".join("?" for _ in range(len(FIELDS) + 1))
