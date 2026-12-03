@@ -1,15 +1,17 @@
 # 链罩钢架旅行自行车
 
-水平上管与后平叉构成钢架，后货架以细撑杆连到后轴，两片弧形挡泥瓦随轮圈延伸。
+钢架通勤车以两侧花鼓法兰连接交叉辐条，左叉摩擦发电机经固定线束接前灯。
 
 - 素材 ID `vehicles-v4-roadster-bicycle`
 - 作者或数据提供方　patrakeevasveta
 - 使用许可　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [原作或数据记录](https://sketchfab.com/3d-models/old-red-bicycle-577376dfd2f142359dbac143a49a2489)
-- 署名　patrakeevasveta (https://sketchfab.com/patrakeevasveta) · CC BY 4.0
-- 处理　统一米制与摆放原点，超过 2K 的嵌图等比缩放到 2K。
-- SHA-256　`f4f99d467d4f27df71f1cbefd24628ef1f572d8cc3f9e658055ee0b188a2cea6`
+- 署名　patrakeevasveta (https://sketchfab.com/patrakeevasveta) · CC BY 4.0 · 改编 Code Generated World contributors
+- 处理　以72根实体辐条和条帽替换两片辐条贴片，在左叉增设摩擦发电机、扭簧、线束、前灯支架和压纹灯面。
+- SHA-256　`4b2648f067e4bdff4ec3cf1c400ca410a15fbc4ad0e3a89bc7647d19a6572298`
 
 [分类制作记录](../guide/vehicles.md)
 
-推荐近景复核　货架撑杆接到后轴，链条有节距，红色挡泥板和轮胎之间保留净距；可拍后轮侧面与传动。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/501be500fa60ead3e745b217a22832ed449d5fe8/source-vehicles-4ffcb5447c9542e120c2.zip)
+
+推荐近景复核　前灯、挡泥板和贴近轮胎的摩擦发电装置分别可辨，支架沿前叉落下，斜视可区分轮胎纹与灯面。适合车头部件近景。

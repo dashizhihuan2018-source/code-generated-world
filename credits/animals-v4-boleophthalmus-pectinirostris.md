@@ -1,15 +1,17 @@
 # 大弹涂鱼
 
-高突双眼立于头顶，胸鳍有粗壮基部，背部可见分离的鳍。
+高突眼睛、粗壮胸鳍和竖起的第一背鳍可辨；鳍条自基部延向膜间缺刻。
 
 - 素材 ID `animals-v4-boleophthalmus-pectinirostris`
 - 作者或数据提供方　ffish.asia / floraZia.com
 - 使用许可　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [原作或数据记录](https://sketchfab.com/3d-models/cc0-blue-spotted-mudskipper-ff9295b72a6e461cb7d1ef58e416a78e)
-- 署名　ffish.asia / floraZia.com / CC0 ムツゴロウ 🐟 ♂ Blue-spotted Mudskipper / CC BY 4.0
-- 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
-- SHA-256　`d9712036bd1d16d02ea4ed6c4a1af7be96b834c4e458b326c70fd37c329c7570`
+- 署名　ffish.asia / floraZia.com，归档 CC BY 4.0；代码生成世界 contributors 配准并重建局部表面。
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`ac32f0d2dc5fae59a7eea44e197cc8084c8b9f04f8524615101d1bc982479717`
 
 [分类制作记录](../guide/animals.md)
 
-近景复核　第一背鳍展开如扇，细棘、斑点和眼顶的突出轮廓清楚，适合侧上方看标本。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/efd53b60ab9d373b4a5d4ba341d9ebfa25a39ab1/source-animals-5f11d31d12ce9578e477.zip)
+
+推荐近景复核　展开的前背鳍各条长棘伸出鳍膜，大小斑点与后背鳍的轮廓可分别辨认，适合整鱼及背鳍近摄；头部保存形态不适合活体眼部特写。

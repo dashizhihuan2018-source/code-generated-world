@@ -57,6 +57,18 @@ CREATE TABLE texture_size (
 );
 CREATE INDEX by_category_review ON asset(category, review);
 CREATE INDEX by_scene ON asset(city, scene);
+CREATE VIEW model_by_number AS
+    SELECT asset.number COLLATE NOCASE AS number, asset.name, asset.category,
+           'detail' AS lod, asset.file, asset.hash AS sha256, asset.bytes,
+           spec.scene_triangles AS drawn_triangles
+    FROM asset JOIN model_spec AS spec ON asset.id=spec.asset_id
+    UNION ALL
+    SELECT asset.number COLLATE NOCASE, asset.name, asset.category,
+           CASE json_extract(level.value,'$.lod') WHEN 1 THEN 'street' WHEN 2 THEN 'far' END,
+           json_extract(level.value,'$.file'), json_extract(level.value,'$.hash'),
+           json_extract(level.value,'$.bytes'), json_extract(level.value,'$.drawnTriangles')
+    FROM asset, json_each(asset.record_json,'$.streetLOD.levels') AS level
+    WHERE json_extract(level.value,'$.lod') IN (1,2);
 CREATE VIEW hangzhou_rebuildable AS
     SELECT asset.number, asset.id, asset.name, asset.category, asset.scene, asset.file,
            generator.archive, generator.sha256 AS source_sha256
@@ -117,7 +129,7 @@ def build(catalog, output, facts_path):
             connection.executescript(SCHEMA)
             connection.executemany("INSERT INTO category VALUES (?, ?)", GROUPS.items())
             connection.executemany("INSERT INTO metadata VALUES (?, ?)", [
-                ("schema_version", "5"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
+                ("schema_version", "6"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
                 ("relative_url_base", "https://dashizhihuan2018-source.github.io/code-generated-world/"),
             ])
             placeholders = ",".join("?" for _ in range(len(FIELDS) + 1))

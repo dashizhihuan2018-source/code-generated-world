@@ -1,15 +1,17 @@
 # 移动咖啡服务车
 
-自行车后部连接木质售卖厢和折边顶篷，服务台上设咖啡机、壶具及悬架灯。
+有篷脚踏三轮车的柜体下方设双侧驻车支脚，叉耳夹住铰接支柱，横向调节杆带动丝杆脚盘。
 
 - 素材 ID `vehicles-v4-coffee-cart`
 - 作者或数据提供方　Outlier Spa
 - 使用许可　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [原作或数据记录](https://sketchfab.com/3d-models/coffee-cart-1a97f872c1ac4a83a0132cd749d0b2a8)
-- 署名　Outlier Spa (https://sketchfab.com/outlier_spa) · CC BY 4.0
-- 处理　统一米制与摆放原点，超过 2K 的嵌图等比缩放到 2K。
-- SHA-256　`357f367c9f20b9c260a1f5c4b69786a05291d7975701599196b0f37fbbc3083a`
+- 署名　Outlier Spa (https://sketchfab.com/outlier_spa) · CC BY 4.0 · 改编 Code Generated World contributors
+- 处理　在原柜体底梁下加装驻车支腿、铰接叉耳、调平丝杆和橡胶脚掌，柜体端面加装双反光片。
+- SHA-256　`bcc30f0f142fe1ba968c85b4ffac32a39009df117710311fe69a64e8017ebc0e`
 
 [分类制作记录](../guide/vehicles.md)
 
-近景复核　咖啡三轮车的车架托住木柜，布篷跨过磨豆器和咖啡机；从反侧还可见操作台、餐杯和座架，适合摊车镜头。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/501be500fa60ead3e745b217a22832ed449d5fe8/source-vehicles-4ffcb5447c9542e120c2.zip)
+
+推荐近景复核　咖啡器具、车轮和篷架可交代整车用途；局部可分辨外伸支臂、螺纹调平腿与接地脚盘，适合停驻支撑部位近摄。

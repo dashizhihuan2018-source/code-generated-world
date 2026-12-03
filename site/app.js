@@ -8,6 +8,9 @@ const $ = selector => document.querySelector(selector);
 const labels = {trees:'树木',vehicles:'车辆',people:'人物',props:'街道配景',weather:'天气',water:'水体',animals:'动物',buildings:'建筑',roads:'道路与地形'};
 const repository = 'https://github.com/dashizhihuan2018-source/code-generated-world';
 const sourceNames = {generated:'原创生成',collected:'作者原作',derived:'数据重建'};
+function sourceLabel(asset) {
+  return asset.origin==='derived' && asset.modifier ? '授权模型改编' : sourceNames[asset.origin];
+}
 let catalog = [], category = '', selected, studio, object, frame, generation = 0;
 let modelProfiles;
 function el(tag, text, className) {
@@ -63,7 +66,7 @@ function render() {
     const card = el('button',null,'card');
     const art = el('span',null,'art'), img = el('img');
     img.src = a.preview; img.alt = ''; img.loading = i<4?'eager':'lazy';
-    art.append(img,el('span',sourceNames[a.origin],'type'));
+    art.append(img,el('span',sourceLabel(a),'type'));
     const head = el('span',null,'cardhead');
     head.append(el('strong',a.name),el('small',(a.number ? a.number+' · ' : '')+labels[a.category]+' / '+a.format));
     card.append(art,head,el('span',a.description,'summary'));
@@ -96,7 +99,7 @@ function inspect(asset, updateURL=true) {
     url.searchParams.set('asset',asset.number || asset.id);
     history.replaceState(null,'',url);
   }
-  $('#kind').textContent=labels[asset.category]+' / '+sourceNames[asset.origin];
+  $('#kind').textContent=labels[asset.category]+' / '+sourceLabel(asset);
   $('#name').textContent=asset.name;$('#desc').textContent=asset.description;
   $('#detailpic').hidden=!asset.detail;$('#detailpic').textContent='查看局部';
   $('#poster').src=asset.preview;$('#poster').alt=asset.name+'模型渲染';
@@ -130,6 +133,7 @@ function inspect(asset, updateURL=true) {
   if(asset.viewNote)specs.push(['观察',asset.viewNote]);
   if(asset.detailNote)specs.push(['局部图',asset.detailNote]);
   specs.push(['作者',asset.author],['许可',asset.license]);
+  if(asset.origin==='derived' && asset.modifier)specs.push(['改编方',asset.modifier],['署名',asset.attribution]);
   $('#spec').replaceChildren(...specs.flatMap(([key,value]) => [el('dt',key),el('dd',String(value))]));
   if(asset.format==='GLB') showModelProfile(asset);
   $('#download').href=asset.file;$('#download').textContent='下载 '+asset.format;

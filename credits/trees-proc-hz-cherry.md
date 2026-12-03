@@ -1,12 +1,17 @@
 # 太子湾山樱
 
-约 4.2 米高的太子湾山樱，表现早春，较早开花的一批的树相。
+太子湾早花山樱。外展的主枝上有带芽鳞的短花枝，长短不同的花梗聚成小束。
 
-水平皮孔横越棕色枝皮，展开的侧枝末端悬出数朵有梗绯红花。
+- 素材 ID `trees-proc-hz-cherry`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees)
+- 署名　代码生成世界 contributors · MIT
+- 处理　原创程序生成。
+- SHA-256　`cbbe0e9f282ff76949964eef0ed565174ee97f0460d6d546f35cb5516b2f97c0`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/trees/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/source-trees-268c9c2438dc.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/trees-proc-hz-cherry.glb)
-- 最终文件 SHA-256 为 `04623b3db75efa4d1c429c97103bbf9a5af7780d1d65bb13a75738abc5ccf8f7`。
-- 近景复核意见　老枝横伸，短枝上带梗的花簇与尖芽成组垂出，树皮纹理与淡粉花瓣层次可辨，和相邻桃树的着花位置有别。
+[分类制作记录](../guide/trees.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild trees-proc-hz-cherry`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/648cfd2ed41af959427862388f2e4b7adc4e48a5/source-trees-f3e318c8f65ed51ac976.zip)
+
+推荐近景复核　山樱的短枝上能看出花梗向不同方向挑开；正面花心和侧面单层瓣可在同簇区分。推荐花簇带枝近景，单花再放大时花冠外轮廓偏直，部分瓣片连成浅碟。

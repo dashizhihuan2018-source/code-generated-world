@@ -787,6 +787,21 @@
     "weather-v4-hz-snow-board": "TQ0075",
     "water-v4-hz-qiandao-planting-float": "ST0097",
     "roads-v4-hz-forest-pontoon": "DL0116",
-    "roads-v4-hz-spring-slab": "DL0117"
+    "roads-v4-hz-spring-slab": "DL0117",
+    "weather-v4-hz-fog-mooring-eye": "TQ0076",
+    "water-v4-hz-bianjiashan-landing-piles": "ST0098",
+    "animals-v4-halcyon-smyrnensis": "DW0110",
+    "buildings-v4-hz-qinghefang-apothecary": "JZ0088",
+    "roads-v4-hz-basket-paving": "DL0118",
+    "roads-v4-hz-causeway-foundation": "DL0119",
+    "roads-v4-hz-crossing-lamps": "DL0120",
+    "roads-v4-hz-depot-mat": "DL0121",
+    "roads-v4-hz-dropin-cover": "DL0122",
+    "roads-v4-hz-escalator-comb": "DL0123",
+    "roads-v4-hz-plank-conduit": "DL0124",
+    "roads-v4-hz-porous-threshold": "DL0125",
+    "roads-v4-hz-precast-socket": "DL0126",
+    "roads-v4-hz-rammer-pits": "DL0127",
+    "roads-v4-hz-shield-keystone": "DL0128"
   }
 }

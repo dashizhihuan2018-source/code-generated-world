@@ -2,21 +2,21 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **776 件三维素材**，包括 221 件原创程序模型、389 件作者原作、166 件经数据处理的模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选，勾选「可从源码重建」可查看附带重建命令的模型。
+共 **791 件三维素材**，包括 234 件原创程序模型、383 件作者原作、174 件数据重建或授权改编模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选，勾选「可从源码重建」可查看附带重建命令的模型。
 
 ![从模型实渲的素材选页](media/hangzhou-selection.webp)
 
 | 类别 | 全部来源 | 推荐近景 | 近景结构（扣除已签认同型） | 可从源文件重建 | 杭州场景 | 杭州可重建近景结构 |
 |---|---:|---:|---:|---:|---:|---:|
 | 树木 | 55 | 47 | 47 | 28 | 23 | 21 |
-| 车辆 | 107 | 106 | 105 | 31 | 86 | 23 |
+| 车辆 | 107 | 106 | 105 | 33 | 86 | 25 |
 | 人物 | 12 | 10 | 10 | 0 | 0 | 0 |
 | 街道配景 | 117 | 117 | 116 | 39 | 107 | 28 |
-| 天气 | 75 | 64 | 64 | 48 | 42 | 39 |
-| 水体 | 97 | 85 | 82 | 77 | 70 | 67 |
-| 动物 | 109 | 93 | 93 | 36 | 87 | 21 |
-| 建筑 | 87 | 80 | 80 | 38 | 28 | 28 |
-| 道路与地形 | 117 | 105 | 105 | 100 | 80 | 80 |
+| 天气 | 76 | 65 | 65 | 49 | 43 | 40 |
+| 水体 | 98 | 86 | 83 | 78 | 71 | 68 |
+| 动物 | 110 | 94 | 94 | 38 | 88 | 23 |
+| 建筑 | 88 | 81 | 81 | 39 | 29 | 29 |
+| 道路与地形 | 128 | 116 | 116 | 111 | 91 | 91 |
 
 [浏览杭州可重建近景](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=hangzhou-rebuildable#library)可按类型和地点选择独立结构。下载 SQLite 后，可用 `SELECT number, name, scene FROM hangzhou_rebuildable ORDER BY number;` 读取同一批素材。
 
@@ -49,6 +49,7 @@ python3 world.py --rebuild SM0001
 sqlite3 -header -column catalog.sqlite 'SELECT * FROM inventory ORDER BY category;'
 sqlite3 -header -column catalog.sqlite "SELECT name, triangles_all_meshes, embedded_images, max_known_texture_edge FROM asset JOIN model_spec ON asset.id=asset_id WHERE category='trees';"
 sqlite3 -header -column catalog.sqlite "SELECT name, scene, file FROM asset WHERE category='trees' AND city='杭州';"
+sqlite3 -header -column catalog.sqlite "SELECT number, lod, bytes, drawn_triangles, file FROM model_by_number WHERE number='SM0003';"
 ```
 
 三角面统计覆盖文件内全部网格及 LOD。VDB 体积模型的网格规格留空。每条记录保存完整 JSON、不可变模型地址和 SHA-256。图片路径相对于图鉴网站根目录。下载同版 [模型规格 JSON](https://dashizhihuan2018-source.github.io/code-generated-world/downloads/model-facts.json) 至 `downloads/model-facts.json`，与 `catalog.json` 一起运行 `python3 tools/build_database.py` 即可重建数据库。
@@ -69,14 +70,14 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.38.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.39.tgz three@0.180.0
 ```
 
 ```js
 import { loadAsset, populate } from 'code-generated-world';
 
 const { scene: teaTray } = await loadAsset('props-proc-hz-tea-tray');
-// 桂花等四株可选 street、far、detail，紫薇、枸骨可选 street、detail。省略 lod 时加载特写母本。
+// 编号卡标注街景档的树可选 street，其他可用档位见卡片。省略 lod 时加载特写母本。
 const { scene: tree } = await loadAsset('trees-proc-hz-osmanthus', { lod: 'street' });
 scene.add(tree);
 scene.add(teaTray);
