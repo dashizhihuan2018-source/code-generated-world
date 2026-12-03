@@ -14,7 +14,9 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
     scene.environment=texture;
     scene.environmentIntensity=0.82;
   });
-  const camera = new THREE.OrthographicCamera(-1,1,1,-1,0.01,1000);
+  const wholeCamera = new THREE.OrthographicCamera(-1,1,1,-1,0.01,1000);
+  const componentCamera = new THREE.PerspectiveCamera(32,1,0.01,1000);
+  let camera = wholeCamera;
   const controls = interactive ? new OrbitControls(camera,canvas) : null;
   if (controls) { controls.enablePan = true; controls.maxPolarAngle = Math.PI * 0.51; }
   const sky = new THREE.HemisphereLight(0xfff9ed,0x596978,0.62);
@@ -35,10 +37,16 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
     renderer.setSize(width,height,false);
     const aspect = width / height;
     const half = Math.max(frameHeight,frameWidth/aspect) / 2;
-    Object.assign(camera,{left:-half*aspect,right:half*aspect,top:half,bottom:-half});
-    camera.updateProjectionMatrix();
+    Object.assign(wholeCamera,{left:-half*aspect,right:half*aspect,top:half,bottom:-half});
+    wholeCamera.updateProjectionMatrix();
+    componentCamera.aspect = aspect;
+    // Preserve the reference square along the shorter side in both orientations.
+    componentCamera.fov = THREE.MathUtils.radToDeg(2*Math.atan(Math.tan(THREE.MathUtils.degToRad(16))/Math.min(1,aspect)));
+    componentCamera.updateProjectionMatrix();
   }
-  function show(object, {background='#dce2d9', direction=[1.35,0.95,1.6], margin=1.19, shadows=true}={}) {
+  function show(object, {background='#dce2d9', direction=[1.35,0.95,1.6], margin=1.19, shadows=true, componentView}={}) {
+    camera = wholeCamera;
+    if (controls) controls.object = camera;
     if (current) scene.remove(current);
     current = object;
     scene.add(object);
@@ -81,6 +89,16 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
       controls.minZoom = 0.55;
       controls.maxZoom = 12;
       controls.update();
+      if (componentView) {
+        const [x,y,z,distanceFactor] = componentView.focus;
+        const radius = box.getBoundingSphere(new THREE.Sphere()).radius;
+        detail = {
+          anchor:new THREE.Vector3(center.x+x*size.x, box.min.y+y*size.y, center.z+z*size.z),
+          direction:new THREE.Vector3(...componentView.direction).normalize(),
+          distance:radius*distanceFactor,
+          radius
+        };
+      }
       object.traverse(node => {
         if (detail) return;
         const {focus, detailSpan} = node.userData;
@@ -99,6 +117,8 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
   function toggleDetail() {
     if (!detail || !controls) return false;
     if (wholeView) {
+      camera = wholeCamera;
+      controls.object = camera;
       controls.target.copy(wholeView.target);
       camera.position.copy(wholeView.position);
       camera.zoom = wholeView.zoom;
@@ -107,6 +127,19 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
     } else {
       wholeView = {target:controls.target.clone(), position:camera.position.clone(),
         zoom:camera.zoom, maxZoom:controls.maxZoom};
+      if (detail.direction) {
+        camera = componentCamera;
+        controls.object = camera;
+        controls.target.copy(detail.anchor);
+        camera.position.copy(detail.anchor).addScaledVector(detail.direction, detail.distance);
+        camera.near = detail.radius/1000;
+        camera.far = detail.radius*30;
+        camera.zoom = 1;
+        camera.lookAt(detail.anchor);
+        camera.updateProjectionMatrix();
+        controls.update();
+        return true;
+      }
       // Keep the subject visible along the shorter side on portrait and landscape screens.
       const zoom = Math.min(camera.right-camera.left, camera.top-camera.bottom) / detail.extent;
       const direction = new THREE.Vector3(0.62, 0.14, -0.79).normalize();

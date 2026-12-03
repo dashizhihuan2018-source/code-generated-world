@@ -1,3 +1,9 @@
+// 32° perspective views from the component review of these exact GLBs.
+const componentViews = {
+  "c50220f01a1edd05e17f53d3047e2eef4f850daa1078328062154f3c67f3f294": {"label": "车顶集电装置", "focus": [0.1, 0.705, 0.042, 0.53], "direction": [1, 0.6, -1.1]},
+  "1c642d31b346354b9acdcd7bc91f4d47ffdaead466753696b00d463ba1699a5d": {"label": "BMX 脚踏柱", "focus": [-0.04, 0.33, -0.23, 1.18], "direction": [-1.5, 0.46, -0.95]},
+  "4a28dc9d0818a3b992fded02396bb00ca8e775dd2ea3e16b3b16a63fa54e72d7": {"label": "后悬挂", "focus": [0.02, 0.49, 0.11, 0.89], "direction": [1.5, 0.39, 0.72]},
+};
 const $ = selector => document.querySelector(selector);
 const labels = {trees:'树木',vehicles:'车辆',people:'人物',props:'街道配景',weather:'天气',water:'水体',animals:'动物',buildings:'建筑',roads:'道路与地形'};
 const repository = 'https://github.com/dashizhihuan2018-source/code-generated-world';
@@ -199,8 +205,12 @@ async function preview() {
     object=next;await studio.environmentReady;
     if(revision!==generation)return;
     $('#poster').hidden=true;$('#canvas').hidden=false;$('#view').hidden=true;$('#detailpic').hidden=true;
-    studio.show(object,{background:asset.volume?'#63819d':'#d6d7cf',shadows:!asset.volume,direction:asset.direction});
-    $('#focus3d').hidden=!studio.hasDetail;
+    const componentView=componentViews[asset.hash];
+    studio.show(object,{componentView,background:asset.volume?'#63819d':'#d6d7cf',shadows:!asset.volume,direction:asset.direction});
+    const focusButton=$('#focus3d');
+    focusButton.dataset.label=componentView ? '查看'+componentView.label : '查看三维局部';
+    focusButton.textContent=focusButton.dataset.label;
+    focusButton.hidden=!studio.hasDetail;
     $('#status').textContent='拖动旋转，滚轮或双指缩放。';
     
     cancelAnimationFrame(frame);
@@ -224,7 +234,7 @@ $('#detail').addEventListener('close',async () => {
 $('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close();});
 $('#detailpic').onclick=()=>{const zoom=$('#detailpic').textContent==='查看局部';$('#poster').src=zoom?selected.detail:selected.preview;$('#detailpic').textContent=zoom?'查看全貌':'查看局部';};
 $('#focus3d').onclick=()=>{
-  $('#focus3d').textContent=studio.toggleDetail()?'返回原视角':'查看三维局部';
+  $('#focus3d').textContent=studio.toggleDetail()?'返回原视角':$('#focus3d').dataset.label;
 };
 $('#close').onclick=()=>$('#detail').close();$('#view').onclick=preview;
 async function copy(text) {
