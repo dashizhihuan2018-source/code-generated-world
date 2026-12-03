@@ -6,8 +6,12 @@
 - 作者或数据提供方　dixmp
 - 使用许可　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [原作或数据记录](https://sketchfab.com/3d-models/shelby-cobra-427-452789440b5e46c682cb827eaed538d2)
-- 处理　统一米制、车头朝 +Z 并在地面居中。保留静态展示，平滑前翼子板连续法线，区分座椅与地板，替换前灯的自发光盘为灯泡、反光碗与压纹玻璃。
-- SHA-256　`f91159f1a5bd1a6925749656484d0c7bb0fa0acf1b209f1b5ec66e3f92967538`
-- [上游下载](https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-055/452789440b5e46c682cb827eaed538d2.glb)
+- 署名　dixmp · CC BY 4.0
+- 处理　以单独的皮革沟纹凸显左右座面，以铸造表面粗糙度区分轮心与侧排气的拉丝，沿用前版的独立光学灯组。
+- SHA-256　`6ff0d555bd73f38b93947e8c386b459897de6644b4355cf18a365fb9424735a7`
 
 [分类制作记录](../guide/vehicles.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-05e4dfaeecc829c9e691.zip)
+
+推荐近景复核　蓝色敞篷车的开缝引擎盖、侧排气管、座后防滚架与仪表空间分层，车壳高光顺着翼子板延伸，可作车侧近景。

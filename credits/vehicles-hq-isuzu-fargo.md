@@ -6,8 +6,12 @@
 - 作者或数据提供方　N01516
 - 使用许可　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [原作或数据记录](https://sketchfab.com/3d-models/isuzu-fargo-80-time-travel-4aa50e3ad47b4fdb84ee8f9e1e00c8cc)
-- 处理　统一米制、地面原点及车头方向。仅提取原场景的完整车辆节点 polySurface11456，独立保留四轮、镜面和座舱。调整漆面、轮胎、金属轮圈、车灯与玻璃的材质参数。
-- SHA-256　`188ddf49187749d25c17836fcd48e440815e3b1b4c2e79414bef23dcd42238d9`
-- [上游下载](https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-078/4aa50e3ad47b4fdb84ee8f9e1e00c8cc.glb)
+- 署名　N01516 · CC BY 4.0
+- 处理　侧门与车身采用有细微起伏的车漆光泽，座舱所有座椅补入细条双色织物，银色金属另用定向拉丝粗糙度。
+- SHA-256　`12040749fee97039942ea85b6a32cb583029ed5e0aabe9580b650cb89234f981`
 
 [分类制作记录](../guide/vehicles.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-05e4dfaeecc829c9e691.zip)
+
+推荐近景复核　厢式客车侧门导轨、雨刷铰点、轮眉和窗密封条有独立形状，透过玻璃可见织纹座椅，适合车侧近拍。

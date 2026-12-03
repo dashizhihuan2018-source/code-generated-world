@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "26914c5456d46f822b1710fd6f81aa36a085db223725a4f607904a0b6fd49136",
+  "catalog_sha256": "842c63eb268e852a60adec6113379b303f90dc5da0f3cefdc69b7da55fb3cfc8",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -1545,13 +1545,13 @@
       "maxTextureEdge": 1024
     },
     "vehicles-proc-hz-canal-ferry": {
-      "sha256": "dbd80e1d4f41df86efcd0c5d82ebfb788be0f3d5dd958579a1fff3403902789b",
-      "bytes": 1120896,
+      "sha256": "93ebcd0d2ec65131be9f9f7c07bb123c29d3886d6f91d5d4e2ccd79705e97cac",
+      "bytes": 2886624,
       "format": "GLB",
-      "trianglesAllMeshes": 39943,
-      "meshes": 43,
-      "primitives": 43,
-      "materials": 13,
+      "trianglesAllMeshes": 117911,
+      "meshes": 59,
+      "primitives": 59,
+      "materials": 14,
       "animations": 0,
       "skins": 0,
       "extensions": [
@@ -5271,21 +5271,46 @@
       "maxTextureEdge": 2048
     },
     "vehicles-hq-aec-regent": {
-      "sha256": "3299ca3455a3602e877b80a65c5760e88f540af6c277215c5ee15d6c626df3c3",
-      "bytes": 26054996,
+      "sha256": "f19f8cc4070719ce8dce8415b93c9dc571c34fce7295f6a74891b298cd1f60b8",
+      "bytes": 26178372,
       "format": "GLB",
       "trianglesAllMeshes": 509146,
       "meshes": 353,
       "primitives": 353,
-      "materials": 20,
+      "materials": 21,
       "animations": 0,
       "skins": 0,
       "extensions": [
         "KHR_materials_clearcoat"
       ],
-      "embeddedImages": 0,
-      "imageDimensions": [],
-      "maxTextureEdge": 0
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "maxTextureEdge": 256
     },
     "vehicles-hq-defender-110": {
       "sha256": "d0463c8dba3fb43faf5c44f97757662d3e2bc0ce3490ac15fc85fdcae5808636",
@@ -5943,8 +5968,8 @@
       "maxTextureEdge": 1024
     },
     "vehicles-hq-isuzu-fargo": {
-      "sha256": "188ddf49187749d25c17836fcd48e440815e3b1b4c2e79414bef23dcd42238d9",
-      "bytes": 8225064,
+      "sha256": "12040749fee97039942ea85b6a32cb583029ed5e0aabe9580b650cb89234f981",
+      "bytes": 8347112,
       "format": "GLB",
       "trianglesAllMeshes": 177318,
       "meshes": 15,
@@ -5955,9 +5980,34 @@
       "extensions": [
         "KHR_materials_clearcoat"
       ],
-      "embeddedImages": 0,
-      "imageDimensions": [],
-      "maxTextureEdge": 0
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "maxTextureEdge": 256
     },
     "vehicles-hq-honda-e": {
       "sha256": "42d114ab235e5a84d66a267a29b1869955220d9bfe99cf2da46edb69e678aec1",
@@ -6351,8 +6401,8 @@
       "maxTextureEdge": 1024
     },
     "vehicles-hq-shelby-cobra-427": {
-      "sha256": "f91159f1a5bd1a6925749656484d0c7bb0fa0acf1b209f1b5ec66e3f92967538",
-      "bytes": 5917848,
+      "sha256": "6ff0d555bd73f38b93947e8c386b459897de6644b4355cf18a365fb9424735a7",
+      "bytes": 6238812,
       "format": "GLB",
       "trianglesAllMeshes": 153391,
       "meshes": 55,
@@ -6363,7 +6413,7 @@
       "extensions": [
         "KHR_materials_clearcoat"
       ],
-      "embeddedImages": 8,
+      "embeddedImages": 14,
       "imageDimensions": [
         [
           256,
@@ -6396,6 +6446,30 @@
         [
           1024,
           1024
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
         ]
       ],
       "maxTextureEdge": 1024
@@ -11492,13 +11566,13 @@
       "maxTextureEdge": 256
     },
     "vehicles-proc-single-drum-roller": {
-      "sha256": "fe56170a1efbdb56ac307cf8a3960e757cae67ee6a9a590c8919bf16e416b9d1",
-      "bytes": 1594784,
+      "sha256": "fca3cca7d13faf104d987a0abc3f650bcb790fd3a9b1fa4fcbede0e533b9cc58",
+      "bytes": 1998084,
       "format": "GLB",
-      "trianglesAllMeshes": 55296,
-      "meshes": 62,
-      "primitives": 62,
-      "materials": 19,
+      "trianglesAllMeshes": 71376,
+      "meshes": 85,
+      "primitives": 85,
+      "materials": 20,
       "animations": 0,
       "skins": 0,
       "extensions": [
@@ -29302,6 +29376,1009 @@
           1024,
           1024
         ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-proc-hz-nandina": {
+      "sha256": "9302ac1920704f1691382b5b84a56c362609555e02661edae3d9b7df39f7fa76",
+      "bytes": 11927812,
+      "format": "GLB",
+      "trianglesAllMeshes": 340588,
+      "meshes": 14,
+      "primitives": 29,
+      "materials": 9,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "embeddedImages": 9,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "weather-v4-hz-ice-lens": {
+      "sha256": "715af4efd38a8a5e2222510b551c0acbe0a6f5ebc22de8ffff42ececf74752a3",
+      "bytes": 23628504,
+      "format": "GLB",
+      "trianglesAllMeshes": 346850,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "weather-v4-hz-frost-jacking": {
+      "sha256": "aac8aafce6f8bbc91165d269f0f8ba7accbd92576cbc7e1fd8750027215f8440",
+      "bytes": 30201500,
+      "format": "GLB",
+      "trianglesAllMeshes": 210284,
+      "meshes": 5,
+      "primitives": 5,
+      "materials": 5,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "embeddedImages": 9,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "weather-v4-hz-snow-crust": {
+      "sha256": "364dd19bda15626e86e5eb5eab1db1976c52eb6c17d8fcf9cc60363147642a3b",
+      "bytes": 28389276,
+      "format": "GLB",
+      "trianglesAllMeshes": 209380,
+      "meshes": 4,
+      "primitives": 4,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "embeddedImages": 5,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "weather-v4-hz-snow-bridge": {
+      "sha256": "a5c9bebdba3c99d361acd0ce1659d50deeaaf17c796f573651d0f8b163dacecf",
+      "bytes": 30671596,
+      "format": "GLB",
+      "trianglesAllMeshes": 134696,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-gate-recess": {
+      "sha256": "fcca51b62a29ec623a3ac3229432ecef1cac9d516b24a05e8f902d7db1f6105c",
+      "bytes": 34235548,
+      "format": "GLB",
+      "trianglesAllMeshes": 211473,
+      "meshes": 26,
+      "primitives": 26,
+      "materials": 15,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 28,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-paddle-aerator": {
+      "sha256": "999b0ecaedde6c65efce8cefaf58c5ab16d5b789a2f8031f9e0bd891a0b8b08a",
+      "bytes": 20660916,
+      "format": "GLB",
+      "trianglesAllMeshes": 217397,
+      "meshes": 23,
+      "primitives": 23,
+      "materials": 13,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 25,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-triangular-gauge": {
+      "sha256": "5f51dffac098386d346ddb46726e3b7d8268dad877ae0088925344115620a664",
+      "bytes": 33286304,
+      "format": "GLB",
+      "trianglesAllMeshes": 212352,
+      "meshes": 23,
+      "primitives": 23,
+      "materials": 15,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 25,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-spring-capture": {
+      "sha256": "40cbdf91631dce6167df36a5d78d6eadc13f6ad5aa042b98a8161c44f3638263",
+      "bytes": 33656692,
+      "format": "GLB",
+      "trianglesAllMeshes": 238531,
+      "meshes": 24,
+      "primitives": 24,
+      "materials": 14,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 25,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-flared-outfall": {
+      "sha256": "d673fb83096dfa1eb3752d5868a214fa0c78d3fc89e49e20da8c1e899da3db72",
+      "bytes": 34116740,
+      "format": "GLB",
+      "trianglesAllMeshes": 228550,
+      "meshes": 22,
+      "primitives": 22,
+      "materials": 16,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 28,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-log-crib-drop": {
+      "sha256": "c78acce22a7ceb640180507086fba725bf839c555623fab4f7fe9ea68ac63e44",
+      "bytes": 29802072,
+      "format": "GLB",
+      "trianglesAllMeshes": 279423,
+      "meshes": 22,
+      "primitives": 22,
+      "materials": 15,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 28,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-scan-63d16b5c5cb8": {
+      "sha256": "14aa542e16e39c76563fea60dd121b6900b27580d01a5292d8dc9e91ccbc833d",
+      "bytes": 4369128,
+      "format": "GLB",
+      "trianglesAllMeshes": 95300,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
         [
           1024,
           1024

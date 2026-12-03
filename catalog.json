@@ -963,37 +963,38 @@
     }
   },
   {
+    "id": "vehicles-proc-hz-canal-ferry",
+    "name": "运河通勤水上巴士",
+    "category": "vehicles",
+    "description": "封闭客舱沿两舷开窗，前部是独立操舵室。",
+    "structure": "长型排水船体、分隔客舱、侧面登船口、系缆桩和防碰靠把。",
+    "origin": "generated",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
     "city": "杭州",
     "scene": "京杭大运河杭州段小河公园码头水面",
     "season": "四季",
     "localSource": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf",
     "localNote": "小河公园码头工程环评记载运河主城区段的小河换乘站设置水上巴士泊位。船体为原创通勤原型。",
-    "id": "vehicles-proc-hz-canal-ferry",
-    "name": "运河通勤水上巴士",
-    "description": "封闭客舱沿两舷开窗，前部是独立操舵室。",
-    "structure": "长型排水船体、分隔客舱、侧面登船口、系缆桩和防碰靠把。",
-    "category": "vehicles",
-    "origin": "generated",
-    "author": "代码生成世界 contributors",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
-    "hash": "dbd80e1d4f41df86efcd0c5d82ebfb788be0f3d5dd958579a1fff3403902789b",
-    "format": "GLB",
-    "bytes": 1120896,
-    "review": "推荐近景",
-    "viewNote": "运河客渡的侧开舱门、低舷护栏和救生圈可辨，透过前窗可见座位，适合从登乘口取近景。",
     "use": "原创程序建模 · 近景",
-    "triangles": 39943,
+    "attribution": "代码生成世界 contributors · MIT",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "hash": "93ebcd0d2ec65131be9f9f7c07bb123c29d3886d6f91d5d4e2ccd79705e97cac",
+    "format": "GLB",
+    "bytes": 2886624,
+    "review": "推荐近景",
+    "viewNote": "运河客船新版橡胶窗框、开合侧门及门锁均可辨，窗内可见扶手和座位，舷边靠球悬挂独立，可拍登船处。",
+    "preview": "media/vehicles-proc-hz-canal-ferry-93ebcd0d2ec65131-full-597f4163.webp",
+    "detail": "media/vehicles-proc-hz-canal-ferry-93ebcd0d2ec65131-detail-bb2acaa9.webp",
+    "triangles": 117911,
     "extensions": [],
     "imageCount": 3,
-    "preview": "media/vehicles-proc-hz-canal-ferry.webp",
-    "detail": "media/vehicles-proc-hz-canal-ferry-detail.webp",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/vehicles-proc-hz-canal-ferry.glb",
-    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/source-vehicles-b09412d7af3a.zip",
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/vehicles-proc-hz-canal-ferry-93ebcd0d2ec65131.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-77a8a18c375c35254f83.zip",
     "generator": {
-      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/352fe07433161d5cae4e23ee7d6ebbb14baaa091/source-vehicles-b09412d7af3a.zip",
-      "sha256": "b09412d7af3aff93d4b829e30f1d8ce9d75b2bdc39df9dbcd14c0085e11cfb82",
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-77a8a18c375c35254f83.zip",
+      "sha256": "77a8a18c375c35254f839d1a1116c05d942547bc4163c23a1da838a47d9dcaf4",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-canal-ferry"
     }
@@ -3299,21 +3300,36 @@
     "name": "AEC Regent III 伦敦双层巴士",
     "category": "vehicles",
     "description": "红色双层车身，车内具备驾驶席、两层纵向座位和扶手。",
+    "structure": "红色双层车身，车内具备驾驶席、两层纵向座位和扶手。",
+    "origin": "collected",
     "author": "Rene Koh",
     "license": "CC BY 4.0",
-    "origin": "collected",
-    "hash": "3299ca3455a3602e877b80a65c5760e88f540af6c277215c5ee15d6c626df3c3",
-    "url": "https://sketchfab.com/3d-models/aec-regent-iii-b5748f1728cd48d09b7eed65cfbca4da",
-    "format": "GLB",
-    "bytes": 26054996,
-    "preview": "media/vehicles-hq-aec-regent.webp",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州交通历史与车展虚拟展区",
+    "season": "四季",
+    "localSource": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html",
+    "localNote": "杭州车展为虚拟陈列的场景依据。车型本身按作者发布记录署名。",
+    "attribution": "Rene Koh · CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/aec-regent-iii-b5748f1728cd48d09b7eed65cfbca4da",
+    "hash": "f19f8cc4070719ce8dce8415b93c9dc571c34fce7295f6a74891b298cd1f60b8",
+    "format": "GLB",
+    "bytes": 26178372,
+    "review": "推荐近景",
+    "viewNote": "红色双层巴士的车身分缝、镀边和上下两排窗口清楚，能穿窗看到扶手及分层座位，适合城市老车外观。",
+    "preview": "media/vehicles-hq-aec-regent-f19f8cc4070719ce-full-fbbfd74c.webp",
+    "detail": "media/vehicles-hq-aec-regent-f19f8cc4070719ce-detail-c15fea68.webp",
     "triangles": 509146,
     "extensions": [],
-    "imageCount": 0,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-aec-regent.glb",
-    "review": "适合中远景",
-    "viewNote": "双层窗后座位和楼层分界可辨，但大面积红漆与白色扶手光泽单一，适合作城市背景车。"
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/vehicles-hq-aec-regent-f19f8cc4070719ce.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-05e4dfaeecc829c9e691.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-05e4dfaeecc829c9e691.zip",
+      "sha256": "05e4dfaeecc829c9e6919e84c25ed13f71371aca1dae5e993f8ef34638fc0ebc",
+      "entry": "build_one.py",
+      "id": "vehicles-hq-aec-regent"
+    }
   },
   {
     "id": "vehicles-hq-defender-110",
@@ -3469,21 +3485,36 @@
     "name": "五十铃 Fargo 厢式客车",
     "category": "vehicles",
     "description": "从作者场景中提取的完整客车，包含侧窗、前后座椅、轮胎、金属轮毂与灯组。",
+    "structure": "从作者场景中提取的完整客车，包含侧窗、前后座椅、轮胎、金属轮毂与灯组。",
+    "origin": "collected",
     "author": "N01516",
     "license": "CC BY 4.0",
-    "origin": "collected",
-    "hash": "188ddf49187749d25c17836fcd48e440815e3b1b4c2e79414bef23dcd42238d9",
-    "url": "https://sketchfab.com/3d-models/isuzu-fargo-80-time-travel-4aa50e3ad47b4fdb84ee8f9e1e00c8cc",
-    "format": "GLB",
-    "bytes": 8225064,
-    "preview": "media/vehicles-hq-isuzu-fargo.webp",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州交通历史与车展虚拟展区",
+    "season": "四季",
+    "localSource": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html",
+    "localNote": "杭州车展为虚拟陈列的场景依据。车型本身按作者发布记录署名。",
+    "attribution": "N01516 · CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/isuzu-fargo-80-time-travel-4aa50e3ad47b4fdb84ee8f9e1e00c8cc",
+    "hash": "12040749fee97039942ea85b6a32cb583029ed5e0aabe9580b650cb89234f981",
+    "format": "GLB",
+    "bytes": 8347112,
+    "review": "推荐近景",
+    "viewNote": "厢式客车侧门导轨、雨刷铰点、轮眉和窗密封条有独立形状，透过玻璃可见织纹座椅，适合车侧近拍。",
+    "preview": "media/vehicles-hq-isuzu-fargo-12040749fee97039-full-cc15f4c3.webp",
+    "detail": "media/vehicles-hq-isuzu-fargo-12040749fee97039-detail-9c5c01c9.webp",
     "triangles": 177318,
     "extensions": [],
-    "imageCount": 0,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-isuzu-fargo.glb",
-    "review": "适合中远景",
-    "viewNote": "窗内两排座椅能看清，但侧门大面积漆面和内饰过于均匀，适合作中景通勤面包车。"
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/vehicles-hq-isuzu-fargo-12040749fee97039.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-05e4dfaeecc829c9e691.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-05e4dfaeecc829c9e691.zip",
+      "sha256": "05e4dfaeecc829c9e6919e84c25ed13f71371aca1dae5e993f8ef34638fc0ebc",
+      "entry": "build_one.py",
+      "id": "vehicles-hq-isuzu-fargo"
+    }
   },
   {
     "id": "vehicles-hq-honda-e",
@@ -3580,22 +3611,36 @@
     "name": "谢尔比 Cobra 427 敞篷跑车",
     "category": "vehicles",
     "description": "深蓝曲面车身、独立双圆灯、木色方向盘和侧排气管，仪表与挡把在敞篷座舱中可见。",
+    "structure": "深蓝曲面车身、独立双圆灯、木色方向盘和侧排气管，仪表与挡把在敞篷座舱中可见。",
+    "origin": "collected",
     "author": "dixmp",
     "license": "CC BY 4.0",
-    "origin": "collected",
-    "hash": "f91159f1a5bd1a6925749656484d0c7bb0fa0acf1b209f1b5ec66e3f92967538",
-    "url": "https://sketchfab.com/3d-models/shelby-cobra-427-452789440b5e46c682cb827eaed538d2",
-    "format": "GLB",
-    "bytes": 5917848,
-    "preview": "media/vehicles-hq-shelby-cobra-427.webp",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州交通历史与车展虚拟展区",
+    "season": "四季",
+    "localSource": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html",
+    "localNote": "杭州车展为虚拟陈列的场景依据。车型本身按作者发布记录署名。",
+    "attribution": "dixmp · CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/shelby-cobra-427-452789440b5e46c682cb827eaed538d2",
+    "hash": "6ff0d555bd73f38b93947e8c386b459897de6644b4355cf18a365fb9424735a7",
+    "format": "GLB",
+    "bytes": 6238812,
+    "review": "推荐近景",
+    "viewNote": "蓝色敞篷车的开缝引擎盖、侧排气管、座后防滚架与仪表空间分层，车壳高光顺着翼子板延伸，可作车侧近景。",
+    "preview": "media/vehicles-hq-shelby-cobra-427-6ff0d555bd73f38b-full-61464a98.webp",
+    "detail": "media/vehicles-hq-shelby-cobra-427-6ff0d555bd73f38b-detail-2143a652.webp",
     "triangles": 153391,
     "extensions": [],
-    "imageCount": 8,
-    "detail": "media/vehicles-hq-shelby-cobra-427-detail.webp",
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-shelby-cobra-427.glb",
-    "review": "适合中远景",
-    "viewNote": "敞篷外形和侧排气管清楚，轮圈及座椅在亮面下较均匀，近景优先敞篷 Alfa 或 V8。"
+    "imageCount": 14,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/vehicles-hq-shelby-cobra-427-6ff0d555bd73f38b.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-05e4dfaeecc829c9e691.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-05e4dfaeecc829c9e691.zip",
+      "sha256": "05e4dfaeecc829c9e6919e84c25ed13f71371aca1dae5e993f8ef34638fc0ebc",
+      "entry": "build_one.py",
+      "id": "vehicles-hq-shelby-cobra-427"
+    }
   },
   {
     "id": "vehicles-hq-lotus-elise",
@@ -7522,31 +7567,35 @@
     "name": "单钢轮路面压实机",
     "category": "vehicles",
     "description": "前钢滚筒、后橡胶驱动轮与侧方振动轴承。",
-    "structure": "筒端板连接夹持叉架，中部铰轴和两根转向油缸连接后车架。",
+    "structure": "前钢轮叉架通过双转向油缸接后车架。驾驶平台具有隔振导轨、独立侧踏步和带底脚斜撑的悬臂顶棚。",
     "origin": "generated",
     "author": "代码生成世界 contributors",
     "license": "MIT",
     "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
-    "use": "中远景",
-    "hash": "fe56170a1efbdb56ac307cf8a3960e757cae67ee6a9a590c8919bf16e416b9d1",
+    "city": "杭州",
+    "scene": "杭州市政道路维护工地",
+    "season": "四季",
+    "use": "通用场景 · 近景",
+    "attribution": "代码生成世界 contributors · MIT",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "hash": "fca3cca7d13faf104d987a0abc3f650bcb790fd3a9b1fa4fcbede0e533b9cc58",
     "format": "GLB",
-    "bytes": 1594784,
-    "review": "适合中远景",
-    "viewNote": "滚筒、侧臂和轮轴配合清楚，裸露座架和顶板支承很简略，仅推荐小型压路机整体镜头。",
-    "preview": "media/vehicles-proc-single-drum-roller-fe56170a1efbdb56-full-1c1e01cc.webp",
-    "detail": "media/vehicles-proc-single-drum-roller-fe56170a1efbdb56-detail-c04569e0.webp",
-    "triangles": 55296,
+    "bytes": 1998084,
+    "review": "推荐近景",
+    "viewNote": "单钢轮由橙色侧臂支撑，近图能辨轴端螺栓、卡口、坐垫边和遮阳柱脚；可作座舱与压辊外观近景。",
+    "preview": "media/vehicles-proc-single-drum-roller-fca3cca7d13faf10-full-b1751eca.webp",
+    "detail": "media/vehicles-proc-single-drum-roller-fca3cca7d13faf10-detail-93ab4cb7.webp",
+    "triangles": 71376,
     "extensions": [],
     "imageCount": 5,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/822a4f3bbe1675edd6d2c13f97a7875f06303a17/vehicles-proc-single-drum-roller-fe56170a1efbdb56.glb",
-    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/vehicles-proc-single-drum-roller-fca3cca7d13faf10.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-17ff8c1ec9eb48464788.zip",
     "generator": {
-      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
-      "sha256": "d5d7f7423111516cba9f2a938e44aa28fffa4f7ebf5a71ed78045ae71df2b96c",
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6eaaccf8be79e9b5ee5db44b115d267f47112cf8/source-vehicles-17ff8c1ec9eb48464788.zip",
+      "sha256": "17ff8c1ec9eb4846478878463d52fef3edfcc3a63869b5e1ecd88b34a6792e5c",
       "entry": "build_one.py",
       "id": "vehicles-proc-single-drum-roller"
-    },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip"
+    }
   },
   {
     "id": "props-proc-drinking-fountain",
@@ -22630,6 +22679,808 @@
       "sha256": "0b80a879d97641e2355a96a85c25d1eca48aec6e42c035483899bd9dbb32a7f2",
       "entry": "build_one.py",
       "id": "roads-v4-hz-race-edge-channel"
+    }
+  },
+  {
+    "id": "trees-proc-hz-nandina",
+    "name": "浴鹄湾南天竹",
+    "category": "trees",
+    "description": "南天竹秋冬果丛。枝顶的红色浆果由分叉细梗托住，下面是绿、铜红交错的多回羽状复叶。",
+    "structure": "丛生直立木质茎带脱叶痕，复叶逐层分叉，各小叶有独立叶背和中脉。顶生圆锥果序下垂，每枚浆果均有单独果梗。",
+    "origin": "generated",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "city": "杭州",
+    "scene": "西湖浴鹄湾步道灌木层",
+    "season": "秋冬果期",
+    "localSource": "https://hznews.hangzhou.com.cn/shehui/content/2013-10/31/content_4948368.htm",
+    "localNote": "浴鹄湾有秋季观赏南天竹果实的公开记录。本模型以物种尺度生成，具体枝形为程序构造。",
+    "url": "https://www.iplant.cn/foc/pdf/Berberidaceae.pdf",
+    "hash": "9302ac1920704f1691382b5b84a56c362609555e02661edae3d9b7df39f7fa76",
+    "format": "GLB",
+    "bytes": 11927812,
+    "review": "推荐近景",
+    "viewNote": "可拍秋冬果序与复叶同框的枝段近景。能从下弯的总轴沿分叉细梗追到单果，果实有前后遮挡，铜红与绿色小叶沿复叶轴错落展开。独立网页光照下多数浆果圆度和光泽相近；整图只够辨基部多茎，落叶痕未获足够清晰的近照，不建议将单果或干痕作为微距主体。",
+    "preview": "media/trees-proc-hz-nandina-9302ac1920704f16-full-5a7fc0c3.webp",
+    "detail": "media/trees-proc-hz-nandina-9302ac1920704f16-detail-58ccd232.webp",
+    "triangles": 340588,
+    "extensions": [
+      "EXT_mesh_gpu_instancing"
+    ],
+    "imageCount": 9,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/03d98bf809429cfbdaef8785804ac2bfc0fca3b6/trees-proc-hz-nandina-9302ac1920704f16.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/03d98bf809429cfbdaef8785804ac2bfc0fca3b6/source-trees-24230ccce0aca89cfa12.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/03d98bf809429cfbdaef8785804ac2bfc0fca3b6/source-trees-24230ccce0aca89cfa12.zip",
+      "sha256": "24230ccce0aca89cfa12c146fbfe29b57c2362a8d7113ca58c2717f7dcf78ec4",
+      "entry": "build_one.py",
+      "id": "trees-proc-hz-nandina"
+    }
+  },
+  {
+    "id": "weather-v4-hz-ice-lens",
+    "name": "浅层冻土的分凝冰透镜",
+    "category": "weather",
+    "description": "含粉砂的土体沿冻结面形成数组不连续薄冰透镜。中心厚、边缘尖灭，部分细脉分叉合拢，围出夹泥薄片；冰土共用接触面。",
+    "structure": "含粉砂的土体沿冻结面形成数组不连续薄冰透镜。中心厚、边缘尖灭，部分细脉分叉合拢，围出夹泥薄片；冰土共用接触面。",
+    "origin": "derived",
+    "author": "代码生成世界 contributors / Amal Kumar / Lennart Demes / ambientCG",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "city": "杭州",
+    "scene": "临安高海拔山径土坎",
+    "season": "山区冬季低温时段",
+    "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/10/content_9369178.htm",
+    "localNote": "资料支持杭州气候与季节；物体构形与尺度为本组原创镜头。",
+    "attribution": "原创几何与源码 MIT。excavated_soil_wall — Amal Kumar (CC0-1.0)；Ice001 — Lennart Demes / ambientCG (CC0-1.0)",
+    "sources": [
+      {
+        "slug": "excavated_soil_wall",
+        "author": "Amal Kumar",
+        "roles": {
+          "Amal Kumar": "All"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/excavated_soil_wall",
+        "files": {
+          "excavated_soil_wall-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_diff_2k.jpg",
+            "sha256": "228effbe6848a4c95ac18030ea9a5de59a2fdd98f1ffb00ff16ac8e49920df9b"
+          },
+          "excavated_soil_wall-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_nor_gl_2k.jpg",
+            "sha256": "95aec73af2943290156d352044e8d1daff40b99512948232ab46096e6d37b56d"
+          },
+          "excavated_soil_wall-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_disp_2k.jpg",
+            "sha256": "3884dd2b499c976fa425c6642864b5b7a621bf854e67cdcf375f6e9b66568b9a"
+          },
+          "excavated_soil_wall-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_rough_2k.jpg",
+            "sha256": "da6ce26f820e43ff41aee784868b66e4ef5febcb96437f28abbd2048fc7cfe70"
+          }
+        }
+      },
+      {
+        "slug": "Ice001",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Ice001",
+        "download": "https://ambientcg.com/get?file=Ice001_2K-JPG.zip",
+        "archiveSHA256": "8b947252e01f8d454ed078b065f7bc17e43459bc2de89e587ccff96f13a77bfe",
+        "method": "Procedural PBR",
+        "files": {
+          "Ice001-diffuse.jpg": {
+            "member": "Ice001_2K-JPG_Color.jpg",
+            "sha256": "397e2fcf9b79c53a5c131a0d7029e52dd955dafe18084b2fbf933f973b0b6124"
+          },
+          "Ice001-nor_gl.jpg": {
+            "member": "Ice001_2K-JPG_NormalGL.jpg",
+            "sha256": "2014646e3132ab14678539905d9790d3dbb8e31708830155caf8f7a69a8d3b10"
+          },
+          "Ice001-rough.jpg": {
+            "member": "Ice001_2K-JPG_Roughness.jpg",
+            "sha256": "c747048e5f5803086becaf9ebc4e99c39f9c209c450a2b364c38daaecf19822a"
+          },
+          "Ice001-displacement.jpg": {
+            "member": "Ice001_2K-JPG_Displacement.jpg",
+            "sha256": "b282c0845d98e9da724d20425a7a1cea7f93032cab89cea1c557cc97c8f83ce7"
+          }
+        }
+      }
+    ],
+    "url": "https://polyhaven.com/a/excavated_soil_wall",
+    "hash": "715af4efd38a8a5e2222510b551c0acbe0a6f5ebc22de8ffff42ececf74752a3",
+    "format": "GLB",
+    "bytes": 23628504,
+    "review": "推荐近景",
+    "viewNote": "土体剖面中薄冰沿裂隙侧向延伸、分叉并在局部尖灭，和上下土层都有厚度，适合展示冻土冰透镜的剖面近景。",
+    "preview": "media/weather-v4-hz-ice-lens-715af4efd38a8a5e-full-4d0ea948.webp",
+    "detail": "media/weather-v4-hz-ice-lens-715af4efd38a8a5e-detail-95c5b259.webp",
+    "triangles": 346850,
+    "extensions": [],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/weather-v4-hz-ice-lens-715af4efd38a8a5e.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/source-weather-c39a2b719c14470f78a6.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/source-weather-c39a2b719c14470f78a6.zip",
+      "sha256": "c39a2b719c14470f78a6f50723dc13c31b883a6ce49b1c49ae0474d6bce6f296",
+      "entry": "build_one.py",
+      "id": "weather-v4-hz-ice-lens"
+    }
+  },
+  {
+    "id": "weather-v4-hz-frost-jacking",
+    "name": "冻胀抬起的嵌砖边口",
+    "category": "weather",
+    "description": "独立石质嵌砖的一端被基层局部托起；断续的分凝冰透镜夹在抬升湿土和下部细料之间，沿缝横向尖灭。",
+    "structure": "独立石质嵌砖的一端被基层局部托起；断续的分凝冰透镜夹在抬升湿土和下部细料之间，沿缝横向尖灭。",
+    "origin": "derived",
+    "author": "代码生成世界 contributors / Dario Barresi / Rico Cilliers / Rob Tuytel / Lennart Demes / ambientCG",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "city": "杭州",
+    "scene": "临安山路铺砖",
+    "season": "山区冬季低温时段",
+    "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/10/content_9369178.htm",
+    "localNote": "资料支持杭州气候与季节；物体构形与尺度为本组原创镜头。",
+    "attribution": "原创几何与源码 MIT。rock_face_03 — Dario Barresi / Rico Cilliers (CC0-1.0)；brown_mud — Rob Tuytel (CC0-1.0)；Ice001 — Lennart Demes / ambientCG (CC0-1.0)",
+    "sources": [
+      {
+        "slug": "rock_face_03",
+        "author": "Dario Barresi / Rico Cilliers",
+        "roles": {
+          "Dario Barresi": "Photography",
+          "Rico Cilliers": "Processing"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/rock_face_03",
+        "files": {
+          "rock_face_03-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_diff_2k.jpg",
+            "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+          },
+          "rock_face_03-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_nor_gl_2k.jpg",
+            "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+          },
+          "rock_face_03-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_disp_2k.jpg",
+            "sha256": "5d24ec5a7f4f7333bcf9c158f63d0059d9a3ba234eeff7570a5f6cf2f4522cd5"
+          },
+          "rock_face_03-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_rough_2k.jpg",
+            "sha256": "9ca3e9e196685f702328f24d66f039b72f5330fc35cf2a2c265cfa50a7916301"
+          }
+        }
+      },
+      {
+        "slug": "brown_mud",
+        "author": "Rob Tuytel",
+        "roles": {
+          "Rob Tuytel": "All"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/brown_mud",
+        "files": {
+          "brown_mud-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_diff_2k.jpg",
+            "sha256": "726a0f5222fdf8b2bcdbec56fee8ea55150c217eab35a893ad5831f28cee3a5f"
+          },
+          "brown_mud-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_nor_gl_2k.jpg",
+            "sha256": "a3df5f6f7493a1762626c6d0d47872d969744a49931de50fe79f71a5eae8f857"
+          },
+          "brown_mud-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_disp_2k.jpg",
+            "sha256": "cd42cf5e42a77ce272c4d5a1ec32fc67008854664c072f1206a6a4946d0e754d"
+          },
+          "brown_mud-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_rough_2k.jpg",
+            "sha256": "7f37ed5a6d6d6206ea263df37393715883b491a2dff1c8cfa67239922db29ee4"
+          }
+        }
+      },
+      {
+        "slug": "Ice001",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Ice001",
+        "download": "https://ambientcg.com/get?file=Ice001_2K-JPG.zip",
+        "archiveSHA256": "8b947252e01f8d454ed078b065f7bc17e43459bc2de89e587ccff96f13a77bfe",
+        "method": "Procedural PBR",
+        "files": {
+          "Ice001-diffuse.jpg": {
+            "member": "Ice001_2K-JPG_Color.jpg",
+            "sha256": "397e2fcf9b79c53a5c131a0d7029e52dd955dafe18084b2fbf933f973b0b6124"
+          },
+          "Ice001-nor_gl.jpg": {
+            "member": "Ice001_2K-JPG_NormalGL.jpg",
+            "sha256": "2014646e3132ab14678539905d9790d3dbb8e31708830155caf8f7a69a8d3b10"
+          },
+          "Ice001-rough.jpg": {
+            "member": "Ice001_2K-JPG_Roughness.jpg",
+            "sha256": "c747048e5f5803086becaf9ebc4e99c39f9c209c450a2b364c38daaecf19822a"
+          },
+          "Ice001-displacement.jpg": {
+            "member": "Ice001_2K-JPG_Displacement.jpg",
+            "sha256": "b282c0845d98e9da724d20425a7a1cea7f93032cab89cea1c557cc97c8f83ce7"
+          }
+        }
+      }
+    ],
+    "url": "https://polyhaven.com/a/rock_face_03",
+    "hash": "aac8aafce6f8bbc91165d269f0f8ba7accbd92576cbc7e1fd8750027215f8440",
+    "format": "GLB",
+    "bytes": 30201500,
+    "review": "推荐近景",
+    "viewNote": "相邻铺石出现明确抬升和开缝，缝内白色冻结层有厚薄变化，近图能同时交代面砖高差和冻胀位置。",
+    "preview": "media/weather-v4-hz-frost-jacking-aac8aafce6f8bbc9-full-c1ef38a2.webp",
+    "detail": "media/weather-v4-hz-frost-jacking-aac8aafce6f8bbc9-detail-363b66e5.webp",
+    "triangles": 210284,
+    "extensions": [],
+    "imageCount": 9,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/weather-v4-hz-frost-jacking-aac8aafce6f8bbc9.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/source-weather-974cf1464a06a77977d0.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/source-weather-974cf1464a06a77977d0.zip",
+      "sha256": "974cf1464a06a77977d0b6d399a911c78b83b1b41a3cec0e251ab0b992050cef",
+      "entry": "build_one.py",
+      "id": "weather-v4-hz-frost-jacking"
+    }
+  },
+  {
+    "id": "weather-v4-hz-snow-crust",
+    "name": "软雪上的破碎融冻硬壳",
+    "category": "weather",
+    "description": "破壳边以共边裂缝分开，受力区局部错台，断口下露出凹陷的粒雪；未破区的薄壳仍贴合雪层。",
+    "structure": "破壳边以共边裂缝分开，受力区局部错台，断口下露出凹陷的粒雪；未破区的薄壳仍贴合雪层。",
+    "origin": "derived",
+    "author": "代码生成世界 contributors / Lennart Demes / ambientCG",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "city": "杭州",
+    "scene": "临安山地冻融晨间",
+    "season": "山区冬季低温时段",
+    "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/10/content_9369178.htm",
+    "localNote": "资料支持杭州气候与季节；物体构形与尺度为本组原创镜头。",
+    "attribution": "原创几何与源码 MIT。Snow014 — Lennart Demes / ambientCG (CC0-1.0)；Ice001 — Lennart Demes / ambientCG (CC0-1.0)",
+    "sources": [
+      {
+        "slug": "Snow014",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Snow014",
+        "download": "https://ambientcg.com/get?file=Snow014_2K-JPG.zip",
+        "archiveSHA256": "363ceceed3287d14e8d7f7c118a6c9f76370cd3e9930e7ff5cb7bef477ef5330",
+        "method": "Height field photogrammetry",
+        "files": {
+          "Snow014-diffuse.jpg": {
+            "member": "Snow014_2K-JPG_Color.jpg",
+            "sha256": "2885af19a9b62859d8f5659ceca1787b505cf02f9cc66c6ebb9c2d25e9a98491"
+          },
+          "Snow014-nor_gl.jpg": {
+            "member": "Snow014_2K-JPG_NormalGL.jpg",
+            "sha256": "fd12fe765c3b842803fc9f2111a27b58c7236533a54f1a70a670de96f254d720"
+          },
+          "Snow014-rough.jpg": {
+            "member": "Snow014_2K-JPG_Roughness.jpg",
+            "sha256": "cfce4eee9187e57f8ebddd38125d7c12976d57a0a71a48c11c8748088c4d62da"
+          },
+          "Snow014-displacement.jpg": {
+            "member": "Snow014_2K-JPG_Displacement.jpg",
+            "sha256": "1ba460b46c9ff06dc0d72a95188319972b2019e1d6c353964fd5cee737718f97"
+          }
+        }
+      },
+      {
+        "slug": "Ice001",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Ice001",
+        "download": "https://ambientcg.com/get?file=Ice001_2K-JPG.zip",
+        "archiveSHA256": "8b947252e01f8d454ed078b065f7bc17e43459bc2de89e587ccff96f13a77bfe",
+        "method": "Procedural PBR",
+        "files": {
+          "Ice001-diffuse.jpg": {
+            "member": "Ice001_2K-JPG_Color.jpg",
+            "sha256": "397e2fcf9b79c53a5c131a0d7029e52dd955dafe18084b2fbf933f973b0b6124"
+          },
+          "Ice001-nor_gl.jpg": {
+            "member": "Ice001_2K-JPG_NormalGL.jpg",
+            "sha256": "2014646e3132ab14678539905d9790d3dbb8e31708830155caf8f7a69a8d3b10"
+          },
+          "Ice001-rough.jpg": {
+            "member": "Ice001_2K-JPG_Roughness.jpg",
+            "sha256": "c747048e5f5803086becaf9ebc4e99c39f9c209c450a2b364c38daaecf19822a"
+          },
+          "Ice001-displacement.jpg": {
+            "member": "Ice001_2K-JPG_Displacement.jpg",
+            "sha256": "b282c0845d98e9da724d20425a7a1cea7f93032cab89cea1c557cc97c8f83ce7"
+          }
+        }
+      }
+    ],
+    "url": "https://ambientcg.com/a/Snow014",
+    "hash": "364dd19bda15626e86e5eb5eab1db1976c52eb6c17d8fcf9cc60363147642a3b",
+    "format": "GLB",
+    "bytes": 28389276,
+    "review": "推荐近景",
+    "viewNote": "雪壳由大小不同的断片组成，碎片有局部翘边和相互遮挡，裂缝露出蓝灰阴影。适合斜俯破壳雪面近景。",
+    "preview": "media/weather-v4-hz-snow-crust-364dd19bda15626e-full-b98b25d5.webp",
+    "detail": "media/weather-v4-hz-snow-crust-364dd19bda15626e-detail-2e2abf5d.webp",
+    "triangles": 209380,
+    "extensions": [],
+    "imageCount": 5,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/weather-v4-hz-snow-crust-364dd19bda15626e.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/source-weather-a53055c61d08fdb5be44.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/source-weather-a53055c61d08fdb5be44.zip",
+      "sha256": "a53055c61d08fdb5be44f9a63b19858fe9416555bfabaa0b661bbfbe24272ac5",
+      "entry": "build_one.py",
+      "id": "weather-v4-hz-snow-crust"
+    }
+  },
+  {
+    "id": "weather-v4-hz-snow-bridge",
+    "name": "排水浅沟上方的融雪空桥",
+    "category": "weather",
+    "description": "沟壁残雪承住两翼，融水从下方掏出偏心孔道。拱口薄边及其内壁连续过渡，背水侧保留较厚的雪体。",
+    "structure": "沟壁残雪承住两翼，融水从下方掏出偏心孔道。拱口薄边及其内壁连续过渡，背水侧保留较厚的雪体。",
+    "origin": "derived",
+    "author": "代码生成世界 contributors / Lennart Demes / ambientCG / Dario Barresi / Rico Cilliers",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "city": "杭州",
+    "scene": "临安山区雪后排水浅沟",
+    "season": "山区冬季低温时段",
+    "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/10/content_9369178.htm",
+    "localNote": "资料支持杭州气候与季节；物体构形与尺度为本组原创镜头。",
+    "attribution": "原创几何与源码 MIT。Snow014 — Lennart Demes / ambientCG (CC0-1.0)；rock_face_03 — Dario Barresi / Rico Cilliers (CC0-1.0)",
+    "sources": [
+      {
+        "slug": "Snow014",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Snow014",
+        "download": "https://ambientcg.com/get?file=Snow014_2K-JPG.zip",
+        "archiveSHA256": "363ceceed3287d14e8d7f7c118a6c9f76370cd3e9930e7ff5cb7bef477ef5330",
+        "method": "Height field photogrammetry",
+        "files": {
+          "Snow014-diffuse.jpg": {
+            "member": "Snow014_2K-JPG_Color.jpg",
+            "sha256": "2885af19a9b62859d8f5659ceca1787b505cf02f9cc66c6ebb9c2d25e9a98491"
+          },
+          "Snow014-nor_gl.jpg": {
+            "member": "Snow014_2K-JPG_NormalGL.jpg",
+            "sha256": "fd12fe765c3b842803fc9f2111a27b58c7236533a54f1a70a670de96f254d720"
+          },
+          "Snow014-rough.jpg": {
+            "member": "Snow014_2K-JPG_Roughness.jpg",
+            "sha256": "cfce4eee9187e57f8ebddd38125d7c12976d57a0a71a48c11c8748088c4d62da"
+          },
+          "Snow014-displacement.jpg": {
+            "member": "Snow014_2K-JPG_Displacement.jpg",
+            "sha256": "1ba460b46c9ff06dc0d72a95188319972b2019e1d6c353964fd5cee737718f97"
+          }
+        }
+      },
+      {
+        "slug": "rock_face_03",
+        "author": "Dario Barresi / Rico Cilliers",
+        "roles": {
+          "Dario Barresi": "Photography",
+          "Rico Cilliers": "Processing"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/rock_face_03",
+        "files": {
+          "rock_face_03-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_diff_2k.jpg",
+            "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+          },
+          "rock_face_03-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_nor_gl_2k.jpg",
+            "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+          },
+          "rock_face_03-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_disp_2k.jpg",
+            "sha256": "5d24ec5a7f4f7333bcf9c158f63d0059d9a3ba234eeff7570a5f6cf2f4522cd5"
+          },
+          "rock_face_03-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_rough_2k.jpg",
+            "sha256": "9ca3e9e196685f702328f24d66f039b72f5330fc35cf2a2c265cfa50a7916301"
+          }
+        }
+      }
+    ],
+    "url": "https://ambientcg.com/a/Snow014",
+    "hash": "a5c9bebdba3c99d361acd0ce1659d50deeaaf17c796f573651d0f8b163dacecf",
+    "format": "GLB",
+    "bytes": 30671596,
+    "review": "推荐近景",
+    "viewNote": "悬空雪桥洞口两边跨度不对称，局部能读出雪层厚度、融蚀后的粗边和下方土面，适合洞口外侧近景。",
+    "preview": "media/weather-v4-hz-snow-bridge-a5c9bebdba3c99d3-full-b96dbb5c.webp",
+    "detail": "media/weather-v4-hz-snow-bridge-a5c9bebdba3c99d3-detail-ff370177.webp",
+    "triangles": 134696,
+    "extensions": [],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/weather-v4-hz-snow-bridge-a5c9bebdba3c99d3.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/source-weather-c9bb1570f320f161ac83.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ddba10bd16e046d5f46a4efb3c43ded3bf7c01a2/source-weather-c9bb1570f320f161ac83.zip",
+      "sha256": "c9bb1570f320f161ac83865e60e1cc9078faca71ed9a727754b8bf99d935f80c",
+      "entry": "build_one.py",
+      "id": "weather-v4-hz-snow-bridge"
+    }
+  },
+  {
+    "id": "water-v4-hz-gate-recess",
+    "name": "闸门收门龛回水",
+    "category": "water",
+    "description": "带横竖肋的门叶斜收在凹龛，枢轴留在进水侧，末端回水冲向闸肩。",
+    "structure": "带横竖肋的门叶斜收在凹龛，枢轴留在进水侧，末端回水冲向闸肩。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "杭州运河船闸水域",
+    "season": "常水位",
+    "localSource": "https://www.hzzx.gov.cn/cshz/content/2025-01/13/content_8840801.htm",
+    "localNote": "报道确认杭州航区船闸运行语境。作品截取类型化构件与水面局部。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0) / rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0)",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "hash": "fcca51b62a29ec623a3ac3229432ecef1cac9d516b24a05e8f902d7db1f6105c",
+    "format": "GLB",
+    "bytes": 34235548,
+    "review": "推荐近景",
+    "viewNote": "闸板横撑、竖扣件与石边墙有厚度，板脚附近的小股回水绕向墙角，适合取闸门入水部位。",
+    "preview": "media/water-v4-hz-gate-recess-fcca51b62a29ec62-full-b86f3a2e.webp",
+    "detail": "media/water-v4-hz-gate-recess-fcca51b62a29ec62-detail-639942b7.webp",
+    "triangles": 211473,
+    "extensions": [],
+    "imageCount": 28,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/water-v4-hz-gate-recess-fcca51b62a29ec62.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-gate-recess"
+    }
+  },
+  {
+    "id": "water-v4-hz-paddle-aerator",
+    "name": "塘面叶轮打水区",
+    "category": "water",
+    "description": "双浮筒托住水平转轴，弯折拨水叶片穿越水面，两团扰动位于叶轮下游。",
+    "structure": "双浮筒托住水平转轴，弯折拨水叶片穿越水面，两团扰动位于叶轮下游。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西溪塘基水域",
+    "season": "常水位",
+    "localSource": "https://www.hzrd.gov.cn/art/2023/10/31/art_1229690462_19026.html",
+    "localNote": "西溪保护条例第三十条载有农耕渔事、基塘和河港格局。局部构造为类型化创作。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。brown_mud — Rob Tuytel (CC0)",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/brown_mud",
+    "hash": "999b0ecaedde6c65efce8cefaf58c5ab16d5b789a2f8031f9e0bd891a0b8b08a",
+    "format": "GLB",
+    "bytes": 20660916,
+    "review": "推荐近景",
+    "viewNote": "浮筒托住框架与桨轴，桨片按转轴角度入水，局部搅水带与机架位置相合。推荐设备与水线同框。",
+    "preview": "media/water-v4-hz-paddle-aerator-999b0ecaedde6c65-full-ba9a4f21.webp",
+    "detail": "media/water-v4-hz-paddle-aerator-999b0ecaedde6c65-detail-5a7b227a.webp",
+    "triangles": 217397,
+    "extensions": [],
+    "imageCount": 25,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/water-v4-hz-paddle-aerator-999b0ecaedde6c65.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-paddle-aerator"
+    }
+  },
+  {
+    "id": "water-v4-hz-triangular-gauge",
+    "name": "三角薄壁堰收缩水舌",
+    "category": "water",
+    "description": "两个锐缘围出三角缺口，水舌在缺口后收缩并落到低水面。",
+    "structure": "两个锐缘围出三角缺口，水舌在缺口后收缩并落到低水面。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "三堡引水与运河交接水域",
+    "season": "常水位",
+    "localSource": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3098/site/attach/0/5b08d0bcddd6479d94aa0b6249ca009b.pdf#page=7",
+    "localNote": "水利局资料记述钱塘江向运河引水，构造为适用此类输水岸线的局部设计。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0) / rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0)",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "hash": "5f51dffac098386d346ddb46726e3b7d8268dad877ae0088925344115620a664",
+    "format": "GLB",
+    "bytes": 33286304,
+    "review": "推荐近景",
+    "viewNote": "两侧堰板形成三角缺口，薄水舌穿过缺口落到下游，可从近图看清水头与结构高差，适合拍量水断面。",
+    "preview": "media/water-v4-hz-triangular-gauge-5f51dffac098386d-full-8fd15635.webp",
+    "detail": "media/water-v4-hz-triangular-gauge-5f51dffac098386d-detail-3f6fbee6.webp",
+    "triangles": 212352,
+    "extensions": [],
+    "imageCount": 25,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/water-v4-hz-triangular-gauge-5f51dffac098386d.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-triangular-gauge"
+    }
+  },
+  {
+    "id": "water-v4-hz-spring-capture",
+    "name": "片石覆顶集泉口",
+    "category": "water",
+    "description": "侧壁和厚盖石在坡脚围出遮光泉室，涌水穿过滤砾口汇入槽床。",
+    "structure": "侧壁和厚盖石在坡脚围出遮光泉室，涌水穿过滤砾口汇入槽床。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西湖龙井山地茶园坡脚",
+    "season": "常水位",
+    "localSource": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ba38d6f8953b4e23a327c06c61d57a3e.pdf#page=14",
+    "localNote": "风景名胜区村落规划载明龙井村山地、高山茶园及地势。局部汇水、田间设施为原创设计。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0) / rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0)",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "hash": "40cbdf91631dce6167df36a5d78d6eadc13f6ad5aa042b98a8161c44f3638263",
+    "format": "GLB",
+    "bytes": 33656692,
+    "review": "推荐近景",
+    "viewNote": "盖板下能看见集水口的净空，前缘露石与下游浅流相连，石盖的厚度、水线及水下河床可分别辨认。",
+    "preview": "media/water-v4-hz-spring-capture-40cbdf91631dce61-full-2c6a22ff.webp",
+    "detail": "media/water-v4-hz-spring-capture-40cbdf91631dce61-detail-7c43e04c.webp",
+    "triangles": 238531,
+    "extensions": [],
+    "imageCount": 25,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/water-v4-hz-spring-capture-40cbdf91631dce61.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-spring-capture"
+    }
+  },
+  {
+    "id": "water-v4-hz-flared-outfall",
+    "name": "坡沟八字翼墙出水",
+    "category": "water",
+    "description": "埋管在翼墙最窄处出露，渐张的护岸间形成扩散水舌，下游有椭圆冲坑。",
+    "structure": "埋管在翼墙最窄处出露，渐张的护岸间形成扩散水舌，下游有椭圆冲坑。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西湖龙井山地茶园坡脚",
+    "season": "常水位",
+    "localSource": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ba38d6f8953b4e23a327c06c61d57a3e.pdf#page=14",
+    "localNote": "风景名胜区村落规划载明龙井村山地、高山茶园及地势。局部汇水、田间设施为原创设计。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0) / rock_boulder_cracked — Dario Barresi, Dimitrios Savva (CC0)",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "hash": "d673fb83096dfa1eb3752d5868a214fa0c78d3fc89e49e20da8c1e899da3db72",
+    "format": "GLB",
+    "bytes": 34116740,
+    "review": "推荐近景",
+    "viewNote": "管口、翼墙和下游浅水可在同一镜头读清，管唇与水线分离，近处可见扩散段底石，适合出口局部。",
+    "preview": "media/water-v4-hz-flared-outfall-d673fb83096dfa1e-full-19d36595.webp",
+    "detail": "media/water-v4-hz-flared-outfall-d673fb83096dfa1e-detail-20a97cc6.webp",
+    "triangles": 228550,
+    "extensions": [],
+    "imageCount": 28,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/water-v4-hz-flared-outfall-d673fb83096dfa1e.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-flared-outfall"
+    }
+  },
+  {
+    "id": "water-v4-hz-log-crib-drop",
+    "name": "纵横木栈透水跌坎",
+    "category": "water",
+    "description": "纵横栈木包住砾芯并跨过溪床，水穿栈缝、越过低横木，再落进后槽。",
+    "structure": "纵横栈木包住砾芯并跨过溪床，水穿栈缝、越过低横木，再落进后槽。",
+    "origin": "derived",
+    "author": "Code Generated World contributors；Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西湖龙井山地茶园坡脚",
+    "season": "常水位",
+    "localSource": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ba38d6f8953b4e23a327c06c61d57a3e.pdf#page=14",
+    "localNote": "风景名胜区村落规划载明龙井村山地、高山茶园及地势。局部汇水、田间设施为原创设计。",
+    "use": "杭州临水场景局部，米制 Y 向上。",
+    "attribution": "原创构造 MIT。river_small_rocks — Rob Tuytel, Rico Cilliers (CC0)",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "hash": "c78acce22a7ceb640180507086fba725bf839c555623fab4f7fe9ea68ac63e44",
+    "format": "GLB",
+    "bytes": 29802072,
+    "review": "推荐近景",
+    "viewNote": "横木与纵木相互搭接，水线在迎水横木前抬高，近图还可看到水下支承和石床。推荐木坝迎水面。",
+    "preview": "media/water-v4-hz-log-crib-drop-c78acce22a7ceb64-full-e2240d2d.webp",
+    "detail": "media/water-v4-hz-log-crib-drop-c78acce22a7ceb64-detail-48051228.webp",
+    "triangles": 279423,
+    "extensions": [],
+    "imageCount": 28,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/water-v4-hz-log-crib-drop-c78acce22a7ceb64.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-756d6841acba1d4c1bcb.zip",
+      "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
+      "entry": "build_one.py",
+      "id": "water-v4-hz-log-crib-drop"
+    }
+  },
+  {
+    "id": "water-scan-63d16b5c5cb8",
+    "name": "英国克罗默海崖的浪蚀凹壁",
+    "category": "water",
+    "description": "海蚀凹壁在崖脚形成悬挑与斜切槽，回折的石壁之间积有砾石；局部可见剥落形成的薄层。 作者在岸滩以iPad LiDAR测得邻近崖脚，适合水面以上的海岸模型。 近似实际尺度。保留iPad LiDAR米制坐标。作者现场记录整段约高3米、沿岸约长30米；重建实体包围盒垂直3.45米，沿岸长度不等于包围盒横向宽度。",
+    "structure": "海蚀凹壁在崖脚形成悬挑与斜切槽，回折的石壁之间积有砾石；局部可见剥落形成的薄层。",
+    "origin": "collected",
+    "author": "South West Aerial Surveys",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "英国诺福克克罗默至欧弗斯特兰德之间",
+    "scene": "现场摄影测量",
+    "localSource": "https://sketchfab.com/3d-models/none-63d16b5c5cb84449acf48e7c98dd485c",
+    "localNote": "近似实际尺度。保留iPad LiDAR米制坐标。作者现场记录整段约高3米、沿岸约长30米；重建实体包围盒垂直3.45米，沿岸长度不等于包围盒横向宽度。",
+    "use": "作者在岸滩以iPad LiDAR测得邻近崖脚，适合水面以上的海岸模型。",
+    "dimensionsMeters": [
+      13.055,
+      3.451,
+      11.45
+    ],
+    "attribution": "South West Aerial Surveys (https://sketchfab.com/southwestdrones) — Cromer cliff base, Norfolk (CC BY 4.0). https://sketchfab.com/3d-models/cromer-cliff-base-norfolk-63d16b5c5cb84449acf48e7c98dd485c",
+    "sources": [
+      {
+        "label": "原始现场扫描与许可",
+        "url": "https://sketchfab.com/3d-models/cromer-cliff-base-norfolk-63d16b5c5cb84449acf48e7c98dd485c"
+      },
+      {
+        "label": "尺度参照",
+        "url": "https://sketchfab.com/3d-models/none-63d16b5c5cb84449acf48e7c98dd485c"
+      },
+      {
+        "label": "不可变档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-001/63d16b5c5cb84449acf48e7c98dd485c.glb"
+      }
+    ],
+    "url": "https://sketchfab.com/3d-models/cromer-cliff-base-norfolk-63d16b5c5cb84449acf48e7c98dd485c",
+    "hash": "14aa542e16e39c76563fea60dd121b6900b27580d01a5292d8dc9e91ccbc833d",
+    "format": "GLB",
+    "bytes": 4369128,
+    "review": "推荐近景",
+    "viewNote": "英国克罗默海崖崖脚凹入、上部悬凸和坡脚砾石带在同一面连续，近图能分出冲蚀台阶与不同粒径的沉积物。适合取临海正面，避开测绘裁边。",
+    "preview": "media/water-scan-63d16b5c5cb8-14aa542e16e39c76-full-0abbf09f.webp",
+    "detail": "media/water-scan-63d16b5c5cb8-14aa542e16e39c76-detail-a2f6c13b.webp",
+    "triangles": 95300,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/water-scan-63d16b5c5cb8-14aa542e16e39c76.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-7eb4a698e0608f7c140c.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/1000dd4c42ad1e960e5560be41eb55641b736dae/source-water-7eb4a698e0608f7c140c.zip",
+      "sha256": "7eb4a698e0608f7c140c3770e2c460482acfcb5127e967a137289e24cb05b977",
+      "entry": "build_one.py",
+      "id": "water-scan-63d16b5c5cb8"
     }
   }
 ]
