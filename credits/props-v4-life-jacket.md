@@ -6,10 +6,12 @@
 - 作者或数据提供方　PierreB3D
 - 使用许可　[CC0-1.0](https://polyhaven.com/license)
 - [原作或数据记录](https://polyhaven.com/a/life_jacket)
-- 署名　PierreB3D / Poly Haven
-- 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
-- SHA-256　`4bfffc4ef4c4216b378b30c810f961c835c1d13f4cc9042a14d4fa4f6270e816`
+- 署名　PierreB3D / Poly Haven，原作 CC0-1.0。代码生成世界将衣身与腰带扣件拆分为节点。
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`46b50e8db814af686c7b590a8dac55a09ed081176ec01916eb0bf4399d4b576d`
 
 [分类制作记录](../guide/props.md)
 
-近景复核　橙色浮力袋在缝线处收陷，白色束带穿过固定耳，布带接缝与衣面皱褶可辨。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-d9244497b927b8d87cd8.zip)
+
+推荐近景复核　独立浮力垫间可见布面折线与包边，织带穿过扣具的位置清楚，适合展示整件和前胸扣带。

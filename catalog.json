@@ -10268,28 +10268,46 @@
     "category": "props",
     "description": "茶壶与配套饮具形成可拆分的桌面茶席。",
     "structure": "茶壶与配套饮具形成可拆分的桌面茶席。",
-    "origin": "collected",
+    "origin": "derived",
     "author": "James Ray Cock、Rico Cilliers、Jurita Burger",
     "license": "CC0-1.0",
     "licenseUrl": "https://polyhaven.com/license",
     "city": "杭州",
-    "scene": "龙井村茶馆",
+    "scene": "龙井茶区茶馆桌面",
     "season": "四季",
-    "localNote": "杭州场景布置建议；原物地域以作者资料为准。",
+    "localSource": "https://www.hzxcw.gov.cn/content_16465.html",
+    "localNote": "杭州中国茶叶博物馆记录了茶壶、瓷杯用于茶文化展示。本件采用通用瓷器原模，杯碟按使用关系配对。",
     "use": "实物类配景 · 近景",
-    "attribution": "James Ray Cock、Rico Cilliers、Jurita Burger / Poly Haven",
+    "attribution": "James Ray Cock、Rico Cilliers、Jurita Burger / Poly Haven，原作 CC0-1.0。代码生成世界将茶杯与杯碟对位装配。",
+    "sources": [
+      {
+        "label": "原作与模型作者",
+        "url": "https://polyhaven.com/a/tea_set_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://www.hzxcw.gov.cn/content_16465.html"
+      }
+    ],
     "url": "https://polyhaven.com/a/tea_set_01",
-    "hash": "8f3813ad9cf43c6d0c0e2fee810633398db0ac46f1e8b0aeb287958eb4c8b85c",
+    "hash": "b8fd8354aac9a88af1922eb054a58eb62dac1ef2d641168743325d746d7ad261",
     "format": "GLB",
-    "bytes": 5390808,
+    "bytes": 5390844,
     "review": "推荐近景",
-    "viewNote": "杯、碟、壶在全图分散摆放，适合台面陈设；壶口小孔、瓷釉反光和金边在近景可读，浅色背景下外轮廓略淡。",
-    "preview": "media/props-v4-tea-set-01-8f3813ad9cf43c6d-full-fbadfd81.webp",
-    "detail": "media/props-v4-tea-set-01-8f3813ad9cf43c6d-detail-f731a24d.webp",
+    "viewNote": "杯口有薄沿，杯柄接在杯身两处，斜看碟心的凹陷与釉下花饰都清楚，适合桌面茶具近景。",
+    "preview": "media/props-v4-tea-set-01-b8fd8354aac9a88a-full-65d02737.webp",
+    "detail": "media/props-v4-tea-set-01-b8fd8354aac9a88a-detail-463604ec.webp",
     "triangles": 40296,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f556497064dcd324cb16a5859be9834ffa6ff92a/props-v4-tea-set-01-8f3813ad9cf43c6d.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/props-v4-tea-set-01-b8fd8354aac9a88a.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-301cbc3b7f9698a7f877.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-301cbc3b7f9698a7f877.zip",
+      "sha256": "301cbc3b7f9698a7f877284405d46123f7d3596b8180e5b647d0cd88013cdc61",
+      "entry": "build_one.py",
+      "id": "props-v4-tea-set-01"
+    },
     "number": "PJ0036"
   },
   {
@@ -10838,36 +10856,47 @@
     "category": "props",
     "description": "大驱动轮、小脚轮、布座与脚踏共用管架。",
     "structure": "大驱动轮、小脚轮、布座与脚踏共用管架。",
-    "origin": "collected",
+    "origin": "derived",
     "author": "Garreth Dean",
     "license": "CC0-1.0",
     "licenseUrl": "https://polyhaven.com/license",
     "city": "杭州",
-    "scene": "西湖游客服务点",
+    "scene": "西湖游览服务点",
     "season": "四季",
-    "localNote": "杭州场景布置建议；原物地域以作者资料为准。",
+    "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2023-10/26/content_8634006.htm",
+    "localNote": "实地报道记录西湖边周恩来纪念室的共享轮椅。模型呈现同类借用设备，型号由原作者提供。",
     "use": "实物类配景 · 近景",
-    "attribution": "Garreth Dean / Poly Haven",
+    "attribution": "Garreth Dean / Poly Haven，原作 CC0-1.0。代码生成世界将后轮、前脚轮、座背等部件拆分为可独立选取的节点。",
+    "sources": [
+      {
+        "label": "原作与模型作者",
+        "url": "https://polyhaven.com/a/wheelchair_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-10/26/content_8634006.htm"
+      }
+    ],
     "url": "https://polyhaven.com/a/wheelchair_01",
-    "hash": "0a24b7b015ae1a786735199e6f50abe619ede75f816f1498082b671d83fd881a",
+    "hash": "32d8d610e80d42af034ca895d6903bfef383de9cdf2f84e33e984a1e58661106",
     "format": "GLB",
-    "bytes": 3408292,
+    "bytes": 3413356,
     "review": "推荐近景",
-    "viewNote": "轮椅座垫压槽、扶手包边、交叉支架与细辐条分层清楚，前脚轮的转向叉独立可辨。",
-    "preview": "media/props-v4-wheelchair-01-0a24b7b015ae1a78-full-848df0cd.webp",
-    "detail": "media/props-v4-wheelchair-01-0a24b7b015ae1a78-detail-098ffecd.webp",
+    "viewNote": "座布下的交叉撑、车轮轴心、刹车杆和前支架可分辨，能作轮椅整件近景。此稿延续已登记的大轮手动轮椅构造，沿用原结构计数。",
+    "preview": "media/props-v4-wheelchair-01-32d8d610e80d42af-full-970bb065.webp",
+    "detail": "media/props-v4-wheelchair-01-32d8d610e80d42af-detail-c3804a23.webp",
     "triangles": 40252,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f556497064dcd324cb16a5859be9834ffa6ff92a/props-v4-wheelchair-01-0a24b7b015ae1a78.glb",
-    "number": "PJ0055",
-    "structureReview": {
-      "group": "manual-rear-wheel-wheelchair",
-      "primary": "vehicles-v4-manual-wheelchair",
-      "primarySHA256": "cd5448d6be6ce0c13157ae1cb48eccaf64b88d31f046c86095e91aabe0830c8d",
-      "countsIndependently": false,
-      "reason": "两件都由乘坐者以手推圈驱动大后轮，以前脚轮随动，座下均可辨交叉撑。绿椅轮旁的长柄压轮制动连杆较清楚，前部见管式支托；棕椅可辨分体脚板、支杆接头与交叉撑中央连接。两者均为静态网格，未见可验证的另一种折叠路径、制动驱动或脚托联动。脚托和刹把的配置差别不足以再计一种。"
-    }
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/props-v4-wheelchair-01-32d8d610e80d42af.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-c55830a1c09c18f14e6e.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-c55830a1c09c18f14e6e.zip",
+      "sha256": "c55830a1c09c18f14e6e33f6ebe70b4b9dbec0f074124ab13e8d9a42e4700133",
+      "entry": "build_one.py",
+      "id": "props-v4-wheelchair-01"
+    },
+    "number": "PJ0055"
   },
   {
     "id": "props-v4-lifebuoy",
@@ -10875,28 +10904,46 @@
     "category": "props",
     "description": "环状浮体周围带有可抓握的环绳。",
     "structure": "环状浮体周围带有可抓握的环绳。",
-    "origin": "collected",
+    "origin": "derived",
     "author": "Hank Kaamura",
     "license": "CC0-1.0",
     "licenseUrl": "https://polyhaven.com/license",
     "city": "杭州",
-    "scene": "运河亲水平台",
+    "scene": "西湖集贤亭附近岸线",
     "season": "四季",
-    "localNote": "杭州场景布置建议；原物地域以作者资料为准。",
+    "localSource": "https://ori.hangzhou.com.cn/ornews/content/2026-10/13/content_9336559.htm",
+    "localNote": "杭州网现场报道记录集贤亭附近使用救生圈接应落水游客，支持岸边取用的场景。",
     "use": "实物类配景 · 近景",
-    "attribution": "Hank Kaamura / Poly Haven",
+    "attribution": "Hank Kaamura / Poly Haven，原作 CC0-1.0。代码生成世界将浮体、抓绳和固定带拆分为节点。",
+    "sources": [
+      {
+        "label": "原作与模型作者",
+        "url": "https://polyhaven.com/a/lifebuoy"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://ori.hangzhou.com.cn/ornews/content/2026-10/13/content_9336559.htm"
+      }
+    ],
     "url": "https://polyhaven.com/a/lifebuoy",
-    "hash": "614bac417a2b3a804d81291f884312db591bc25e49b6403a0491e89a2d93900c",
+    "hash": "c73c2e49201539af5516843ad1c3c29894f139487f04e45ce84afe86e775a0ec",
     "format": "GLB",
-    "bytes": 9341052,
+    "bytes": 9345284,
     "review": "推荐近景",
-    "viewNote": "红色救生圈褪色表层与银色反光带不同，外沿绳索穿过带扣，近看仍有绞纹和印字残迹。",
-    "preview": "media/props-v4-lifebuoy-614bac417a2b3a80-full-a17462ff.webp",
-    "detail": "media/props-v4-lifebuoy-614bac417a2b3a80-detail-e9cd4a82.webp",
+    "viewNote": "绳索在圈体外形成独立轮廓，绕索处有遮挡关系，表皮磨损与反光带接缝在近图可辨。",
+    "preview": "media/props-v4-lifebuoy-c73c2e49201539af-full-09b1e9b0.webp",
+    "detail": "media/props-v4-lifebuoy-c73c2e49201539af-detail-8f324730.webp",
     "triangles": 10728,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f556497064dcd324cb16a5859be9834ffa6ff92a/props-v4-lifebuoy-614bac417a2b3a80.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/props-v4-lifebuoy-c73c2e49201539af.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-2a4b2b50209833cf5e0d.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-2a4b2b50209833cf5e0d.zip",
+      "sha256": "2a4b2b50209833cf5e0dbb096d33ad4ca2d040aa9ba5481dd56eca00fb60ae20",
+      "entry": "build_one.py",
+      "id": "props-v4-lifebuoy"
+    },
     "number": "PJ0056"
   },
   {
@@ -10905,28 +10952,46 @@
     "category": "props",
     "description": "浮力片围合躯干，固定带跨过衣面。",
     "structure": "浮力片围合躯干，固定带跨过衣面。",
-    "origin": "collected",
+    "origin": "derived",
     "author": "PierreB3D",
     "license": "CC0-1.0",
     "licenseUrl": "https://polyhaven.com/license",
     "city": "杭州",
-    "scene": "西湖游船服务点",
+    "scene": "西湖手划船上客区",
     "season": "四季",
-    "localNote": "杭州场景布置建议；原物地域以作者资料为准。",
+    "localSource": "https://mdaily.hangzhou.com.cn/dskb/2026/06/16/article_detail_2_20260616A163.html",
+    "localNote": "都市快报采访西湖水域管理处，记录手划船、摇橹船乘客使用救生衣。本件为通用马甲式款型。",
     "use": "实物类配景 · 近景",
-    "attribution": "PierreB3D / Poly Haven",
+    "attribution": "PierreB3D / Poly Haven，原作 CC0-1.0。代码生成世界将衣身与腰带扣件拆分为节点。",
+    "sources": [
+      {
+        "label": "原作与模型作者",
+        "url": "https://polyhaven.com/a/life_jacket"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://mdaily.hangzhou.com.cn/dskb/2026/06/16/article_detail_2_20260616A163.html"
+      }
+    ],
     "url": "https://polyhaven.com/a/life_jacket",
-    "hash": "4bfffc4ef4c4216b378b30c810f961c835c1d13f4cc9042a14d4fa4f6270e816",
+    "hash": "46b50e8db814af686c7b590a8dac55a09ed081176ec01916eb0bf4399d4b576d",
     "format": "GLB",
-    "bytes": 8676164,
+    "bytes": 8677072,
     "review": "推荐近景",
-    "viewNote": "橙色浮力袋在缝线处收陷，白色束带穿过固定耳，布带接缝与衣面皱褶可辨。",
-    "preview": "media/props-v4-life-jacket-4bfffc4ef4c4216b-full-4ac507b8.webp",
-    "detail": "media/props-v4-life-jacket-4bfffc4ef4c4216b-detail-14ff94d0.webp",
+    "viewNote": "独立浮力垫间可见布面折线与包边，织带穿过扣具的位置清楚，适合展示整件和前胸扣带。",
+    "preview": "media/props-v4-life-jacket-46b50e8db814af68-full-4ac507b8.webp",
+    "detail": "media/props-v4-life-jacket-46b50e8db814af68-detail-0d700810.webp",
     "triangles": 8968,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f556497064dcd324cb16a5859be9834ffa6ff92a/props-v4-life-jacket-4bfffc4ef4c4216b.glb",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/props-v4-life-jacket-46b50e8db814af68.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-d9244497b927b8d87cd8.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-d9244497b927b8d87cd8.zip",
+      "sha256": "d9244497b927b8d87cd8794796775d14ae8c7efc88de6c6448c308141b51b422",
+      "entry": "build_one.py",
+      "id": "props-v4-life-jacket"
+    },
     "number": "PJ0057"
   },
   {
@@ -12137,14 +12202,7 @@
       "scope": "都市快报记者在纪念室入口看到共享轮椅，并向工作人员核实借用情况。手动大轮轮椅用于表现同类辅具，现场报道没有确认原作品牌及面料。",
       "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-10/26/content_8634006.htm"
     },
-    "number": "CL0044",
-    "structureReview": {
-      "group": "manual-rear-wheel-wheelchair",
-      "primary": "vehicles-v4-manual-wheelchair",
-      "primarySHA256": "cd5448d6be6ce0c13157ae1cb48eccaf64b88d31f046c86095e91aabe0830c8d",
-      "countsIndependently": true,
-      "reason": "两件都由乘坐者以手推圈驱动大后轮，以前脚轮随动，座下均可辨交叉撑。绿椅轮旁的长柄压轮制动连杆较清楚，前部见管式支托；棕椅可辨分体脚板、支杆接头与交叉撑中央连接。两者均为静态网格，未见可验证的另一种折叠路径、制动驱动或脚托联动。脚托和刹把的配置差别不足以再计一种。"
-    }
+    "number": "CL0044"
   },
   {
     "id": "vehicles-v4-open-canoe",
@@ -28687,7 +28745,25 @@
       "entry": "build_one.py",
       "id": "trees-v4-hz-crape-myrtle"
     },
-    "number": "SM0054"
+    "number": "SM0054",
+    "streetLOD": {
+      "levels": [
+        {
+          "lod": 0,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6826d5173955ccdfd5c46177eb4e2e988a8fea8c/trees-v4-hz-crape-myrtle-411446df66436a58.glb",
+          "hash": "411446df66436a587a173dbff93c319997b17d3de795e3d03e24927bc2b91691",
+          "bytes": 29165932,
+          "drawnTriangles": 643008
+        },
+        {
+          "lod": 1,
+          "file": "lod/trees/crape-myrtle/models/street-331257254e4a87520ca4.glb",
+          "hash": "331257254e4a87520ca41207f25d9cbdf502d4de3d0ef1de1d48fc3bf08ae3ea",
+          "bytes": 2189452,
+          "drawnTriangles": 26368
+        }
+      ]
+    }
   },
   {
     "id": "vehicles-v4-city-ebike",
@@ -29877,5 +29953,205 @@
       "id": "buildings-v4-hz-nanping-bellhouse"
     },
     "number": "JZ0085"
+  },
+  {
+    "id": "props-v4-barber-chair",
+    "name": "街巷理发店老式理发椅",
+    "category": "props",
+    "description": "单人理发工位，可从店门外或座旁取景。 皮垫的包边钉、扣点与金属扶手连接件。",
+    "structure": "皮垫、木扶手、金属连接件、踏脚和落地转座构成固定服务座椅。",
+    "origin": "derived",
+    "author": "Fernando Quinn",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "五柳巷街边理发店",
+    "season": "四季",
+    "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2024-11/20/content_8815485.htm",
+    "localNote": "杭州网记录顾客到访五柳巷16号老店时，从临街窗外看到店内老式理发椅。模型用于同类老店陈设。 杭州资料提供使用场景，几何与贴图来自 Poly Haven。",
+    "use": "单人理发工位，可从店门外或座旁取景。",
+    "subtype": "街景配景",
+    "attribution": "Fernando Quinn / Poly Haven, CC0-1.0。代码生成世界整理放置原点、切线和单体 GLB，打包代码 MIT。",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/BarberShopChair_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2024-11/20/content_8815485.htm"
+      }
+    ],
+    "maxTexture": 2048,
+    "url": "https://polyhaven.com/a/BarberShopChair_01",
+    "hash": "3366a30345387733ae6b2f507620d9733e71be88d27435f64164d4224421af0a",
+    "format": "GLB",
+    "bytes": 2306048,
+    "review": "推荐近景",
+    "viewNote": "斜光下能辨出靠背拉扣、皮座皱折、包边钉和扶手的金属连接，适合理发座椅局部。",
+    "preview": "media/props-v4-barber-chair-3366a30345387733-full-96ae6712.webp",
+    "detail": "media/props-v4-barber-chair-3366a30345387733-detail-4c48b8ba.webp",
+    "triangles": 4280,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/props-v4-barber-chair-3366a30345387733.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-995e1cb6360a32758c2b.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-995e1cb6360a32758c2b.zip",
+      "sha256": "995e1cb6360a32758c2be4e110a5f0ad00ee6ad8de6e9ab1dbdb9255a7a4c0af",
+      "entry": "build_one.py",
+      "id": "props-v4-barber-chair"
+    },
+    "number": "PJ0111"
+  },
+  {
+    "id": "props-v4-hand-megaphone",
+    "name": "景区手持扩音喇叭",
+    "category": "props",
+    "description": "展示志愿服务或游客引导岗的手持扩音设备。 红色机身侧面按键和接口，卷线延伸至独立麦克风。",
+    "structure": "锥形号筒与驱动器相连，手柄、机身按键及卷线麦克风可辨。",
+    "origin": "derived",
+    "author": "Ethan Simon-Law",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "苏堤南段节假日客流引导岗",
+    "season": "四季",
+    "localSource": "https://www.hzzx.gov.cn/cshz/content/2025-02/05/content_8853462.htm",
+    "localNote": "现场报道列出花港管理处在苏堤南段为客流引导配备扩音喇叭。具体样式取自授权原模。 杭州资料提供使用场景，几何与贴图来自 Poly Haven。",
+    "use": "展示志愿服务或游客引导岗的手持扩音设备。",
+    "subtype": "街景配景",
+    "attribution": "Ethan Simon-Law / Poly Haven, CC0-1.0。代码生成世界整理放置原点、切线和单体 GLB，打包代码 MIT。",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/Megaphone_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://www.hzzx.gov.cn/cshz/content/2025-02/05/content_8853462.htm"
+      }
+    ],
+    "maxTexture": 2048,
+    "url": "https://polyhaven.com/a/Megaphone_01",
+    "hash": "6dee3dd51b4f672e9860e3cb774a8a07f978c1d42bac63c652385c0bbfa62c98",
+    "format": "GLB",
+    "bytes": 1748784,
+    "review": "推荐近景",
+    "viewNote": "号筒唇边、红色壳体拼接以及按键和卷线接柄可分别读出，适合拿在手上的扩音器近景。",
+    "preview": "media/props-v4-hand-megaphone-6dee3dd51b4f672e-full-041a2040.webp",
+    "detail": "media/props-v4-hand-megaphone-6dee3dd51b4f672e-detail-ad34d667.webp",
+    "triangles": 15814,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/props-v4-hand-megaphone-6dee3dd51b4f672e.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-09f53dacd2e55020b1ab.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-09f53dacd2e55020b1ab.zip",
+      "sha256": "09f53dacd2e55020b1ab573c37bcabf8c4ea46282ddf771575fac6336a22ffb6",
+      "entry": "build_one.py",
+      "id": "props-v4-hand-megaphone"
+    },
+    "number": "PJ0112"
+  },
+  {
+    "id": "props-v4-wood-handsaw",
+    "name": "木工坊木柄板锯",
+    "category": "props",
+    "description": "在作坊工具台、工具陈列墙布置木工板锯。 握孔边缘、木柄铆钉、钢片的锈斑与齿口。",
+    "structure": "开孔木柄夹持薄钢锯片，贯穿铆钉固定，锯齿与锯背均沿片身延伸。",
+    "origin": "derived",
+    "author": "Konrad Szałankiewicz",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "龙坞茶村木工作坊",
+    "season": "四季",
+    "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2015-09/10/content_5915499_0.htm",
+    "localNote": "现场报道记载木工坊操作桌有多种锯具，供木料切割。本件选用其中一种适配的板锯构造。 杭州资料提供使用场景，几何与贴图来自 Poly Haven。",
+    "use": "在作坊工具台、工具陈列墙布置木工板锯。",
+    "subtype": "街景配景",
+    "attribution": "Konrad Szałankiewicz / Poly Haven, CC0-1.0。代码生成世界整理放置原点、切线和单体 GLB，打包代码 MIT。",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/handsaw_wood"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2015-09/10/content_5915499_0.htm"
+      }
+    ],
+    "maxTexture": 2048,
+    "url": "https://polyhaven.com/a/handsaw_wood",
+    "hash": "320ea2fdfffd4d14f8aa52ed6767de3afe3d6287ec3f68efe2d52fb5f6b8e44c",
+    "format": "GLB",
+    "bytes": 8906936,
+    "review": "推荐近景",
+    "viewNote": "锯齿轮廓连续，刀身锈蚀与未锈部分有区别；柄孔内壁、铆钉和木柄磨痕在侧近图清楚。",
+    "preview": "media/props-v4-wood-handsaw-320ea2fdfffd4d14-full-f354d2c2.webp",
+    "detail": "media/props-v4-wood-handsaw-320ea2fdfffd4d14-detail-e07df0a0.webp",
+    "triangles": 2548,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/props-v4-wood-handsaw-320ea2fdfffd4d14.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-4e20ec3fda13723414ae.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-4e20ec3fda13723414ae.zip",
+      "sha256": "4e20ec3fda13723414ae85e4b6680451adfc7d392224a4fcf322020f4f0c5052",
+      "entry": "build_one.py",
+      "id": "props-v4-wood-handsaw"
+    },
+    "number": "PJ0113"
+  },
+  {
+    "id": "props-v4-street-ukulele",
+    "name": "公园弹唱四弦尤克里里",
+    "category": "props",
+    "description": "作为公园草坪弹唱、乐器体验摊的陈设。 共鸣箱漆面磨损、弦穿过音孔上方并固定于琴桥。",
+    "structure": "共鸣箱、琴桥、品丝、琴枕及琴头弦钮沿同一条弦路连接。",
+    "origin": "derived",
+    "author": "Joseph Burgan",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "city": "杭州",
+    "scene": "西湖区龙坞兔子山公园音乐活动",
+    "season": "四季",
+    "localSource": "https://zjnews.zjol.com.cn/zjnews/90zxw/202610/t20261013_31961258.shtml",
+    "localNote": "浙江在线转述西湖区活动预告，兔子山公园为杭州国际尤克里里嘉年华举办地。模型用于同类弹唱场景。 杭州资料提供使用场景，几何与贴图来自 Poly Haven。",
+    "use": "作为公园草坪弹唱、乐器体验摊的陈设。",
+    "subtype": "街景配景",
+    "attribution": "Joseph Burgan / Poly Haven, CC0-1.0。代码生成世界整理放置原点、切线和单体 GLB，打包代码 MIT。",
+    "sources": [
+      {
+        "label": "授权原模",
+        "url": "https://polyhaven.com/a/Ukulele_01"
+      },
+      {
+        "label": "杭州场景依据",
+        "url": "https://zjnews.zjol.com.cn/zjnews/90zxw/202610/t20261013_31961258.shtml"
+      }
+    ],
+    "maxTexture": 2048,
+    "url": "https://polyhaven.com/a/Ukulele_01",
+    "hash": "9b829fc4328cdb7a1df0648f498b7a9f70f9a16ceb19ccd2ce8404815f5e4fa9",
+    "format": "GLB",
+    "bytes": 2194236,
+    "review": "推荐近景",
+    "viewNote": "实渲能从品丝沿四根弦追到琴桥固定点，音孔内有深度，琴面边缘与磨损可辨。适合手持或陈列近景。",
+    "preview": "media/props-v4-street-ukulele-9b829fc4328cdb7a-full-cb5beca0.webp",
+    "detail": "media/props-v4-street-ukulele-9b829fc4328cdb7a-detail-e25cea41.webp",
+    "triangles": 8912,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/props-v4-street-ukulele-9b829fc4328cdb7a.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-9ecc95d7395e132c194f.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-9ecc95d7395e132c194f.zip",
+      "sha256": "9ecc95d7395e132c194fc4b427c941e9dbe1256315825fe2716766f3c2fe20ce",
+      "entry": "build_one.py",
+      "id": "props-v4-street-ukulele"
+    },
+    "number": "PJ0114"
   }
 ]

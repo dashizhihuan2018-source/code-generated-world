@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "1edd23b9643df2c768717672adefd9c628aa4c113b02d8c9f646b77cf4514fc8",
+  "catalog_sha256": "eea37519fb8c0fff8bd26df9fb7de8a145488176c735093db8e37e6bd71e0212",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -15275,8 +15275,8 @@
       "maxTextureEdge": 2048
     },
     "props-v4-tea-set-01": {
-      "sha256": "8f3813ad9cf43c6d0c0e2fee810633398db0ac46f1e8b0aeb287958eb4c8b85c",
-      "bytes": 5390808,
+      "sha256": "b8fd8354aac9a88af1922eb054a58eb62dac1ef2d641168743325d746d7ad261",
+      "bytes": 5390844,
       "format": "GLB",
       "sceneTriangles": 40296,
       "sceneMeshInstances": 10,
@@ -15845,14 +15845,14 @@
       "maxTextureEdge": 2048
     },
     "props-v4-wheelchair-01": {
-      "sha256": "0a24b7b015ae1a786735199e6f50abe619ede75f816f1498082b671d83fd881a",
-      "bytes": 3408292,
+      "sha256": "32d8d610e80d42af034ca895d6903bfef383de9cdf2f84e33e984a1e58661106",
+      "bytes": 3413356,
       "format": "GLB",
       "sceneTriangles": 40252,
-      "sceneMeshInstances": 1,
+      "sceneMeshInstances": 7,
       "trianglesAllMeshes": 40252,
-      "meshes": 1,
-      "primitives": 1,
+      "meshes": 7,
+      "primitives": 7,
       "materials": 1,
       "animations": 0,
       "skins": 0,
@@ -15875,14 +15875,14 @@
       "maxTextureEdge": 2048
     },
     "props-v4-lifebuoy": {
-      "sha256": "614bac417a2b3a804d81291f884312db591bc25e49b6403a0491e89a2d93900c",
-      "bytes": 9341052,
+      "sha256": "c73c2e49201539af5516843ad1c3c29894f139487f04e45ce84afe86e775a0ec",
+      "bytes": 9345284,
       "format": "GLB",
       "sceneTriangles": 10728,
-      "sceneMeshInstances": 1,
+      "sceneMeshInstances": 6,
       "trianglesAllMeshes": 10728,
-      "meshes": 1,
-      "primitives": 1,
+      "meshes": 6,
+      "primitives": 6,
       "materials": 1,
       "animations": 0,
       "skins": 0,
@@ -15905,14 +15905,14 @@
       "maxTextureEdge": 2048
     },
     "props-v4-life-jacket": {
-      "sha256": "4bfffc4ef4c4216b378b30c810f961c835c1d13f4cc9042a14d4fa4f6270e816",
-      "bytes": 8676164,
+      "sha256": "46b50e8db814af686c7b590a8dac55a09ed081176ec01916eb0bf4399d4b576d",
+      "bytes": 8677072,
       "format": "GLB",
       "sceneTriangles": 8968,
-      "sceneMeshInstances": 1,
+      "sceneMeshInstances": 2,
       "trianglesAllMeshes": 8968,
-      "meshes": 1,
-      "primitives": 1,
+      "meshes": 2,
+      "primitives": 2,
       "materials": 1,
       "animations": 0,
       "skins": 0,
@@ -36924,6 +36924,126 @@
         ]
       ],
       "maxTextureEdge": 512
+    },
+    "props-v4-barber-chair": {
+      "sha256": "3366a30345387733ae6b2f507620d9733e71be88d27435f64164d4224421af0a",
+      "bytes": 2306048,
+      "format": "GLB",
+      "sceneTriangles": 4280,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 4280,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-hand-megaphone": {
+      "sha256": "6dee3dd51b4f672e9860e3cb774a8a07f978c1d42bac63c652385c0bbfa62c98",
+      "bytes": 1748784,
+      "format": "GLB",
+      "sceneTriangles": 15814,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 15814,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-wood-handsaw": {
+      "sha256": "320ea2fdfffd4d14f8aa52ed6767de3afe3d6287ec3f68efe2d52fb5f6b8e44c",
+      "bytes": 8906936,
+      "format": "GLB",
+      "sceneTriangles": 2548,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 2548,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "props-v4-street-ukulele": {
+      "sha256": "9b829fc4328cdb7a1df0648f498b7a9f70f9a16ceb19ccd2ce8404815f5e4fa9",
+      "bytes": 2194236,
+      "format": "GLB",
+      "sceneTriangles": 8912,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8912,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
     }
   }
 }

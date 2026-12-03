@@ -127,7 +127,8 @@ function inspect(asset, updateURL=true) {
     const menu=el('select');
     menu.id='tree-lod';menu.setAttribute('aria-label','树木模型精度');
     for(const [i,label] of [[1,'街景'],[2,'远景'],[0,'特写母本']]){
-      const level=asset.streetLOD.levels[i];
+      const level=asset.streetLOD.levels.find(entry=>entry.lod===i);
+      if(!level)continue;
       const option=new Option(label+' · '+level.drawnTriangles.toLocaleString()+' 面',level.file);
       option.dataset.lod=['detail','street','far'][level.lod];
       option.dataset.label=label;
@@ -139,8 +140,11 @@ function inspect(asset, updateURL=true) {
     };
     updateDownload();
     menu.onchange=()=>{updateDownload();preview();};
-    const demo=el('a','查看成排街景 ↗','ref');demo.href=asset.streetLOD.demo;demo.target='_blank';demo.rel='noopener';
-    $('#extras').append(menu,demo);
+    $('#extras').append(menu);
+    if(asset.streetLOD.demo){
+      const demo=el('a','查看成排街景 ↗','ref');demo.href=asset.streetLOD.demo;demo.target='_blank';demo.rel='noopener';
+      $('#extras').append(demo);
+    }
   }
   if(vehicle?.url){
     const link=el('a',(vehicle.fieldUse?'杭州现场资料':'布景参考资料')+' ↗','ref');
@@ -245,7 +249,7 @@ $('#rebuild').onclick=()=>copy("curl -fLsS 'https://dashizhihuan2018-source.gith
 $('#command').onclick=()=>{
   const level=$('#tree-lod')?.selectedOptions[0]?.dataset.lod;
   const suffix=level && level!=='detail' ? '-'+level : '';
-  return copy("curl -fL '"+($('#tree-lod')?.value || selected.file)+"' -o '"+selected.id+suffix+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
+  return copy("curl -fL '"+new URL($('#tree-lod')?.value || selected.file,document.baseURI).href+"' -o '"+selected.id+suffix+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
 };
 $('#vehicle-use').onchange=render;$('#animal-use').onchange=render;$('#rebuildOnly').onchange=render;$('#place').onchange=render;$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
 try {

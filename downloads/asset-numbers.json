@@ -770,6 +770,10 @@
     "water-v4-hz-six-wells-four-apertures": "ST0096",
     "buildings-v4-hz-qingshan-catenary-market": "JZ0083",
     "buildings-v4-hz-fengshan-water-gate": "JZ0084",
-    "buildings-v4-hz-nanping-bellhouse": "JZ0085"
+    "buildings-v4-hz-nanping-bellhouse": "JZ0085",
+    "props-v4-barber-chair": "PJ0111",
+    "props-v4-hand-megaphone": "PJ0112",
+    "props-v4-wood-handsaw": "PJ0113",
+    "props-v4-street-ukulele": "PJ0114"
   }
 }

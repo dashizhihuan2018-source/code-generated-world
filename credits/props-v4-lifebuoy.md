@@ -6,10 +6,12 @@
 - 作者或数据提供方　Hank Kaamura
 - 使用许可　[CC0-1.0](https://polyhaven.com/license)
 - [原作或数据记录](https://polyhaven.com/a/lifebuoy)
-- 署名　Hank Kaamura / Poly Haven
-- 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
-- SHA-256　`614bac417a2b3a804d81291f884312db591bc25e49b6403a0491e89a2d93900c`
+- 署名　Hank Kaamura / Poly Haven，原作 CC0-1.0。代码生成世界将浮体、抓绳和固定带拆分为节点。
+- 处理　由所列来源重建三维几何与表面材质。
+- SHA-256　`c73c2e49201539af5516843ad1c3c29894f139487f04e45ce84afe86e775a0ec`
 
 [分类制作记录](../guide/props.md)
 
-近景复核　红色救生圈褪色表层与银色反光带不同，外沿绳索穿过带扣，近看仍有绞纹和印字残迹。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b0ae56b59cd1e43d09a89e8aafe290b0dd2118f0/source-props-2a4b2b50209833cf5e0d.zip)
+
+推荐近景复核　绳索在圈体外形成独立轮廓，绕索处有遮挡关系，表皮磨损与反光带接缝在近图可辨。
