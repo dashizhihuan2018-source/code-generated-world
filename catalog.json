@@ -24562,5 +24562,63 @@
       "entry": "build_one.py",
       "id": "roads-v4-hz-stone-waterbar"
     }
+  },
+  {
+    "id": "trees-app-tallow",
+    "name": "全屋智能家居 · 乌桕",
+    "category": "trees",
+    "origin": "generated",
+    "author": "全屋智能家居项目",
+    "license": "作者授权公开下载",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-tallow.md",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-tallow.md",
+    "city": "杭州",
+    "season": "秋季基准叶色",
+    "scene": "住宅窗外植栽",
+    "structure": "直立主干低处分叉，回弯枝托起疏展冠层，菱形叶间有外露白籽。",
+    "description": "从全屋智能家居正式 App 的近景原型独立导出，米制，根部为原点。保留原型网格、顶点色和材质。",
+    "format": "GLB",
+    "bytes": 4961008,
+    "hash": "0896fe5dd4116ee5b791e9fb05420510db0b6bbeaef56580baaa55bd714be5cf",
+    "review": "App 实装原型",
+    "viewNote": "整树与枝叶近图均从独立 GLB 实渲。",
+    "use": "住宅场景实时植栽",
+    "file": "models/app-trees/trees-app-tallow.glb",
+    "preview": "media/trees-app-tallow.webp",
+    "detail": "media/trees-app-tallow-detail.webp",
+    "imageCount": 0,
+    "triangles": 124671,
+    "extensions": [
+      "KHR_materials_specular"
+    ]
+  },
+  {
+    "id": "trees-app-camphor",
+    "name": "全屋智能家居 · 老香樟",
+    "category": "trees",
+    "origin": "generated",
+    "author": "全屋智能家居项目",
+    "license": "作者授权公开下载",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-camphor.md",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-camphor.md",
+    "city": "杭州",
+    "season": "常绿",
+    "scene": "住宅窗外植栽",
+    "structure": "偏心老干接横展主枝，宽冠由多层绿色叶簇构成。",
+    "description": "从全屋智能家居正式 App 的近景原型独立导出，米制，根部为原点。保留原型网格、顶点色和材质。",
+    "format": "GLB",
+    "bytes": 13590120,
+    "hash": "352421c914e836a7c7ffe6a64c6ffd5c1f997f540d61f44582eb0031a5ad7711",
+    "review": "App 实装原型",
+    "viewNote": "整树与枝叶近图均从独立 GLB 实渲。",
+    "use": "住宅场景实时植栽",
+    "file": "models/app-trees/trees-app-camphor.glb",
+    "preview": "media/trees-app-camphor.webp",
+    "detail": "media/trees-app-camphor-detail.webp",
+    "imageCount": 0,
+    "triangles": 331458,
+    "extensions": [
+      "KHR_materials_specular"
+    ]
   }
 ]

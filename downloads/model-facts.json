@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "3d861954250c89a71fa319a0c23708a2f24325fc635e4575a16c903c88f9ddcc",
+  "catalog_sha256": "3a6ab416fcef0d847ab2734e7dd3be86c907f8ff38f5d90221aa1d98f2f2d759",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -32016,6 +32016,40 @@
         ]
       ],
       "maxTextureEdge": 2048
+    },
+    "trees-app-tallow": {
+      "sha256": "0896fe5dd4116ee5b791e9fb05420510db0b6bbeaef56580baaa55bd714be5cf",
+      "bytes": 4961008,
+      "format": "GLB",
+      "trianglesAllMeshes": 124671,
+      "meshes": 4,
+      "primitives": 4,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_specular"
+      ],
+      "embeddedImages": 0,
+      "imageDimensions": [],
+      "maxTextureEdge": 0
+    },
+    "trees-app-camphor": {
+      "sha256": "352421c914e836a7c7ffe6a64c6ffd5c1f997f540d61f44582eb0031a5ad7711",
+      "bytes": 13590120,
+      "format": "GLB",
+      "trianglesAllMeshes": 331458,
+      "meshes": 3,
+      "primitives": 3,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_specular"
+      ],
+      "embeddedImages": 0,
+      "imageDimensions": [],
+      "maxTextureEdge": 0
     }
   }
 }
