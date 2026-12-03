@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>树木街景 LOD</title>
+<style>body{margin:0;background:#e7e7df;color:#21352c;font:16px system-ui}main{max-width:1100px;margin:auto;padding:1.2rem}canvas{width:100%;height:65vh;display:block;background:#e7e7df}header{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}select,input{font:inherit;vertical-align:middle}output{font-variant-numeric:tabular-nums}p{line-height:1.65}</style>
+<script type="importmap">{"imports":{"three":"../../site/vendor/three.module.min.js"}}</script>
+<main><header><label>树种 <select></select></label><label>观察距离 <input type="range" min="4" max="65" value="38" step=".5"> <output id="distance"></output></label></header><canvas></canvas><p role="status">正在加载街景模型…</p><a id="compare">查看同机位母本、街景和远景对照</a></main>
+<script type="module">
+import * as T from 'three';
+import {GLTFLoader} from '../../site/vendor/viewer-tools.js';
+import {streetTreeLibrary} from './street-lod.mjs';
+const manifestURL=new URL('./manifest.json',location.href);
+const rows=await (await fetch(manifestURL)).json();
+const library=streetTreeLibrary(new GLTFLoader(),rows,manifestURL);
+const canvas=document.querySelector('canvas'), select=document.querySelector('select'), slider=document.querySelector('input'),status=document.querySelector('p');
+for(const row of rows)select.add(new Option(row.name,row.id));
+const initial=new URLSearchParams(location.search).get('asset');
+if(rows.some(r=>r.id===initial))select.value=initial;
+const renderer=new T.WebGLRenderer({canvas,antialias:true});
+const scene=new T.Scene(),camera=new T.PerspectiveCamera(40,1,.1,200);
+scene.background=new T.Color(0xe7e7df);scene.add(new T.HemisphereLight(0xffffff,0xb9ae99,2));
+const sun=new T.DirectionalLight(0xfff1d5,2);sun.position.set(3,6,4);scene.add(sun);
+let trees=[],revision=0;
+async function draw(){
+ const request=++revision;
+ const z=Number(slider.value);document.querySelector('#distance').value=z+' 米';
+ camera.position.set(0,2.2,z);camera.lookAt(0,2,0);
+ try{
+  await Promise.all(trees.map(t=>t.update(camera)));
+  if(request!==revision)return;
+  const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);
+  camera.aspect=w/h;camera.updateProjectionMatrix();renderer.render(scene,camera);
+  const middle=trees.filter(t=>t.level===1).length;
+  status.textContent='共 12 株 · 街景 '+middle+' 株 · 远景 '+(12-middle)+' 株 · 当前视野实际绘制 '+renderer.info.render.triangles.toLocaleString()+' 个三角面';
+ }catch(e){if(request===revision)status.textContent='加载失败。'+e.message;}
+}
+function plant(){
+ for(const t of trees)scene.remove(t.root);trees=[];
+ const row=rows.find(r=>r.id===select.value);
+ document.querySelector('#compare').href=new URL(row.levels[1].file.split('/')[0]+'/evidence/comparison.webp',manifestURL);
+ for(let i=0;i<12;i++){const t=library.create(row.id);t.root.position.set((i%6-2.5)*4.4,0,-Math.floor(i/6)*5);scene.add(t.root);trees.push(t);}
+ Promise.all(trees.map(t=>t.ready)).then(draw).catch(e=>status.textContent=e.message);
+}
+select.onchange=plant;slider.oninput=draw;new ResizeObserver(draw).observe(canvas);plant();
+</script></html>

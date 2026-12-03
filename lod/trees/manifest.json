@@ -1,0 +1,142 @@
+[
+  {
+    "id": "trees-proc-hz-osmanthus",
+    "name": "满觉陇桂花",
+    "distancesMetres": [
+      3,
+      18
+    ],
+    "license": "MIT（源码和原创几何）；CC BY 2.0（叶片衍生贴图）",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "代码生成世界 contributors；叶片影像 Juni (jam343)",
+    "source": "https://commons.wikimedia.org/wiki/File:Osmanthus_fragrans.jpg",
+    "levels": [
+      {
+        "lod": 0,
+        "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/484c788b4e9be11c4f9c4307e9f385f8d6069d55/trees-proc-hz-osmanthus-39634987def403d3.glb",
+        "hash": "39634987def403d38da0db5f2600977530e12566871c9ea03ee5ab4664d67077",
+        "bytes": 30315536,
+        "drawnTriangles": 103695044
+      },
+      {
+        "lod": 1,
+        "file": "osmanthus/models/lod1.glb",
+        "hash": "5c4d5851610561db9d18b6261bf621a07e41a421b7794af9433d2be3de784856",
+        "bytes": 1623336,
+        "drawnTriangles": 27666
+      },
+      {
+        "lod": 2,
+        "file": "osmanthus/models/lod2.glb",
+        "hash": "e33a149280144c51438f878c59b9991e821da08fd7c4c4592088e0bc57409ed9",
+        "bytes": 695020,
+        "drawnTriangles": 5256
+      }
+    ]
+  },
+  {
+    "id": "trees-v4-hz-silk-tree",
+    "name": "合欢",
+    "distancesMetres": [
+      3,
+      18
+    ],
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "author": "代码生成世界 contributors",
+    "source": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
+    "levels": [
+      {
+        "lod": 0,
+        "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/4f1b75657739b0caa1fb42fa1d09873e2809bce9/trees-v4-hz-silk-tree-8c3faf13828a85c8.glb",
+        "hash": "8c3faf13828a85c8ffb24e03a135cd2feaa72fa58ffce5b3c07e3087bee5a076",
+        "bytes": 15082724,
+        "drawnTriangles": 4153172
+      },
+      {
+        "lod": 1,
+        "file": "silk-tree/models/lod1.glb",
+        "hash": "8a97209b4288304d6ee90ddc178588ce1bdafb8f6ce82c5488bfc1dfb9499376",
+        "bytes": 2201636,
+        "drawnTriangles": 34493
+      },
+      {
+        "lod": 2,
+        "file": "silk-tree/models/lod2.glb",
+        "hash": "43201577d5a226d4827f842bb6024910b2c72110a4c65f5500a7802d83f9b5c3",
+        "bytes": 1350992,
+        "drawnTriangles": 7906
+      }
+    ]
+  },
+  {
+    "id": "trees-v4-hz-loquat",
+    "name": "塘栖枇杷结果树",
+    "distancesMetres": [
+      3,
+      18
+    ],
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "author": "代码生成世界 contributors",
+    "source": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Eriobotrya~japonica&page=nswfl",
+    "levels": [
+      {
+        "lod": 0,
+        "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3bf572f54a0f9aa97717e0db7ef71541d9afe47e/trees-v4-hz-loquat-1cb0f967d71bca49.glb",
+        "hash": "1cb0f967d71bca49ae29ca6430a52bb5484b10a528d56283c770a9509015a257",
+        "bytes": 11079988,
+        "drawnTriangles": 18117324
+      },
+      {
+        "lod": 1,
+        "file": "loquat/models/lod1.glb",
+        "hash": "2ffbb204767af98eef1c5bbbc78a9a02e23f73aef27e32d128ee41546e2d149a",
+        "bytes": 1363844,
+        "drawnTriangles": 32168
+      },
+      {
+        "lod": 2,
+        "file": "loquat/models/lod2.glb",
+        "hash": "75330fc365845f5d56c0b4ee6e82f7614f12b4402e031575f733a7bab3d74129",
+        "bytes": 605196,
+        "drawnTriangles": 8504
+      }
+    ]
+  },
+  {
+    "id": "trees-proc-hz-somei-yoshino",
+    "name": "太子湾染井吉野樱",
+    "distancesMetres": [
+      3,
+      18
+    ],
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "author": "代码生成世界 contributors",
+    "source": "https://www.nju.edu.cn/ysl/info/1361/9941.htm",
+    "levels": [
+      {
+        "lod": 0,
+        "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/93399c7c15164ce0215f9c16200ec0fc5afe8b07/trees-proc-hz-somei-yoshino-ada18f81cbdce4ce.glb",
+        "hash": "ada18f81cbdce4ce8aef04cd241a42a22da57e105a28a3c2f2040375644a887f",
+        "bytes": 35927916,
+        "drawnTriangles": 11396080
+      },
+      {
+        "lod": 1,
+        "file": "somei-yoshino/models/lod1.glb",
+        "hash": "dce9c6e759ab908b2fca20f453cceb709cbb56f8fbb5002794cb26ef9bb2884c",
+        "bytes": 2974624,
+        "drawnTriangles": 81206
+      },
+      {
+        "lod": 2,
+        "file": "somei-yoshino/models/lod2.glb",
+        "hash": "e6acde70378881b85d451b51319f569ea9b1779f6cc966cd2c0ec7c6344b476a",
+        "bytes": 1502868,
+        "drawnTriangles": 40942
+      }
+    ]
+  }
+]

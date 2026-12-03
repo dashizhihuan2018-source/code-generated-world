@@ -1,0 +1,19 @@
+{
+  "id": "trees-v4-hz-loquat",
+  "masterSHA256": "1cb0f967d71bca49ae29ca6430a52bb5484b10a528d56283c770a9509015a257",
+  "sourceSHA256": "c5be1f3b0257d625425bc0d452e06336533260a95259d6ecf39b1cdef224d35e",
+  "levels": [
+    {
+      "lod": 1,
+      "modelSHA256": "2ffbb204767af98eef1c5bbbc78a9a02e23f73aef27e32d128ee41546e2d149a",
+      "rebuiltSHA256": "2ffbb204767af98eef1c5bbbc78a9a02e23f73aef27e32d128ee41546e2d149a",
+      "match": true
+    },
+    {
+      "lod": 2,
+      "modelSHA256": "75330fc365845f5d56c0b4ee6e82f7614f12b4402e031575f733a7bab3d74129",
+      "rebuiltSHA256": "75330fc365845f5d56c0b4ee6e82f7614f12b4402e031575f733a7bab3d74129",
+      "match": true
+    }
+  ]
+}

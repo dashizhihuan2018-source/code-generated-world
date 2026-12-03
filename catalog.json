@@ -924,6 +924,13 @@
       "sha256": "b371c01da810855a1ce5fbfcc3ce3e63df5dab55c213982bf8b2d9e3deafe9bd",
       "entry": "build_one.py",
       "id": "roads-proc-hz-canal-landing"
+    },
+    "structureReview": {
+      "group": "hz-qiaoxi-mooring-steps",
+      "primary": "roads-proc-hz-canal-landing",
+      "primarySHA256": "8d01cf43ed0d343dfb5020af19c02a4fe16730f98fb278a450f4a379c2c2bacd",
+      "countsIndependently": true,
+      "reason": "两份源码均生成六级下水石阶、两侧砌岸压顶及嵌石系船环。道路稿各级分两段、左右各设环销，水体稿各级分三段，另做湿石、磨凹、缝中砂苔和淹没水位。两张独立视角均能追到同一登岸及系泊构造；水面提高并未增加第二种船埠结构。"
     }
   },
   {
@@ -1448,6 +1455,13 @@
       "sha256": "7195385acdf8238dcc4596f60436541f5d57c5675d21bd043fd5796f6fcaec8c",
       "entry": "build_one.py",
       "id": "water-proc-hz-qiaoxi-water-steps"
+    },
+    "structureReview": {
+      "group": "hz-qiaoxi-mooring-steps",
+      "primary": "roads-proc-hz-canal-landing",
+      "primarySHA256": "8d01cf43ed0d343dfb5020af19c02a4fe16730f98fb278a450f4a379c2c2bacd",
+      "countsIndependently": false,
+      "reason": "两份源码均生成六级下水石阶、两侧砌岸压顶及嵌石系船环。道路稿各级分两段、左右各设环销，水体稿各级分三段，另做湿石、磨凹、缝中砂苔和淹没水位。两张独立视角均能追到同一登岸及系泊构造；水面提高并未增加第二种船埠结构。"
     }
   },
   {
@@ -1595,6 +1609,37 @@
       "sha256": "2a29f646af206f65c5b3623e230db8558c8ec259ffe68bf04269fdb371ded1bd",
       "entry": "build_one.py",
       "id": "trees-proc-hz-osmanthus"
+    },
+    "streetLOD": {
+      "levels": [
+        {
+          "lod": 0,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/484c788b4e9be11c4f9c4307e9f385f8d6069d55/trees-proc-hz-osmanthus-39634987def403d3.glb",
+          "hash": "39634987def403d38da0db5f2600977530e12566871c9ea03ee5ab4664d67077",
+          "bytes": 30315536,
+          "drawnTriangles": 103695044
+        },
+        {
+          "lod": 1,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/262d768f3e3b8aee6b92190668bc8104e713b1a4/lod/trees/osmanthus/models/lod1.glb",
+          "hash": "5c4d5851610561db9d18b6261bf621a07e41a421b7794af9433d2be3de784856",
+          "bytes": 1623336,
+          "drawnTriangles": 27666
+        },
+        {
+          "lod": 2,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/262d768f3e3b8aee6b92190668bc8104e713b1a4/lod/trees/osmanthus/models/lod2.glb",
+          "hash": "e33a149280144c51438f878c59b9991e821da08fd7c4c4592088e0bc57409ed9",
+          "bytes": 695020,
+          "drawnTriangles": 5256
+        }
+      ],
+      "distancesMetres": [
+        3,
+        18
+      ],
+      "demo": "lod/trees/demo.html?asset=trees-proc-hz-osmanthus",
+      "revision": "262d768f3e3b8aee6b92190668bc8104e713b1a4"
     }
   },
   {
@@ -10719,6 +10764,13 @@
       "sha256": "7195385acdf8238dcc4596f60436541f5d57c5675d21bd043fd5796f6fcaec8c",
       "entry": "build_one.py",
       "id": "water-v4-hz-gabion-mattress"
+    },
+    "structureReview": {
+      "group": "hz-willow-wattle-bank",
+      "primary": "water-v4-hz-gabion-mattress",
+      "primarySHA256": "48eb3d55030f40730a08f1c456066c63b13b1bc32c9a062b486d1bbefbce7778",
+      "countsIndependently": true,
+      "reason": "两件均以入土立桩约束沿岸交织的柳条，以透水篱体固土。前者双排各12桩、46条细枝，后者沿曲岸单排13桩、9道编条。双排夹持与单排绕桩是有意义的施工差异，但未形成第二套独立护岸机制。前者源码和实渲都没有石笼、网箱或石填料。"
     }
   },
   {
@@ -15452,6 +15504,13 @@
       "sha256": "a5469ff5b914db4b6322bfa607ea29984d1e3ff3968328cc8b6843b22d06f602",
       "entry": "build_one.py",
       "id": "water-v4-hz-notch"
+    },
+    "structureReview": {
+      "group": "hz-triangular-thin-plate-weir",
+      "primary": "water-v4-hz-notch",
+      "primarySHA256": "30d1826632f6fac921901ca5c2301cca3dc529f7dca0f8e1f59d16d2e316a804",
+      "countsIndependently": true,
+      "reason": "两件都是左右支座固定薄壁、两侧斜刃组成V口，水舌从中间越过并下落。第一件另建读数水尺，第二件细化钢板背面、锐缘和水舌收缩。量水和过流原理、主要构件及其相对位置相同。"
     }
   },
   {
@@ -20243,6 +20302,37 @@
       "sha256": "8ec2ea01122a404ca63f5505a9562be59e2fa25edf396601493552d309a3e673",
       "entry": "build_one.py",
       "id": "trees-proc-hz-somei-yoshino"
+    },
+    "streetLOD": {
+      "levels": [
+        {
+          "lod": 0,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/93399c7c15164ce0215f9c16200ec0fc5afe8b07/trees-proc-hz-somei-yoshino-ada18f81cbdce4ce.glb",
+          "hash": "ada18f81cbdce4ce8aef04cd241a42a22da57e105a28a3c2f2040375644a887f",
+          "bytes": 35927916,
+          "drawnTriangles": 11396080
+        },
+        {
+          "lod": 1,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/262d768f3e3b8aee6b92190668bc8104e713b1a4/lod/trees/somei-yoshino/models/lod1.glb",
+          "hash": "dce9c6e759ab908b2fca20f453cceb709cbb56f8fbb5002794cb26ef9bb2884c",
+          "bytes": 2974624,
+          "drawnTriangles": 81206
+        },
+        {
+          "lod": 2,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/262d768f3e3b8aee6b92190668bc8104e713b1a4/lod/trees/somei-yoshino/models/lod2.glb",
+          "hash": "e6acde70378881b85d451b51319f569ea9b1779f6cc966cd2c0ec7c6344b476a",
+          "bytes": 1502868,
+          "drawnTriangles": 40942
+        }
+      ],
+      "distancesMetres": [
+        3,
+        18
+      ],
+      "demo": "lod/trees/demo.html?asset=trees-proc-hz-somei-yoshino",
+      "revision": "262d768f3e3b8aee6b92190668bc8104e713b1a4"
     }
   },
   {
@@ -21410,6 +21500,37 @@
       "sha256": "7511317a6b0b249f1f0f8b914b69e40bbdd4a8eb585f1efa48f51132ee6cc0a1",
       "entry": "build_one.py",
       "id": "trees-v4-hz-loquat"
+    },
+    "streetLOD": {
+      "levels": [
+        {
+          "lod": 0,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3bf572f54a0f9aa97717e0db7ef71541d9afe47e/trees-v4-hz-loquat-1cb0f967d71bca49.glb",
+          "hash": "1cb0f967d71bca49ae29ca6430a52bb5484b10a528d56283c770a9509015a257",
+          "bytes": 11079988,
+          "drawnTriangles": 18117324
+        },
+        {
+          "lod": 1,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/262d768f3e3b8aee6b92190668bc8104e713b1a4/lod/trees/loquat/models/lod1.glb",
+          "hash": "2ffbb204767af98eef1c5bbbc78a9a02e23f73aef27e32d128ee41546e2d149a",
+          "bytes": 1363844,
+          "drawnTriangles": 32168
+        },
+        {
+          "lod": 2,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/262d768f3e3b8aee6b92190668bc8104e713b1a4/lod/trees/loquat/models/lod2.glb",
+          "hash": "75330fc365845f5d56c0b4ee6e82f7614f12b4402e031575f733a7bab3d74129",
+          "bytes": 605196,
+          "drawnTriangles": 8504
+        }
+      ],
+      "distancesMetres": [
+        3,
+        18
+      ],
+      "demo": "lod/trees/demo.html?asset=trees-v4-hz-loquat",
+      "revision": "262d768f3e3b8aee6b92190668bc8104e713b1a4"
     }
   },
   {
@@ -22083,6 +22204,13 @@
       "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
       "entry": "build_one.py",
       "id": "water-v4-hz-living-wattle"
+    },
+    "structureReview": {
+      "group": "hz-willow-wattle-bank",
+      "primary": "water-v4-hz-gabion-mattress",
+      "primarySHA256": "48eb3d55030f40730a08f1c456066c63b13b1bc32c9a062b486d1bbefbce7778",
+      "countsIndependently": false,
+      "reason": "两件均以入土立桩约束沿岸交织的柳条，以透水篱体固土。前者双排各12桩、46条细枝，后者沿曲岸单排13桩、9道编条。双排夹持与单排绕桩是有意义的施工差异，但未形成第二套独立护岸机制。前者源码和实渲都没有石笼、网箱或石填料。"
     }
   },
   {
@@ -22551,11 +22679,11 @@
     "author": "massive-graphisme",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "city": "杭州",
-    "scene": "杭州 · 地中海木本展示庭院",
+    "city": "",
+    "scene": "外地参考 · 地中海木本庭院（假设展陈）",
     "season": "展叶或常绿树相",
     "localSource": "https://www.hnxb.org.cn/CN/10.11869/j.issn.100-8551.2021.04.0960",
-    "localNote": "浙江省农业科学院在浙江丽水做过五年品种田间试验；本件用于杭州展示庭院，未核实杭州定植点或栽培品种。",
+    "localNote": "论文记录浙江丽水的油橄榄品种试验。尚无本株或该品种在杭州的栽植证据。",
     "use": "来源明确的完整树木 · 等待独立视评",
     "attribution": "Old olive tree — massive-graphisme，CC BY 4.0。",
     "url": "https://sketchfab.com/3d-models/old-olive-tree-6328df8a0f214143a880a72b86db2ab4",
@@ -22588,11 +22716,11 @@
     "author": "Valery.Li",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "city": "杭州",
-    "scene": "杭州 · 北美松类展示区",
+    "city": "",
+    "scene": "外地参考 · 北美松类展示区（假设展陈）",
     "season": "展叶或常绿树相",
-    "localSource": "https://www.hkx.org.cn/index/xihuqu/8165.html",
-    "localNote": "北美树种的引种展示方案，未核实杭州的栽植记录。",
+    "localSource": "https://sketchfab.com/3d-models/tree-exotic-jeffrey-pine-e5de4ce7179e4387961077d6b302494d",
+    "localNote": "原作者将模型标为杰弗里松。展陈位置为设计假设，尚无杭州栽植证据。",
     "use": "来源明确的完整树木 · 等待独立视评",
     "attribution": "Tree exotic. Jeffrey Pine — Valery.Li，CC BY 4.0。",
     "url": "https://sketchfab.com/3d-models/tree-exotic-jeffrey-pine-e5de4ce7179e4387961077d6b302494d",
@@ -23284,6 +23412,13 @@
       "sha256": "756d6841acba1d4c1bcb10900f7d31354dc0b1b44d299631e0d6c4a0c3169b0b",
       "entry": "build_one.py",
       "id": "water-v4-hz-triangular-gauge"
+    },
+    "structureReview": {
+      "group": "hz-triangular-thin-plate-weir",
+      "primary": "water-v4-hz-notch",
+      "primarySHA256": "30d1826632f6fac921901ca5c2301cca3dc529f7dca0f8e1f59d16d2e316a804",
+      "countsIndependently": false,
+      "reason": "两件都是左右支座固定薄壁、两侧斜刃组成V口，水舌从中间越过并下落。第一件另建读数水尺，第二件细化钢板背面、锐缘和水舌收缩。量水和过流原理、主要构件及其相对位置相同。"
     }
   },
   {
@@ -23563,6 +23698,37 @@
       "sha256": "d6409a82677ba4ee50c1b777fd48cf2bcb0e05863017cafdf6ef6bbfa576379a",
       "entry": "build_one.py",
       "id": "trees-v4-hz-silk-tree"
+    },
+    "streetLOD": {
+      "levels": [
+        {
+          "lod": 0,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/4f1b75657739b0caa1fb42fa1d09873e2809bce9/trees-v4-hz-silk-tree-8c3faf13828a85c8.glb",
+          "hash": "8c3faf13828a85c8ffb24e03a135cd2feaa72fa58ffce5b3c07e3087bee5a076",
+          "bytes": 15082724,
+          "drawnTriangles": 4153172
+        },
+        {
+          "lod": 1,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/262d768f3e3b8aee6b92190668bc8104e713b1a4/lod/trees/silk-tree/models/lod1.glb",
+          "hash": "8a97209b4288304d6ee90ddc178588ce1bdafb8f6ce82c5488bfc1dfb9499376",
+          "bytes": 2201636,
+          "drawnTriangles": 34493
+        },
+        {
+          "lod": 2,
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/262d768f3e3b8aee6b92190668bc8104e713b1a4/lod/trees/silk-tree/models/lod2.glb",
+          "hash": "43201577d5a226d4827f842bb6024910b2c72110a4c65f5500a7802d83f9b5c3",
+          "bytes": 1350992,
+          "drawnTriangles": 7906
+        }
+      ],
+      "distancesMetres": [
+        3,
+        18
+      ],
+      "demo": "lod/trees/demo.html?asset=trees-v4-hz-silk-tree",
+      "revision": "262d768f3e3b8aee6b92190668bc8104e713b1a4"
     }
   },
   {

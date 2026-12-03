@@ -1,0 +1,19 @@
+{
+  "id": "trees-v4-hz-silk-tree",
+  "masterSHA256": "8c3faf13828a85c8ffb24e03a135cd2feaa72fa58ffce5b3c07e3087bee5a076",
+  "sourceSHA256": "c5be1f3b0257d625425bc0d452e06336533260a95259d6ecf39b1cdef224d35e",
+  "levels": [
+    {
+      "lod": 1,
+      "modelSHA256": "8a97209b4288304d6ee90ddc178588ce1bdafb8f6ce82c5488bfc1dfb9499376",
+      "rebuiltSHA256": "8a97209b4288304d6ee90ddc178588ce1bdafb8f6ce82c5488bfc1dfb9499376",
+      "match": true
+    },
+    {
+      "lod": 2,
+      "modelSHA256": "43201577d5a226d4827f842bb6024910b2c72110a4c65f5500a7802d83f9b5c3",
+      "rebuiltSHA256": "43201577d5a226d4827f842bb6024910b2c72110a4c65f5500a7802d83f9b5c3",
+      "match": true
+    }
+  ]
+}

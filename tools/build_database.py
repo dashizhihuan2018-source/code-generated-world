@@ -52,7 +52,10 @@ CREATE INDEX by_scene ON asset(city, scene);
 CREATE VIEW inventory AS SELECT category.id AS category, category.name,
     count(asset.id) AS total,
     count(CASE WHEN asset.review='推荐近景' THEN 1 END) AS close_up,
-    count(generator.asset_id) AS rebuildable
+    count(generator.asset_id) AS rebuildable,
+    count(CASE WHEN asset.review='推荐近景' AND
+        coalesce(json_extract(asset.record_json,'$.structureReview.countsIndependently'),1)=1
+        THEN 1 END) AS distinct_close_up
     FROM category LEFT JOIN asset ON category.id=asset.category
     LEFT JOIN generator ON generator.asset_id=asset.id GROUP BY category.id, category.name;
 """
@@ -100,7 +103,7 @@ def build(catalog, output, facts_path):
             connection.executescript(SCHEMA)
             connection.executemany("INSERT INTO category VALUES (?, ?)", GROUPS.items())
             connection.executemany("INSERT INTO metadata VALUES (?, ?)", [
-                ("schema_version", "3"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
+                ("schema_version", "4"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
                 ("relative_url_base", "https://dashizhihuan2018-source.github.io/code-generated-world/"),
             ])
             placeholders = ",".join("?" for _ in range(len(FIELDS) + 1))

@@ -79,6 +79,12 @@ function inspect(asset, updateURL=true) {
   if(asset.season)specs.push(['适用时节',asset.season]);
   if(asset.localNote)specs.push(['在地依据',asset.localNote]);
   if(asset.structure)specs.push(['构造特征',asset.structure]);
+  if(asset.structureReview){
+    const group = asset.structureReview;
+    const primary = catalog.find(entry=>entry.id===group.primary);
+    specs.push(['同型复核', group.countsIndependently ? '本组代表模型' : '与「'+(primary?.name || group.primary)+'」合计一种结构']);
+    specs.push(['复核依据',group.reason]);
+  }
   if(asset.use)specs.push(['适用镜头',asset.use]);
   if(asset.review)specs.push(['实渲复核',asset.review]);
   if(asset.viewNote)specs.push(['观察',asset.viewNote]);
@@ -88,6 +94,17 @@ function inspect(asset, updateURL=true) {
   $('#download').href=asset.file;$('#download').textContent='下载 '+asset.format;
   $('#rebuild').hidden=!asset.generator;
   $('#extras').replaceChildren();
+  if(asset.streetLOD){
+    const menu=el('select');
+    menu.id='tree-lod';menu.setAttribute('aria-label','树木预览精度');
+    for(const [i,label] of [[1,'街景'],[2,'远景'],[0,'特写母本']]){
+      const level=asset.streetLOD.levels[i];
+      menu.add(new Option(label+' · '+level.drawnTriangles.toLocaleString()+' 面',level.file));
+    }
+    menu.onchange=preview;
+    const demo=el('a','查看成排街景 ↗','ref');demo.href=asset.streetLOD.demo;demo.target='_blank';demo.rel='noopener';
+    $('#extras').append(menu,demo);
+  }
   for (const [url,label] of [[asset.localSource,asset.city ? asset.city+'地点与尺度依据' : '地点与尺度依据'],[asset.sourceArchive,'下载重建源包'],[asset.editor,'作者编辑源件']]) {
     if(!url)continue;
     const link=el('a',label+' ↗','ref');link.href=url;link.target='_blank';link.rel='noopener';$('#extras').append(link);
@@ -105,7 +122,7 @@ async function preview() {
     $('#status').textContent='正在读取 '+asset.format+' 模型…';
     const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js'),import('./vendor/viewer-tools.js')]);
     const next = asset.volume ? await (await import('./volume.js')).loadVolume(asset.volume)
-      : (await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(asset.file)).scene;
+      : (await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync($('#tree-lod')?.value || asset.file)).scene;
     if (revision!==generation) {disposeObject(next);return;}
     studio ??= makeStudio($('#canvas'),{interactive:true});
     if(object)disposeObject(object);
