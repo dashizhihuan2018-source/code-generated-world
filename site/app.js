@@ -96,12 +96,20 @@ function inspect(asset, updateURL=true) {
   $('#extras').replaceChildren();
   if(asset.streetLOD){
     const menu=el('select');
-    menu.id='tree-lod';menu.setAttribute('aria-label','树木预览精度');
+    menu.id='tree-lod';menu.setAttribute('aria-label','树木模型精度');
     for(const [i,label] of [[1,'街景'],[2,'远景'],[0,'特写母本']]){
       const level=asset.streetLOD.levels[i];
-      menu.add(new Option(label+' · '+level.drawnTriangles.toLocaleString()+' 面',level.file));
+      const option=new Option(label+' · '+level.drawnTriangles.toLocaleString()+' 面',level.file);
+      option.dataset.lod=['detail','street','far'][level.lod];
+      option.dataset.label=label;
+      menu.add(option);
     }
-    menu.onchange=preview;
+    const updateDownload=()=>{
+      $('#download').href=menu.value;
+      $('#download').textContent='下载'+menu.selectedOptions[0].dataset.label+' GLB';
+    };
+    updateDownload();
+    menu.onchange=()=>{updateDownload();preview();};
     const demo=el('a','查看成排街景 ↗','ref');demo.href=asset.streetLOD.demo;demo.target='_blank';demo.rel='noopener';
     $('#extras').append(menu,demo);
   }
@@ -161,9 +169,13 @@ async function copy(text) {
   try {await navigator.clipboard.writeText(text);$('#status').textContent='已复制。安装和使用说明见「接入新项目」。';}
   catch {$('#status').textContent=text;}
 }
-$('#copy').onclick=()=>copy(selected.format==='VDB'
+$('#copy').onclick=()=>{
+  const lod=$('#tree-lod')?.selectedOptions[0]?.dataset.lod;
+  const options=lod ? ", { lod: '"+lod+"' }" : '';
+  return copy(selected.format==='VDB'
   ? "from world import add_to_blender\nadd_to_blender('"+selected.id+"')"
-  : "import { loadAsset } from 'code-generated-world';\nconst { scene: model } = await loadAsset('"+selected.id+"');\nscene.add(model);");
+  : "import { loadAsset } from 'code-generated-world';\nconst { scene: model } = await loadAsset('"+selected.id+"'"+options+");\nscene.add(model);");
+};
 async function showModelProfile(asset) {
   try {
     modelProfiles ||= fetch('./downloads/model-facts.json').then(response => {
@@ -190,7 +202,11 @@ async function showModelProfile(asset) {
   }
 }
 $('#rebuild').onclick=()=>copy("curl -fLsS 'https://dashizhihuan2018-source.github.io/code-generated-world/world.py' -o world.py && python3 world.py --rebuild '"+selected.id+"' --out ./world-assets");
-$('#command').onclick=()=>copy("curl -fL '"+selected.file+"' -o '"+selected.id+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
+$('#command').onclick=()=>{
+  const level=$('#tree-lod')?.selectedOptions[0]?.dataset.lod;
+  const suffix=level && level!=='detail' ? '-'+level : '';
+  return copy("curl -fL '"+($('#tree-lod')?.value || selected.file)+"' -o '"+selected.id+suffix+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
+};
 $('#rebuildOnly').onchange=render;$('#place').onchange=render;$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
 try {
   const response=await fetch('./catalog.json');

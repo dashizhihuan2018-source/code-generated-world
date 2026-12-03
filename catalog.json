@@ -7615,7 +7615,14 @@
       "entry": "build_one.py",
       "id": "vehicles-proc-counterbalance-forklift"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "structureReview": {
+      "group": "seated-counterbalanced-forklift",
+      "primary": "vehicles-proc-counterbalance-forklift",
+      "primarySHA256": "9a28544374d5c3ad45de2efc89d8eb3cc3b4be12b9dee51a0e958c78360e4c8b",
+      "countsIndependently": true,
+      "reason": "均为坐驾、尾部配重、前置竖门架和双叉的叉车。原创稿可沿倾斜油缸、内门架、滑轮链条和叉架追踪动作路径；丰田式稿可见立柱、顶轮、双侧链路和叉架。两者都是方向盘操纵，交付网格没有显示另一种转向或横移体系，静态姿态也不足以证明不同后桥运动。护顶架、挡货架、操纵台及旧化的差异不足以再计一种。"
+    }
   },
   {
     "id": "vehicles-proc-single-drum-roller",
@@ -9902,7 +9909,14 @@
     "triangles": 40252,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f556497064dcd324cb16a5859be9834ffa6ff92a/props-v4-wheelchair-01-0a24b7b015ae1a78.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f556497064dcd324cb16a5859be9834ffa6ff92a/props-v4-wheelchair-01-0a24b7b015ae1a78.glb",
+    "structureReview": {
+      "group": "manual-rear-wheel-wheelchair",
+      "primary": "vehicles-v4-manual-wheelchair",
+      "primarySHA256": "cd5448d6be6ce0c13157ae1cb48eccaf64b88d31f046c86095e91aabe0830c8d",
+      "countsIndependently": false,
+      "reason": "两件都由乘坐者以手推圈驱动大后轮，以前脚轮随动，座下均可辨交叉撑。绿椅轮旁的长柄压轮制动连杆较清楚，前部见管式支托；棕椅可辨分体脚板、支杆接头与交叉撑中央连接。两者均为静态网格，未见可验证的另一种折叠路径、制动驱动或脚托联动。脚托和刹把的配置差别不足以再计一种。"
+    }
   },
   {
     "id": "props-v4-lifebuoy",
@@ -11069,7 +11083,14 @@
     "triangles": 8104,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-manual-wheelchair-cd5448d6be6ce0c1.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-manual-wheelchair-cd5448d6be6ce0c1.glb",
+    "structureReview": {
+      "group": "manual-rear-wheel-wheelchair",
+      "primary": "vehicles-v4-manual-wheelchair",
+      "primarySHA256": "cd5448d6be6ce0c13157ae1cb48eccaf64b88d31f046c86095e91aabe0830c8d",
+      "countsIndependently": true,
+      "reason": "两件都由乘坐者以手推圈驱动大后轮，以前脚轮随动，座下均可辨交叉撑。绿椅轮旁的长柄压轮制动连杆较清楚，前部见管式支托；棕椅可辨分体脚板、支杆接头与交叉撑中央连接。两者均为静态网格，未见可验证的另一种折叠路径、制动驱动或脚托联动。脚托和刹把的配置差别不足以再计一种。"
+    }
   },
   {
     "id": "vehicles-v4-open-canoe",
@@ -21199,7 +21220,14 @@
     "triangles": 10702,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-toyota-lift-fc2672f42b7bf751.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-toyota-lift-fc2672f42b7bf751.glb",
+    "structureReview": {
+      "group": "seated-counterbalanced-forklift",
+      "primary": "vehicles-proc-counterbalance-forklift",
+      "primarySHA256": "9a28544374d5c3ad45de2efc89d8eb3cc3b4be12b9dee51a0e958c78360e4c8b",
+      "countsIndependently": false,
+      "reason": "均为坐驾、尾部配重、前置竖门架和双叉的叉车。原创稿可沿倾斜油缸、内门架、滑轮链条和叉架追踪动作路径；丰田式稿可见立柱、顶轮、双侧链路和叉架。两者都是方向盘操纵，交付网格没有显示另一种转向或横移体系，静态姿态也不足以证明不同后桥运动。护顶架、挡货架、操纵台及旧化的差异不足以再计一种。"
+    }
   },
   {
     "id": "vehicles-v4-porters-cart",
@@ -25475,6 +25503,82 @@
       "sha256": "5d0bad86b07b7d854bdda445a5e49b638f2e5211bc73eb28e783d147b8408b3b",
       "entry": "build_one.py",
       "id": "roads-v4-hz-utility-recess"
+    }
+  },
+  {
+    "id": "roads-v4-hz-tunnel-channel",
+    "name": "山道 · 隧道侧沟检修台",
+    "category": "roads",
+    "description": "弧形拱脚与抬高检修步道接合，步道下连续空沟由短盖板覆盖。",
+    "structure": "弧形拱脚与抬高检修步道接合，步道下连续空沟由短盖板覆盖。",
+    "origin": "generated",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "city": "杭州",
+    "scene": "杭州山地公路",
+    "season": "四季",
+    "localSource": "https://westlake.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ba38d6f8953b4e23a327c06c61d57a3e.pdf#page=8",
+    "localNote": "本地资料提供九溪十八涧山溪的使用环境参照。构造及尺寸为类型化设计，外地扫描保留原作产地。",
+    "use": "可重建工程节点",
+    "subtype": "road",
+    "attribution": "代码生成世界 contributors / MIT；Dimitrios Savva / https://polyhaven.com/a/concrete_floor_worn_02 / CC0；Rob Tuytel / https://polyhaven.com/a/brown_mud / CC0",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "hash": "b8f842ca42424b55ccad17bef69ba2921c68ca96e6ed76717bbefdb21341e81a",
+    "format": "GLB",
+    "bytes": 11289960,
+    "review": "推荐近景",
+    "viewNote": "墙脚新格栅可辨外框、内凹和多片纵格，能沿墙面落水槽追到收水盒，推荐槽脚构造近拍。",
+    "preview": "media/roads-v4-hz-tunnel-channel-b8f842ca42424b55-full-bf424389.webp",
+    "detail": "media/roads-v4-hz-tunnel-channel-b8f842ca42424b55-detail-45e66cc9.webp",
+    "triangles": 17956,
+    "extensions": [],
+    "imageCount": 21,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f9064f9f70c54268701d2cc4c10c8c1c66e3f2a4/roads-v4-hz-tunnel-channel-b8f842ca42424b55.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f9064f9f70c54268701d2cc4c10c8c1c66e3f2a4/source-roads-8d6c9a3196f1a370db4c.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f9064f9f70c54268701d2cc4c10c8c1c66e3f2a4/source-roads-8d6c9a3196f1a370db4c.zip",
+      "sha256": "8d6c9a3196f1a370db4c0e5fa110dd50ecb251dbaea9a9b72c417d36834a69e2",
+      "entry": "build_one.py",
+      "id": "roads-v4-hz-tunnel-channel"
+    }
+  },
+  {
+    "id": "roads-v4-hz-well-net",
+    "name": "杭州西站 · 道路井筒防坠网剖面",
+    "category": "roads",
+    "description": "下沉井座内八个挂点承托边绳，绳网下垂并在交点结扣，井壁、挂钩及路缘受力法兰同时可见。",
+    "structure": "下沉井座内八个挂点承托边绳，绳网下垂并在交点结扣，井壁、挂钩及路缘受力法兰同时可见。",
+    "origin": "generated",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "city": "杭州",
+    "scene": "杭州西站枢纽道路检查井",
+    "season": "四季",
+    "localSource": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3095/site/attach/0/9afacd3890454fac9986b223492ff52d.pdf#page=120",
+    "localNote": "杭州西站枢纽南区项目文件明确高强度防坠网。井径、挂点布局、网的垂度和检修时移盖状态为原创类型设计。",
+    "use": "可重建在地构造",
+    "subtype": "road",
+    "attribution": "代码生成世界 contributors / MIT；Jenelle van Heerden, Sergej Majboroda / https://polyhaven.com/a/asphalt_04 / CC0；Dimitrios Savva / https://polyhaven.com/a/concrete_floor_worn_02 / CC0",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3095/site/attach/0/9afacd3890454fac9986b223492ff52d.pdf#page=120",
+    "hash": "c8ad5c36c7df6455409665b073edf1202059ca013e024b4398774bd5db992d5c",
+    "format": "GLB",
+    "bytes": 17170960,
+    "review": "推荐近景",
+    "viewNote": "井圈、锚固螺栓、内壁挂点和下垂防坠网有清楚高差；斜看能透过网孔见井底，推荐安装构造近景。",
+    "preview": "media/roads-v4-hz-well-net-c8ad5c36c7df6455-full-4fca162a.webp",
+    "detail": "media/roads-v4-hz-well-net-c8ad5c36c7df6455-detail-6c449a75.webp",
+    "triangles": 45552,
+    "extensions": [],
+    "imageCount": 18,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f9064f9f70c54268701d2cc4c10c8c1c66e3f2a4/roads-v4-hz-well-net-c8ad5c36c7df6455.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f9064f9f70c54268701d2cc4c10c8c1c66e3f2a4/source-roads-ed603acc921a450ea714.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/f9064f9f70c54268701d2cc4c10c8c1c66e3f2a4/source-roads-ed603acc921a450ea714.zip",
+      "sha256": "ed603acc921a450ea7146dad5e3213b6b7313bb5c734130109cba8712170e73e",
+      "entry": "build_one.py",
+      "id": "roads-v4-hz-well-net"
     }
   }
 ]

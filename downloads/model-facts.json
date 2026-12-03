@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "d84108c467410027756f8d12cdae45e60258591d85ba90de45e9089b9fc49ef0",
+  "catalog_sha256": "8f671ad7575a6de68732873718d714fe89421a70f8ca9da57b848a3a9419dc68",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -35113,6 +35113,198 @@
         [
           1024,
           1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "roads-v4-hz-tunnel-channel": {
+      "sha256": "b8f842ca42424b55ccad17bef69ba2921c68ca96e6ed76717bbefdb21341e81a",
+      "bytes": 11289960,
+      "format": "GLB",
+      "sceneTriangles": 17956,
+      "sceneMeshInstances": 3,
+      "trianglesAllMeshes": 17956,
+      "meshes": 3,
+      "primitives": 11,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 21,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "roads-v4-hz-well-net": {
+      "sha256": "c8ad5c36c7df6455409665b073edf1202059ca013e024b4398774bd5db992d5c",
+      "bytes": 17170960,
+      "format": "GLB",
+      "sceneTriangles": 45552,
+      "sceneMeshInstances": 3,
+      "trianglesAllMeshes": 45552,
+      "meshes": 3,
+      "primitives": 10,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 18,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
         ],
         [
           512,
