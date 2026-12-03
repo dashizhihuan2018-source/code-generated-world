@@ -30,7 +30,9 @@ function render() {
   $('#categories').querySelectorAll('button').forEach(b => {
     const active=b.dataset.value===category;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active);
   });
-  $('#grid').replaceChildren(...items.map((a,i) => {
+  const showMedusa = (category === 'people' || (!category && query && '美杜莎 彩鳞 medusa'.includes(query))) &&
+    (!query || '美杜莎 彩鳞 medusa 人物 动作'.includes(query)) && !source && !$('#rebuildOnly').checked;
+  const cards = items.map((a,i) => {
     const card = el('button',null,'card');
     const art = el('span',null,'art'), img = el('img');
     img.src = a.preview; img.alt = ''; img.loading = i<4?'eager':'lazy';
@@ -40,7 +42,23 @@ function render() {
     card.append(art,head,el('span',a.description,'summary'));
     card.onclick = () => inspect(a);
     return card;
-  }));
+  });
+  if (showMedusa) {
+    const card = el('a', null, 'card');
+    card.href = './casting/#medusa';
+    card.style.textDecoration = 'none';
+    const art = el('span', null, 'art');
+    const img = el('img');
+    img.src = './casting/medusa/portrait.webp';
+    img.alt = '';
+    art.append(img, el('span', '动作展示', 'type'));
+    const head = el('span', null, 'cardhead');
+    head.append(el('strong', '美杜莎'), el('small', '人物 / 动作'));
+    card.append(art, head, el('span', '查看全身造型，播放抬手致意。', 'summary'));
+    cards.unshift(card);
+    $('#count').textContent = '1 件动作展示 · ' + items.length + ($('#closeOnly').checked ? ' 件近景推荐' : ' 件素材');
+  }
+  $('#grid').replaceChildren(...cards);
 }
 function inspect(asset, updateURL=true) {
   selected = asset;
