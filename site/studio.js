@@ -29,6 +29,8 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
   let current = null;
   let frameHeight = 1;
   let frameWidth = 1;
+  let detail = null;
+  let wholeView = null;
   function resize(width,height) {
     renderer.setSize(width,height,false);
     const aspect = width / height;
@@ -72,12 +74,55 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
       part.castShadow = materials.every(mat => !mat.transparent || mat.opacity>0.9);
       part.receiveShadow = true;
     });
-    if (controls) { controls.target.copy(target); controls.minZoom=0.55; controls.maxZoom=12; controls.update(); }
+    detail = null;
+    wholeView = null;
+    if (controls) {
+      controls.target.copy(target);
+      controls.minZoom = 0.55;
+      controls.maxZoom = 12;
+      controls.update();
+      object.traverse(node => {
+        if (detail) return;
+        const {focus, detailSpan} = node.userData;
+        if (!Array.isArray(focus) || focus.length !== 3 || !focus.every(Number.isFinite)
+            || !Number.isFinite(detailSpan) || detailSpan <= 0) return;
+        const anchor = node.localToWorld(new THREE.Vector3(...focus));
+        if (!box.containsPoint(anchor)) return;
+        const scale = node.getWorldScale(new THREE.Vector3());
+        const extent = detailSpan * Math.max(Math.abs(scale.x), Math.abs(scale.y), Math.abs(scale.z));
+        if (extent > span || extent < span * 0.0001) return;
+        detail = {anchor, extent};
+      });
+    }
     resize(canvas.width,canvas.height);
+  }
+  function toggleDetail() {
+    if (!detail || !controls) return false;
+    if (wholeView) {
+      controls.target.copy(wholeView.target);
+      camera.position.copy(wholeView.position);
+      camera.zoom = wholeView.zoom;
+      controls.maxZoom = wholeView.maxZoom;
+      wholeView = null;
+    } else {
+      wholeView = {target:controls.target.clone(), position:camera.position.clone(),
+        zoom:camera.zoom, maxZoom:controls.maxZoom};
+      // Keep the subject visible along the shorter side on portrait and landscape screens.
+      const zoom = Math.min(camera.right-camera.left, camera.top-camera.bottom) / detail.extent;
+      const direction = new THREE.Vector3(0.62, 0.14, -0.79).normalize();
+      const distance = detail.extent * 1.65;
+      controls.target.copy(detail.anchor);
+      camera.position.copy(detail.anchor).addScaledVector(direction, distance);
+      controls.maxZoom = Math.max(wholeView.maxZoom, zoom*2);
+      camera.zoom = zoom;
+    }
+    camera.updateProjectionMatrix();
+    controls.update();
+    return Boolean(wholeView);
   }
   function draw(){controls?.update();renderer.render(scene,camera);}
   function dispose(){controls?.dispose();shadow.geometry.dispose();shadow.material.dispose();sun.shadow.dispose();renderer.dispose();}
-  return {show,resize,draw,dispose,environmentReady};
+  return {show,resize,draw,dispose,environmentReady,toggleDetail,get hasDetail(){return Boolean(detail);}};
 }
 export function disposeObject(root) {
   const resources = new Set();

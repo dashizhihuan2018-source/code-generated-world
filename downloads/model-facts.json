@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "d09c6866a1805d30539228e3cc39bc379a10ac24988656b12c0992d30c84c39a",
+  "catalog_sha256": "26914c5456d46f822b1710fd6f81aa36a085db223725a4f607904a0b6fd49136",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -29200,6 +29200,110 @@
         ],
         [
           512,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "roads-v4-hz-deck-cantilever": {
+      "sha256": "68d991323d3c5dfd79d3485298c45b18c928a19b18e2dd5940d2d3c31735659c",
+      "bytes": 5404792,
+      "format": "GLB",
+      "trianglesAllMeshes": 8644,
+      "meshes": 2,
+      "primitives": 5,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 9,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "roads-v4-hz-race-edge-channel": {
+      "sha256": "ca8cdb8ba386089ef769749ff9871cb23528a4ae204824d13177f4bdc2d5efd4",
+      "bytes": 10519988,
+      "format": "GLB",
+      "trianglesAllMeshes": 31634,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 9,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
           1024
         ]
       ],

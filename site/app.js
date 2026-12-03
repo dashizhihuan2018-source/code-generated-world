@@ -44,6 +44,8 @@ function render() {
 }
 function inspect(asset, updateURL=true) {
   selected = asset;
+  $('#focus3d').hidden=true;
+  $('#focus3d').textContent='查看三维局部';
   if (updateURL) {
     const url=new URL(location.href);
     url.searchParams.set('asset',asset.id);
@@ -93,6 +95,7 @@ async function preview() {
     if(revision!==generation)return;
     $('#poster').hidden=true;$('#canvas').hidden=false;$('#view').hidden=true;$('#detailpic').hidden=true;
     studio.show(object,{background:asset.volume?'#63819d':'#d6d7cf',shadows:!asset.volume,direction:asset.direction});
+    $('#focus3d').hidden=!studio.hasDetail;
     $('#status').textContent='拖动旋转，滚轮或双指缩放。';
     
     cancelAnimationFrame(frame);
@@ -115,6 +118,9 @@ $('#detail').addEventListener('close',async () => {
 });
 $('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close();});
 $('#detailpic').onclick=()=>{const zoom=$('#detailpic').textContent==='查看局部';$('#poster').src=zoom?selected.detail:selected.preview;$('#detailpic').textContent=zoom?'查看全貌':'查看局部';};
+$('#focus3d').onclick=()=>{
+  $('#focus3d').textContent=studio.toggleDetail()?'返回原视角':'查看三维局部';
+};
 $('#close').onclick=()=>$('#detail').close();$('#view').onclick=preview;
 async function copy(text) {
   try {await navigator.clipboard.writeText(text);$('#status').textContent='已复制。安装和使用说明见「接入新项目」。';}
