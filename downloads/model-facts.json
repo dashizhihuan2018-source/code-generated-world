@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "ee2839271cf6c4dc3dbd9363e278ce7900fb35d9c8598c603cee3559147324b8",
+  "catalog_sha256": "5a6ed9efb952d704132001edd30b15bb75593ed703794cf391218d8cf294ec6d",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "b6fe4dbf243106ca6cd75cb6c3e74394714a95a8dd521543a4c5a45d87c9796f",
@@ -40424,6 +40424,30 @@
         ]
       ],
       "maxTextureEdge": 2048
+    },
+    "animals-v4-domestic-sleeping-sphynx-abra": {
+      "sha256": "723c4533ef8c522d1b122d90e9feab9d646c6096c347593682416e3797d654f5",
+      "bytes": 2347196,
+      "format": "GLB",
+      "sceneTriangles": 20761,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 20761,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
     }
   }
 }

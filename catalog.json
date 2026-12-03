@@ -33152,5 +33152,42 @@
       "id": "water-v4-hz-qiandao-drawdown-bench"
     },
     "number": "ST0102"
+  },
+  {
+    "id": "animals-v4-domestic-sleeping-sphynx-abra",
+    "name": "斯芬克斯猫 Abra（蜷卧带窝）",
+    "category": "animals",
+    "description": "裸皮耳廓、颈肩褶皱与织物窝内蜷卧体躯。原作者实拍；耳颈褶皱可局部近看。脸和脚埋入布窝，第三张记录遮挡；仅适合带窝蜷睡场景。",
+    "structure": "裸皮耳廓、颈肩褶皱与织物窝内蜷卧体躯",
+    "origin": "derived",
+    "author": "Phil Gosch",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州住宅猫窝",
+    "season": "全年布景",
+    "localNote": "杭州住宅布景；未核实该品种在杭州的数量或排名。 模型个体产地未确认。",
+    "use": "家养布景",
+    "attribution": "Phil Gosch — sleeping-sphynx-abra（CC BY 4.0）。动物组负责米制落地及交付。",
+    "url": "https://sketchfab.com/3d-models/sleeping-sphynx-cat-abra-a896911783934a7cb7f0b8ee843d5200",
+    "hash": "723c4533ef8c522d1b122d90e9feab9d646c6096c347593682416e3797d654f5",
+    "format": "GLB",
+    "bytes": 2347196,
+    "review": "推荐近景",
+    "viewNote": "仅推荐带窝蜷睡静物式布景的俯拍近景。实物扫描中耳廓、颈肩褶皮和躯干裸皮的斑驳连贯，前肢自然掩脸。脚趾藏在卧姿与毯中，不能作头足解剖、独立站姿或任意低机位近景；侧低机位可见窝底切边。",
+    "preview": "media/animals-v4-domestic-sleeping-sphynx-abra-723c4533ef8c522d-full-888b690e.webp",
+    "detail": "media/animals-v4-domestic-sleeping-sphynx-abra-723c4533ef8c522d-detail-005f0c4b.webp",
+    "triangles": 20761,
+    "extensions": [],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/921c842da63423289da40a59f142c60c0a2450a2/animals-v4-domestic-sleeping-sphynx-abra-723c4533ef8c522d.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/921c842da63423289da40a59f142c60c0a2450a2/source-animals-590dd7f2f491ceba6050.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/921c842da63423289da40a59f142c60c0a2450a2/source-animals-590dd7f2f491ceba6050.zip",
+      "sha256": "590dd7f2f491ceba605031389824c50409c2f75b6274dd825c5ce2a60bbfc4e7",
+      "entry": "build_one.py",
+      "id": "animals-v4-domestic-sleeping-sphynx-abra"
+    },
+    "number": "DW0111"
   }
 ]
