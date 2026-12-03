@@ -29915,7 +29915,30 @@
       "entry": "build_one.py",
       "id": "buildings-v4-hz-fengshan-water-gate"
     },
-    "number": "JZ0084"
+    "number": "JZ0084",
+    "interiorGallery": {
+      "modelSHA256": "7839909b9ceaa1b6fd3932969d6974eea1c9c295d865106a0585ebd20688d138",
+      "views": [
+        {
+          "title": "两券之间的闸槽",
+          "caption": "从洞内斜看两券交接处，浅灰色竖向石边衬出闸槽。深色水线带沿墙脚延伸，在槽口处中断。",
+          "alt": "近处是深灰墙脚，中央露出竖向石槽边缘，上方可见分节拱腹。",
+          "file": "media/buildings-v4-hz-fengshan-water-gate-inside-2cf53d395341ee0a.webp",
+          "sha256": "2cf53d395341ee0af42ac1543bbb8de7e7dd0056c80523afe384164d056f56f2",
+          "width": 1120,
+          "height": 840
+        },
+        {
+          "title": "沿水道看券洞",
+          "caption": "沿水道轴线望向出口，两侧墙脚框住通道，上方一圈圈券石向洞口收拢。这个角度可看清拱腹拼缝和通行净空。",
+          "alt": "居中视角下的明亮拱形出口，左右是深色墙脚，头顶可见券石拼缝。",
+          "file": "media/buildings-v4-hz-fengshan-water-gate-passage-8408a7052de306b2.webp",
+          "sha256": "8408a7052de306b295ef9a3a2964205e4ce19ab202c203a930b683f7afdd81cd",
+          "width": 1120,
+          "height": 840
+        }
+      ]
+    }
   },
   {
     "id": "buildings-v4-hz-nanping-bellhouse",

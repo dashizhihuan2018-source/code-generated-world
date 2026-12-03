@@ -123,6 +123,18 @@ function inspect(asset, updateURL=true) {
   $('#download').href=asset.file;$('#download').textContent='下载 '+asset.format;
   $('#rebuild').hidden=!asset.generator;
   $('#extras').replaceChildren();
+  if(asset.interiorGallery?.modelSHA256===asset.hash){
+    const details=el('details');
+    details.append(el('summary','查看洞内实渲（'+asset.interiorGallery.views.length+' 张）'));
+    for(const view of asset.interiorGallery.views){
+      const figure=el('figure'),title=el('strong',view.title),image=el('img'),link=el('a');
+      image.alt=view.alt;image.loading='lazy';image.width=view.width;image.height=view.height;
+      image.style.cssText='width:100%;height:auto;display:block';image.src=view.file;
+      link.href=view.file;link.target='_blank';link.rel='noopener';link.append(image);
+      figure.style.margin='1em 0';figure.append(title,link,el('figcaption',view.caption));details.append(figure);
+    }
+    $('#extras').append(details);
+  }
   if(asset.streetLOD){
     const menu=el('select');
     menu.id='tree-lod';menu.setAttribute('aria-label','树木模型精度');
