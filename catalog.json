@@ -235,6 +235,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-little-egret"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=177",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "监测计数 111 只。"
     }
   },
   {
@@ -536,6 +549,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-night-heron"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=178",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "监测计数 121 只。"
     }
   },
   {
@@ -850,6 +876,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-mandarin"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "官方栖息地名录",
+      "localEvidenceUrl": "https://www.forestry.gov.cn/u/cms/www/202312/19210325f35c.pdf#page=23",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "杭州西溪",
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "列为该栖息地的主要保护物种，名录未给相对多度。"
     }
   },
   {
@@ -1182,6 +1221,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-kingfisher"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=178",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "监测计数 17 只。"
     }
   },
   {
@@ -1498,6 +1550,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-light-vented-bulbul"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=179",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "计数最高",
+      "commonInSurvey": true,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "计数 731 只，报告称其占监测鸟类数量的 13.67%，为当年度最多。 此处依据实际频数纳入常见筛选。"
     }
   },
   {
@@ -1833,6 +1898,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-pallas-squirrel"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=184",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "优势",
+      "commonInSurvey": true,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "样线与红外相机均有记录；表中列为优势种。"
     }
   },
   {
@@ -2149,6 +2227,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-pond-frog"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=172",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "有实地记录；报告正文与表中多度不一致，保留记录并留空常见筛选。"
     }
   },
   {
@@ -2441,6 +2532,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-crucian-carp"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=200",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "优势",
+      "commonInSurvey": true,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "鱼类清单有 2021 年调查标记，相对多度 +++。"
     }
   },
   {
@@ -2750,6 +2854,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-mitten-crab"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=193",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "多个大型水生无脊椎监测点有记录。"
     }
   },
   {
@@ -3041,6 +3158,19 @@
       "sha256": "a37aceaff5c4fbb8afc434e2a4800ca6cc463b7d93d2873df6d376652dd469e3",
       "entry": "build_one.py",
       "id": "animals-proc-hz-common-mormon"
+    },
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "摄影观察",
+      "localEvidenceUrl": "https://www.guandie.cn/o/59651",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "杭州",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "公开观察记录支持杭州出现；本条没有西湖或西溪的种群数量依据。"
     }
   },
   {
@@ -3136,7 +3266,9 @@
     "imageCount": 27,
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-mustang-mach1.glb",
     "review": "推荐近景",
-    "viewNote": "进气口、门框和轮圈有可读深度，侧窗能看到前后座；适合车辆外观近景。"
+    "viewNote": "进气口、门框和轮圈有可读深度，侧窗能看到前后座；适合车辆外观近景。",
+    "detail": "media/vehicles-hq-mustang-mach1-detail-5130aac6ecd2c7edcb97ea30b2c82c82cd52cd1685b32c5acf9cf5dc8802a7e4.webp",
+    "detailNote": "可用作前翼子板与引擎盖细部图。进气口、雨刷及 Mach 1 侧饰清楚，轮圈高光偏白，内饰不宜作此图主诉求。"
   },
   {
     "id": "trees-hq-silver-birch",
@@ -3231,7 +3363,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-blue-jay.glb",
     "review": "推荐近景",
     "viewNote": "双翼展开程度不同，长羽层次清晰，脚爪与支架共同受力；适合标本陈列。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "buildings-hq-berlin-shopfront",
@@ -3418,7 +3563,9 @@
     "imageCount": 3,
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-fiat-nuova.glb",
     "review": "推荐近景",
-    "viewNote": "圆灯外圈、布顶折叠和窗框厚度清楚，连续曲面高光支撑街边近景。"
+    "viewNote": "圆灯外圈、布顶折叠和窗框厚度清楚，连续曲面高光支撑街边近景。",
+    "detail": "media/vehicles-hq-fiat-nuova-detail-2c9c526d23ff29775a484bf1a7aa089b67e1a7304a6a968e79a32e916d2b7d72.webp",
+    "detailNote": "可用作前风挡与三角侧窗细部图。黑色胶条与前轮保持方位参照，浅色钣金亮部较淡，轮拱转折可见折面。"
   },
   {
     "id": "vehicles-hq-mercedes-170s",
@@ -3439,7 +3586,9 @@
     "imageCount": 40,
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-mercedes-170s.glb",
     "review": "推荐近景",
-    "viewNote": "镀铬条沿翼子板连续，车厢软垫、风挡框和车身漆面有明显质感差异。"
+    "viewNote": "镀铬条沿翼子板连续，车厢软垫、风挡框和车身漆面有明显质感差异。",
+    "detail": "media/vehicles-hq-mercedes-170s-detail-e4025c4acaaf9c66fa22799b430ed2fb7a17be7752a8971456c78592cb6787ca.webp",
+    "detailNote": "可用作敞篷车前风挡和门边镀铬件图。双雨刷、镜臂和翼子板转向灯均可辨，窗框亮部接近白色。"
   },
   {
     "id": "vehicles-hq-toyota-ae86",
@@ -3482,7 +3631,9 @@
     "imageCount": 7,
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-volvo-pv36.glb",
     "review": "推荐近景",
-    "viewNote": "包覆式后轮拱、翼子板轮廓与金属条流畅，白边轮胎保留接缝层次。"
+    "viewNote": "包覆式后轮拱、翼子板轮廓与金属条流畅，白边轮胎保留接缝层次。",
+    "detail": "media/vehicles-hq-volvo-pv36-detail-57bbcd2a43367051656b1151aefeaa84f7f271789695dc4ccec3dd664bbaf11f.webp",
+    "detailNote": "可用作分体前风挡与前门线条图。白边胎、车侧饰条和门把清楚，车身高光显出折面；本图主要展示轮廓与外饰。"
   },
   {
     "id": "vehicles-hq-zis-sport",
@@ -3503,7 +3654,9 @@
     "imageCount": 19,
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-zis-sport.glb",
     "review": "推荐近景",
-    "viewNote": "车灯保护格栅、软篷和座椅织面均可辨，深绿色曲面高光连续。"
+    "viewNote": "车灯保护格栅、软篷和座椅织面均可辨，深绿色曲面高光连续。",
+    "detail": "media/vehicles-hq-zis-sport-detail-10b1f213f881da9c74f9e0aecfa0be656d332fd7bb5c4ec43fec5eb674e6aec4.webp",
+    "detailNote": "可用作软篷座舱细部图。分片风挡、镜臂、篷架铰点和座椅前后关系清楚。"
   },
   {
     "id": "vehicles-hq-datsun-240z",
@@ -3524,7 +3677,9 @@
     "imageCount": 18,
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-datsun-240z.glb",
     "review": "适合中远景",
-    "viewNote": "独立近景中前翼子板污渍呈较宽模糊斑，前杠失焦感明显；同批近景优先选 170 S 或 Fiat。"
+    "viewNote": "独立近景中前翼子板污渍呈较宽模糊斑，前杠失焦感明显；同批近景优先选 170 S 或 Fiat。",
+    "detail": "media/vehicles-hq-datsun-240z-detail-c3fdccf9ac9fb2b7bdd5c58ac9cbf5604ddfd27f983ba57aeca589186a0553fb.webp",
+    "detailNote": "可用作中远景条目的车身外观补图。翼镜、外扩轮眉和金色轮圈可辨，但锈泥贴图边缘较糊，前风挡近乎不透；维持中远景评级。"
   },
   {
     "id": "vehicles-hq-isuzu-fargo",
@@ -5051,7 +5206,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-scarlet-tanager.glb",
     "review": "适合中远景",
     "viewNote": "黑翼红胸有明显分区，胸颈红色近于一整片，宜用侧光保留羽毛起伏。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-spiny-iguana",
@@ -5073,7 +5241,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-spiny-iguana.glb",
     "review": "推荐近景",
     "viewNote": "趾爪分开，背部棘列延续到尾根，鳞片与木皮在相近色相下仍能区分。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-jacksons-chameleon",
@@ -5095,7 +5276,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-jacksons-chameleon.glb",
     "review": "推荐近景",
     "viewNote": "三角、眼突和卷尾的轮廓独立，足趾扣住树枝；可作标本近景。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-snapping-turtle",
@@ -5117,7 +5311,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-snapping-turtle.glb",
     "review": "推荐近景",
     "viewNote": "龟甲分片、鳞甲关节和外伸脚爪可辨，甲面反光没有抹平沟槽。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-little-penguin",
@@ -5139,7 +5346,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-little-penguin.glb",
     "review": "适合中远景",
     "viewNote": "姿态和喙眼可读，腹胸呈细绒大色块；中景可用，特写优先选带分层羽缘的扫描。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-monarch-butterfly",
@@ -5161,7 +5381,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-monarch-butterfly.glb",
     "review": "推荐近景",
     "viewNote": "翅脉、橙色翅室与白斑在同一翼面上连续，翼缘保留不规则缺口。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-tiger-swallowtail",
@@ -5183,7 +5416,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-tiger-swallowtail.glb",
     "review": "推荐近景",
     "viewNote": "后翅拖尾、黑色横纹和边缘凹口都保留成蝶特征，适合定姿标本。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-king-crab",
@@ -5205,7 +5451,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-king-crab.glb",
     "review": "推荐近景",
     "viewNote": "长足各节弯折与背壳棘刺清楚，适合甲壳静态标本近景。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-king-baboon",
@@ -5227,7 +5486,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-king-baboon.glb",
     "review": "适合中远景",
     "viewNote": "八足与腹部轮廓可辨，腿表面显光滑，近景缺少捕鸟蛛应有的毛束。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-standing-tabby",
@@ -5249,7 +5521,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-standing-tabby.glb",
     "review": "推荐近景",
     "viewNote": "眼睑、鼻口与额部虎斑转折清楚，前足白毛与花纹在趾部衔接，尾巴和四肢分开。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "家养动物布景",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-standing-hound",
@@ -5271,7 +5556,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-standing-hound.glb",
     "review": "推荐近景",
     "viewNote": "站姿保留肩胛、腕节和后腿曲线，耳缘、鼻口和胸腹毛色连续；优于此前蜷卧犬。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "家养动物布景",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-white-tailed-buck",
@@ -5293,7 +5591,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-white-tailed-buck.glb",
     "review": "推荐近景",
     "viewNote": "角枝有真实分岔和尖端，耳、颈、蹄能分别辨出，胸口和背上的毛色有深浅变化。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-forest-green-tree-frog",
@@ -5315,7 +5626,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-forest-green-tree-frog.glb",
     "review": "适合中远景",
     "viewNote": "眼球和吸盘趾能读出，浅色腹部与趾尖在亮底上几乎消失；宜改深色背景再看皮肤细节。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-luna-lionfish",
@@ -5337,7 +5661,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-luna-lionfish.glb",
     "review": "推荐近景",
     "viewNote": "背棘和鳍条相互分开，斑纹跨越弯曲鱼体后延续到尾鳍，可用作水下主体。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-red-bellied-woodpecker",
@@ -5359,7 +5696,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-red-bellied-woodpecker.glb",
     "review": "推荐近景",
     "viewNote": "红色头冠、细密横斑和抓住木桩的身体轮廓清楚，适合作标本近景。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-hq-powerful-woodpecker",
@@ -5381,7 +5731,20 @@
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e61be764c4551f72928a94a2279332e0adcd2679/animals-hq-powerful-woodpecker.glb",
     "review": "推荐近景",
     "viewNote": "长喙、红冠、抓握脚爪和黑羽边缘有层次；陈列时保留白色标本托架说明。",
-    "use": "实物外观 · 静态布景"
+    "use": "实物外观 · 静态布景",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "buildings-hq-stieff-silver",
@@ -8874,7 +9237,20 @@
       "entry": "build_one.py",
       "id": "animals-proc-ribbed-scallop"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-proc-violet-urchin",
@@ -8905,7 +9281,20 @@
       "entry": "build_one.py",
       "id": "animals-proc-violet-urchin"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-proc-feather-duster-worm",
@@ -8936,7 +9325,20 @@
       "entry": "build_one.py",
       "id": "animals-proc-feather-duster-worm"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-proc-stag-beetle",
@@ -8967,7 +9369,20 @@
       "entry": "build_one.py",
       "id": "animals-proc-stag-beetle"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-proc-mosaic-darner",
@@ -8998,7 +9413,20 @@
       "entry": "build_one.py",
       "id": "animals-proc-mosaic-darner"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/aa4a081f38a75e8b51255027394bfdfd87942577/source-animals-3977eaf34c44c51e1355.zip",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "原创形态示意",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "roads-proc-finger-expansion",
@@ -12159,7 +12587,20 @@
     "triangles": 284185,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-acanthogobius-flavimanus-ad20a2e19b22b2b0.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-acanthogobius-flavimanus-ad20a2e19b22b2b0.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-acanthopagrus-schlegelii",
@@ -12189,7 +12630,20 @@
     "triangles": 888065,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-acanthopagrus-schlegelii-8b32979077a9ac1f.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-acanthopagrus-schlegelii-8b32979077a9ac1f.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-anadara-broughtonii",
@@ -12219,7 +12673,20 @@
     "triangles": 778989,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-anadara-broughtonii-7e42c0337c498ce0.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-anadara-broughtonii-7e42c0337c498ce0.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-anomala-albopilosa",
@@ -12249,7 +12716,20 @@
     "triangles": 160706,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-anomala-albopilosa-4ad90c3e68fd69a3.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-anomala-albopilosa-4ad90c3e68fd69a3.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-appasus-japonicus",
@@ -12279,7 +12759,20 @@
     "triangles": 514183,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-appasus-japonicus-ed2a60e2b3f55e0f.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-appasus-japonicus-ed2a60e2b3f55e0f.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-atractomorpha-lata",
@@ -12309,7 +12802,20 @@
     "triangles": 150008,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-atractomorpha-lata-aed7f737cec6d0d9.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-atractomorpha-lata-aed7f737cec6d0d9.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-boleophthalmus-pectinirostris",
@@ -12339,7 +12845,20 @@
     "triangles": 430326,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-boleophthalmus-pectinirostris-d9712036bd1d16d0.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-boleophthalmus-pectinirostris-d9712036bd1d16d0.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-cipangopaludina-chinensis",
@@ -12369,7 +12888,20 @@
     "triangles": 392071,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cipangopaludina-chinensis-19d19a36fe1b296a.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cipangopaludina-chinensis-19d19a36fe1b296a.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=192",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "底栖动物分布表有多个监测点记录；与同页中华圆田螺分列。"
+    }
   },
   {
     "id": "animals-v4-clithon-retropictus",
@@ -12399,7 +12931,20 @@
     "triangles": 460060,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-clithon-retropictus-5a6c0efd4ed9bb7f.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-clithon-retropictus-5a6c0efd4ed9bb7f.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-corbicula-fluminea",
@@ -12429,7 +12974,20 @@
     "triangles": 475986,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-corbicula-fluminea-81c58bcb990ed4a4.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-corbicula-fluminea-81c58bcb990ed4a4.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=193",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "底栖动物分布表记录河蚬。"
+    }
   },
   {
     "id": "animals-v4-cryptotympana-facialis",
@@ -12459,7 +13017,20 @@
     "triangles": 286458,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cryptotympana-facialis-4fba95e42259c6be.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cryptotympana-facialis-4fba95e42259c6be.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-cybister-tripunctatus",
@@ -12489,7 +13060,20 @@
     "triangles": 478903,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cybister-tripunctatus-d013e2872f90720f.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cybister-tripunctatus-d013e2872f90720f.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-cyclina-sinensis",
@@ -12519,7 +13103,20 @@
     "triangles": 805229,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cyclina-sinensis-edea71461338f46e.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cyclina-sinensis-edea71461338f46e.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-cyprinus-carpio",
@@ -12549,7 +13146,20 @@
     "triangles": 1473190,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cyprinus-carpio-3cd56f44535d2c74.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-cyprinus-carpio-3cd56f44535d2c74.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=200",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "常见",
+      "commonInSurvey": true,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "鱼类清单有当年记录，报告正文列入常见种，表中相对多度 +++。"
+    }
   },
   {
     "id": "animals-v4-damaster-blaptoides",
@@ -12579,7 +13189,20 @@
     "triangles": 145296,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-damaster-blaptoides-ec94d47c1eda0540.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-damaster-blaptoides-ec94d47c1eda0540.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-dorcus-hopei",
@@ -12609,7 +13232,22 @@
     "triangles": 298398,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-dorcus-hopei-1a284dd9ad2ef418.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-dorcus-hopei-1a284dd9ad2ef418.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "具名观察记录",
+      "localEvidenceUrl": "https://www.gbif.org/occurrence/4908914915",
+      "additionalEvidenceUrls": [
+        "https://www.inaturalist.org/observations/228816386"
+      ],
+      "speciesEvidenceArea": "杭州西湖风景名胜区",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "2024-07-12，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    }
   },
   {
     "id": "animals-v4-dorcus-titanus",
@@ -12639,7 +13277,20 @@
     "triangles": 268893,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-dorcus-titanus-d5ca042332851581.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-dorcus-titanus-d5ca042332851581.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-ellobium-chinense",
@@ -12669,7 +13320,20 @@
     "triangles": 449254,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-ellobium-chinense-aba8088ccbb6757f.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-ellobium-chinense-aba8088ccbb6757f.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-eophileurus-chinensis",
@@ -12699,7 +13363,22 @@
     "triangles": 204540,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-eophileurus-chinensis-1b49fd247d08d5c6.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-eophileurus-chinensis-1b49fd247d08d5c6.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "具名观察记录",
+      "localEvidenceUrl": "https://www.gbif.org/occurrence/4901474895",
+      "additionalEvidenceUrls": [
+        "https://www.inaturalist.org/observations/223565809"
+      ],
+      "speciesEvidenceArea": "杭州西湖风景名胜区",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "2024-06-18，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    }
   },
   {
     "id": "animals-v4-gasterosteus-nipponicus",
@@ -12729,7 +13408,20 @@
     "triangles": 288406,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-gasterosteus-nipponicus-6d942447e90a2706.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-gasterosteus-nipponicus-6d942447e90a2706.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-gekko-japonicus",
@@ -12759,7 +13451,20 @@
     "triangles": 289306,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-gekko-japonicus-2695bc5d710d2d6f.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-gekko-japonicus-2695bc5d710d2d6f.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=175",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "偶见",
+      "commonInSurvey": false,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "多处有野外记录，报告将多疣壁虎列为偶见。"
+    }
   },
   {
     "id": "animals-v4-massicus-raddei",
@@ -12789,7 +13494,20 @@
     "triangles": 241329,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-massicus-raddei-ca7bf549cfb14ed7.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-massicus-raddei-ca7bf549cfb14ed7.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-meimuna-opalifera",
@@ -12819,7 +13537,20 @@
     "triangles": 225498,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-meimuna-opalifera-7851635f706ffaa7.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-meimuna-opalifera-7851635f706ffaa7.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-misgurnus-anguillicaudatus",
@@ -12849,7 +13580,20 @@
     "triangles": 444436,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-misgurnus-anguillicaudatus-2076cc69c6d75c7b.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-misgurnus-anguillicaudatus-2076cc69c6d75c7b.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=201",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "常见",
+      "commonInSurvey": true,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "鱼类监测当年有记录，相对多度 ++。"
+    }
   },
   {
     "id": "animals-v4-mugil-cephalus",
@@ -12879,7 +13623,20 @@
     "triangles": 976442,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-mugil-cephalus-2769d70a6c76ed38.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-mugil-cephalus-2769d70a6c76ed38.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-nicrophorus-concolor",
@@ -12909,7 +13666,20 @@
     "triangles": 177314,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-nicrophorus-concolor-603bd232a7710220.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-nicrophorus-concolor-603bd232a7710220.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-oratosquilla-oratoria",
@@ -12941,7 +13711,20 @@
       "KHR_mesh_quantization"
     ],
     "imageCount": 6,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-oratosquilla-oratoria-3ce934f9e4977de3.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-oratosquilla-oratoria-3ce934f9e4977de3.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-oxya-japonica",
@@ -12971,7 +13754,20 @@
     "triangles": 165185,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-oxya-japonica-a5989841f80b78dc.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-oxya-japonica-a5989841f80b78dc.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-parasesarma-pictum",
@@ -13001,7 +13797,20 @@
     "triangles": 274595,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-parasesarma-pictum-196c92715d483220.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-parasesarma-pictum-196c92715d483220.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-pelodiscus-sinensis",
@@ -13031,7 +13840,20 @@
     "triangles": 1011549,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-pelodiscus-sinensis-59e99a8e1152fb99.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-pelodiscus-sinensis-59e99a8e1152fb99.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "调查访问记录",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=175",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "爬行类表中该种仅见 F（访问记录）与无记录符号。"
+    }
   },
   {
     "id": "animals-v4-pelophylax-nigromaculatus",
@@ -13061,7 +13883,20 @@
     "triangles": 494477,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-pelophylax-nigromaculatus-94f9d97b0b3c44e1.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-pelophylax-nigromaculatus-94f9d97b0b3c44e1.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=172",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "优势",
+      "commonInSurvey": true,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "两栖监测计数 450 只，占 16.30%；报告列为常见和优势种。"
+    }
   },
   {
     "id": "animals-v4-penaeus-semisulcatus",
@@ -13091,7 +13926,20 @@
     "triangles": 490962,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-penaeus-semisulcatus-201a4df1e63d46f6.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-penaeus-semisulcatus-201a4df1e63d46f6.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-periophthalmus-modestus",
@@ -13121,7 +13969,20 @@
     "triangles": 314851,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-periophthalmus-modestus-814831801899972a.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-periophthalmus-modestus-814831801899972a.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-platypleura-kaempferi",
@@ -13151,7 +14012,22 @@
     "triangles": 242491,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-platypleura-kaempferi-696f2cb493f18e77.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-platypleura-kaempferi-696f2cb493f18e77.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "具名观察记录",
+      "localEvidenceUrl": "https://www.gbif.org/occurrence/5238159532",
+      "additionalEvidenceUrls": [
+        "https://www.inaturalist.org/observations/301488317"
+      ],
+      "speciesEvidenceArea": "杭州植物园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "2025-07-27，杭州植物园有该物种观察记录。单点记录未给当地多度。"
+    }
   },
   {
     "id": "animals-v4-plecoglossus-altivelis",
@@ -13181,7 +14057,20 @@
     "triangles": 491875,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-plecoglossus-altivelis-18bb4147900872a7.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-plecoglossus-altivelis-18bb4147900872a7.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-pomacea-canaliculata",
@@ -13211,7 +14100,20 @@
     "triangles": 656830,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-pomacea-canaliculata-1694dfb30895c799.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-pomacea-canaliculata-1694dfb30895c799.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=192",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "多个底栖监测点有记录。"
+    }
   },
   {
     "id": "animals-v4-procambarus-clarkii",
@@ -13241,7 +14143,20 @@
     "triangles": 528397,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-procambarus-clarkii-916b080a4b6b7d92.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-procambarus-clarkii-916b080a4b6b7d92.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=193",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "多个底栖监测点有记录。"
+    }
   },
   {
     "id": "animals-v4-pseudorasbora-parva",
@@ -13271,7 +14186,20 @@
     "triangles": 437637,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-pseudorasbora-parva-a18656d1126dfbb3.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-pseudorasbora-parva-a18656d1126dfbb3.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=200",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "常见",
+      "commonInSurvey": true,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "鱼类清单有当年记录，相对多度 ++。"
+    }
   },
   {
     "id": "animals-v4-rhabdophis-tigrinus",
@@ -13301,7 +14229,20 @@
     "triangles": 310646,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhabdophis-tigrinus-7969c2f186bf5db5.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhabdophis-tigrinus-7969c2f186bf5db5.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-rhinogobius-similis",
@@ -13331,7 +14272,22 @@
     "triangles": 451194,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhinogobius-similis-fbe73a9ef844f90e.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhinogobius-similis-fbe73a9ef844f90e.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=201",
+      "additionalEvidenceUrls": [
+        "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=18989"
+      ],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "优势",
+      "commonInSurvey": true,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "鱼类清单用异名 Rhinogobius giurinus，有当年记录，相对多度 +++。"
+    }
   },
   {
     "id": "animals-v4-rhodeus-ocellatus",
@@ -13361,7 +14317,20 @@
     "triangles": 376156,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhodeus-ocellatus-039cc874d0caf1ab.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhodeus-ocellatus-039cc874d0caf1ab.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "实地监测",
+      "localEvidenceUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/84349e5a9b904944a4daea7b1045823b.pdf#page=200",
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "优势",
+      "commonInSurvey": true,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "鱼类清单有当年记录，相对多度 +++。"
+    }
   },
   {
     "id": "animals-v4-rhomborrhina-japonica",
@@ -13391,7 +14360,20 @@
     "triangles": 210641,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhomborrhina-japonica-68315a650142ff22.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhomborrhina-japonica-68315a650142ff22.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-rhynchocypris-oxycephalus",
@@ -13421,7 +14403,20 @@
     "triangles": 492412,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhynchocypris-oxycephalus-89208bbfa81d0579.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhynchocypris-oxycephalus-89208bbfa81d0579.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-rhyothemis-fuliginosa",
@@ -13451,7 +14446,22 @@
     "triangles": 186795,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhyothemis-fuliginosa-49eef19015eee601.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-rhyothemis-fuliginosa-49eef19015eee601.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "具名观察记录",
+      "localEvidenceUrl": "https://www.gbif.org/occurrence/5231118955",
+      "additionalEvidenceUrls": [
+        "https://www.inaturalist.org/observations/295097533"
+      ],
+      "speciesEvidenceArea": "杭州西湖风景名胜区",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "2025-07-04，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    }
   },
   {
     "id": "animals-v4-sarcocheilichthys-variegatus",
@@ -13481,7 +14491,20 @@
     "triangles": 547182,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-sarcocheilichthys-variegatus-cefcc596113c9921.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-sarcocheilichthys-variegatus-cefcc596113c9921.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-scolopendra-japonica",
@@ -13511,7 +14534,20 @@
     "triangles": 181586,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-scolopendra-japonica-c8612fb9d05c6ac9.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-scolopendra-japonica-c8612fb9d05c6ac9.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-scolopendra-mutilans",
@@ -13541,7 +14577,22 @@
     "triangles": 336848,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-scolopendra-mutilans-77c7747d6e9674e1.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-scolopendra-mutilans-77c7747d6e9674e1.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "具名观察记录",
+      "localEvidenceUrl": "https://www.gbif.org/occurrence/4901141573",
+      "additionalEvidenceUrls": [
+        "https://www.inaturalist.org/observations/223565980"
+      ],
+      "speciesEvidenceArea": "杭州西湖风景名胜区",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "2024-06-18，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    }
   },
   {
     "id": "animals-v4-sillago-japonica",
@@ -13571,7 +14622,20 @@
     "triangles": 606068,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-sillago-japonica-224a49555b6fc58f.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-sillago-japonica-224a49555b6fc58f.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-squalidus-chankaensis",
@@ -13601,7 +14665,20 @@
     "triangles": 447222,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-squalidus-chankaensis-2b0120033958c2a4.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-squalidus-chankaensis-2b0120033958c2a4.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-trachemys-scripta",
@@ -13631,7 +14708,22 @@
     "triangles": 886049,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-trachemys-scripta-ccb064eccd9d0f58.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-trachemys-scripta-ccb064eccd9d0f58.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "具名观察记录",
+      "localEvidenceUrl": "https://www.gbif.org/occurrence/5935733721",
+      "additionalEvidenceUrls": [
+        "https://www.inaturalist.org/observations/331302045"
+      ],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "2025-12-19，西溪国家湿地公园有该物种观察记录。单点记录未给当地多度。"
+    }
   },
   {
     "id": "animals-v4-trypoxylus-dichotomus",
@@ -13661,7 +14753,22 @@
     "triangles": 342097,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-trypoxylus-dichotomus-4fb688a73c3331bb.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-trypoxylus-dichotomus-4fb688a73c3331bb.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "具名观察记录",
+      "localEvidenceUrl": "https://www.gbif.org/occurrence/4908128856",
+      "additionalEvidenceUrls": [
+        "https://www.inaturalist.org/observations/228101882"
+      ],
+      "speciesEvidenceArea": "杭州西湖风景名胜区",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "2024-07-09，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    }
   },
   {
     "id": "animals-v4-tubuca-arcuata",
@@ -13691,7 +14798,20 @@
     "triangles": 441224,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-tubuca-arcuata-5610793c02fa9ecd.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-tubuca-arcuata-5610793c02fa9ecd.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-vespa-crabro",
@@ -13721,7 +14841,22 @@
     "triangles": 148861,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-vespa-crabro-8df069cd02b843fb.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-vespa-crabro-8df069cd02b843fb.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "具名观察记录",
+      "localEvidenceUrl": "https://www.gbif.org/occurrence/4606648560",
+      "additionalEvidenceUrls": [
+        "https://www.inaturalist.org/observations/205065649"
+      ],
+      "speciesEvidenceArea": "杭州西湖风景名胜区",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "2022-07-25，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    }
   },
   {
     "id": "animals-v4-vespa-mandarinia",
@@ -13751,7 +14886,22 @@
     "triangles": 375616,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-vespa-mandarinia-32524e951abd2311.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-vespa-mandarinia-32524e951abd2311.glb",
+    "animalUse": {
+      "useDetail": "当地物种展示",
+      "localEvidenceType": "具名观察记录",
+      "localEvidenceUrl": "https://www.gbif.org/occurrence/6413410001",
+      "additionalEvidenceUrls": [
+        "https://www.inaturalist.org/observations/373462080"
+      ],
+      "speciesEvidenceArea": "西溪国家湿地公园",
+      "directFieldRecord": true,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "2026-06-20，西溪国家湿地公园有该物种观察记录。单点记录未给当地多度。"
+    }
   },
   {
     "id": "animals-v4-zacco-platypus",
@@ -13781,7 +14931,20 @@
     "triangles": 685937,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-zacco-platypus-862761289817690a.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/94b219f326f15ab0882c23e99d7554ced8877849/animals-v4-zacco-platypus-862761289817690a.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "roads-v4-boulder-01",
@@ -16815,7 +17978,20 @@
     "triangles": 423683,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-anax-parthenope-4ec32e8f3e2b5ea1.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-anax-parthenope-4ec32e8f3e2b5ea1.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-macromia-elegans",
@@ -16845,7 +18021,20 @@
     "triangles": 176094,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-macromia-elegans-595d10e323752834.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-macromia-elegans-595d10e323752834.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-parachauliodes-japonicus",
@@ -16875,7 +18064,20 @@
     "triangles": 165235,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-parachauliodes-japonicus-5ad9f26a0ac9d8ba.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-parachauliodes-japonicus-5ad9f26a0ac9d8ba.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-branchiostegus-japonicus",
@@ -16905,7 +18107,20 @@
     "triangles": 765423,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-branchiostegus-japonicus-2aaf9f183101eec5.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-branchiostegus-japonicus-2aaf9f183101eec5.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-cololabis-saira",
@@ -16935,7 +18150,20 @@
     "triangles": 897462,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-cololabis-saira-417e452f9e819615.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-cololabis-saira-417e452f9e819615.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-dorippe-sinica",
@@ -16965,7 +18193,20 @@
     "triangles": 444264,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-dorippe-sinica-155ae8c69a154392.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-dorippe-sinica-155ae8c69a154392.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-konosirus-punctatus",
@@ -16995,7 +18236,20 @@
     "triangles": 657483,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-konosirus-punctatus-7b129a1daa46739e.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-konosirus-punctatus-7b129a1daa46739e.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-mactra-veneriformis",
@@ -17025,7 +18279,20 @@
     "triangles": 274234,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-mactra-veneriformis-d341732b4cfea704.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-mactra-veneriformis-d341732b4cfea704.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-matuta-victor",
@@ -17055,7 +18322,20 @@
     "triangles": 347622,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-matuta-victor-34e0b553a4596302.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-matuta-victor-34e0b553a4596302.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-melolontha-frater",
@@ -17085,7 +18365,20 @@
     "triangles": 187985,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-melolontha-frater-304bb739448fccef.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-melolontha-frater-304bb739448fccef.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-octopus-minor",
@@ -17115,7 +18408,20 @@
     "triangles": 705530,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-octopus-minor-c4b23fd515ea0a6b.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-octopus-minor-c4b23fd515ea0a6b.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-pagrus-major",
@@ -17145,7 +18451,20 @@
     "triangles": 661380,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-pagrus-major-e6d6b9a7b533b83a.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-pagrus-major-e6d6b9a7b533b83a.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-patanga-japonica",
@@ -17175,7 +18494,20 @@
     "triangles": 243959,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-patanga-japonica-2c420f68fdd684ee.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-patanga-japonica-2c420f68fdd684ee.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-portunus-trituberculatus",
@@ -17205,7 +18537,20 @@
     "triangles": 1403482,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-portunus-trituberculatus-4e0bd616a439f69c.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-portunus-trituberculatus-4e0bd616a439f69c.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-prionus-insularis",
@@ -17235,7 +18580,20 @@
     "triangles": 192468,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-prionus-insularis-4769a4ee0b645b65.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-prionus-insularis-4769a4ee0b645b65.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-rapana-venosa",
@@ -17265,7 +18623,20 @@
     "triangles": 679470,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-rapana-venosa-bb3574f56fc1a9b4.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-rapana-venosa-bb3574f56fc1a9b4.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-ruditapes-philippinarum",
@@ -17295,7 +18666,20 @@
     "triangles": 593040,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-ruditapes-philippinarum-aff09050769f1581.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-ruditapes-philippinarum-aff09050769f1581.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-scomber-japonicus",
@@ -17325,7 +18709,20 @@
     "triangles": 812989,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-scomber-japonicus-ce9812bfffc4dc28.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-scomber-japonicus-ce9812bfffc4dc28.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-sepia-esculenta",
@@ -17355,7 +18752,20 @@
     "triangles": 1205504,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-sepia-esculenta-56251437bb4e4e7b.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-sepia-esculenta-56251437bb4e4e7b.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-stephanolepis-cirrhifer",
@@ -17385,7 +18795,20 @@
     "triangles": 472302,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-stephanolepis-cirrhifer-43abd6953a6fe773.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-stephanolepis-cirrhifer-43abd6953a6fe773.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-trachurus-japonicus",
@@ -17415,7 +18838,20 @@
     "triangles": 686063,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-trachurus-japonicus-93832ba884cc6c76.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-trachurus-japonicus-93832ba884cc6c76.glb",
+    "animalUse": {
+      "useDetail": "市场陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "animals-v4-zeus-faber",
@@ -17445,7 +18881,20 @@
     "triangles": 1502215,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-zeus-faber-96cc339aa7cc16ca.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c6337f9c3682cb1d593797989b39df53f4a3aca5/animals-v4-zeus-faber-96cc339aa7cc16ca.glb",
+    "animalUse": {
+      "useDetail": "教学陈列",
+      "localEvidenceType": "无已核杭州物种记录",
+      "localEvidenceUrl": null,
+      "additionalEvidenceUrls": [],
+      "speciesEvidenceArea": null,
+      "directFieldRecord": false,
+      "siteAbundance": "未评级",
+      "commonInSurvey": null,
+      "localCaptureConfirmed": false,
+      "individualOrigin": "未核实采集于杭州",
+      "sourceNote": "仅用于场景陈列。"
+    }
   },
   {
     "id": "buildings-v4-hz-metro-entrance",

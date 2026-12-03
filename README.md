@@ -46,7 +46,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.28.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.29.tgz three@0.180.0
 ```
 
 ```js

@@ -11,3 +11,5 @@
 - [上游下载](https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-064/0e105d035e4f47f2b42ca6a430b9960a.glb)
 
 [分类制作记录](../guide/vehicles.md)
+
+- 局部图　代码生成世界从上述授权 GLB 实渲并裁切，沿用原作 CC BY 4.0。
