@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　银灰侧面保留虹彩和红眼圈，近看鳃盖边、鳞片与腹鳍各自分明。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-7c263a43e0e364e44bc2.zip)

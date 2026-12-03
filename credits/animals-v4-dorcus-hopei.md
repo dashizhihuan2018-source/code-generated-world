@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　鞘翅纵沟及前胸两侧圆弧有清楚体积，足节与颚能分开，适合甲背微距。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-09d13bfe722671f2ae77.zip)

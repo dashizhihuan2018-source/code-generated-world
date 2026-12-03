@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　橙色头壳、粗胸、暗色折翅和腹部条带形成层次，胸足连接清楚，适合侧面近拍。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-cad5c97952a4f35720f0.zip)

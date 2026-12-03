@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　鳞片在腹侧渐浅，口须、鳃盖与背鳍条可以单独辨认，适合鲤鱼侧景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-57f2c9ef9559b95df1c5.zip)

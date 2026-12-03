@@ -12,3 +12,5 @@
 [分类制作记录](../guide/vehicles.md)
 
 近景复核　折叠车的车梁中铰、链盘、后置货架与挡泥板清楚，刹车线随方向把下垂，与 BMX 车架结构不同。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip)

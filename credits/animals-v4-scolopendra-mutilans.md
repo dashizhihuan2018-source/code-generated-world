@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　红褐色头板与青黑体节有明显色差，橙色步足沿体节伸出，可用于标本细节近拍。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-1e365ff5e21646b60a2f.zip)

@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　小角、前胸凹部与鞘翅点刻分得开，近看不同表面粗糙度明确。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-eb6a5932c026a2317cc4.zip)

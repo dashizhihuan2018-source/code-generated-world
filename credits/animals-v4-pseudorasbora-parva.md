@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　鳞片边缘深浅清楚，银灰侧线与黑色鳍完整交代体态，适合鱼体平侧近景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-02646ff06fb45dd99762.zip)

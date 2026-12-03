@@ -33,9 +33,12 @@ function render() {
   menu.replaceChildren(new Option('全部地点',''),...places.map(p=>new Option(p,p)));
   menu.value=places.includes(previous) ? previous : '';
   $('#placeFilter').hidden=source!=='hangzhou';
+  const vehicleMenu=$('#vehicle-use');
+  vehicleMenu.hidden=category!=='vehicles';
+  const vehicleFilter=vehicleMenu.hidden ? '' : vehicleMenu.value;
   const animalMenu=$('#animal-use');
   animalMenu.hidden=category!=='animals';
-  const items = catalog.filter(a => (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (source==='hangzhou' ? a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
+  const items = catalog.filter(a => (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (source==='hangzhou' ? a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
     [a.id,a.name,a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
   $('#count').textContent = items.length ? items.length + ($('#closeOnly').checked?' 件近景推荐':' 件素材')+' · 全库 '+catalog.length+' 件' : '没有匹配的素材，可清除搜索、切换分类或取消近景筛选。';
   $('#categories').querySelectorAll('button').forEach(b => {
@@ -88,6 +91,8 @@ function inspect(asset, updateURL=true) {
 
   if(asset.scene)specs.push(['适用场景',asset.scene]);
   if(asset.season)specs.push(['适用时节',asset.season]);
+  const vehicle=asset.vehicleUse;
+  if(vehicle)specs.push(['车辆用途',vehicle.kind],['证据范围',vehicle.scope]);
   const wildlife=asset.animalUse;
   if(wildlife) {
     specs.push(['杭州用途',wildlife.useDetail],['模型个体来源',wildlife.individualOrigin]);
@@ -97,7 +102,7 @@ function inspect(asset, updateURL=true) {
       specs.push(['调查说明',wildlife.sourceNote]);
     }
   }
-  if(asset.localNote && !wildlife)specs.push(['在地依据',asset.localNote]);
+  if(asset.localNote && !wildlife && !vehicle)specs.push(['在地依据',asset.localNote]);
   if(asset.structure)specs.push(['构造特征',asset.structure]);
   if(asset.structureReview){
     const group = asset.structureReview;
@@ -134,13 +139,17 @@ function inspect(asset, updateURL=true) {
     const demo=el('a','查看成排街景 ↗','ref');demo.href=asset.streetLOD.demo;demo.target='_blank';demo.rel='noopener';
     $('#extras').append(menu,demo);
   }
+  if(vehicle?.url){
+    const link=el('a',(vehicle.fieldUse?'杭州现场资料':'布景参考资料')+' ↗','ref');
+    link.href=vehicle.url;link.target='_blank';link.rel='noopener';$('#extras').append(link);
+  }
   if(wildlife?.localEvidenceUrl){
     for(const [i,url] of [wildlife.localEvidenceUrl,...wildlife.additionalEvidenceUrls].entries()){
       const link=el('a',(i?'补充资料 '+i:'杭州物种记录')+' ↗','ref');
       link.href=url;link.target='_blank';link.rel='noopener';$('#extras').append(link);
     }
   }
-  for (const [url,label] of [[wildlife ? null : asset.localSource,asset.city ? asset.city+'地点与尺度依据' : '地点与尺度依据'],[asset.sourceArchive,'下载重建源包'],[asset.editor,'作者编辑源件']]) {
+  for (const [url,label] of [[(wildlife || vehicle) ? null : asset.localSource,asset.city ? asset.city+'地点与尺度依据' : '地点与尺度依据'],[asset.sourceArchive,'下载重建源包'],[asset.editor,'作者编辑源件']]) {
     if(!url)continue;
     const link=el('a',label+' ↗','ref');link.href=url;link.target='_blank';link.rel='noopener';$('#extras').append(link);
   }
@@ -234,7 +243,7 @@ $('#command').onclick=()=>{
   const suffix=level && level!=='detail' ? '-'+level : '';
   return copy("curl -fL '"+($('#tree-lod')?.value || selected.file)+"' -o '"+selected.id+suffix+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
 };
-$('#animal-use').onchange=render;$('#rebuildOnly').onchange=render;$('#place').onchange=render;$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
+$('#vehicle-use').onchange=render;$('#animal-use').onchange=render;$('#rebuildOnly').onchange=render;$('#place').onchange=render;$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
 try {
   const response=await fetch('./catalog.json');
   if (!response.ok) throw new Error(response.status);

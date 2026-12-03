@@ -9,12 +9,12 @@
 | 类别 | 全部来源 | 推荐近景 | 近景结构（扣除已签认同型） | 可从源文件重建 | 杭州场景 | 杭州可重建近景结构 |
 |---|---:|---:|---:|---:|---:|---:|
 | 树木 | 51 | 43 | 43 | 24 | 19 | 17 |
-| 车辆 | 105 | 104 | 103 | 22 | 84 | 14 |
+| 车辆 | 105 | 104 | 103 | 27 | 84 | 19 |
 | 人物 | 12 | 10 | 10 | 0 | 0 | 0 |
 | 街道配景 | 109 | 109 | 108 | 27 | 99 | 17 |
 | 天气 | 65 | 54 | 54 | 38 | 32 | 29 |
 | 水体 | 87 | 75 | 72 | 67 | 60 | 57 |
-| 动物 | 109 | 103 | 103 | 15 | 87 | 10 |
+| 动物 | 109 | 103 | 103 | 36 | 87 | 31 |
 | 建筑 | 82 | 75 | 75 | 33 | 23 | 23 |
 | 道路与地形 | 113 | 101 | 101 | 96 | 76 | 76 |
 
@@ -46,7 +46,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.29.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.30.tgz three@0.180.0
 ```
 
 ```js

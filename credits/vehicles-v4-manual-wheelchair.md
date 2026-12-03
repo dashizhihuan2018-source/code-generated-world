@@ -12,3 +12,5 @@
 [分类制作记录](../guide/vehicles.md)
 
 近景复核　旧轮椅有发褐吊布座面、稀疏粗辐后轮及独立脚踏，金属架磨痕和推圈可辨；和道具组青垫密辐轮椅的形体不同。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip)

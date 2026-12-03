@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　螺层宽肩、开口与磨损壳表有立体转折，近看可追到壳缘，适合静态标本。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-17bd50963ca1fa3b4d52.zip)

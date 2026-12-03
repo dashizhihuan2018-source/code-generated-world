@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　背部斑纹跨过体节，张开的趾端与尾巴曲线区别明确，适合俯视标本近景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-17103a01520c64e8063d.zip)

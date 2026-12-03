@@ -12,3 +12,5 @@
 [分类制作记录](../guide/vehicles.md)
 
 近景复核　公路车细胎、后拨、飞轮与自行车链盘可辨，弯把与细长架体有别于折叠车及 BMX，适合传动侧近景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip)

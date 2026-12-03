@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　黄褐头部、黑胸与橙黑环腹明确，膜翅覆盖背侧仍有翅脉可读，适合侧景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-40b9179400fc0fc5e7e5.zip)

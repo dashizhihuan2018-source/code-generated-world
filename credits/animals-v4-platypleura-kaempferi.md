@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　两翼的迷彩斑与透光翼脉、胸背花纹及腹部环节分得开，可作标本近拍。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-1ecd809b1612f9ec6ac7.zip)

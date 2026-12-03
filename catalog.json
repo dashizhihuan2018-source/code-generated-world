@@ -70,6 +70,12 @@
       "sha256": "a8484e83e559dcadee79b4e8c1d3c1b45d89bf58598c15048e2e996ce2c5072c",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-sculling-awning"
+    },
+    "vehicleUse": {
+      "kind": "杭州水上运营",
+      "fieldUse": true,
+      "scope": "景区供图的乘船指引明确列出马家湾的摇橹船。篷面、橹架与坐席为原创布置。",
+      "url": "https://apiv4.cst123.cn/cst/news/shareDetail?id=970342273030029312"
     }
   },
   {
@@ -394,6 +400,12 @@
       "sha256": "a8484e83e559dcadee79b4e8c1d3c1b45d89bf58598c15048e2e996ce2c5072c",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-pavilion-barge"
+    },
+    "vehicleUse": {
+      "kind": "杭州水上运营",
+      "fieldUse": true,
+      "scope": "运营企业的年度报告列有仿古画舫以及湖滨、三潭等船队或管理点。舱亭及栏板纹样为原创。",
+      "url": "https://www.tech.net.cn/upfiles/zlbg2023/qiye/zhejiang/zhejiang%20%2824%29.pdf"
     }
   },
   {
@@ -710,6 +722,12 @@
       "sha256": "77a8a18c375c35254f839d1a1116c05d942547bc4163c23a1da838a47d9dcaf4",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-electric-runabout"
+    },
+    "vehicleUse": {
+      "kind": "杭州水上运营",
+      "fieldUse": true,
+      "scope": "景区乘船指引说明北里湖开放电力驱动的四座与六座自开船。本件取四座原型。",
+      "url": "https://apiv4.cst123.cn/cst/news/shareDetail?id=970342273030029312"
     }
   },
   {
@@ -1043,6 +1061,12 @@
       "sha256": "77a8a18c375c35254f839d1a1116c05d942547bc4163c23a1da838a47d9dcaf4",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-canal-ferry"
+    },
+    "vehicleUse": {
+      "kind": "杭州水上运营",
+      "fieldUse": true,
+      "scope": "拱墅区发布的乘船指引确认水巴1号线大运河站点与通勤用途。小河公园码头环评只证明泊位设置；船体是原创通勤原型。",
+      "url": "https://www.gongshu.gov.cn/col/col1228919/art/2026/art_173b90428e3c4f33b37ca8c83fcdbb7d.html"
     }
   },
   {
@@ -1380,6 +1404,12 @@
       "sha256": "77a8a18c375c35254f839d1a1116c05d942547bc4163c23a1da838a47d9dcaf4",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-festival-dragon"
+    },
+    "vehicleUse": {
+      "kind": "杭州节庆或赛事现场",
+      "fieldUse": true,
+      "scope": "国家级非遗项目档案确认五常街道端午龙舟胜会及赤膊龙船分类；以开敞船型作原创节庆造型。",
+      "url": "https://www.ihchina.cn/project_details/20207.html"
     }
   },
   {
@@ -1742,6 +1772,12 @@
       "sha256": "a8484e83e559dcadee79b4e8c1d3c1b45d89bf58598c15048e2e996ce2c5072c",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-racing-single"
+    },
+    "vehicleUse": {
+      "kind": "杭州节庆或赛事现场",
+      "fieldUse": true,
+      "scope": "国家体育总局刊载富阳水上运动中心举行女子单人双桨决赛。配色和构造为训练艇原型。",
+      "url": "https://www.sport.gov.cn/n14471/n14498/n14540/c26473878/content.html"
     }
   },
   {
@@ -2057,6 +2093,12 @@
       "sha256": "77a8a18c375c35254f839d1a1116c05d942547bc4163c23a1da838a47d9dcaf4",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-lingyin-bus"
+    },
+    "vehicleUse": {
+      "kind": "杭州街头或陆路服务",
+      "fieldUse": true,
+      "scope": "杭州市政府介绍龙翔桥等地至灵隐的接驳公交和车内服务。车身为原创单层城市公交。",
+      "url": "https://eng.hangzhou.gov.cn/art/2024/4/29/art_811217_58876266.html"
     }
   },
   {
@@ -2387,6 +2429,12 @@
       "sha256": "a8484e83e559dcadee79b4e8c1d3c1b45d89bf58598c15048e2e996ce2c5072c",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-red-sharebike"
+    },
+    "vehicleUse": {
+      "kind": "杭州街头或陆路服务",
+      "fieldUse": true,
+      "scope": "杭州市政府记录电子锁小红车及电子围栏推广。本件保留红色公共自行车的识别特征。",
+      "url": "https://eng.hangzhou.gov.cn/col/col811217/art/2026/art_db5175beb3f741b48ebe30b929d38cdb.html"
     }
   },
   {
@@ -2692,6 +2740,12 @@
       "sha256": "77a8a18c375c35254f839d1a1116c05d942547bc4163c23a1da838a47d9dcaf4",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-parcel-trike"
+    },
+    "vehicleUse": {
+      "kind": "杭州街头或陆路服务",
+      "fieldUse": true,
+      "scope": "杭州本地报道记录首张快递专用电动三轮车实体牌照和封闭货厢。模型表现车辆用途，未复刻企业标识。",
+      "url": "https://news.hangzhou.com.cn/zjnews/content/2023-12/14/content_8659899.htm"
     }
   },
   {
@@ -3013,6 +3067,12 @@
       "sha256": "a8484e83e559dcadee79b4e8c1d3c1b45d89bf58598c15048e2e996ce2c5072c",
       "entry": "build_one.py",
       "id": "vehicles-proc-hz-xianghu-roadtrain"
+    },
+    "vehicleUse": {
+      "kind": "杭州街头或陆路服务",
+      "fieldUse": true,
+      "scope": "杭州亚组委无障碍线路手册列明湘湖环湖电瓶车及沿途三处站点。敞侧四轮车身为原创类型构造。",
+      "url": "https://www.hangzhou2022.cn/shipin/202310/P020231016575248816044.pdf"
     }
   },
   {
@@ -3268,7 +3328,13 @@
     "review": "推荐近景",
     "viewNote": "进气口、门框和轮圈有可读深度，侧窗能看到前后座；适合车辆外观近景。",
     "detail": "media/vehicles-hq-mustang-mach1-detail-5130aac6ecd2c7edcb97ea30b2c82c82cd52cd1685b32c5acf9cf5dc8802a7e4.webp",
-    "detailNote": "可用作前翼子板与引擎盖细部图。进气口、雨刷及 Mach 1 侧饰清楚，轮圈高光偏白，内饰不宜作此图主诉求。"
+    "detailNote": "可用作前翼子板与引擎盖细部图。进气口、雨刷及 Mach 1 侧饰清楚，轮圈高光偏白，内饰不宜作此图主诉求。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "trees-hq-silver-birch",
@@ -3520,6 +3586,12 @@
       "sha256": "05e4dfaeecc829c9e6919e84c25ed13f71371aca1dae5e993f8ef34638fc0ebc",
       "entry": "build_one.py",
       "id": "vehicles-hq-aec-regent"
+    },
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
     }
   },
   {
@@ -3542,7 +3614,13 @@
     "detail": "media/vehicles-hq-defender-110-detail.webp",
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-defender-110.glb",
     "review": "推荐近景",
-    "viewNote": "浅色新版分开深色车架与车身，侧窗可看清座椅和立柱，前格栅、轮圈及顶架有可辨层次。"
+    "viewNote": "浅色新版分开深色车架与车身，侧窗可看清座椅和立柱，前格栅、轮圈及顶架有可辨层次。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-fiat-nuova",
@@ -3565,7 +3643,13 @@
     "review": "推荐近景",
     "viewNote": "圆灯外圈、布顶折叠和窗框厚度清楚，连续曲面高光支撑街边近景。",
     "detail": "media/vehicles-hq-fiat-nuova-detail-2c9c526d23ff29775a484bf1a7aa089b67e1a7304a6a968e79a32e916d2b7d72.webp",
-    "detailNote": "可用作前风挡与三角侧窗细部图。黑色胶条与前轮保持方位参照，浅色钣金亮部较淡，轮拱转折可见折面。"
+    "detailNote": "可用作前风挡与三角侧窗细部图。黑色胶条与前轮保持方位参照，浅色钣金亮部较淡，轮拱转折可见折面。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-mercedes-170s",
@@ -3588,7 +3672,13 @@
     "review": "推荐近景",
     "viewNote": "镀铬条沿翼子板连续，车厢软垫、风挡框和车身漆面有明显质感差异。",
     "detail": "media/vehicles-hq-mercedes-170s-detail-e4025c4acaaf9c66fa22799b430ed2fb7a17be7752a8971456c78592cb6787ca.webp",
-    "detailNote": "可用作敞篷车前风挡和门边镀铬件图。双雨刷、镜臂和翼子板转向灯均可辨，窗框亮部接近白色。"
+    "detailNote": "可用作敞篷车前风挡和门边镀铬件图。双雨刷、镜臂和翼子板转向灯均可辨，窗框亮部接近白色。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-toyota-ae86",
@@ -3610,7 +3700,13 @@
     "detail": "media/vehicles-hq-toyota-ae86-detail.webp",
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-toyota-ae86.glb",
     "review": "推荐近景",
-    "viewNote": "新轮圈显出辐条与外圈，前灯组和前座从深色背景中分开，保留翻灯和双拼外观。"
+    "viewNote": "新轮圈显出辐条与外圈，前灯组和前座从深色背景中分开，保留翻灯和双拼外观。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-volvo-pv36",
@@ -3633,7 +3729,13 @@
     "review": "推荐近景",
     "viewNote": "包覆式后轮拱、翼子板轮廓与金属条流畅，白边轮胎保留接缝层次。",
     "detail": "media/vehicles-hq-volvo-pv36-detail-57bbcd2a43367051656b1151aefeaa84f7f271789695dc4ccec3dd664bbaf11f.webp",
-    "detailNote": "可用作分体前风挡与前门线条图。白边胎、车侧饰条和门把清楚，车身高光显出折面；本图主要展示轮廓与外饰。"
+    "detailNote": "可用作分体前风挡与前门线条图。白边胎、车侧饰条和门把清楚，车身高光显出折面；本图主要展示轮廓与外饰。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-zis-sport",
@@ -3656,7 +3758,13 @@
     "review": "推荐近景",
     "viewNote": "车灯保护格栅、软篷和座椅织面均可辨，深绿色曲面高光连续。",
     "detail": "media/vehicles-hq-zis-sport-detail-10b1f213f881da9c74f9e0aecfa0be656d332fd7bb5c4ec43fec5eb674e6aec4.webp",
-    "detailNote": "可用作软篷座舱细部图。分片风挡、镜臂、篷架铰点和座椅前后关系清楚。"
+    "detailNote": "可用作软篷座舱细部图。分片风挡、镜臂、篷架铰点和座椅前后关系清楚。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-datsun-240z",
@@ -3679,7 +3787,13 @@
     "review": "适合中远景",
     "viewNote": "独立近景中前翼子板污渍呈较宽模糊斑，前杠失焦感明显；同批近景优先选 170 S 或 Fiat。",
     "detail": "media/vehicles-hq-datsun-240z-detail-c3fdccf9ac9fb2b7bdd5c58ac9cbf5604ddfd27f983ba57aeca589186a0553fb.webp",
-    "detailNote": "可用作中远景条目的车身外观补图。翼镜、外扩轮眉和金色轮圈可辨，但锈泥贴图边缘较糊，前风挡近乎不透；维持中远景评级。"
+    "detailNote": "可用作中远景条目的车身外观补图。翼镜、外扩轮眉和金色轮圈可辨，但锈泥贴图边缘较糊，前风挡近乎不透；维持中远景评级。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-isuzu-fargo",
@@ -3715,6 +3829,12 @@
       "sha256": "05e4dfaeecc829c9e6919e84c25ed13f71371aca1dae5e993f8ef34638fc0ebc",
       "entry": "build_one.py",
       "id": "vehicles-hq-isuzu-fargo"
+    },
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
     }
   },
   {
@@ -3739,7 +3859,13 @@
     "detail": "media/vehicles-hq-honda-e-detail.webp",
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-honda-e.glb",
     "review": "推荐近景",
-    "viewNote": "圆灯面板、隐藏式把手和白色座椅均清楚，钢琴黑顶和浅漆面有不同反光。"
+    "viewNote": "圆灯面板、隐藏式把手和白色座椅均清楚，钢琴黑顶和浅漆面有不同反光。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-ford-model-b",
@@ -3761,7 +3887,13 @@
     "detail": "media/vehicles-hq-ford-model-b-detail.webp",
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-ford-model-b.glb",
     "review": "推荐近景",
-    "viewNote": "货斗栏板、磨损木箱、外挂前灯和翼子板镀层相互区分，旧化落在实体边缘。"
+    "viewNote": "货斗栏板、磨损木箱、外挂前灯和翼子板镀层相互区分，旧化落在实体边缘。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-alfa-spider",
@@ -3783,7 +3915,13 @@
     "detail": "media/vehicles-hq-alfa-spider-detail.webp",
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-alfa-spider.glb",
     "review": "推荐近景",
-    "viewNote": "敞篷让座椅包边、风挡立柱直接可见，圆翼子板和车门有连贯高光。"
+    "viewNote": "敞篷让座椅包边、风挡立柱直接可见，圆翼子板和车门有连贯高光。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-v8-hot-rod",
@@ -3805,7 +3943,13 @@
     "detail": "media/vehicles-hq-v8-hot-rod-detail.webp",
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-v8-hot-rod.glb",
     "review": "推荐近景",
-    "viewNote": "裸露 V8 气门盖、进气口、排气管与底盘可逐一读出，轮胎与漆面反差明确。"
+    "viewNote": "裸露 V8 气门盖、进气口、排气管与底盘可逐一读出，轮胎与漆面反差明确。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-hq-shelby-cobra-427",
@@ -3841,6 +3985,12 @@
       "sha256": "05e4dfaeecc829c9e6919e84c25ed13f71371aca1dae5e993f8ef34638fc0ebc",
       "entry": "build_one.py",
       "id": "vehicles-hq-shelby-cobra-427"
+    },
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
     }
   },
   {
@@ -3863,7 +4013,13 @@
     "detail": "media/vehicles-hq-lotus-elise-detail.webp",
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/051bf878ee9c1c31fa4d97ac5f1fb7bd2ae75326/vehicles-hq-lotus-elise.glb",
     "review": "推荐近景",
-    "viewNote": "打开的车门显出门厚与舱内分件，座椅、后部防滚架及车灯窝的深浅清楚。"
+    "viewNote": "打开的车门显出门厚与舱内分件，座椅、后部防滚架及车灯窝的深浅清楚。",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "trees-hq-jacaranda-tree",
@@ -7761,7 +7917,13 @@
       "entry": "build_one.py",
       "id": "vehicles-proc-cafe-twin"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-proc-box-carrier",
@@ -7792,7 +7954,13 @@
       "entry": "build_one.py",
       "id": "vehicles-proc-box-carrier"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-proc-tadpole-tourer",
@@ -7823,7 +7991,13 @@
       "entry": "build_one.py",
       "id": "vehicles-proc-tadpole-tourer"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-proc-step-scooter",
@@ -7854,7 +8028,13 @@
       "entry": "build_one.py",
       "id": "vehicles-proc-step-scooter"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-proc-boat-tail",
@@ -7885,7 +8065,13 @@
       "entry": "build_one.py",
       "id": "vehicles-proc-boat-tail"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-proc-birch-caravan",
@@ -7916,7 +8102,13 @@
       "entry": "build_one.py",
       "id": "vehicles-proc-birch-caravan"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-proc-orchard-tractor",
@@ -7947,7 +8139,13 @@
       "entry": "build_one.py",
       "id": "vehicles-proc-orchard-tractor"
     },
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip"
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-proc-counterbalance-forklift",
@@ -7985,6 +8183,12 @@
       "primarySHA256": "9a28544374d5c3ad45de2efc89d8eb3cc3b4be12b9dee51a0e958c78360e4c8b",
       "countsIndependently": true,
       "reason": "均为坐驾、尾部配重、前置竖门架和双叉的叉车。原创稿可沿倾斜油缸、内门架、滑轮链条和叉架追踪动作路径；丰田式稿可见立柱、顶轮、双侧链路和叉架。两者都是方向盘操纵，交付网格没有显示另一种转向或横移体系，静态姿态也不足以证明不同后桥运动。护顶架、挡货架、操纵台及旧化的差异不足以再计一种。"
+    },
+    "vehicleUse": {
+      "kind": "杭州物流园作业现场",
+      "fieldUse": true,
+      "scope": "钱塘物流行业叉车操作员在公路港实操托盘绕行、升降及倒车。佐证园区叉车用途，品牌、吨位和动力配置未核实。",
+      "url": "https://tidenews.com.cn/news.html?id=3616408"
     }
   },
   {
@@ -8020,6 +8224,12 @@
       "sha256": "17ff8c1ec9eb4846478878463d52fef3edfcc3a63869b5e1ecd88b34a6792e5c",
       "entry": "build_one.py",
       "id": "vehicles-proc-single-drum-roller"
+    },
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
     }
   },
   {
@@ -11287,7 +11497,13 @@
     "triangles": 32422,
     "extensions": [],
     "imageCount": 15,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-bmx-freestyle-3666f033a0ab4016.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-bmx-freestyle-3666f033a0ab4016.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-compact-loader",
@@ -11315,7 +11531,13 @@
     "triangles": 94533,
     "extensions": [],
     "imageCount": 16,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-compact-loader-477832c7944f902d.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-compact-loader-477832c7944f902d.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-dory",
@@ -11343,7 +11565,13 @@
     "triangles": 42654,
     "extensions": [],
     "imageCount": 7,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-dory-38402b77fc3207b8.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-dory-38402b77fc3207b8.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-goggo-scooter",
@@ -11371,7 +11599,13 @@
     "triangles": 316372,
     "extensions": [],
     "imageCount": 4,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-goggo-scooter-e94fe593a400a70d.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-goggo-scooter-e94fe593a400a70d.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-fiat-850",
@@ -11399,7 +11633,13 @@
     "triangles": 142801,
     "extensions": [],
     "imageCount": 22,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-fiat-850-207ddb197c237911.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-fiat-850-207ddb197c237911.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-austin-mini",
@@ -11427,7 +11667,13 @@
     "triangles": 956416,
     "extensions": [],
     "imageCount": 5,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-austin-mini-ee026ad39b998ad0.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-austin-mini-ee026ad39b998ad0.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-folding-commuter",
@@ -11455,7 +11701,20 @@
     "triangles": 56927,
     "extensions": [],
     "imageCount": 0,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-folding-commuter-2660fccce5d18836.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-folding-commuter-2660fccce5d18836.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+      "sha256": "aa9acd5fc23a7de27c312edf4d24f61deb841670f75c9c51ee8e4cd8cebc0674",
+      "entry": "build_one.py",
+      "id": "vehicles-v4-folding-commuter"
+    },
+    "vehicleUse": {
+      "kind": "杭州街头或陆路服务",
+      "fieldUse": true,
+      "scope": "浙江在线采访购买折叠车的杭州市民，并记录杭州地铁对折叠自行车的答复。此模型为展开状态，适合站外推行与通勤；记者没有识别具体品牌。",
+      "url": "https://zjnews.zjol.com.cn/yc/qmt/202605/t20260514_31662602.shtml?v=1.0"
+    }
   },
   {
     "id": "vehicles-v4-heritage-tram",
@@ -11483,7 +11742,13 @@
     "triangles": 22193,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-heritage-tram-0ac347d1df31e11a.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-heritage-tram-0ac347d1df31e11a.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-manual-wheelchair",
@@ -11512,12 +11777,25 @@
     "extensions": [],
     "imageCount": 3,
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-manual-wheelchair-cd5448d6be6ce0c1.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+      "sha256": "aa9acd5fc23a7de27c312edf4d24f61deb841670f75c9c51ee8e4cd8cebc0674",
+      "entry": "build_one.py",
+      "id": "vehicles-v4-manual-wheelchair"
+    },
     "structureReview": {
       "group": "manual-rear-wheel-wheelchair",
       "primary": "vehicles-v4-manual-wheelchair",
       "primarySHA256": "cd5448d6be6ce0c13157ae1cb48eccaf64b88d31f046c86095e91aabe0830c8d",
       "countsIndependently": true,
       "reason": "两件都由乘坐者以手推圈驱动大后轮，以前脚轮随动，座下均可辨交叉撑。绿椅轮旁的长柄压轮制动连杆较清楚，前部见管式支托；棕椅可辨分体脚板、支杆接头与交叉撑中央连接。两者均为静态网格，未见可验证的另一种折叠路径、制动驱动或脚托联动。脚托和刹把的配置差别不足以再计一种。"
+    },
+    "vehicleUse": {
+      "kind": "杭州街头或陆路服务",
+      "fieldUse": true,
+      "scope": "都市快报记者在纪念室入口看到共享轮椅，并向工作人员核实借用情况。手动大轮轮椅用于表现同类辅具，现场报道没有确认原作品牌及面料。",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-10/26/content_8634006.htm"
     }
   },
   {
@@ -11546,7 +11824,13 @@
     "triangles": 8436,
     "extensions": [],
     "imageCount": 21,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-open-canoe-10503b4b01a84453.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-open-canoe-10503b4b01a84453.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-piaggio-bravo",
@@ -11574,7 +11858,13 @@
     "triangles": 143766,
     "extensions": [],
     "imageCount": 9,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-piaggio-bravo-ef8e820aa88e236e.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-piaggio-bravo-ef8e820aa88e236e.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-rail-freight",
@@ -11602,7 +11892,13 @@
     "triangles": 26304,
     "extensions": [],
     "imageCount": 15,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-rail-freight-ad576c55353a42ef.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-rail-freight-ad576c55353a42ef.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-triban-road",
@@ -11630,7 +11926,20 @@
     "triangles": 278007,
     "extensions": [],
     "imageCount": 13,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-triban-road-c4038efabc3b8800.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-triban-road-c4038efabc3b8800.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+      "sha256": "aa9acd5fc23a7de27c312edf4d24f61deb841670f75c9c51ee8e4cd8cebc0674",
+      "entry": "build_one.py",
+      "id": "vehicles-v4-triban-road"
+    },
+    "vehicleUse": {
+      "kind": "杭州节庆或赛事现场",
+      "fieldUse": true,
+      "scope": "2025年6月杭州影像刊登钱塘站公路车男子公开组比赛现场照片。照片证明车型类别和赛事场景；所用Triban 100是作者照本人车辆制作，现场未指认品牌。",
+      "url": "https://pic.hangzhou.com.cn/hzyx/content/content_9028344.html"
+    }
   },
   {
     "id": "vehicles-v4-windsurfer",
@@ -11658,7 +11967,13 @@
     "triangles": 122336,
     "extensions": [],
     "imageCount": 4,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-windsurfer-9b56c13af30f67fb.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/18cdd6d9fa893dd24b0ee9395d07112c21bee36c/vehicles-v4-windsurfer-9b56c13af30f67fb.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "props-v4-bench-vice-01",
@@ -12901,6 +13216,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "底栖动物分布表有多个监测点记录；与同页中华圆田螺分列。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-eee4e7a80aecbdf190f1.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-eee4e7a80aecbdf190f1.zip",
+      "sha256": "eee4e7a80aecbdf190f1f357c444ec977d01cc7992867a9569f0994146eced50",
+      "entry": "build_one.py",
+      "id": "animals-v4-cipangopaludina-chinensis"
     }
   },
   {
@@ -12987,6 +13309,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "底栖动物分布表记录河蚬。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-c2c3f6cd161706b77320.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-c2c3f6cd161706b77320.zip",
+      "sha256": "c2c3f6cd161706b7732045eec90dc305e376ddbcb27831d26ebfc8602dce81e0",
+      "entry": "build_one.py",
+      "id": "animals-v4-corbicula-fluminea"
     }
   },
   {
@@ -13159,6 +13488,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "鱼类清单有当年记录，报告正文列入常见种，表中相对多度 +++。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-57f2c9ef9559b95df1c5.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-57f2c9ef9559b95df1c5.zip",
+      "sha256": "57f2c9ef9559b95df1c578e3bddc321d5fda8a24dd2b7f4674b47b75ae2a09ff",
+      "entry": "build_one.py",
+      "id": "animals-v4-cyprinus-carpio"
     }
   },
   {
@@ -13247,6 +13583,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "2024-07-12，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-09d13bfe722671f2ae77.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-09d13bfe722671f2ae77.zip",
+      "sha256": "09d13bfe722671f2ae77004c440c336af9ddf9a7a2c43be73bffb61852fca749",
+      "entry": "build_one.py",
+      "id": "animals-v4-dorcus-hopei"
     }
   },
   {
@@ -13378,6 +13721,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "2024-06-18，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-eb6a5932c026a2317cc4.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-eb6a5932c026a2317cc4.zip",
+      "sha256": "eb6a5932c026a2317cc46edfeb7b16ccef838102c38906b653d9c38c5b763a79",
+      "entry": "build_one.py",
+      "id": "animals-v4-eophileurus-chinensis"
     }
   },
   {
@@ -13464,6 +13814,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "多处有野外记录，报告将多疣壁虎列为偶见。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-17103a01520c64e8063d.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-17103a01520c64e8063d.zip",
+      "sha256": "17103a01520c64e8063df798ac0de46370fbedad806651c6193f11623c3d2fc5",
+      "entry": "build_one.py",
+      "id": "animals-v4-gekko-japonicus"
     }
   },
   {
@@ -13593,6 +13950,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "鱼类监测当年有记录，相对多度 ++。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-34a5616696bd545156ba.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-34a5616696bd545156ba.zip",
+      "sha256": "34a5616696bd545156ba9ecfa41e91542dae69c67a991a5e146f1f369d3af29d",
+      "entry": "build_one.py",
+      "id": "animals-v4-misgurnus-anguillicaudatus"
     }
   },
   {
@@ -13853,6 +14217,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "爬行类表中该种仅见 F（访问记录）与无记录符号。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-52c3fffd2cda2634a0ea.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-52c3fffd2cda2634a0ea.zip",
+      "sha256": "52c3fffd2cda2634a0ea371e44d46ac2ad190acdc37d4b24972b59d9dd1eeaaf",
+      "entry": "build_one.py",
+      "id": "animals-v4-pelodiscus-sinensis"
     }
   },
   {
@@ -13896,6 +14267,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "两栖监测计数 450 只，占 16.30%；报告列为常见和优势种。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-51b3a9e0912e42d22eb8.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-51b3a9e0912e42d22eb8.zip",
+      "sha256": "51b3a9e0912e42d22eb8d5a00f07c9dedc94d19a367ae3268c90cb08503092c2",
+      "entry": "build_one.py",
+      "id": "animals-v4-pelophylax-nigromaculatus"
     }
   },
   {
@@ -14027,6 +14405,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "2025-07-27，杭州植物园有该物种观察记录。单点记录未给当地多度。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-1ecd809b1612f9ec6ac7.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-1ecd809b1612f9ec6ac7.zip",
+      "sha256": "1ecd809b1612f9ec6ac7fde477dc15d5ceeea14a8aca3cf938a2371fabb69c6b",
+      "entry": "build_one.py",
+      "id": "animals-v4-platypleura-kaempferi"
     }
   },
   {
@@ -14113,6 +14498,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "多个底栖监测点有记录。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-17bd50963ca1fa3b4d52.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-17bd50963ca1fa3b4d52.zip",
+      "sha256": "17bd50963ca1fa3b4d52a967b021ebe86fca1efd8a885f56a71edfad8130fb66",
+      "entry": "build_one.py",
+      "id": "animals-v4-pomacea-canaliculata"
     }
   },
   {
@@ -14156,6 +14548,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "多个底栖监测点有记录。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-4ffc4f1e7c07fb3236b2.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-4ffc4f1e7c07fb3236b2.zip",
+      "sha256": "4ffc4f1e7c07fb3236b24e0fff28141a6d255f8c854a44fd13a3733da532a515",
+      "entry": "build_one.py",
+      "id": "animals-v4-procambarus-clarkii"
     }
   },
   {
@@ -14199,6 +14598,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "鱼类清单有当年记录，相对多度 ++。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-02646ff06fb45dd99762.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-02646ff06fb45dd99762.zip",
+      "sha256": "02646ff06fb45dd99762699d4326ed243080869b8da05fb98ea620929beff7d6",
+      "entry": "build_one.py",
+      "id": "animals-v4-pseudorasbora-parva"
     }
   },
   {
@@ -14287,6 +14693,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "鱼类清单用异名 Rhinogobius giurinus，有当年记录，相对多度 +++。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-324060eb0d7e26361811.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-324060eb0d7e26361811.zip",
+      "sha256": "324060eb0d7e263618110f42d43303d6e545c5fa8c30f351e3b2cd5f18a01ad7",
+      "entry": "build_one.py",
+      "id": "animals-v4-rhinogobius-similis"
     }
   },
   {
@@ -14330,6 +14743,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "鱼类清单有当年记录，相对多度 +++。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-7c263a43e0e364e44bc2.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-7c263a43e0e364e44bc2.zip",
+      "sha256": "7c263a43e0e364e44bc2516a0622abba2da889da37934d8a21705793b49ac285",
+      "entry": "build_one.py",
+      "id": "animals-v4-rhodeus-ocellatus"
     }
   },
   {
@@ -14461,6 +14881,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "2025-07-04，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-472cad784941829fc277.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-472cad784941829fc277.zip",
+      "sha256": "472cad784941829fc2777abb3d6567583fba6bca9025035b481aa59030ea5aa4",
+      "entry": "build_one.py",
+      "id": "animals-v4-rhyothemis-fuliginosa"
     }
   },
   {
@@ -14592,6 +15019,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "2024-06-18，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-1e365ff5e21646b60a2f.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-1e365ff5e21646b60a2f.zip",
+      "sha256": "1e365ff5e21646b60a2f667b0f6161c7f401b6265a8544167e5eb7dcc329ff00",
+      "entry": "build_one.py",
+      "id": "animals-v4-scolopendra-mutilans"
     }
   },
   {
@@ -14723,6 +15157,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "2025-12-19，西溪国家湿地公园有该物种观察记录。单点记录未给当地多度。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-3b70fed999fe9c46a5c0.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-3b70fed999fe9c46a5c0.zip",
+      "sha256": "3b70fed999fe9c46a5c0552fc02502afef56d0c62dfd21fff582971e307cf18a",
+      "entry": "build_one.py",
+      "id": "animals-v4-trachemys-scripta"
     }
   },
   {
@@ -14768,6 +15209,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "2024-07-09，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-2c58123a79162213639f.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-2c58123a79162213639f.zip",
+      "sha256": "2c58123a79162213639fcc5cb72a930c7533d7ceef10a04d9fd07e40e4e15c0d",
+      "entry": "build_one.py",
+      "id": "animals-v4-trypoxylus-dichotomus"
     }
   },
   {
@@ -14856,6 +15304,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "2022-07-25，杭州西湖风景名胜区有该物种观察记录。单点记录未给当地多度。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-40b9179400fc0fc5e7e5.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-40b9179400fc0fc5e7e5.zip",
+      "sha256": "40b9179400fc0fc5e7e58233f9827433d23c36b92554c1c422755477c00cc2a0",
+      "entry": "build_one.py",
+      "id": "animals-v4-vespa-crabro"
     }
   },
   {
@@ -14901,6 +15356,13 @@
       "localCaptureConfirmed": false,
       "individualOrigin": "未核实采集于杭州",
       "sourceNote": "2026-06-20，西溪国家湿地公园有该物种观察记录。单点记录未给当地多度。"
+    },
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-cad5c97952a4f35720f0.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-cad5c97952a4f35720f0.zip",
+      "sha256": "cad5c97952a4f35720f09915ea10b5e0bc2fe7d0e3c354271e6ffb96e96b2171",
+      "entry": "build_one.py",
+      "id": "animals-v4-vespa-mandarinia"
     }
   },
   {
@@ -16038,7 +16500,13 @@
     "triangles": 564519,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-intercity-hst-09153f0da9e60630.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-intercity-hst-09153f0da9e60630.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-04/30/content_5264029_0.htm"
+    }
   },
   {
     "id": "vehicles-v4-honda-cb400",
@@ -16068,7 +16536,13 @@
     "triangles": 257281,
     "extensions": [],
     "imageCount": 18,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-honda-cb400-ff83d6665b0eb443.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-honda-cb400-ff83d6665b0eb443.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-tesla-model3",
@@ -16098,7 +16572,20 @@
     "triangles": 684315,
     "extensions": [],
     "imageCount": 22,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-tesla-model3-2cddfb83735a7d9c.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-tesla-model3-2cddfb83735a7d9c.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+      "sha256": "aa9acd5fc23a7de27c312edf4d24f61deb841670f75c9c51ee8e4cd8cebc0674",
+      "entry": "build_one.py",
+      "id": "vehicles-v4-tesla-model3"
+    },
+    "vehicleUse": {
+      "kind": "杭州街头或陆路服务",
+      "fieldUse": true,
+      "scope": "记者在拱墅核实上路的2020款Model 3教练车。本模型为作者的2018款民用车，可表现该车系在杭州街头的车身外观。副刹、教练标识及年款细节不在此证据范围内。",
+      "url": "https://auto.hangzhou.com.cn/news/content/2025-12/12/content_9142189_0.html"
+    }
   },
   {
     "id": "vehicles-v4-beetle",
@@ -16128,7 +16615,13 @@
     "triangles": 11848,
     "extensions": [],
     "imageCount": 6,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-beetle-7d6fffdfa775d8ac.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-beetle-7d6fffdfa775d8ac.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-boat-trailer",
@@ -16157,7 +16650,13 @@
     "triangles": 147882,
     "extensions": [],
     "imageCount": 4,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-boat-trailer-79f555d0badf88ee.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-boat-trailer-79f555d0badf88ee.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-camaro",
@@ -16187,7 +16686,13 @@
     "triangles": 707843,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-camaro-beabce58b308aeaf.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-camaro-beabce58b308aeaf.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-coffee-cart",
@@ -16217,7 +16722,13 @@
     "triangles": 27013,
     "extensions": [],
     "imageCount": 18,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-coffee-cart-357f367c9f20b9c2.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-coffee-cart-357f367c9f20b9c2.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-ducati-monster",
@@ -16247,7 +16758,13 @@
     "triangles": 205629,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-ducati-monster-472611bb00e24dad.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-ducati-monster-472611bb00e24dad.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-wheelbarrow",
@@ -16276,7 +16793,13 @@
     "triangles": 7224,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-wheelbarrow-a0ee4748191f2377.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-wheelbarrow-a0ee4748191f2377.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "vehicles-v4-wire-cart",
@@ -16306,7 +16829,13 @@
     "triangles": 67588,
     "extensions": [],
     "imageCount": 0,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-wire-cart-8a3fa7d51838a920.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-wire-cart-8a3fa7d51838a920.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-crepe-cart",
@@ -16336,7 +16865,13 @@
     "triangles": 10822,
     "extensions": [],
     "imageCount": 12,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-crepe-cart-c5ef6b59a55df239.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-crepe-cart-c5ef6b59a55df239.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-fourareen",
@@ -16366,7 +16901,13 @@
     "triangles": 49996,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-fourareen-4bb28ddbd4edde7c.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-fourareen-4bb28ddbd4edde7c.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-id-r",
@@ -16396,7 +16937,13 @@
     "triangles": 111185,
     "extensions": [],
     "imageCount": 6,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-id-r-7751cffac6b2ae2f.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-id-r-7751cffac6b2ae2f.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-niva",
@@ -16426,7 +16973,13 @@
     "triangles": 315372,
     "extensions": [],
     "imageCount": 15,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-niva-68a82ac97abedfed.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-niva-68a82ac97abedfed.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-trolleytruck",
@@ -16456,7 +17009,13 @@
     "triangles": 31702,
     "extensions": [],
     "imageCount": 18,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-trolleytruck-8d3b8e03bbbc36ff.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-trolleytruck-8d3b8e03bbbc36ff.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-class-a3",
@@ -16486,7 +17045,13 @@
     "triangles": 934914,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-class-a3-c45b015c1c623ed8.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-class-a3-c45b015c1c623ed8.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-04/30/content_5264029_0.htm"
+    }
   },
   {
     "id": "vehicles-v4-class08",
@@ -16516,7 +17081,13 @@
     "triangles": 413466,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-class08-2d84157f82d8683b.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-class08-2d84157f82d8683b.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-04/30/content_5264029_0.htm"
+    }
   },
   {
     "id": "vehicles-v4-class56",
@@ -16546,7 +17117,13 @@
     "triangles": 951774,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-class56-b860bd8721a7f7ac.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-class56-b860bd8721a7f7ac.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-04/30/content_5264029_0.htm"
+    }
   },
   {
     "id": "vehicles-v4-fishing-launch",
@@ -16576,7 +17153,13 @@
     "triangles": 19502,
     "extensions": [],
     "imageCount": 45,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-fishing-launch-adf6814fa29ad50b.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-fishing-launch-adf6814fa29ad50b.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-skiff-49er",
@@ -16606,7 +17189,13 @@
     "triangles": 11224,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-skiff-49er-bcb712f572ffa068.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-skiff-49er-bcb712f572ffa068.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-tandem-roller",
@@ -16635,7 +17224,13 @@
     "triangles": 445124,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-tandem-roller-0300b48971fd60ee.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/c260adaa3ce7dd448da3cad965a2e8f2043a380a/vehicles-v4-tandem-roller-0300b48971fd60ee.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": null
+    }
   },
   {
     "id": "water-v4-hz-notch",
@@ -19421,7 +20016,13 @@
     "triangles": 47904,
     "extensions": [],
     "imageCount": 33,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-ramona-32f5e7c77afb7568.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-ramona-32f5e7c77afb7568.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-hxd2-electric",
@@ -19451,7 +20052,13 @@
     "triangles": 1025560,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-hxd2-electric-3ae8630f14919c02.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-hxd2-electric-3ae8630f14919c02.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-04/30/content_5264029_0.htm"
+    }
   },
   {
     "id": "vehicles-v4-grand-banks",
@@ -19481,7 +20088,13 @@
     "triangles": 556061,
     "extensions": [],
     "imageCount": 16,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-grand-banks-a562f738e2deaf7b.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-grand-banks-a562f738e2deaf7b.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-work-towboat",
@@ -19511,7 +20124,13 @@
     "triangles": 146779,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-work-towboat-d37e1acab23b02a2.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-work-towboat-d37e1acab23b02a2.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-new-haven",
@@ -19541,7 +20160,13 @@
     "triangles": 81237,
     "extensions": [],
     "imageCount": 9,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-new-haven-b62e60a9c23173c9.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-new-haven-b62e60a9c23173c9.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-mary-chalmers",
@@ -19571,7 +20196,13 @@
     "triangles": 79985,
     "extensions": [],
     "imageCount": 2,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-mary-chalmers-c24d95077a4a810b.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/e3fd3890000fc8bfd7fce9c4196269963caea598/vehicles-v4-mary-chalmers-c24d95077a4a810b.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "buildings-scan-8fb4773d006a",
@@ -20161,7 +20792,13 @@
     "triangles": 13619,
     "extensions": [],
     "imageCount": 6,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-cyclekart-c478194dd3987b84.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-cyclekart-c478194dd3987b84.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-outrigger-canoe",
@@ -20191,7 +20828,13 @@
     "triangles": 313334,
     "extensions": [],
     "imageCount": 27,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-outrigger-canoe-18a62e5bd0b82b14.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-outrigger-canoe-18a62e5bd0b82b14.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-skid-steer",
@@ -20221,7 +20864,13 @@
     "triangles": 683479,
     "extensions": [],
     "imageCount": 13,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-skid-steer-57b1d62a7ae0ca8d.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-skid-steer-57b1d62a7ae0ca8d.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": "https://zfgb.hangzhou.gov.cn/11/105220253/t118220253054/519135.shtml"
+    }
   },
   {
     "id": "vehicles-v4-volvo-pv654",
@@ -20251,7 +20900,13 @@
     "triangles": 47296,
     "extensions": [],
     "imageCount": 5,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-volvo-pv654-d4a29cf3caa90e68.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-volvo-pv654-d4a29cf3caa90e68.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-yamaha-wakeboat",
@@ -20281,7 +20936,13 @@
     "triangles": 300008,
     "extensions": [],
     "imageCount": 5,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-yamaha-wakeboat-c04569ab38cfcace.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-yamaha-wakeboat-c04569ab38cfcace.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-nissan-micra",
@@ -20311,7 +20972,13 @@
     "triangles": 94329,
     "extensions": [],
     "imageCount": 12,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-nissan-micra-e7baa206c20fc806.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-nissan-micra-e7baa206c20fc806.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-airflow",
@@ -20341,7 +21008,13 @@
     "triangles": 50958,
     "extensions": [],
     "imageCount": 16,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-airflow-d1448c6c02e05b42.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-airflow-d1448c6c02e05b42.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-silver-arrow",
@@ -20371,7 +21044,13 @@
     "triangles": 57383,
     "extensions": [],
     "imageCount": 13,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-silver-arrow-3ba06430d1c91f64.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-silver-arrow-3ba06430d1c91f64.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-rural-mail",
@@ -20401,7 +21080,13 @@
     "triangles": 11526,
     "extensions": [],
     "imageCount": 6,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-rural-mail-1e79751d124ae447.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-rural-mail-1e79751d124ae447.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-stagecoach",
@@ -20431,7 +21116,13 @@
     "triangles": 6340,
     "extensions": [],
     "imageCount": 9,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-stagecoach-26cf2803f9bd08f3.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-stagecoach-26cf2803f9bd08f3.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-grader",
@@ -20461,7 +21152,13 @@
     "triangles": 1002400,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-grader-397b0d2686451e0b.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-grader-397b0d2686451e0b.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": "https://zfgb.hangzhou.gov.cn/11/105220253/t118220253054/519135.shtml"
+    }
   },
   {
     "id": "vehicles-v4-benz-ssk",
@@ -20491,7 +21188,13 @@
     "triangles": 1008776,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-benz-ssk-2c33f67d36d02442.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-benz-ssk-2c33f67d36d02442.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-yamaha-xs1",
@@ -20521,7 +21224,13 @@
     "triangles": 22992,
     "extensions": [],
     "imageCount": 9,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-yamaha-xs1-3b3938d5d8824970.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-yamaha-xs1-3b3938d5d8824970.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-vespa",
@@ -20551,7 +21260,13 @@
     "triangles": 342100,
     "extensions": [],
     "imageCount": 5,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-vespa-b57c990931df6047.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/ce97c7669fde7abf5096688043a64381a707a1ca/vehicles-v4-vespa-b57c990931df6047.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "weather-survey-hz-meiyu-20240623",
@@ -20833,7 +21548,13 @@
     "triangles": 32079,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/47aea89c957e6abdbbb8457bdc9f73571b437f17/vehicles-v4-triumph-tr4-3f57ebcc0116b577.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/47aea89c957e6abdbbb8457bdc9f73571b437f17/vehicles-v4-triumph-tr4-3f57ebcc0116b577.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "buildings-scan-711c166176d6",
@@ -22309,7 +23030,13 @@
     "triangles": 321613,
     "extensions": [],
     "imageCount": 15,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-pontoon-b70753dd80057cd5.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-pontoon-b70753dd80057cd5.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-medical-gurney",
@@ -22339,7 +23066,13 @@
     "triangles": 143454,
     "extensions": [],
     "imageCount": 0,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-medical-gurney-c214ab8b885f3b1a.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-medical-gurney-c214ab8b885f3b1a.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-road-king",
@@ -22369,7 +23102,13 @@
     "triangles": 658042,
     "extensions": [],
     "imageCount": 8,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-road-king-78077a677c7dc40a.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-road-king-78077a677c7dc40a.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-hongqi-h9",
@@ -22399,7 +23138,20 @@
     "triangles": 127473,
     "extensions": [],
     "imageCount": 6,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-hongqi-h9-7a804a2e40200d9a.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-hongqi-h9-7a804a2e40200d9a.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip",
+      "sha256": "aa9acd5fc23a7de27c312edf4d24f61deb841670f75c9c51ee8e4cd8cebc0674",
+      "entry": "build_one.py",
+      "id": "vehicles-v4-hongqi-h9"
+    },
+    "vehicleUse": {
+      "kind": "杭州销售现场",
+      "fieldUse": true,
+      "scope": "记者在拱墅杭行路202号实地探访，见到H9并采访销售经理。证据范围限到店展销，不推断上路频率或公务用途。",
+      "url": "https://www.zjcheshi.com/web/article/info/89029"
+    }
   },
   {
     "id": "vehicles-v4-afterburner",
@@ -22429,7 +23181,13 @@
     "triangles": 1395685,
     "extensions": [],
     "imageCount": 0,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-afterburner-7d9d7a6e6b098141.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-afterburner-7d9d7a6e6b098141.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=cecb9b0c949849988d229ca9832fdd31.pdf"
+    }
   },
   {
     "id": "vehicles-v4-jcb-backhoe",
@@ -22459,7 +23217,13 @@
     "triangles": 152604,
     "extensions": [],
     "imageCount": 5,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-jcb-backhoe-e66432bb841656c2.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-jcb-backhoe-e66432bb841656c2.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": "https://zfgb.hangzhou.gov.cn/11/105220253/t118220253054/519135.shtml"
+    }
   },
   {
     "id": "vehicles-v4-panigale",
@@ -22489,7 +23253,13 @@
     "triangles": 372664,
     "extensions": [],
     "imageCount": 4,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-panigale-37c11053a28add16.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-panigale-37c11053a28add16.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-racing-bicycle",
@@ -22519,7 +23289,13 @@
     "triangles": 189778,
     "extensions": [],
     "imageCount": 4,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-racing-bicycle-196418417e08d687.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-racing-bicycle-196418417e08d687.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=cecb9b0c949849988d229ca9832fdd31.pdf"
+    }
   },
   {
     "id": "vehicles-v4-roadster-bicycle",
@@ -22549,7 +23325,13 @@
     "triangles": 17956,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-roadster-bicycle-f4f99d467d4f27df.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-roadster-bicycle-f4f99d467d4f27df.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=cecb9b0c949849988d229ca9832fdd31.pdf"
+    }
   },
   {
     "id": "vehicles-v4-plank-skiff",
@@ -22579,7 +23361,13 @@
     "triangles": 8634,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-plank-skiff-fae14a05526baede.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-plank-skiff-fae14a05526baede.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=98a34a945dc549aabe5113e890d8cbaa.pdf"
+    }
   },
   {
     "id": "vehicles-v4-victorian-rowboat",
@@ -22609,7 +23397,13 @@
     "triangles": 7046,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-victorian-rowboat-b526342cdf942bd7.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-victorian-rowboat-b526342cdf942bd7.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/24/article_detail_1_20260424A131.html"
+    }
   },
   {
     "id": "vehicles-v4-resiina",
@@ -22639,7 +23433,13 @@
     "triangles": 984978,
     "extensions": [],
     "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-resiina-5dd53e692a7a0be0.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-resiina-5dd53e692a7a0be0.glb",
+    "vehicleUse": {
+      "kind": "虚拟展区假设",
+      "fieldUse": false,
+      "scope": "既有场景描述为策展设想。现有引用最多说明场馆、活动或环境；此车型在杭参展、上路或投入服务均待实证。",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2014-04/30/content_5264029_0.htm"
+    }
   },
   {
     "id": "vehicles-v4-toyota-lift",
@@ -22676,6 +23476,12 @@
       "primarySHA256": "9a28544374d5c3ad45de2efc89d8eb3cc3b4be12b9dee51a0e958c78360e4c8b",
       "countsIndependently": false,
       "reason": "均为坐驾、尾部配重、前置竖门架和双叉的叉车。原创稿可沿倾斜油缸、内门架、滑轮链条和叉架追踪动作路径；丰田式稿可见立柱、顶轮、双侧链路和叉架。两者都是方向盘操纵，交付网格没有显示另一种转向或横移体系，静态姿态也不足以证明不同后桥运动。护顶架、挡货架、操纵台及旧化的差异不足以再计一种。"
+    },
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": "https://zfgb.hangzhou.gov.cn/10/105220253/t118220253054/519115.shtml"
     }
   },
   {
@@ -22706,7 +23512,13 @@
     "triangles": 24136,
     "extensions": [],
     "imageCount": 3,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-porters-cart-3e5f69e564ce7626.glb"
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/3dd14bde794c826f6852a355fbee238d6da8be4a/vehicles-v4-porters-cart-3e5f69e564ce7626.glb",
+    "vehicleUse": {
+      "kind": "通用道具或建议布景",
+      "fieldUse": false,
+      "scope": "当前材料只记录模型或场景建议，尚缺该车型或用途在杭州的现场、运营证据。",
+      "url": "https://zfgb.hangzhou.gov.cn/10/105220253/t118220253054/519115.shtml"
+    }
   },
   {
     "id": "weather-v4-hz-rafter-frost",

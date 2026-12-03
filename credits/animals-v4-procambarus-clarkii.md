@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　黑红虾螯、头甲刺与腹部甲片各自可辨，眼柄、细须从头侧伸出，适合斜背部近景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-4ffc4f1e7c07fb3236b2.zip)

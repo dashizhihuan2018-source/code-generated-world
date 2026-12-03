@@ -13,3 +13,5 @@
 [分类制作记录](../guide/vehicles.md)
 
 推荐近景复核　后轮辐条与刹车卡钳有纵深，后门缝衔接侧窗镀铬饰条，尾灯连续，可拍后侧车身；强反射会压暗深紫车漆细节。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip)

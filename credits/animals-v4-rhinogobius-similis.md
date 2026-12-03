@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　扇状胸鳍与背鳍的放射鳍条清楚，尾部暖色边缘和宽头形成识别点，适合侧景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-324060eb0d7e26361811.zip)

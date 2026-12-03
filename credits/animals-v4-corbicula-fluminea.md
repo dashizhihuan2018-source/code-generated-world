@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　同心生长脊从浅色壳顶向壳口逐渐加宽，局部磨痕有起伏，适合壳面标本特写。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-c2c3f6cd161706b77320.zip)

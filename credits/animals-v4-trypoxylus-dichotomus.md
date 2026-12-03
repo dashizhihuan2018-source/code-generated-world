@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　分叉额角和独立胸角与鞘翅有立体转折，足部关节清楚，适合额角近拍。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-2c58123a79162213639f.zip)

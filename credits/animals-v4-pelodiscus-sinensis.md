@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　伸出的细长颈、扁软甲缘与蹼足体积明确，侧近景能连贯辨认头颈轮廓。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-52c3fffd2cda2634a0ea.zip)

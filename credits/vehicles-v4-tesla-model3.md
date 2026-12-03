@@ -13,3 +13,5 @@
 [分类制作记录](../guide/vehicles.md)
 
 近景复核　天幕和风挡可看清前后两排头枕，黑窗框与白色侧板分开；侧门缝、轮辐、后灯饰边均可辨，适合外观近景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/34625e9ea7892b56cf039194f92446b691c8aed1/source-vehicles-aa9acd5fc23a7de27c31.zip)

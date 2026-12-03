@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　黑紫展翅仍能透出翅室与翼基差异，双侧四翅和长腹分离，适合标本俯视。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-472cad784941829fc277.zip)

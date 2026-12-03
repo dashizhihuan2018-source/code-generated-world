@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　眼后褶、黄背线和后腿斑纹分明，趾蹼与小腿交叠保持层次，适合蛙体斜侧近景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-51b3a9e0912e42d22eb8.zip)

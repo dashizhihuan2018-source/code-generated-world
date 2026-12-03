@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　小口旁的须、短鳍及泥褐色斑带清楚，细长躯干与圆尾连贯，适合侧面近景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-34a5616696bd545156ba.zip)

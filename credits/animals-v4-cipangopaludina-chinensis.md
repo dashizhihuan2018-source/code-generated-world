@@ -13,3 +13,5 @@
 [分类制作记录](../guide/animals.md)
 
 近景复核　螺旋层级与壳口盖的同心纹分得清，近看不同生长期壳面的色泽有变化，适合壳口近景。
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/103531bb3046aebd794c9f990c7c2e1795caa040/source-animals-eee4e7a80aecbdf190f1.zip)
