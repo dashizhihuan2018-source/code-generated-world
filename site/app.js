@@ -209,7 +209,8 @@ async function preview() {
     object=next;await studio.environmentReady;
     if(revision!==generation)return;
     $('#poster').hidden=true;$('#canvas').hidden=false;$('#view').hidden=true;$('#detailpic').hidden=true;
-    const componentView=componentViews[asset.hash];
+    const reviewedView=asset.componentView;
+    const componentView=reviewedView?.modelSHA256===asset.hash ? reviewedView : componentViews[asset.hash];
     studio.show(object,{componentView,background:asset.volume?'#63819d':'#d6d7cf',shadows:!asset.volume,direction:asset.direction});
     const focusButton=$('#focus3d');
     focusButton.dataset.label=componentView ? '查看'+componentView.label : '查看三维局部';

@@ -2,11 +2,16 @@
 
 约 5.0 米高的乌桕，表现深秋，红叶与白籽并存的树相。
 
-低位错分的主干托起疏阔树冠，菱形叶下露出开裂果壳与蜡白种子。
+- 素材 ID `trees-proc-hz-tallow`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees)
+- 署名　代码生成世界 contributors · MIT
+- 处理　原创程序生成。
+- SHA-256　`b6fe4dbf243106ca6cd75cb6c3e74394714a95a8dd521543a4c5a45d87c9796f`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/trees/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/source-trees-268c9c2438dc.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/trees-proc-hz-tallow.glb)
-- 最终文件 SHA-256 为 `a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b`。
-- 近景复核意见　杭州秋季乌桕的新叶片有弧肩、长尖和卷曲的中脉，近枝上红、黄、绿叶的朝向有变化，枝间白籽也可辨。
+[分类制作记录](../guide/trees.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild trees-proc-hz-tallow`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/4beb54a900ebe1b0cc94f2ce7448ceea77d3803a/source-trees-f5af9ebaef958d6cde68.zip)
+
+推荐近景复核　斜侧面可辨乌桕褐色蒴果瓣翻开，白籽留在中轴上；反侧还能读到着生点，前景秋叶与果枝有前后层次。推荐枝果组合近景，单颗白籽微距表面偏光滑。

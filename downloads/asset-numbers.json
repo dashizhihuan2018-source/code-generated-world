@@ -812,6 +812,18 @@
     "roads-v4-hz-arch-rib": "DL0133",
     "roads-v4-hz-boarding-stage": "DL0134",
     "roads-v4-hz-dual-rail-stair": "DL0135",
-    "roads-v4-hz-milled-overlay": "DL0136"
+    "roads-v4-hz-milled-overlay": "DL0136",
+    "trees-v4-hz-soapberry": "SM0056",
+    "trees-v4-hz-purpleleaf-plum": "SM0057",
+    "vehicles-proc-hz-airport-metro-car": "CL0108",
+    "props-proc-hz-bamboo-steamer": "PJ0118",
+    "props-proc-hz-market-price-scale": "PJ0119",
+    "water-v4-hz-westlake-windlet-cove": "ST0099",
+    "buildings-v4-hz-sandun-sorting-shelter": "JZ0090",
+    "buildings-v4-hz-fenghuang-triple-vault": "JZ0091",
+    "roads-v4-hz-escape-chute": "DL0137",
+    "roads-v4-hz-gabion-apron": "DL0138",
+    "roads-v4-hz-scale-bond": "DL0139",
+    "roads-v4-hz-spine-transfer": "DL0140"
   }
 }

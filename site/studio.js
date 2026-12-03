@@ -41,7 +41,7 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
     wholeCamera.updateProjectionMatrix();
     componentCamera.aspect = aspect;
     // Preserve the reference square along the shorter side in both orientations.
-    componentCamera.fov = THREE.MathUtils.radToDeg(2*Math.atan(Math.tan(THREE.MathUtils.degToRad(16))/Math.min(1,aspect)));
+    componentCamera.fov = THREE.MathUtils.radToDeg(2*Math.atan(Math.tan(THREE.MathUtils.degToRad((detail?.fov || 32)/2))/Math.min(1,aspect)));
     componentCamera.updateProjectionMatrix();
   }
   function show(object, {background='#dce2d9', direction=[1.35,0.95,1.6], margin=1.19, shadows=true, componentView}={}) {
@@ -89,13 +89,17 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
       controls.minZoom = 0.55;
       controls.maxZoom = 12;
       controls.update();
-      if (componentView) {
+      if (componentView?.target) {
+        detail = {anchor:new THREE.Vector3(...componentView.target), extent:componentView.extent,
+          viewAxis:new THREE.Vector3(...componentView.direction).normalize(), eyeDistance:size.length()*3};
+      } else if (componentView) {
         const [x,y,z,distanceFactor] = componentView.focus;
         const radius = box.getBoundingSphere(new THREE.Sphere()).radius;
         detail = {
           anchor:new THREE.Vector3(center.x+x*size.x, box.min.y+y*size.y, center.z+z*size.z),
           direction:new THREE.Vector3(...componentView.direction).normalize(),
           distance:radius*distanceFactor,
+          fov:componentView.fov || 32,
           radius
         };
       }
@@ -142,8 +146,8 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
       }
       // Keep the subject visible along the shorter side on portrait and landscape screens.
       const zoom = Math.min(camera.right-camera.left, camera.top-camera.bottom) / detail.extent;
-      const direction = new THREE.Vector3(0.62, 0.14, -0.79).normalize();
-      const distance = detail.extent * 1.65;
+      const direction = detail.viewAxis || new THREE.Vector3(0.62, 0.14, -0.79).normalize();
+      const distance = detail.eyeDistance || detail.extent * 1.65;
       controls.target.copy(detail.anchor);
       camera.position.copy(detail.anchor).addScaledVector(direction, distance);
       controls.maxZoom = Math.max(wholeView.maxZoom, zoom*2);

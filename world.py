@@ -1,6 +1,9 @@
 """Download a model or rebuild it from its verified source kit. Python 3.9+."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
+from http.client import HTTPException, parse_headers
+import io
 import hashlib
 import json
 import re
@@ -10,17 +13,17 @@ import tempfile
 import subprocess
 import sys
 import zipfile
-from urllib.error import URLError
-from urllib.parse import urljoin
+from urllib.error import HTTPError, URLError
+from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 CATALOG = "https://dashizhihuan2018-source.github.io/code-generated-world/catalog.json"
 
 
 @contextmanager
-def request(url):
+def request(url, *, range_fallback=False):
     try:
-        response = urlopen(Request(url,headers={"User-Agent":"code-generated-world/3.0"}),timeout=180)
+        response = urlopen(Request(url,headers={"User-Agent":"code-generated-world/3.0"}),timeout=45 if range_fallback else 180)
     except URLError:
         # Some standalone Python builds lack the macOS trust store. Use curl's
         # verified HTTPS transport and system certificate bundle when available.
@@ -28,8 +31,9 @@ def request(url):
             raise
         with tempfile.TemporaryDirectory() as folder:
             output = Path(folder) / "download"
+            retry_options = ["--retry", "0", "--max-time", "60"] if range_fallback else ["--retry", "2", "--retry-all-errors"]
             subprocess.run(["curl","--proto","=https","--proto-redir","=https","-fLsS",
-                            "--http1.1","--retry","2","--retry-all-errors","--connect-timeout","20","--speed-limit","256","--speed-time","120",
+                            "--http1.1",*retry_options,"--connect-timeout","20","--speed-limit","256","--speed-time","120",
                             "--output",str(output),"--",url],check=True)
             with output.open("rb") as stream:
                 yield stream
@@ -93,18 +97,127 @@ def model_name(asset, lod):
     return asset["id"] + suffix + "." + asset["format"].lower()
 
 
-def download_verified(url, path, expected):
-    with request(url) as stream, path.open("wb") as writer:
-        shutil.copyfileobj(stream, writer)
-    if checksum(path) != expected:
-        raise ValueError(f"下载文件指纹不符 {path.name}")
+RANGE_THRESHOLD = 8 * 1024 * 1024
+RANGE_SIZE = 1 * 1024 * 1024
+TRANSFER_ERRORS = (URLError, HTTPException, TimeoutError, ConnectionError, subprocess.CalledProcessError)
+
+
+def check_range(status, headers, start, end, total):
+    if status == 200:
+        raise ValueError("服务器忽略了 Range 请求，无法分段下载。请稍后重试整包下载。")
+    if status != 206:
+        raise ValueError(f"分段请求需要 HTTP 206，服务器返回 {status}")
+    expected = f"bytes {start}-{end}/{total}"
+    if headers.get("Content-Range") != expected:
+        raise ValueError(f"服务器返回的 Content-Range 不符，应为 {expected}")
+    size = headers.get("Content-Length")
+    if size is not None and size != str(end - start + 1):
+        raise ValueError("分段 Content-Length 不符")
+    if headers.get("Content-Encoding", "identity").lower() != "identity":
+        raise ValueError("服务器更改了分段的内容编码")
+
+
+def range_chunk(url, start, end, total):
+    span = f"{start}-{end}"
+    length = end - start + 1
+    parts = urlsplit(url)
+    # Separate immutable GitHub raw ranges in intermediary caches which omit Range from their key.
+    if (parts.scheme == "https" and parts.hostname == "raw.githubusercontent.com" and not parts.query
+            and re.fullmatch(r"/[^/]+/[^/]+/[0-9a-f]{40}/.+", parts.path)):
+        url = parts._replace(query="world-range=" + span).geturl()
+    headers = {"User-Agent":"code-generated-world/3.0", "Accept-Encoding":"identity", "Range":"bytes=" + span}
+    try:
+        response = urlopen(Request(url, headers=headers), timeout=45)
+    except HTTPError as exc:
+        if exc.code == 416:
+            raise ValueError("服务器拒绝所需的 Range 范围，请检查目录大小并重试整包下载") from exc
+        raise
+    except URLError:
+        if parts.scheme != "https" or not shutil.which("curl"):
+            raise
+        # Some Python installations need the OS certificate store supplied by curl.
+        with tempfile.TemporaryDirectory() as folder:
+            header_file, body = Path(folder) / "headers", Path(folder) / "chunk"
+            args = ["curl", "--proto", "=https", "--proto-redir", "=https", "-sSL", "--http1.1",
+                    "--connect-timeout", "15", "--max-time", "60", "--max-filesize", str(length),
+                    "--range", span, "--header", "Accept-Encoding: identity", "--user-agent", headers["User-Agent"],
+                    "--dump-header", str(header_file), "--output", str(body), "--", url]
+            result = subprocess.run(args, capture_output=True)
+            blocks = re.split(rb"\r?\n\r?\n", header_file.read_bytes()) if header_file.exists() else []
+            responses = [b for b in blocks if b.startswith(b"HTTP/")]
+            if result.returncode not in (0, 63):
+                result.check_returncode()
+            if responses:
+                status_line, _, fields = responses[-1].partition(b"\n")
+                status = int(status_line.split()[1])
+                if status == 416:
+                    raise ValueError("服务器拒绝所需的 Range 范围，请检查目录大小并重试整包下载")
+                if status >= 500 or status in (408, 429):
+                    raise ConnectionError(f"分段请求暂时失败 HTTP {status}")
+                check_range(status, parse_headers(io.BytesIO(fields)), start, end, total)
+            result.check_returncode()
+            if not responses:
+                raise ValueError("服务器未返回可验证的 Range 响应头")
+            chunk = body.read_bytes()
+    else:
+        with response:
+            check_range(response.status, response.headers, start, end, total)
+            chunk = response.read(length + 1)
+    if len(chunk) != length:
+        raise ConnectionError(f"分段传输截断 {span}")
+    return chunk
+
+
+def retry_range(url, start, end, total):
+    for attempt in range(3):
+        try:
+            return range_chunk(url, start, end, total)
+        except TRANSFER_ERRORS as error:
+            if attempt == 2:
+                raise RuntimeError(f"分段 {start}-{end} 连续三次传输失败") from error
+
+
+def download_verified(url, path, expected, size=None):
+    can_segment = (type(size) is int and size >= RANGE_THRESHOLD and isinstance(expected, str)
+                   and re.fullmatch(r"[0-9a-f]{64}", expected) and urlsplit(url).scheme in ("http", "https"))
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as handle:
+        temporary = Path(handle.name)
+    try:
+        with temporary.open("wb") as writer:
+            try:
+                with request(url, range_fallback=bool(can_segment)) as stream:
+                    shutil.copyfileobj(stream, writer)
+            except TRANSFER_ERRORS as err:
+                permanent_http_error = isinstance(err, HTTPError) and err.code < 500 and err.code not in (408, 429)
+                if not can_segment or permanent_http_error:
+                    raise
+                incomplete = True
+            else:
+                incomplete = can_segment and writer.tell() < size
+            if incomplete:
+                # The partial full-file response has no validated byte range.
+                writer.seek(0)
+                writer.truncate()
+                # Bound in-flight memory and bandwidth to three ranges; commit them in file order.
+                with ThreadPoolExecutor(max_workers=3) as pool:
+                    for batch in range(0, size, RANGE_SIZE * 3):
+                        starts = range(batch, min(batch + RANGE_SIZE * 3, size), RANGE_SIZE)
+                        futures = [pool.submit(retry_range, url, start, min(size, start + RANGE_SIZE) - 1, size)
+                                   for start in starts]
+                        for future in futures:
+                            writer.write(future.result())
+        if ((size is not None and temporary.stat().st_size != size) or checksum(temporary) != expected):
+            raise ValueError(f"下载文件大小或指纹不符 {path.name}")
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 def bake_tree(master, selected, catalog_url, work, output):
     for name, expected in BAKE_HASHES.items():
         download_verified(urljoin(BAKE_SOURCE, name), work / name, expected)
     original = work / "master.glb"
-    download_verified(urljoin(catalog_url, master["file"]), original, master["hash"])
+    download_verified(urljoin(catalog_url, master["file"]), original, master["hash"], master.get("bytes"))
     requirements = work / "requirements.txt"
     verify = ("import importlib.metadata as m,sys; "
               "pkgs=(s.split('==') for s in open(sys.argv[1]).read().splitlines() if s.strip()); "
@@ -138,13 +251,7 @@ def fetch(asset_id, out="world-assets", catalog_url=CATALOG, lod="detail"):
     root.mkdir(parents=True, exist_ok=True)
     target = root / model_name(asset, lod)
     if not target.exists() or checksum(target)!=asset["hash"]:
-        with tempfile.NamedTemporaryFile(dir=root,delete=False) as handle:
-            temporary = Path(handle.name)
-        try:
-            download_verified(urljoin(catalog_url, asset["file"]), temporary, asset["hash"])
-            temporary.replace(target)
-        finally:
-            temporary.unlink(missing_ok=True)
+        download_verified(urljoin(catalog_url, asset["file"]), target, asset["hash"], asset.get("bytes"))
     with tempfile.NamedTemporaryFile(dir=root, mode="w", encoding="utf-8", delete=False) as sidecar:
         json.dump(asset, sidecar, ensure_ascii=False, indent=2)
     Path(sidecar.name).replace(target.with_suffix(".json"))
