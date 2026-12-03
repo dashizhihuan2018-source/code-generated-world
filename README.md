@@ -2,7 +2,7 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **797 件三维素材**，包括 240 件原创程序模型、381 件作者原作、176 件数据重建或授权改编模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选，勾选「可从源码重建」可查看附带重建命令的模型。
+共 **801 件三维素材**，包括 244 件原创程序模型、381 件作者原作、176 件数据重建或授权改编模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选，勾选「可从源码重建」可查看附带重建命令的模型。
 
 ![从模型实渲的素材选页](media/hangzhou-selection.webp)
 
@@ -16,7 +16,7 @@
 | 水体 | 98 | 86 | 83 | 78 | 71 | 68 |
 | 动物 | 110 | 94 | 94 | 38 | 88 | 23 |
 | 建筑 | 89 | 82 | 82 | 40 | 30 | 30 |
-| 道路与地形 | 132 | 120 | 120 | 115 | 95 | 95 |
+| 道路与地形 | 136 | 124 | 124 | 119 | 99 | 99 |
 
 [浏览杭州可重建近景](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=hangzhou-rebuildable#library)可按类型和地点选择独立结构。下载 SQLite 后，可用 `SELECT number, name, scene FROM hangzhou_rebuildable ORDER BY number;` 读取同一批素材。
 
@@ -70,7 +70,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.41.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.42.tgz three@0.180.0
 ```
 
 ```js
@@ -84,7 +84,7 @@ scene.add(teaTray);
 
 // 在 32 × 24 米的地块生成树群，留出中间通道。
 const grove = await populate({
-  ids: ['trees-proc-hz-camphor', 'trees-proc-hz-tallow'],
+  ids: ['SM0003', 'SM0004'], lod: 'street',
   count: 9, width: 32, depth: 24, spacing: 5, seed: 42,
   excluded: [[-2, -12, 2, 12]]
 });

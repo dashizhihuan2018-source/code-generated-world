@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "d32eed9a9da2a2c6e25fa846702de33a6cc822665fdd96776646540121d88ba2",
+  "catalog_sha256": "ee4348c8736b104de445b000ca408fd357334e98f9365726c537df9628135954",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -39043,6 +39043,258 @@
         [
           512,
           512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "roads-v4-hz-arch-rib": {
+      "sha256": "314d4b21be251df2483f07c6583c724a1c12997a77a65dcf77ef6d7963244f28",
+      "bytes": 3129836,
+      "format": "GLB",
+      "sceneTriangles": 4888,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 4888,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 9,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "roads-v4-hz-boarding-stage": {
+      "sha256": "f9f2b96a3b705030878ba74a3ebb3d9efee9607475f92d46f60200dbef7b92d8",
+      "bytes": 10344964,
+      "format": "GLB",
+      "sceneTriangles": 41816,
+      "sceneMeshInstances": 2,
+      "trianglesAllMeshes": 41816,
+      "meshes": 2,
+      "primitives": 5,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 12,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "roads-v4-hz-dual-rail-stair": {
+      "sha256": "64c395a057b847fa937f35c586eb312b7db9d055862ff953604d8a430648e707",
+      "bytes": 18821232,
+      "format": "GLB",
+      "sceneTriangles": 22992,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 22992,
+      "meshes": 1,
+      "primitives": 6,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 18,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "roads-v4-hz-milled-overlay": {
+      "sha256": "7b5b507a95da4b38c3b0b2ce8fc4707ee28497dd06ec05cfcff309fa5ad4385d",
+      "bytes": 26288316,
+      "format": "GLB",
+      "sceneTriangles": 122838,
+      "sceneMeshInstances": 3,
+      "trianglesAllMeshes": 122838,
+      "meshes": 3,
+      "primitives": 4,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
         ]
       ],
       "maxTextureEdge": 1024

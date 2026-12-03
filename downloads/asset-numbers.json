@@ -808,6 +808,10 @@
     "roads-v4-hz-double-fall-floor": "DL0129",
     "roads-v4-hz-open-timber-deck": "DL0130",
     "roads-v4-hz-velodrome-apron": "DL0131",
-    "roads-v4-hz-wood-round-path": "DL0132"
+    "roads-v4-hz-wood-round-path": "DL0132",
+    "roads-v4-hz-arch-rib": "DL0133",
+    "roads-v4-hz-boarding-stage": "DL0134",
+    "roads-v4-hz-dual-rail-stair": "DL0135",
+    "roads-v4-hz-milled-overlay": "DL0136"
   }
 }

@@ -38,11 +38,12 @@ export async function loadAsset(id, {catalogURL=publicCatalog,loader,lod='detail
 }
 
 /** Build seeded groups of library assets on an XZ plot, sharing each source geometry. */
-export async function populate({ids,count,width,depth,spacing=1,seed=42,groundAt=()=>0,excluded=[],load=loadAsset}) {
+export async function populate({ids,count,width,depth,spacing=1,seed=42,groundAt=()=>0,excluded=[],load=loadAsset,lod='detail'}) {
   if(!Array.isArray(ids)||!ids.length||!Number.isInteger(count)||count<0 ||
      ![width,depth,spacing].every(n=>Number.isFinite(n)&&n>0) ||!Number.isSafeInteger(seed)) {
     throw new RangeError('请输入素材 ID、有效的矩形地块和非负整数数量');
   }
+  if (!['detail','street','far'].includes(lod)) throw new RangeError('未知模型精度 '+lod);
   const {Group}=await import('three');
   const {clone}=await import('three/addons/utils/SkeletonUtils.js');
   const group=new Group();
@@ -58,7 +59,7 @@ export async function populate({ids,count,width,depth,spacing=1,seed=42,groundAt
     locations.push({id:ids[Math.floor(random()*ids.length)],x,y,z,yaw:random()*Math.PI*2});
   }
   const selected=[...new Set(locations.map(p=>p.id))];
-  const models=new Map(await Promise.all(selected.map(async id=>[id,(await load(id)).scene])));
+  const models=new Map(await Promise.all(selected.map(async id=>[id,(await (lod === 'detail' ? load(id) : load(id,{lod}))).scene])));
   for(const p of locations){
     const slot=new Group(),instance=clone(models.get(p.id));
     slot.add(instance);slot.position.set(p.x,p.y,p.z);slot.rotation.y=p.yaw;group.add(slot);
