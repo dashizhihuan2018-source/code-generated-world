@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "842c63eb268e852a60adec6113379b303f90dc5da0f3cefdc69b7da55fb3cfc8",
+  "catalog_sha256": "7aee819fe7eb55a6a819ff1f3afdd60e772096e587efb9a7612d2cf23bf75f2d",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "a3eb502242f8f10804d94c3ba82073dc62dad388dc4194622eb9525849cf870b",
@@ -3845,13 +3845,13 @@
       "maxTextureEdge": 512
     },
     "buildings-proc-hz-longwu-roastery": {
-      "sha256": "009f43f26234b61c73fed29b1d3013b16eaaf4fba4efa7628ed9f832de97a342",
-      "bytes": 8114504,
+      "sha256": "7b8008d618f5bc655e298edbfe8647ab4e56836b8dc099ca35dc4299f0976244",
+      "bytes": 14419916,
       "format": "GLB",
-      "trianglesAllMeshes": 28722,
-      "meshes": 2,
-      "primitives": 18,
-      "materials": 16,
+      "trianglesAllMeshes": 81450,
+      "meshes": 3,
+      "primitives": 26,
+      "materials": 18,
       "animations": 0,
       "skins": 0,
       "extensions": [],
@@ -10338,17 +10338,17 @@
       "maxTextureEdge": 2048
     },
     "roads-hq-neude": {
-      "sha256": "f337265b91d1fb7e80937e008be27d319d58bc38d32f54e2ea571d60f0bedddd",
-      "bytes": 17709964,
+      "sha256": "12615ce6bdbf2c1a861483662a9d771c9b0153e20d9044b41852ffe64c0d674f",
+      "bytes": 23534384,
       "format": "GLB",
-      "trianglesAllMeshes": 11738,
+      "trianglesAllMeshes": 40833,
       "meshes": 1,
-      "primitives": 9,
-      "materials": 10,
+      "primitives": 8,
+      "materials": 12,
       "animations": 0,
       "skins": 0,
       "extensions": [],
-      "embeddedImages": 9,
+      "embeddedImages": 12,
       "imageDimensions": [
         [
           2048,
@@ -10385,6 +10385,18 @@
         [
           2048,
           2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
         ]
       ],
       "maxTextureEdge": 2048
@@ -30379,6 +30391,949 @@
       ],
       "embeddedImages": 1,
       "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-v4-hz-chinese-bayberry": {
+      "sha256": "f39dcc68075a41ab24daffafece205d0ec473623e1f544f18372bc9b85be37e4",
+      "bytes": 18349444,
+      "format": "GLB",
+      "trianglesAllMeshes": 396442,
+      "meshes": 13,
+      "primitives": 22,
+      "materials": 8,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          256,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-v4-hz-silk-tree": {
+      "sha256": "64767ac7671ce277354f28c0775ea56b1fb7ed09fa528465f3fbe45a11d9e590",
+      "bytes": 12993508,
+      "format": "GLB",
+      "trianglesAllMeshes": 304896,
+      "meshes": 13,
+      "primitives": 31,
+      "materials": 9,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          384,
+          384
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-v4-hz-waxplum": {
+      "sha256": "189f13ffaeac3ff5b3291e20e1da1b528442c6c8f87d4b617ee2d37167aa33d8",
+      "bytes": 35300112,
+      "format": "GLB",
+      "trianglesAllMeshes": 973940,
+      "meshes": 9,
+      "primitives": 32,
+      "materials": 8,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          384,
+          384
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "trees-scan-ec873a576ea7": {
+      "sha256": "72b3bdb14244c014522d3aaae55bac2fce298c2582f18dd8d44b24c7d50aded5",
+      "bytes": 36462960,
+      "format": "GLB",
+      "trianglesAllMeshes": 817121,
+      "meshes": 12,
+      "primitives": 12,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "water-v4-hz-rock-flutes": {
+      "sha256": "391b867f72985fd615c09668125100122f67328b2d0af823668470ab551bbb9e",
+      "bytes": 29476876,
+      "format": "GLB",
+      "trianglesAllMeshes": 274462,
+      "meshes": 17,
+      "primitives": 17,
+      "materials": 12,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 22,
+      "imageDimensions": [
+        [
+          1536,
+          1536
+        ],
+        [
+          1536,
+          1536
+        ],
+        [
+          1536,
+          1536
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "water-v4-hz-lateral-overflow": {
+      "sha256": "2a2ca9b4ad7eaeb67cc189e67b8ed3af7fd8f6b529ab4ae415bd9bffe1c6f4bb",
+      "bytes": 32238776,
+      "format": "GLB",
+      "trianglesAllMeshes": 231560,
+      "meshes": 22,
+      "primitives": 22,
+      "materials": 12,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_ior",
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 19,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "buildings-v4-hz-jiande-hangar": {
+      "sha256": "efcd15fcf8f449a2d021e325de3b1e49d4070fa540fd7d9538608c4b1c5f9616",
+      "bytes": 10893136,
+      "format": "GLB",
+      "trianglesAllMeshes": 78280,
+      "meshes": 4,
+      "primitives": 23,
+      "materials": 9,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "buildings-v4-hz-yaolin-loose-box-stable": {
+      "sha256": "51837f89eb3d0d1f9c11e062d52a357d64898a298b30f83aeed80755fe2b879e",
+      "bytes": 10197936,
+      "format": "GLB",
+      "trianglesAllMeshes": 44032,
+      "meshes": 2,
+      "primitives": 20,
+      "materials": 16,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 14,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "buildings-v4-hz-xixi-reed-bird-hide": {
+      "sha256": "985f395a2192286496dcaf04277ba30facf3f510a45163b2e63f5cdca1260be2",
+      "bytes": 29798264,
+      "format": "GLB",
+      "trianglesAllMeshes": 241232,
+      "meshes": 1,
+      "primitives": 12,
+      "materials": 12,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 8,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
+    },
+    "roads-v4-hz-brushwood-bank": {
+      "sha256": "80917b3ab280e9cf1bfa9520c26656ca707ab3ce5bd07581678ad77dd5ce7fe4",
+      "bytes": 26763320,
+      "format": "GLB",
+      "trianglesAllMeshes": 81384,
+      "meshes": 6,
+      "primitives": 10,
+      "materials": 4,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 12,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "roads-v4-hz-imperial-brick-edge": {
+      "sha256": "d529289fd08c96ea6a4bb33f267f147db181f0bd0946d8a2d0b78e98313c0f11",
+      "bytes": 30835676,
+      "format": "GLB",
+      "trianglesAllMeshes": 60184,
+      "meshes": 4,
+      "primitives": 7,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 18,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
+    },
+    "roads-v4-hz-perforated-revetment": {
+      "sha256": "c2c818ef662debcf2342a5c1062fa1846eaff9d4b91b24aa8dfa76efe2bc9698",
+      "bytes": 21553404,
+      "format": "GLB",
+      "trianglesAllMeshes": 28264,
+      "meshes": 2,
+      "primitives": 9,
+      "materials": 6,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 18,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "roads-v4-hz-rock-chute": {
+      "sha256": "1f4ec9bcbea24572cf3aee7083329658839d5ea150c8529a43e9e50e20a9e768",
+      "bytes": 32708464,
+      "format": "GLB",
+      "trianglesAllMeshes": 45400,
+      "meshes": 2,
+      "primitives": 8,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 21,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "roads-v4-hz-survey-field-grade": {
+      "sha256": "45919a3c9dc050225ac090ea6e4d998314d0323242216fef4bb11d2cbf3f8b74",
+      "bytes": 48473296,
+      "format": "GLB",
+      "trianglesAllMeshes": 98976,
+      "meshes": 3,
+      "primitives": 8,
+      "materials": 7,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 21,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
         [
           1024,
           1024

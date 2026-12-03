@@ -1,12 +1,17 @@
 # 外桐坞炒茶作坊
 
-半敞操作棚并列两口炒茶锅，旁侧保留多层竹筛。
+双锅沿口及炉门承托独立，摊青架设置八只交叉篾条编织筛，前场设取样案。
 
-后部封闭储物间与前部通风炒制间共用一顶，锅台具有真实内凹曲面。
+- 素材 ID `buildings-proc-hz-longwu-roastery`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://opensource.org/license/mit)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/150e8003fd197476cc3e2dcbf4a1caa3b312ef20/source-buildings-a36fbdfb7c5aa3c46bc1.zip)
+- 署名　代码生成世界 contributors · MIT；地域资料仅作场景依据。
+- 处理　原创程序生成。
+- SHA-256　`7b8008d618f5bc655e298edbfe8647ab4e56836b8dc099ca35dc4299f0976244`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/buildings/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/2459d9bf1862b06cb1d4528bb256a3f8ee59ad09/source-buildings-289ebcb87c26.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/2459d9bf1862b06cb1d4528bb256a3f8ee59ad09/buildings-proc-hz-longwu-roastery.glb)
-- 最终文件 SHA-256 为 `009f43f26234b61c73fed29b1d3013b16eaaf4fba4efa7628ed9f832de97a342`。
-- 近景复核意见　龙坞茶坊廊下的炒锅、灶口和架上摊青匾可辨，灰瓦下留出实际工位。宜取檐下操作区，能见锅面和灶壁厚度。
+[分类制作记录](../guide/buildings.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild buildings-proc-hz-longwu-roastery`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/150e8003fd197476cc3e2dcbf4a1caa3b312ef20/source-buildings-a36fbdfb7c5aa3c46bc1.zip)
+
+推荐近景复核　灶口压边、两只炒锅中的茶叶、炉门格条和前方盛茶盘均有可读的距离与尺寸对比，适合锅灶工作面近景。
