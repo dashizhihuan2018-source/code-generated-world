@@ -1,15 +1,17 @@
 # 双肩前叉全避震速降车
 
-双肩长行程前叉与后摇臂悬挂支撑速降车，弯折下管连接中轴；碟刹、链盘与绕行后叉的传动链可见。
+双肩前叉和后避震连杆承载长行程车架，外露转点带轴套、密封圈及沉孔。
 
 - 素材 ID `vehicles-v4-afterburner`
 - 作者或数据提供方　Matt Nugent
 - 使用许可　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [原作或数据记录](https://sketchfab.com/3d-models/afterburner-downhill-mountainbike-e3cd36c670cd4d19ab630a8468906667)
-- 署名　Matt Nugent (https://sketchfab.com/Mattnugent) · CC BY 4.0
-- 处理　统一米制与摆放原点，超过 2K 的嵌图等比缩放到 2K。
-- SHA-256　`7d9d7a6e6b0981418bcceb8d93191e561b4a9e5ba8557369460cd4c1d2da4c58`
+- 署名　Matt Nugent (https://sketchfab.com/Mattnugent) · CC BY 4.0 · 改编 Code Generated World contributors
+- 处理　在原作车架转点加装加工端盖、防尘圈和内六角孔，在前叉补叉腿密封，平台踏板增加可换钉。
+- SHA-256　`4a28dc9d0818a3b992fded02396bb00ca8e775dd2ea3e16b3b16a63fa54e72d7`
 
 [分类制作记录](../guide/vehicles.md)
 
-推荐近景复核　后悬架转点、链盘、飞轮、碟刹和前叉各自成形，胎块及交叉辐条可辨，适合拍后轮传动侧。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5398bae3cef694be10405ed7fd3df4bc21eaca69/source-vehicles-27926055edd86e466791.zip)
+
+推荐近景复核　三处转点可沿后摆臂、短连杆和避震器追到主车架，斜视能分别读出螺帽、链线与牙盘，适合后悬挂机构近景。

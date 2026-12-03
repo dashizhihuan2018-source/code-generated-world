@@ -781,6 +781,12 @@
     "roads-v4-hz-gate-passage": "DL0114",
     "roads-v4-hz-piled-approach": "DL0115",
     "props-v4-birding-binoculars": "PJ0115",
-    "props-v4-workshop-drill-press": "PJ0116"
+    "props-v4-workshop-drill-press": "PJ0116",
+    "vehicles-v4-dual-source-trolleybus": "CL0107",
+    "props-proc-hz-harvest-basin": "PJ0117",
+    "weather-v4-hz-snow-board": "TQ0075",
+    "water-v4-hz-qiandao-planting-float": "ST0097",
+    "roads-v4-hz-forest-pontoon": "DL0116",
+    "roads-v4-hz-spring-slab": "DL0117"
   }
 }

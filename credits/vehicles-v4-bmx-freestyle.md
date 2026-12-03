@@ -1,14 +1,17 @@
 # 自由式 BMX 小轮车
 
-低跨短车架以三角管件连接两只小径辐条轮，可见独立链轮、脚踏和高把横撑。
+高把短架小轮车采用单侧前后空心火箭筒，可见筒内壁、轴螺母与踏板防滑钉。
 
 - 素材 ID `vehicles-v4-bmx-freestyle`
 - 作者或数据提供方　Erdem Dağdelen
 - 使用许可　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [原作或数据记录](https://sketchfab.com/3d-models/bmx-bike-fe10f12853044affbdc9e835eabc2c81)
-- 处理　统一米制与摆放原点，超过 2K 的嵌图等比缩放到 2K。
-- SHA-256　`3666f033a0ab4016ac3a1aa26bf055c3882de342e95110a8cfe4e55eeab7eb70`
+- 署名　Erdem Dağdelen (https://sketchfab.com/erdemdagdelen) · CC BY 4.0 · 改编 Code Generated World contributors
+- 处理　按车轮轴心定位钢制火箭筒、内孔、套口与垫圈；按平台踏板定位可换钉，轮圈内补气门。
+- SHA-256　`1c642d31b346354b9acdcd7bc91f4d47ffdaead466753696b00d463ba1699a5d`
 
 [分类制作记录](../guide/vehicles.md)
 
-近景复核　低架 BMX 的把横撑、开孔脚踏、链盘与细轮辐呈独立轮廓。胎、车架漆和坐垫在近景反光有别。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/5398bae3cef694be10405ed7fd3df4bc21eaca69/source-vehicles-27926055edd86e466791.zip)
+
+推荐近景复核　车叉两侧叉脚、辐条入毂、轴端伸出的特技脚踏柱及其空心端口在斜近图均可区分。适合前轮和脚踏柱近景。

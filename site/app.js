@@ -129,10 +129,11 @@ function inspect(asset, updateURL=true) {
   $('#download').href=asset.file;$('#download').textContent='下载 '+asset.format;
   $('#rebuild').hidden=!asset.generator;
   $('#extras').replaceChildren();
-  if(asset.interiorGallery?.modelSHA256===asset.hash){
+  const gallery=asset.inspectionGallery || asset.interiorGallery;
+  if(gallery?.modelSHA256===asset.hash){
     const details=el('details');
-    details.append(el('summary','查看洞内实渲（'+asset.interiorGallery.views.length+' 张）'));
-    for(const view of asset.interiorGallery.views){
+    details.append(el('summary',(gallery.label || '查看洞内实渲')+'（'+gallery.views.length+' 张）'));
+    for(const view of gallery.views){
       const figure=el('figure'),title=el('strong',view.title),image=el('img'),link=el('a');
       image.alt=view.alt;image.loading='lazy';image.width=view.width;image.height=view.height;
       image.style.cssText='width:100%;height:auto;display:block';image.src=view.file;
