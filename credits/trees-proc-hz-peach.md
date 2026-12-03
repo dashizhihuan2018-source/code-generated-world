@@ -1,17 +1,17 @@
 # 白堤碧桃
 
-白堤春季碧桃，弯曲的长梢与短花枝上有近无梗的重瓣花和初展嫩叶。
+西湖白堤盛花期碧桃。树冠低展，短果枝沿节成段簇花，外缘伸长枝间留有空隙。
 
 - 素材 ID `trees-proc-hz-peach`
 - 作者或数据提供方　代码生成世界 contributors
 - 使用许可　[MIT](https://opensource.org/license/mit)
-- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/a5eebc74171e52bacae94b12768f14c18a4752bf/source-trees-d2f77f5ea8dd9343a26e.zip)
 - 署名　代码生成世界 contributors · MIT
 - 处理　原创程序生成。
-- SHA-256　`178209bd860be91fde6512efaab80d0a3e2335fba7f9434a3892c913f564c98f`
+- SHA-256　`3f2a91d73fbc86c301d65d747bca293a661d10c1b7fdf699333583655f833d93`
 
 [分类制作记录](../guide/trees.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/648cfd2ed41af959427862388f2e4b7adc4e48a5/source-trees-f3e318c8f65ed51ac976.zip)
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a5eebc74171e52bacae94b12768f14c18a4752bf/source-trees-d2f77f5ea8dd9343a26e.zip)
 
-推荐近景复核　白堤碧桃的主枝较旧稿低展，长梢和短花枝之间有空隙，可顺着短梗看见错开的内外瓣和花心。推荐数朵花连枝同框；单花占满画面时瓣缘的多边形折角明显。
+推荐近景复核　推荐首页整树及连枝花簇近景。无花侧光正背面均见中央尖凸消失，承重枝下缘平顺；根颈向几侧起伏入土，正面左侧楔形收回。枝叉转弯处的方形色块消失。贴近树皮时纹理仍偏软，单瓣极近时折面可见。

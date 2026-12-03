@@ -727,8 +727,8 @@
     "id": "trees-proc-hz-peach",
     "name": "白堤碧桃",
     "category": "trees",
-    "description": "白堤春季碧桃，弯曲的长梢与短花枝上有近无梗的重瓣花和初展嫩叶。",
-    "structure": "大小枝转折错开，长梢外伸、短梢近节，芽鳞、短梗通向花萼与重瓣。",
+    "description": "西湖白堤盛花期碧桃。树冠低展，短果枝沿节成段簇花，外缘伸长枝间留有空隙。",
+    "structure": "错层主枝从短干分出，根颈带不等宽的入土根脊。主叉为连续几何。枝节生重瓣花、闭合花苞与初展嫩叶。",
     "origin": "generated",
     "author": "代码生成世界 contributors",
     "license": "MIT",
@@ -738,45 +738,45 @@
     "season": "春季，桃花盛开、嫩叶初展",
     "localSource": "https://hznews.hangzhou.com.cn/chengshi/content/2024-03/23/content_8705401_0.htm",
     "localNote": "岳庙管理处工作人员介绍白堤桃柳间植，桃树基本为碧桃。报道记录三月景象。",
-    "use": "同编号近景返修，待原评审",
+    "use": "原创程序建模 · 近景与街景",
     "attribution": "代码生成世界 contributors · MIT",
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
-    "hash": "178209bd860be91fde6512efaab80d0a3e2335fba7f9434a3892c913f564c98f",
+    "hash": "3f2a91d73fbc86c301d65d747bca293a661d10c1b7fdf699333583655f833d93",
     "format": "GLB",
-    "bytes": 15911804,
+    "bytes": 21824820,
     "review": "推荐近景",
-    "viewNote": "白堤碧桃的主枝较旧稿低展，长梢和短花枝之间有空隙，可顺着短梗看见错开的内外瓣和花心。推荐数朵花连枝同框；单花占满画面时瓣缘的多边形折角明显。",
-    "preview": "media/trees-proc-hz-peach-178209bd860be91f-full-fa318c92.webp",
-    "detail": "media/trees-proc-hz-peach-178209bd860be91f-detail-40070609.webp",
-    "triangles": 306186,
+    "viewNote": "推荐首页整树及连枝花簇近景。无花侧光正背面均见中央尖凸消失，承重枝下缘平顺；根颈向几侧起伏入土，正面左侧楔形收回。枝叉转弯处的方形色块消失。贴近树皮时纹理仍偏软，单瓣极近时折面可见。",
+    "preview": "media/trees-proc-hz-peach-3f2a91d73fbc86c3-full-052f1b82.webp",
+    "detail": "media/trees-proc-hz-peach-3f2a91d73fbc86c3-detail-2f97b2b1.webp",
+    "triangles": 626930,
     "extensions": [
       "EXT_mesh_gpu_instancing"
     ],
-    "imageCount": 8,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/648cfd2ed41af959427862388f2e4b7adc4e48a5/trees-proc-hz-peach-178209bd860be91f.glb",
-    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/648cfd2ed41af959427862388f2e4b7adc4e48a5/source-trees-f3e318c8f65ed51ac976.zip",
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a5eebc74171e52bacae94b12768f14c18a4752bf/trees-proc-hz-peach-3f2a91d73fbc86c3.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a5eebc74171e52bacae94b12768f14c18a4752bf/source-trees-d2f77f5ea8dd9343a26e.zip",
     "generator": {
-      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/648cfd2ed41af959427862388f2e4b7adc4e48a5/source-trees-f3e318c8f65ed51ac976.zip",
-      "sha256": "f3e318c8f65ed51ac9765bdae1dd831bc09d478d01d3ac671bd3714d2a9a3e68",
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a5eebc74171e52bacae94b12768f14c18a4752bf/source-trees-d2f77f5ea8dd9343a26e.zip",
+      "sha256": "d2f77f5ea8dd9343a26ec68fe63ca81f909229639b55eda0158538e05e8feb79",
       "entry": "build_one.py",
       "id": "trees-proc-hz-peach"
     },
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/a5eebc74171e52bacae94b12768f14c18a4752bf/source-trees-d2f77f5ea8dd9343a26e.zip",
     "number": "SM0003",
     "streetLOD": {
       "levels": [
         {
           "lod": 0,
-          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/648cfd2ed41af959427862388f2e4b7adc4e48a5/trees-proc-hz-peach-178209bd860be91f.glb",
-          "hash": "178209bd860be91fde6512efaab80d0a3e2335fba7f9434a3892c913f564c98f",
-          "bytes": 15911804,
-          "drawnTriangles": 1606974
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a5eebc74171e52bacae94b12768f14c18a4752bf/trees-proc-hz-peach-3f2a91d73fbc86c3.glb",
+          "hash": "3f2a91d73fbc86c301d65d747bca293a661d10c1b7fdf699333583655f833d93",
+          "bytes": 21824820,
+          "drawnTriangles": 2347702
         },
         {
           "lod": 1,
-          "file": "lod/trees/peach/models/street-f7c5fb7c03732a324771.glb",
-          "hash": "f7c5fb7c03732a324771dc74d839e4f3dfcf612a2a3315b0575501f8b3dbfeb6",
-          "bytes": 1384680,
-          "drawnTriangles": 33186
+          "file": "lod/trees/peach/models/street-be66521ba6c5e67085fc.glb",
+          "hash": "be66521ba6c5e67085fcee12e056369c9a8ab09fc581af4ca2c6814f49e198cd",
+          "bytes": 3073168,
+          "drawnTriangles": 112720
         }
       ]
     }
