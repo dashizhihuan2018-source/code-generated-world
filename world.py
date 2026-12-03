@@ -9,6 +9,7 @@ import json
 import re
 from pathlib import Path
 import shutil
+import stat
 import tempfile
 import subprocess
 import sys
@@ -97,6 +98,7 @@ def model_name(asset, lod):
     return asset["id"] + suffix + "." + asset["format"].lower()
 
 
+MAX_SOURCE_BYTES = 800 * 1024 * 1024  # Source assembly applies the same archive and expansion limit.
 RANGE_THRESHOLD = 8 * 1024 * 1024
 RANGE_SIZE = 1 * 1024 * 1024
 TRANSFER_ERRORS = (URLError, HTTPException, TimeoutError, ConnectionError, subprocess.CalledProcessError)
@@ -107,6 +109,12 @@ def check_range(status, headers, start, end, total):
         raise ValueError("服务器忽略了 Range 请求，无法分段下载。请稍后重试整包下载。")
     if status != 206:
         raise ValueError(f"分段请求需要 HTTP 206，服务器返回 {status}")
+    if total is None:
+        # The first-byte probe has no catalogue size. Bound its reported total before further GETs.
+        match = re.fullmatch(r"bytes 0-0/([1-9][0-9]{0,9})", headers.get("Content-Range", ""))
+        if not match or int(match[1]) > MAX_SOURCE_BYTES:
+            raise ValueError("源码包的 Range 总长度缺失或超出可接受范围")
+        total = int(match[1])
     expected = f"bytes {start}-{end}/{total}"
     if headers.get("Content-Range") != expected:
         raise ValueError(f"服务器返回的 Content-Range 不符，应为 {expected}")
@@ -115,6 +123,7 @@ def check_range(status, headers, start, end, total):
         raise ValueError("分段 Content-Length 不符")
     if headers.get("Content-Encoding", "identity").lower() != "identity":
         raise ValueError("服务器更改了分段的内容编码")
+    return total
 
 
 def range_chunk(url, start, end, total):
@@ -154,18 +163,18 @@ def range_chunk(url, start, end, total):
                     raise ValueError("服务器拒绝所需的 Range 范围，请检查目录大小并重试整包下载")
                 if status >= 500 or status in (408, 429):
                     raise ConnectionError(f"分段请求暂时失败 HTTP {status}")
-                check_range(status, parse_headers(io.BytesIO(fields)), start, end, total)
+                observed_total = check_range(status, parse_headers(io.BytesIO(fields)), start, end, total)
             result.check_returncode()
             if not responses:
                 raise ValueError("服务器未返回可验证的 Range 响应头")
             chunk = body.read_bytes()
     else:
         with response:
-            check_range(response.status, response.headers, start, end, total)
+            observed_total = check_range(response.status, response.headers, start, end, total)
             chunk = response.read(length + 1)
     if len(chunk) != length:
         raise ConnectionError(f"分段传输截断 {span}")
-    return chunk
+    return observed_total if total is None else chunk
 
 
 def retry_range(url, start, end, total):
@@ -177,23 +186,45 @@ def retry_range(url, start, end, total):
                 raise RuntimeError(f"分段 {start}-{end} 连续三次传输失败") from error
 
 
-def download_verified(url, path, expected, size=None):
-    can_segment = (type(size) is int and size >= RANGE_THRESHOLD and isinstance(expected, str)
+def download_verified(url, path, expected, size=None, *, source_archive=False):
+    if source_archive and (not isinstance(expected, str) or not re.fullmatch(r"[0-9a-f]{64}", expected)):
+        raise ValueError("生成器源码缺少有效 SHA-256")
+    if source_archive and size is not None and (type(size) is not int or not 0 < size <= MAX_SOURCE_BYTES):
+        raise ValueError("源码包标注的大小无效")
+    discover_size = source_archive and size is None
+    can_segment = ((discover_size or (type(size) is int and size >= RANGE_THRESHOLD)) and isinstance(expected, str)
                    and re.fullmatch(r"[0-9a-f]{64}", expected) and urlsplit(url).scheme in ("http", "https"))
+    verified = False
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as handle:
         temporary = Path(handle.name)
     try:
         with temporary.open("wb") as writer:
             try:
                 with request(url, range_fallback=bool(can_segment)) as stream:
-                    shutil.copyfileobj(stream, writer)
+                    if source_archive:
+                        while chunk := stream.read(1024 * 1024):
+                            if writer.tell() + len(chunk) > MAX_SOURCE_BYTES:
+                                raise ValueError("源码包超过可接受的大小")
+                            writer.write(chunk)
+                    else:
+                        shutil.copyfileobj(stream, writer)
             except TRANSFER_ERRORS as err:
                 permanent_http_error = isinstance(err, HTTPError) and err.code < 500 and err.code not in (408, 429)
                 if not can_segment or permanent_http_error:
                     raise
                 incomplete = True
             else:
-                incomplete = can_segment and writer.tell() < size
+                incomplete = can_segment and size is not None and writer.tell() < size
+                if discover_size:
+                    writer.flush()
+                    verified = checksum(temporary) == expected
+                    if not can_segment and not verified:
+                        raise ValueError("生成器源码与目录指纹不一致")
+                    incomplete = not verified
+            if incomplete and discover_size:
+                size = retry_range(url, 0, 0, None)
+                if writer.tell() and writer.tell() >= size:
+                    raise ValueError("生成器源码大小或指纹不符")
             if incomplete:
                 # The partial full-file response has no validated byte range.
                 writer.seek(0)
@@ -206,7 +237,7 @@ def download_verified(url, path, expected, size=None):
                                    for start in starts]
                         for future in futures:
                             writer.write(future.result())
-        if ((size is not None and temporary.stat().st_size != size) or checksum(temporary) != expected):
+        if not verified and ((size is not None and temporary.stat().st_size != size) or checksum(temporary) != expected):
             raise ValueError(f"下载文件大小或指纹不符 {path.name}")
         temporary.replace(path)
     finally:
@@ -260,17 +291,23 @@ def fetch(asset_id, out="world-assets", catalog_url=CATALOG, lod="detail"):
 
 def run_kit(recipe, catalog_url, work, output, lod):
     archive = work / "source.zip"
-    with request(urljoin(catalog_url, recipe["archive"])) as stream, archive.open("wb") as writer:
-        shutil.copyfileobj(stream, writer)
-    if checksum(archive) != recipe["sha256"]:
-        raise ValueError("生成器源码与目录指纹不一致")
+    download_verified(urljoin(catalog_url, recipe["archive"]), archive, recipe["sha256"],
+                      recipe.get("bytes"), source_archive=True)
     source = work / "source"
     source.mkdir()
     with zipfile.ZipFile(archive) as bundle:
-        for member in bundle.infolist():
+        members = bundle.infolist()
+        if sum(member.file_size for member in members) > MAX_SOURCE_BYTES:
+            raise ValueError("源码解压体积超限")
+        paths = set()
+        for member in members:
+            parts = member.filename.rstrip("/").split("/")
             full = (source / member.filename).resolve()
-            if source not in full.parents:
-                raise ValueError("源码包含无效路径")
+            if (source not in full.parents or full in paths or any(part in ("", ".", "..") for part in parts)
+                    or "\\" in member.filename or ":" in member.filename
+                    or stat.S_ISLNK(member.external_attr >> 16)):
+                raise ValueError("源码包含无效、重复或链接路径")
+            paths.add(full)
         bundle.extractall(source)
     if (source / "package-lock.json").is_file() and (source / "package.json").is_file():
         npm = shutil.which("npm")
