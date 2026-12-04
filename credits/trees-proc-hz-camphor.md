@@ -12,6 +12,6 @@
 
 [分类制作记录](../guide/trees.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/source-trees-e63fd6a034c5c2fbc8bf.zip)
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/03d0008b2fa353a62086eb9cbfc5578704a61bf6/source-trees-55ecd6612da2cf75e802.zip)
 
 推荐近景复核　成年香樟的冠顶和内侧均有叶簇，侧枝托出横向树冠，低位主叉仍清晰。近景宽约18米、高约15.7米。

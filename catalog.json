@@ -388,10 +388,10 @@
       ]
     },
     "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/trees-proc-hz-camphor-2c51cad2faa931c7.glb",
-    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/source-trees-e63fd6a034c5c2fbc8bf.zip",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/03d0008b2fa353a62086eb9cbfc5578704a61bf6/source-trees-55ecd6612da2cf75e802.zip",
     "generator": {
-      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/source-trees-e63fd6a034c5c2fbc8bf.zip",
-      "sha256": "e63fd6a034c5c2fbc8bf6cc9b1aa66bbf73476d0323482c9d78c67a685c22703",
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/03d0008b2fa353a62086eb9cbfc5578704a61bf6/source-trees-55ecd6612da2cf75e802.zip",
+      "sha256": "55ecd6612da2cf75e802982ad9ee62847ca6ddb128345de071b68ef08b413ef1",
       "entry": "build_one.py",
       "id": "trees-proc-hz-camphor"
     },
