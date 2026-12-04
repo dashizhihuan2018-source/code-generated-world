@@ -8,10 +8,10 @@ Ilex cornuta。常绿小乔木，缩短的侧枝上保留带硬刺的革质叶�
 - [原作或数据记录](https://shflora.ibiodiversity.net/Pages/Ilex_cornuta.html)
 - 署名　原创树木几何、表面纹理及程序，MIT。
 - 处理　原创程序生成。
-- SHA-256　`2295eaadd97e293ecf359d624868163622a32f1a2cf32cb6d616b3c68d5840d0`
+- SHA-256　`d444ecb4135601c5144c6c1b8e7e50c6eacb92fc230bc79bbaf34ac271e65369`
 
 [分类制作记录](../guide/trees.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a4bb51a04466a673afaa584a95786a48607210d8/source-trees-3549afee2fb33c937ec3.zip)
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-d7a24b795b4b18b340b5.zip)
 
-推荐近景复核　果枝近摄能分别读出枸骨叶缘角刺、果柄和贴枝红果，密叶间仍可追到小枝。适合看果枝组合；整株按物种重建。
+推荐近景复核　枸骨低叉下能看见干皮的局部粗纹和张开的根肩。

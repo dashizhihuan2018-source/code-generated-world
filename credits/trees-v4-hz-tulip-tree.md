@@ -8,10 +8,10 @@ Liriodendron chinense。展叶期孤植树，叶面取自杭州鲜叶观察。
 - [原作或数据记录](https://www.inaturalist.org/observations/412208528)
 - 署名　Étienne Lacroix-Carignan，iNaturalist 412208528，照片 758432039，CC0 1.0。提取叶片纹理并重新构造叶面与叶背。
 - 处理　原创程序生成。
-- SHA-256　`da18e0171c10587238a7ad9aa5f1e678a2f978f5e4a0db38061e6f109900f9bb`
+- SHA-256　`500a1c963642f1afd5a8775e45c9dd43f5087cec5b2b77f1f7902c5b306c1124`
 
 [分类制作记录](../guide/trees.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/6826d5173955ccdfd5c46177eb4e2e988a8fea8c/source-trees-3b8f484239f7745f111a.zip)
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-d7a24b795b4b18b340b5.zip)
 
-推荐近景复核　斜面上能读出鹅掌楸叶端的凹缺、分裂的侧缘和长叶柄，叶背与相邻正面有明暗差。适合成簇嫩枝，来源为物种在杭观测。
+推荐近景复核　鹅掌楸根肩和细枝的粗细过渡可见，干上灰斑边缘有变化。

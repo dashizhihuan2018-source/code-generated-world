@@ -6,9 +6,14 @@
 - 作者或数据提供方　Rob Tuytel、Rico Cilliers
 - 使用许可　[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/pine_tree_01)
-- 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
-- SHA-256　`361319176efed60d76f4f3a17b76a54c9ebe2b8954c9c984684acbee66109c18`
-- [原始文件](https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/pine_tree_01/pine_tree_01_2k.gltf)
+- 署名　Rob Tuytel、Rico Cilliers · https://polyhaven.com/a/pine_tree_01 · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+- 处理　沿不同高度估计主干中心，按绕轴角度和物理高度重排 UV，拆开跨切线三角形并重算法线与切线。使用该原作自带的无缝树皮色图、法线和粗糙度图。
+- SHA-256　`a2043cb3fc3cb65b2f45ed771960840b728c6e7979f4f66226e866a81a9cbbe6`
+- [上游下载](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/756c8b602a14f43d862e1733135d3021ba9f7f71/trees-hq-pine-tree-01-a.glb)
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/pine_tree_01/pine_tree_01_2k.blend)
 
 [分类制作记录](../guide/trees.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-0bd304724f9a9846a0b9.zip)
+
+推荐近景复核　长干松主干的鳞片纹理连续，细梢仍适合按全株尺度观看。

@@ -6,13 +6,13 @@ Olea europaea。粗短扭曲老干，枝端细长灰绿叶，设计放置高度 
 - 作者或数据提供方　massive-graphisme
 - 使用许可　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [原作或数据记录](https://sketchfab.com/3d-models/old-olive-tree-6328df8a0f214143a880a72b86db2ab4)
-- 署名　Old olive tree — massive-graphisme，CC BY 4.0。
-- 处理　保留上游几何和内嵌贴图；设置米制尺寸与根部原点，适配兼容材质及透明遮罩。
-- SHA-256　`b442d1bee0b4e400e15fe03a94c571c0d6246a25ea849fbc5b31c035bdc07fe2`
-- [原始文件](https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-136/6328df8a0f214143a880a72b86db2ab4.glb)
+- 署名　massive-graphisme · https://sketchfab.com/3d-models/old-olive-tree-6328df8a0f214143a880a72b86db2ab4 · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/；补充树皮材质来自 ambientCG Bark 016（CC0 1.0），https://ambientcg.com/a/Bark016 。该扫描未标明树种。
+- 处理　将十四段粗干封口后在 14 毫米体素上融合，平滑分叉并重新展开 UV。用 ambientCG Bark 016 颜色与高度图烘焙 2K 色图和切线空间法线。保留原细枝与树冠。
+- SHA-256　`7b70ac8ad5eacb1338928f78f65de80fc8dba5a1fc70fb0b2be30b42ff4e4dfe`
+- [上游下载](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/370d74d7f08097b4b6443fe0e473da2fed6bd332/trees-v4-col-european-olive-b442d1bee0b4e400.glb)
 
 [分类制作记录](../guide/trees.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/370d74d7f08097b4b6443fe0e473da2fed6bd332/source-trees-7cb1ecdd874027635433.zip)
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-322a048a95313c634ad0.zip)
 
-推荐近景复核　油橄榄粗老分叉、细枝和细长叶上下错位，叶片浅背深面有区分，枝间缝隙保留，可作树干及周围叶簇近景。
+推荐近景复核　油橄榄叉口和根干的表面衔接平顺，沟纹保留。

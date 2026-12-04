@@ -2,11 +2,16 @@
 
 约 6.9 米高的三裂叶枫香，表现深秋，橙红叶间挂褐果的树相。
 
-长主干上侧枝渐次展开，互生三裂叶带锯齿，柄端挂带刺聚合果。
+- 素材 ID `trees-proc-hz-sweetgum`
+- 作者或数据提供方　代码生成世界 contributors
+- 使用许可　[MIT](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees)
+- 署名　代码生成世界 contributors · MIT
+- 处理　原创程序生成。
+- SHA-256　`eadaa30079de9891ae185bc3f3edb29fd63d200de2042112eaf475434287ef20`
 
-- 原创代码与模型由代码生成世界 contributors 提供，采用 [MIT](../LICENSE)。
-- [源码与依赖说明](../generators/hangzhou/trees/README.md) · [本版生成器 ZIP](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/source-trees-268c9c2438dc.zip) · [下载模型](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/d4f455abbd95c21bb302d9fd0a3591dbce8826f6/trees-proc-hz-sweetgum.glb)
-- 最终文件 SHA-256 为 `4f49835c1a217a9ca7761a9d891057a506430476e3b03c5e1169b061d668a703`。
-- 近景复核意见　秋冠疏密和叶面朝向有变化，近看星状裂叶与褐果序可分。沿有果短枝取景时可同时见到叶尖和后层枝梢。
+[分类制作记录](../guide/trees.md)
 
-在含本库 `world.py` 的目录执行 `python3 world.py --rebuild trees-proc-hz-sweetgum`。生成器按固定参数写入模型，并保存来源与校验记录。
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-d7a24b795b4b18b340b5.zip)
+
+推荐近景复核　枫香粗干有断续裂皮，根脚的宽度有变化。

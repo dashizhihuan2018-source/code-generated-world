@@ -6,9 +6,14 @@
 - 作者或数据提供方　Rob Tuytel、Rico Cilliers
 - 使用许可　[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - [原作或数据记录](https://polyhaven.com/a/pine_tree_01)
-- 处理　从作者公开模型整理为当前交付文件，保留原作者署名。分类制作记录说明了网格、贴图和坐标的适配。
-- SHA-256　`4008f9edf7ac41e3ffe550ecfad42283e3b1d8d6112828cf5e6d8e7c1e906e65`
-- [原始文件](https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/pine_tree_01/pine_tree_01_2k.gltf)
+- 署名　Rob Tuytel、Rico Cilliers · https://polyhaven.com/a/pine_tree_01 · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+- 处理　沿不同高度估计主干中心，按绕轴角度和物理高度重排 UV，拆开跨切线三角形并重算法线与切线。使用该原作自带的无缝树皮色图、法线和粗糙度图。
+- SHA-256　`1d2d73d71953e7b5b0df64281640b3191027386893d9076ccc12b4648e787888`
+- [上游下载](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/756c8b602a14f43d862e1733135d3021ba9f7f71/trees-hq-pine-tree-01-b.glb)
 - [可编辑源件](https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/pine_tree_01/pine_tree_01_2k.blend)
 
 [分类制作记录](../guide/trees.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-91e7d28b0e58af31e235.zip)
+
+推荐近景复核　展枝松转到侧面没有出现原先的横向拉纹，枝下仍能读出老皮。

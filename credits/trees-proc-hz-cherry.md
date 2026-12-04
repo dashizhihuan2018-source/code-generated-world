@@ -8,10 +8,10 @@
 - [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees)
 - 署名　代码生成世界 contributors · MIT
 - 处理　原创程序生成。
-- SHA-256　`cbbe0e9f282ff76949964eef0ed565174ee97f0460d6d546f35cb5516b2f97c0`
+- SHA-256　`38eac4617329ce55c6e74e817b10c4354e5499bf1f2feaf008234a941dfac01a`
 
 [分类制作记录](../guide/trees.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/648cfd2ed41af959427862388f2e4b7adc4e48a5/source-trees-f3e318c8f65ed51ac976.zip)
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-d7a24b795b4b18b340b5.zip)
 
-推荐近景复核　山樱的短枝上能看出花梗向不同方向挑开；正面花心和侧面单层瓣可在同簇区分。推荐花簇带枝近景，单花再放大时花冠外轮廓偏直，部分瓣片连成浅碟。
+推荐近景复核　山樱根肩收圆，低枝上留有横皮孔，叉侧的过渡可辨。

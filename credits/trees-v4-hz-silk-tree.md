@@ -6,11 +6,12 @@ Albizia julibrissin。多根横展骨枝撑起宽冠，枝顶着头状花序，�
 - 作者或数据提供方　代码生成世界 contributors
 - 使用许可　[MIT](https://opensource.org/license/mit)
 - [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees)
+- 署名　代码生成世界 contributors · MIT
 - 处理　原创程序生成。
-- SHA-256　`8c3faf13828a85c8ffb24e03a135cd2feaa72fa58ffce5b3c07e3087bee5a076`
+- SHA-256　`1c21c79b10f768903cfddcb748d6925c4eadf1d19de1154c73c349744055bf60`
 
 [分类制作记录](../guide/trees.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/4f1b75657739b0caa1fb42fa1d09873e2809bce9/source-trees-d6409a82677ba4ee50c1.zip)
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-d7a24b795b4b18b340b5.zip)
 
-推荐近景复核　可从花梗追到展开的粉色丝束，近处复叶的小叶成对，独立视角的树冠分层合理，适合花枝近拍。
+推荐近景复核　合欢灰皮下可见根肩和枝领，叉口两侧厚薄有别。

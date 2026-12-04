@@ -1,7 +1,17 @@
 # 全屋智能家居 · 老香樟
 
-作者为全屋智能家居项目。建模方式为原创程序建模。从全屋智能家居正式 App 的近景原型独立导出，米制，根部为原点。保留原型网格、顶点色和材质。
+从全屋智能家居正式 App 的近景原型独立导出，米制，根部为原点。保留原型网格、顶点色和材质。
 
-本条目经项目方授权公开提供下载。公开下载以外的再许可由原作者决定。
+- 素材 ID `trees-app-camphor`
+- 作者或数据提供方　全屋智能家居项目
+- 使用许可　[作者授权公开下载](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-camphor.md)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-app-camphor.md)
+- 署名　全屋智能家居项目 · 作者授权公开下载
+- 处理　原创程序生成。
+- SHA-256　`981b3dff1125b18abf18ab496e648525df6b2dbeb62a7ba1315a001cb9d3fcb8`
 
-偏心老干接横展主枝，宽冠由多层绿色叶簇构成。
+[分类制作记录](../guide/trees.md)
+
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-d7a24b795b4b18b340b5.zip)
+
+推荐近景复核　家居老香樟回弯处仍有重量感，粗皮鳞片随枝向变化。
