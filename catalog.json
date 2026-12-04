@@ -343,8 +343,8 @@
     "id": "trees-proc-hz-camphor",
     "name": "香樟",
     "category": "trees",
-    "description": "杭州道路成树型香樟。约 8.8 米高，抽梢处叶簇较密，可近看离基三出脉和果梗。",
-    "structure": "十个高低错开的冠区由渐细的侧枝支撑，根颈及骨干枝交汇面连续。常绿叶分布在长短不等的末梢上。",
+    "description": "杭州成年香樟，树高约15.7米，横向冠幅约18米。向外伸展的侧枝托起浓密的常绿树冠，下部主叉清晰可见。",
+    "structure": "延伸侧向骨干枝，并沿真实枝轴在冠顶和内侧补生叶梢。近景保留互生叶、叶柄和果实，街景采用从叶梢几何烘焙的双面遮罩。",
     "origin": "generated",
     "author": "代码生成世界 contributors",
     "license": "MIT",
@@ -354,42 +354,44 @@
     "season": "常绿树的秋季果期",
     "localSource": "https://stxb.ijournals.cn/stxb/article/html/stxb202501240192",
     "localNote": "研究者实查杭州主城区道路，列樟为常见行道树。",
-    "use": "同编号近景返修，待原评审",
+    "use": "成年行道树、城市绿地，成排行植可用街景档",
     "attribution": "代码生成世界 contributors · MIT",
     "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees",
-    "hash": "cbb78822c2cef46a9769959bf956e558acb15f0fb35ec441b53ff2f866421d0e",
+    "hash": "2c51cad2faa931c7ea837d4843c44c0b6776d535e8be8037e452d931d853b612",
     "format": "GLB",
-    "bytes": 70964036,
+    "bytes": 72503764,
     "review": "推荐近景",
-    "viewNote": "香樟根肩完整，叉下没有上一轮的穿孔，粗干浅裂可辨。",
-    "preview": "media/trees-proc-hz-camphor-cbb78822c2cef46a-full-c5dda03e.webp",
-    "detail": "media/trees-proc-hz-camphor-cbb78822c2cef46a-detail-91ca979f.webp",
-    "triangles": 1529584,
-    "extensions": [],
+    "viewNote": "成年香樟的冠顶和内侧均有叶簇，侧枝托出横向树冠，低位主叉仍清晰。近景宽约18米、高约15.7米。",
+    "preview": "media/trees-proc-hz-camphor-2c51cad2faa931c7-full-d47946aa.webp",
+    "detail": "media/trees-proc-hz-camphor-2c51cad2faa931c7-detail-a50e08b2.webp",
+    "triangles": 1551952,
+    "extensions": [
+      "EXT_mesh_gpu_instancing"
+    ],
     "imageCount": 6,
     "streetLOD": {
       "levels": [
         {
           "lod": 0,
-          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/trees-proc-hz-camphor-cbb78822c2cef46a.glb",
-          "hash": "cbb78822c2cef46a9769959bf956e558acb15f0fb35ec441b53ff2f866421d0e",
-          "bytes": 70964036,
-          "drawnTriangles": 1529584
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/trees-proc-hz-camphor-2c51cad2faa931c7.glb",
+          "hash": "2c51cad2faa931c7ea837d4843c44c0b6776d535e8be8037e452d931d853b612",
+          "bytes": 72503764,
+          "drawnTriangles": 17430436
         },
         {
           "lod": 1,
-          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/trees-proc-hz-camphor-lod1-4d984d2fecde28e9.glb",
-          "hash": "4d984d2fecde28e90c401bd9d67530e437f1bddfdfaf764f93524594007af3bb",
-          "bytes": 6579824,
-          "drawnTriangles": 143108
+          "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/trees-proc-hz-camphor-lod1-60527f11db5ee70c.glb",
+          "hash": "60527f11db5ee70c60cd98128bc7f2b508a10014b7091b303ba6ed5b00472ad7",
+          "bytes": 6901512,
+          "drawnTriangles": 165856
         }
       ]
     },
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/trees-proc-hz-camphor-cbb78822c2cef46a.glb",
-    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-d7a24b795b4b18b340b5.zip",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/trees-proc-hz-camphor-2c51cad2faa931c7.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/source-trees-e63fd6a034c5c2fbc8bf.zip",
     "generator": {
-      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-d7a24b795b4b18b340b5.zip",
-      "sha256": "d7a24b795b4b18b340b56b473159b9c8c8bb28a673b3656b54939bed14e93e36",
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/source-trees-e63fd6a034c5c2fbc8bf.zip",
+      "sha256": "e63fd6a034c5c2fbc8bf6cc9b1aa66bbf73476d0323482c9d78c67a685c22703",
       "entry": "build_one.py",
       "id": "trees-proc-hz-camphor"
     },

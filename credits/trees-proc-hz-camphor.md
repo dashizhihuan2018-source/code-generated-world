@@ -1,6 +1,6 @@
 # 香樟
 
-杭州道路成树型香樟。约 8.8 米高，抽梢处叶簇较密，可近看离基三出脉和果梗。
+杭州成年香樟，树高约15.7米，横向冠幅约18米。向外伸展的侧枝托起浓密的常绿树冠，下部主叉清晰可见。
 
 - 素材 ID `trees-proc-hz-camphor`
 - 作者或数据提供方　代码生成世界 contributors
@@ -8,10 +8,10 @@
 - [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/trees)
 - 署名　代码生成世界 contributors · MIT
 - 处理　原创程序生成。
-- SHA-256　`cbb78822c2cef46a9769959bf956e558acb15f0fb35ec441b53ff2f866421d0e`
+- SHA-256　`2c51cad2faa931c7ea837d4843c44c0b6776d535e8be8037e452d931d853b612`
 
 [分类制作记录](../guide/trees.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/b6047f658fbbfe2673a92991a0368fcc173c2e76/source-trees-d7a24b795b4b18b340b5.zip)
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/8783cb4599a05390cac3377f0447e39a19fd587e/source-trees-e63fd6a034c5c2fbc8bf.zip)
 
-推荐近景复核　香樟根肩完整，叉下没有上一轮的穿孔，粗干浅裂可辨。
+推荐近景复核　成年香樟的冠顶和内侧均有叶簇，侧枝托出横向树冠，低位主叉仍清晰。近景宽约18米、高约15.7米。

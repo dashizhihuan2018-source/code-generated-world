@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "68633205bcc642b04bbe19b9ad7cea985202b12a436ff901972f379e2f68bc9a",
+  "catalog_sha256": "4d8daa9744804f0cea3629bf4d98981d00b3315545d69f20fabc05ef5ace8e3c",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "6898b8766d5cfc17c060dda8e660ef417e0d6c89109341f0641522d56d140618",
@@ -487,18 +487,20 @@
       "maxTextureEdge": 1024
     },
     "trees-proc-hz-camphor": {
-      "sha256": "cbb78822c2cef46a9769959bf956e558acb15f0fb35ec441b53ff2f866421d0e",
-      "bytes": 70964036,
+      "sha256": "2c51cad2faa931c7ea837d4843c44c0b6776d535e8be8037e452d931d853b612",
+      "bytes": 72503764,
       "format": "GLB",
-      "sceneTriangles": 1529584,
-      "sceneMeshInstances": 1,
-      "trianglesAllMeshes": 1529584,
-      "meshes": 1,
-      "primitives": 20,
+      "sceneTriangles": 17430436,
+      "sceneMeshInstances": 5688,
+      "trianglesAllMeshes": 1551952,
+      "meshes": 9,
+      "primitives": 36,
       "materials": 4,
       "animations": 0,
       "skins": 0,
-      "extensions": [],
+      "extensions": [
+        "EXT_mesh_gpu_instancing"
+      ],
       "embeddedImages": 6,
       "imageDimensions": [
         [
