@@ -1,17 +1,17 @@
 # 白堤碧桃
 
-西湖白堤盛花期碧桃。树冠低展，短果枝沿节成段簇花，外缘伸长枝间留有空隙。
+西湖白堤盛花期碧桃。低位主枝平伸再抬升，重瓣花沿短枝成段开放。
 
 - 素材 ID `trees-proc-hz-peach`
 - 作者或数据提供方　代码生成世界 contributors
 - 使用许可　[MIT](https://opensource.org/license/mit)
-- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/a5eebc74171e52bacae94b12768f14c18a4752bf/source-trees-d2f77f5ea8dd9343a26e.zip)
+- [原作或数据记录](https://github.com/dashizhihuan2018-source/code-generated-world/blob/695f0a3ec13ba849645a8c33d897067fc8d72c13/source-trees-9e954b59200a49edb01e.zip)
 - 署名　代码生成世界 contributors · MIT
 - 处理　原创程序生成。
-- SHA-256　`3f2a91d73fbc86c301d65d747bca293a661d10c1b7fdf699333583655f833d93`
+- SHA-256　`c79f947c7fb4bbfa5ea78c444161f411d108bd2ff898399e13cd62c2b2189021`
 
 [分类制作记录](../guide/trees.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/a5eebc74171e52bacae94b12768f14c18a4752bf/source-trees-d2f77f5ea8dd9343a26e.zip)
+[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/695f0a3ec13ba849645a8c33d897067fc8d72c13/source-trees-9e954b59200a49edb01e.zip)
 
-推荐近景复核　推荐首页整树及连枝花簇近景。无花侧光正背面均见中央尖凸消失，承重枝下缘平顺；根颈向几侧起伏入土，正面左侧楔形收回。枝叉转弯处的方形色块消失。贴近树皮时纹理仍偏软，单瓣极近时折面可见。
+推荐近景复核　适合首页整树和常规枝干近景。白堤实拍可辨的低主枝横伸、微沉后上抬已体现在正反轮廓；枝领后渐细。受光老皮有断续裂线与起翘边，粗皮和较平磨耗区交替，嫩枝较细滑。贴近到只剩一小块树皮时，裂纹尺度和颜色变化仍较少。

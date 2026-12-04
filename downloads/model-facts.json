@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "b5ea94dd2b116330f1222d672265fb745d89bcd1e8619367d30275cc18d1a602",
+  "catalog_sha256": "f852e4583eabfe0e2531c2ea24ddec0eaf1a022d9ca4fbcbf00b0ff0cdd63bb1",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "b6fe4dbf243106ca6cd75cb6c3e74394714a95a8dd521543a4c5a45d87c9796f",
@@ -1017,12 +1017,12 @@
       "maxTextureEdge": 1024
     },
     "trees-proc-hz-peach": {
-      "sha256": "3f2a91d73fbc86c301d65d747bca293a661d10c1b7fdf699333583655f833d93",
-      "bytes": 21824820,
+      "sha256": "c79f947c7fb4bbfa5ea78c444161f411d108bd2ff898399e13cd62c2b2189021",
+      "bytes": 36270752,
       "format": "GLB",
-      "sceneTriangles": 2347702,
-      "sceneMeshInstances": 4139,
-      "trianglesAllMeshes": 626930,
+      "sceneTriangles": 2412010,
+      "sceneMeshInstances": 3789,
+      "trianglesAllMeshes": 853846,
       "meshes": 19,
       "primitives": 94,
       "materials": 9,
@@ -1031,7 +1031,7 @@
       "extensions": [
         "EXT_mesh_gpu_instancing"
       ],
-      "embeddedImages": 6,
+      "embeddedImages": 8,
       "imageDimensions": [
         [
           384,
@@ -1040,6 +1040,14 @@
         [
           384,
           384
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
         ],
         [
           256,
@@ -1058,7 +1066,7 @@
           384
         ]
       ],
-      "maxTextureEdge": 512
+      "maxTextureEdge": 1024
     },
     "vehicles-proc-hz-electric-runabout": {
       "sha256": "2cacb7e0c61c6fca0baf23bc94353684b8fa61a6595a6cdd9d4526b395e0f3b0",
