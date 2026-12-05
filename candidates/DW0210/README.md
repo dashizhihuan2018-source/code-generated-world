@@ -1,0 +1,19 @@
+# 贵宾犬
+
+DW0210 为候选收件号。当前评级为 **应返修**。顶毛、垂耳和修剪轮廓能读品种，但腿部毛球与细肢之间是突兀的几何分界，面部及球面看不出卷毛簇。先重做连续腿形与卷毛再评。
+
+- 原作者 Mint · [原作](https://mint.gg/free-3d-models/poodle-dog) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- 改编与预览由动物组制作。动物组将原作整理为米制 GLB，调整原点，打包可重复重建的网格与纹理。
+- 配方中的建模输入沿用原作许可，脚本见压缩包中的许可文件。
+
+![全身实渲](whole.webp)
+
+![头部实渲](head.webp)
+
+![足部实渲](feet.webp)
+
+解压 source.zip 后执行这一条命令。
+
+```sh
+python3 build_one.py animals-v4-domestic-poodle-dog DW0210.glb
+```

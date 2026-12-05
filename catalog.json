@@ -1,0 +1,656 @@
+{
+  "type": "review-candidates",
+  "date": "2026-12-05",
+  "assets": [
+    {
+      "intake": "DW0206",
+      "name": "金毛寻回犬",
+      "id": "animals-v4-domestic-golden-retriever-dog",
+      "status": "适合中远景",
+      "reason": "站姿、垂耳和尾部披毛可用于庭院中景。前爪上方有清晰的硬折线，趾部像截平的鞋头；吻部与耳缘短纹缺毛层。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/golden-retriever-dog",
+      "upstreamSHA256": "5cfdfb262df9bb0e9856cc02d23a21fe116bcc212eced3f2d644f6dd25d0da79",
+      "files": {
+        "model": {
+          "path": "candidates/DW0206/DW0206.glb",
+          "sha256": "cad6059096b2bde7c87729f406aa9579111fe91fa6ea04eb171e519642c75746",
+          "gitBlob": "3323a179695812bace08ded9bc7186fb9737916c",
+          "bytes": 2066648
+        },
+        "source": {
+          "path": "candidates/DW0206/source.zip",
+          "sha256": "64b1dca4cc820e2c9383b7914b762d41440313e67bf50342940cac13202818cc",
+          "gitBlob": "031ab4250c648b9ed2be8b717bd281a918fb918c",
+          "bytes": 1779252
+        },
+        "whole": {
+          "path": "candidates/DW0206/whole.webp",
+          "sha256": "414455a0a1275d9f57378307bcd5a462cbb5ccda01a44036a48d978b9c866c7d",
+          "gitBlob": "1c0139be97e504da41fd9c56c71ba451ce737cf8",
+          "bytes": 37188
+        },
+        "head": {
+          "path": "candidates/DW0206/head.webp",
+          "sha256": "aa1719b5d834ac2f40528c113bd8ed665b8397941944eaee8b17a3185d70ae1d",
+          "gitBlob": "a355745bf58747741a18857e25eff040adafee2e",
+          "bytes": 47194
+        },
+        "feet": {
+          "path": "candidates/DW0206/feet.webp",
+          "sha256": "425f04d58783afec4746478691f710c1ec61cfe50c15895a652ce30c0305ac9f",
+          "gitBlob": "0d30eeda3e9d8406c257fa412b0dac48111df27d",
+          "bytes": 38140
+        },
+        "credit": {
+          "path": "candidates/DW0206/README.md",
+          "sha256": "f5a08e518feccddca46e5d73e7529b1e9124b24c348fb7065cc6e88b25754965",
+          "gitBlob": "45630f94de89a95c89e01fec55afe8531f04ac61",
+          "bytes": 823
+        }
+      }
+    },
+    {
+      "intake": "DW0207",
+      "name": "拉布拉多寻回犬",
+      "id": "animals-v4-domestic-labrador-retriever-dog",
+      "status": "适合中远景",
+      "reason": "坐姿、宽口和垂耳清楚。黑色毛面近看近乎均匀，眼窝失去眼睑边界，脚趾只有粗沟；适合靠轮廓读形的中景。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/labrador-retriever-dog",
+      "upstreamSHA256": "667c9959e40bac089bdb3c1f38a5ff01aaf2b9896a0e9f26c9813031e98be3d1",
+      "files": {
+        "model": {
+          "path": "candidates/DW0207/DW0207.glb",
+          "sha256": "e3df0279400308b57a87dbc7a06b5fd84b2bdf5c1c32dbd69dd759952349ebc6",
+          "gitBlob": "c8f00a85ac714f6991adcc3a5c96d6e8fe127f38",
+          "bytes": 1080908
+        },
+        "source": {
+          "path": "candidates/DW0207/source.zip",
+          "sha256": "8427a91bf080ab3ff292658e803403ad4feb1ba5e4710afa3f07134afa5b31f1",
+          "gitBlob": "9c0a7aac11dbe602b9c18fd6b2faa0c6103b5eb3",
+          "bytes": 746659
+        },
+        "whole": {
+          "path": "candidates/DW0207/whole.webp",
+          "sha256": "33c64bc4d8e4f11f0d77d2a62ff6f8eb5775a36c72b93ac2a281f1759589a17f",
+          "gitBlob": "c4174f0b8707767c7275c348dcc4c47c0e106d9e",
+          "bytes": 22344
+        },
+        "head": {
+          "path": "candidates/DW0207/head.webp",
+          "sha256": "29618a37e62a071ef175b3a547c27fcf07c02bde72adf5d66a5a110413c3d0b1",
+          "gitBlob": "fdccc358829f47a455618e09599c176ff130e00d",
+          "bytes": 23302
+        },
+        "feet": {
+          "path": "candidates/DW0207/feet.webp",
+          "sha256": "e7438589b6d6f9323b0d40d618606c917dbf41899b51f64e347c936c217b7f3d",
+          "gitBlob": "2d86eb9c6bcba057bfa59d36e1417808882ed668",
+          "bytes": 21966
+        },
+        "credit": {
+          "path": "candidates/DW0207/README.md",
+          "sha256": "2b530edb82d5d505d69d2ca592a991b577f80ef6a141f8433b1331777a7d9fab",
+          "gitBlob": "0ff5d134c6a898596c75182818f41d81447d9b74",
+          "bytes": 830
+        }
+      }
+    },
+    {
+      "intake": "DW0208",
+      "name": "柯基犬",
+      "id": "animals-v4-domestic-corgi-dog",
+      "status": "应返修",
+      "reason": "短腿和长躯能认作柯基；近图双眼是闭合的弯线，嘴角固定上翘，前脚像白袜圆柱，毛面织纹重复。保留卡通参考，需换写实母本。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/corgi-dog",
+      "upstreamSHA256": "231fa269a0f3f1e383e194a811cc7cf67da3f7737c79b654555c29ceed1226dc",
+      "files": {
+        "model": {
+          "path": "candidates/DW0208/DW0208.glb",
+          "sha256": "7e8f824cadd07b21f5eaa5b9465b840b3769c669d7bc8ec79c8c2c4223b363ce",
+          "gitBlob": "846736844394184875af29611644a8b65c8d5866",
+          "bytes": 1961280
+        },
+        "source": {
+          "path": "candidates/DW0208/source.zip",
+          "sha256": "92a059605f4260b0c3c4bc550a166f352454188f34f87685f5d433ef7813c981",
+          "gitBlob": "2a1b04c29b879effde85d83e11f2a58702c61118",
+          "bytes": 1671826
+        },
+        "whole": {
+          "path": "candidates/DW0208/whole.webp",
+          "sha256": "9ebc35d020a90ec20e3673dd2ccf80cd49eb4c7bfe164106a6ddd44efc5d4efa",
+          "gitBlob": "a1f39cb910246b745c87f190436c7d5df0ea0421",
+          "bytes": 33134
+        },
+        "head": {
+          "path": "candidates/DW0208/head.webp",
+          "sha256": "2dd25af0beb2d87b84b909f8acd565d9fc2f9c9de2b19b28f3572d88e8169451",
+          "gitBlob": "70ee6448f7f4a1d792542193bc676f74d5323394",
+          "bytes": 42928
+        },
+        "feet": {
+          "path": "candidates/DW0208/feet.webp",
+          "sha256": "60c3c3bba2adab0fa7b448bc83721bd625c31e9a9c0c9e5c84cf4085c86c1f4a",
+          "gitBlob": "a505e4d53c6290cc1cc2a9254dfe6a2e2e403234",
+          "bytes": 26952
+        },
+        "credit": {
+          "path": "candidates/DW0208/README.md",
+          "sha256": "92ad3f82a66b60f98ff73ef877f709635979852977acdcff80b4c6ef72211fd8",
+          "gitBlob": "a0eac30fd25a79cc5a32f781e978c5fae68d74fd",
+          "bytes": 813
+        }
+      }
+    },
+    {
+      "intake": "DW0209",
+      "name": "柴犬",
+      "id": "animals-v4-domestic-shiba-inu-dog",
+      "status": "适合中远景",
+      "reason": "卷尾、立耳和白腹面色区能读出柴犬。贴近可见毛面短纹均匀重复，嘴线和前足趾缝偏浅、爪尖像涂黑。限庭院中景。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/shiba-inu-dog",
+      "upstreamSHA256": "c3a8cc4c17b4f0e67ce59983cef86beec1b40f3da353dd23824630c4bfba4b61",
+      "files": {
+        "model": {
+          "path": "candidates/DW0209/DW0209.glb",
+          "sha256": "6ce544f9088a545be689a164fc6f00ad11b6c9f24625ba61cba877966620a355",
+          "gitBlob": "15106b84f6c24309ac56a2d91c149cbdb90cb083",
+          "bytes": 1964404
+        },
+        "source": {
+          "path": "candidates/DW0209/source.zip",
+          "sha256": "b827d014997098b7bc903f87cf98e6224bd17e4100a4f4adf372e848ebcd6eb5",
+          "gitBlob": "28960b18ea5a1a8925277e0591148c9086d1d026",
+          "bytes": 1686581
+        },
+        "whole": {
+          "path": "candidates/DW0209/whole.webp",
+          "sha256": "1c2dce22a04076daa68c7c3479d554f98ec0eba42eabb26df4eba5334b9f6ae9",
+          "gitBlob": "4560a1f1ab6644be9cde8f59c658671474c09608",
+          "bytes": 32368
+        },
+        "head": {
+          "path": "candidates/DW0209/head.webp",
+          "sha256": "56b13ae5612c18c803261206fb8b6fcaffbe37ba3b3e03af5852452636c4403e",
+          "gitBlob": "4dfaa933d9fcb555a91623162f53f482c42259e6",
+          "bytes": 42278
+        },
+        "feet": {
+          "path": "candidates/DW0209/feet.webp",
+          "sha256": "d92e42395e263e9969de0a91162748fbb3e3bf709e4af597f39cafb132f3ce8b",
+          "gitBlob": "b196f13efb9f876f711cb21e1b40ab098b6e4896",
+          "bytes": 23822
+        },
+        "credit": {
+          "path": "candidates/DW0209/README.md",
+          "sha256": "fb57f575b2f13533e74c3acc883fae81116ac8281da5b681ee22370a05a58061",
+          "gitBlob": "b06d4219ff359d37fa908a8248067201abe2c3f2",
+          "bytes": 806
+        }
+      }
+    },
+    {
+      "intake": "DW0210",
+      "name": "贵宾犬",
+      "id": "animals-v4-domestic-poodle-dog",
+      "status": "应返修",
+      "reason": "顶毛、垂耳和修剪轮廓能读品种，但腿部毛球与细肢之间是突兀的几何分界，面部及球面看不出卷毛簇。先重做连续腿形与卷毛再评。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/poodle-dog",
+      "upstreamSHA256": "e8432eb422ba74c5a56110433bac1265949ebe53a64dce90ced1354033330627",
+      "files": {
+        "model": {
+          "path": "candidates/DW0210/DW0210.glb",
+          "sha256": "adb2410a8f072d1f887115d5ceb1e814337e7578b3f9ad81f312fa2d05c7f149",
+          "gitBlob": "22ebdb66912883cde15034e818dd302f826073e9",
+          "bytes": 1513524
+        },
+        "source": {
+          "path": "candidates/DW0210/source.zip",
+          "sha256": "407846882ae88b6d8f157d59886783edb45a62cb103d2b6912e29076c9eb5500",
+          "gitBlob": "64c8070fc352792dff817ae2b3336b0552980940",
+          "bytes": 1220137
+        },
+        "whole": {
+          "path": "candidates/DW0210/whole.webp",
+          "sha256": "df67380bdad7aee550a87ca63c93dcf290a9c68c7603544e2708db1172fe9826",
+          "gitBlob": "f214a18484d2761a7fd48aa73acd234b1d5b4df5",
+          "bytes": 14852
+        },
+        "head": {
+          "path": "candidates/DW0210/head.webp",
+          "sha256": "5e37013c745e5cc7abd3c8f1f85b5353c902d2c3bde919cb12a008d4b771df04",
+          "gitBlob": "9d2b9f95745dc7a8aed214544b0db906095d122a",
+          "bytes": 15012
+        },
+        "feet": {
+          "path": "candidates/DW0210/feet.webp",
+          "sha256": "0257f39ea938165442920c786ba9be04554d85da07cfce804b7100691adfc5b6",
+          "gitBlob": "2cf743554b58e08ea2f8a1ee1e16563ac690ade8",
+          "bytes": 13410
+        },
+        "credit": {
+          "path": "candidates/DW0210/README.md",
+          "sha256": "7ccb098a69ee3b97b6ab51f8c5d898c7cf4d1b5593055aaf893b2fc5aa2c6bdd",
+          "gitBlob": "45dd1dc5ddfe80877d9a1e298639c99e277444dd",
+          "bytes": 818
+        }
+      }
+    },
+    {
+      "intake": "DW0211",
+      "name": "缅因猫",
+      "id": "animals-v4-domestic-maine-coon-cat",
+      "status": "适合中远景",
+      "reason": "耳尖、较宽的口吻、领毛和粗壮前肢支持整猫中景。贴近时胸毛成排硬角，面颊及趾面的细纹像布纹，爪缝主要靠涂色。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/maine-coon-cat",
+      "upstreamSHA256": "d40f76e4aa40933adaf8c681e57e337c29b1b17595aed8cc4bc22472759b3f83",
+      "files": {
+        "model": {
+          "path": "candidates/DW0211/DW0211.glb",
+          "sha256": "6cf491ad17dc421a5d5e34efae3bb4b97c2d65eff39297667874e08fc6974369",
+          "gitBlob": "8e6b006813331c64623389432c30f58ab0e99b81",
+          "bytes": 2039596
+        },
+        "source": {
+          "path": "candidates/DW0211/source.zip",
+          "sha256": "2b6472250228c5b35f11156406171c1afdb0fe82c0f9d57be2c00c689089082b",
+          "gitBlob": "18344bda5dc6f81fc2049dc58c31f1e7bcb3e248",
+          "bytes": 1753832
+        },
+        "whole": {
+          "path": "candidates/DW0211/whole.webp",
+          "sha256": "4f92e4efe9835b0a77c1a46002d2bff3f97ab914ff92aab2ad6334777aeb66ab",
+          "gitBlob": "9f999c9cae31f46a81cdc8a3fdb2b19eee395c99",
+          "bytes": 49934
+        },
+        "head": {
+          "path": "candidates/DW0211/head.webp",
+          "sha256": "a2b642aec1f7400bfdeedfd3181a87f73e7306f004f8a4e0a85fa2b9f540c63e",
+          "gitBlob": "cc8651429c8196fc1b9c5f1187f2e1bf54267737",
+          "bytes": 83860
+        },
+        "feet": {
+          "path": "candidates/DW0211/feet.webp",
+          "sha256": "4c8079b30b51440c9b9bb8a5bb1fa35e78d98e38e3911501c4d0228d59deed14",
+          "gitBlob": "a54c071c9b2172d07a0cb0f01bcc47d740de3609",
+          "bytes": 69998
+        },
+        "credit": {
+          "path": "candidates/DW0211/README.md",
+          "sha256": "cc1d14056c5ac4d344c2710b72c371d881236c3d4f38afd2602838a20b199fcc",
+          "gitBlob": "322a04022ebdb1b850422011b259561f0a3e4d15",
+          "bytes": 814
+        }
+      }
+    },
+    {
+      "intake": "DW0212",
+      "name": "暹罗猫",
+      "id": "animals-v4-domestic-siamese-cat",
+      "status": "适合中远景",
+      "reason": "长尾、立耳和重点色面罩在全身图明确。脸部蓝眼可辨，但鼻口界线、胡须根和爪趾分节很弱，暗色前脚近看像连续套筒。适合整猫中景。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/siamese-cat",
+      "upstreamSHA256": "bf6fb27cc44d18dad31bf65f04b825a49688b3e1b1f8a859f8c05f4171500c3b",
+      "files": {
+        "model": {
+          "path": "candidates/DW0212/DW0212.glb",
+          "sha256": "9af0815e47f291188520e695c1f9e2e70ffa71b33d1ce841105826d831696844",
+          "gitBlob": "392f9857db8a36ada22835991324b02795b0f855",
+          "bytes": 1683564
+        },
+        "source": {
+          "path": "candidates/DW0212/source.zip",
+          "sha256": "235c3310ca6f627262378936228fe8b7ff4a0cc40dc466f7d1396f89be1644c2",
+          "gitBlob": "6c5469402f1a79d7581679eb7445a3a1563b1dfd",
+          "bytes": 1391414
+        },
+        "whole": {
+          "path": "candidates/DW0212/whole.webp",
+          "sha256": "fce864a8bf1cd73ffa93b629e80cf67bbbd2e83b56ecc10614b78f192f1dfd5c",
+          "gitBlob": "918260f43038264b52f7c2de231451cd97b0e19f",
+          "bytes": 24884
+        },
+        "head": {
+          "path": "candidates/DW0212/head.webp",
+          "sha256": "b7239789822e6857866c5316107431b87adb635607f26a42c692b8e0db0c54ee",
+          "gitBlob": "02a7e2518e41c2507d8ef32f1d10f9e8b4b45c9b",
+          "bytes": 29970
+        },
+        "feet": {
+          "path": "candidates/DW0212/feet.webp",
+          "sha256": "bcce674ddbb9fe482286eca227b980ecc9e5b358b5da20b425af28906b8b3418",
+          "gitBlob": "4bc0eea74fdedf9ef5145a04ec31dfeae9cebbc7",
+          "bytes": 27700
+        },
+        "credit": {
+          "path": "candidates/DW0212/README.md",
+          "sha256": "267b8d42e03390b99e8c4b233176ee8df55834f7cde8cb2246d71992779dd39e",
+          "gitBlob": "f44941895d22b1d4f03bc73c03b08c73530bb465",
+          "bytes": 832
+        }
+      }
+    },
+    {
+      "intake": "DW0213",
+      "name": "波斯猫",
+      "id": "animals-v4-domestic-fluffy-persian-cat",
+      "status": "应返修",
+      "reason": "坐姿全貌像圆白团。面部口鼻埋入体块，胸鬃没有可分辨毛束，前爪近图几乎看不见趾缝；建议选鼻眼可读、面胸长毛分层的波斯猫母本。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/fluffy-persian-cat",
+      "upstreamSHA256": "7905306839ea6b32b85eae2f9d409ed772af5cf963b0e2d5586449a80107a00e",
+      "files": {
+        "model": {
+          "path": "candidates/DW0213/DW0213.glb",
+          "sha256": "9d66332fdfb6a18fc4d338be2e3f129a70d8b60996a44feab355353fb5f1de5c",
+          "gitBlob": "7290f7bd6cdd97c94bf13115be3e42243c9d1ca3",
+          "bytes": 1735856
+        },
+        "source": {
+          "path": "candidates/DW0213/source.zip",
+          "sha256": "df8e03fe268a965f80f93f80023f6b5bf161d422caf29dbc06120f5e98652321",
+          "gitBlob": "da06ad462ce1f30382700ff8b5654267ace206e9",
+          "bytes": 1433074
+        },
+        "whole": {
+          "path": "candidates/DW0213/whole.webp",
+          "sha256": "eafc1285cca245239420be333a3d80bcf0823eec0ad39513f8c649622a4098c9",
+          "gitBlob": "04ca0d0f8ab3fbdadec862c7453b6225800f80fb",
+          "bytes": 18706
+        },
+        "head": {
+          "path": "candidates/DW0213/head.webp",
+          "sha256": "9da248c8e5fd05929b13affb791fb5477f14195e102824fa1a8c2c6d34651bff",
+          "gitBlob": "d19ea4522a29af81df4f6d51e2bf0f4695383646",
+          "bytes": 18338
+        },
+        "feet": {
+          "path": "candidates/DW0213/feet.webp",
+          "sha256": "6efbe78ef04d2066e0c0dc566004a193d54f59691d16d0aaf2e9cc9ebebe9dff",
+          "gitBlob": "6d41bcdd7a3ea4a1e17cc75c1e1e1bb96139ed65",
+          "bytes": 21514
+        },
+        "credit": {
+          "path": "candidates/DW0213/README.md",
+          "sha256": "b6a5913e5382486033d6ce49e40a41d16c515cc4d07d6d5387d87482870281af",
+          "gitBlob": "6c4e11acfdca680348970750d3e8ea5d1f736142",
+          "bytes": 840
+        }
+      }
+    },
+    {
+      "intake": "DW0214",
+      "name": "英国短毛猫",
+      "id": "animals-v4-domestic-british-shorthair",
+      "status": "应返修",
+      "reason": "同机位独立实渲：缩眼后橙色眼球仍像嵌在黑色环中，缺上、下眼睑包覆，侧脸的鼻面和胡须根过硬；四肢趾面拉丝，需重建眼眶及短毛。",
+      "author": "vinish.dev",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceURL": "https://vinish.dev/free-3d-models/cats#british-shorthair",
+      "upstreamSHA256": "e197fdf9e4006f1b87f08a824c581128029158b70141f83a42fcf5a3f46e08f1",
+      "files": {
+        "model": {
+          "path": "candidates/DW0214/DW0214.glb",
+          "sha256": "1a332d381fbfb06afe2510be804f31d8d409ac155a98238d33cb7cce9df51ec6",
+          "gitBlob": "e4155bd894dcaee81c3b21f26def7eced4bd298c",
+          "bytes": 2339652
+        },
+        "source": {
+          "path": "candidates/DW0214/source.zip",
+          "sha256": "90549980442dbcd7c31fe11f3b56dc0508b799e22deb3c09efc4bbc5c3a159f7",
+          "gitBlob": "6fd06cf40e4392c0c751cf9ae51216197a776b12",
+          "bytes": 1532182
+        },
+        "whole": {
+          "path": "candidates/DW0214/whole.webp",
+          "sha256": "8758422c10ee9d8c82121c4a5d47662087100b1785ea80e3fbc6aca3552fba20",
+          "gitBlob": "2fd2f0d560ece61024d5558bde7429bebadf408c",
+          "bytes": 58714
+        },
+        "head": {
+          "path": "candidates/DW0214/head.webp",
+          "sha256": "8954a06243d01329382d8ae05a88bd4bf5f13ec48aaf6aa3c7699a58895ac468",
+          "gitBlob": "70b6ed4983f6937589f1a845fdf83dde754b64c9",
+          "bytes": 78948
+        },
+        "feet": {
+          "path": "candidates/DW0214/feet.webp",
+          "sha256": "50332f94d96006e5a383b559025e7cc3f9b83563a6b9cb303b2869d8a28175d3",
+          "gitBlob": "974cd545350b883cbf421ee9236432168604b89d",
+          "bytes": 54240
+        },
+        "credit": {
+          "path": "candidates/DW0214/README.md",
+          "sha256": "bf11addccffac0bf2622e54692da10438dc9f7b8b1523db1ed1643c08f5b9696",
+          "gitBlob": "24c5165a6b12ba469659f10ab9782f7d8e1b303f",
+          "bytes": 887
+        }
+      }
+    },
+    {
+      "intake": "DW0215",
+      "name": "布偶猫",
+      "id": "animals-v4-domestic-ragdoll",
+      "status": "应返修",
+      "reason": "新版蓝眼变小，但眼周仍是整圈深色凹槽；侧面颈胸腹轮廓和蓬尾有成排直边毛片，脚底浅色表面出现粉色凸点。保留动作参考，需换毛层和面部拓扑。",
+      "author": "vinish.dev",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceURL": "https://vinish.dev/free-3d-models/cats#ragdoll",
+      "upstreamSHA256": "5916e285d7347c4db86d72185dc1b12d19fb94ba1ee1c98a9b52bbecdaf041b2",
+      "files": {
+        "model": {
+          "path": "candidates/DW0215/DW0215.glb",
+          "sha256": "d61437ddecc078efe4d93bf5956f49f14a8d76412a894507df991845856c3cdb",
+          "gitBlob": "033871a2637e426d5342a6b7890d91baa9ae78c6",
+          "bytes": 6590832
+        },
+        "source": {
+          "path": "candidates/DW0215/source.zip",
+          "sha256": "8fbd94d0a5727be583e5cd0341f1a7c70f13086dae6b1d123dd07699f97c3c1f",
+          "gitBlob": "030268c073808b784f206e28135a59b4daaf2d4a",
+          "bytes": 3317265
+        },
+        "whole": {
+          "path": "candidates/DW0215/whole.webp",
+          "sha256": "d428552f1f0c3102e134b1d2f38adca05a560027a370ea7965a60d0c6071bca7",
+          "gitBlob": "86740100b45472d63515079be498a14b0c13538d",
+          "bytes": 75018
+        },
+        "head": {
+          "path": "candidates/DW0215/head.webp",
+          "sha256": "036725b006bff8d6d0aa3fddab166169e0153267e44ee3a0a1cc681464a939e3",
+          "gitBlob": "27e7edf7c287a6908332292caa96dc4f156c1d44",
+          "bytes": 82706
+        },
+        "feet": {
+          "path": "candidates/DW0215/feet.webp",
+          "sha256": "3fd26d44233b26e77bd57a23805607c7a38d4b2d925bcb8e319628066c5d682c",
+          "gitBlob": "56db9859bdd1c75151b38eba8e3cef09b1e8e695",
+          "bytes": 37208
+        },
+        "credit": {
+          "path": "candidates/DW0215/README.md",
+          "sha256": "2b57cb7240380e2dbe8a9f34d9c91a8c122be298e422a391c7410e819e43b149",
+          "gitBlob": "1be0d9a0b8228c2c6d5cb0a41cc88839dd56faee",
+          "bytes": 879
+        }
+      }
+    },
+    {
+      "intake": "DW0217",
+      "name": "法国斗牛犬",
+      "id": "animals-v4-domestic-french-bulldog",
+      "status": "适合中远景",
+      "reason": "法斗宽头、大立耳、短吻褶皱和粗短前足形体明确。近摄脸和爪面有同向细网纹，鼻镜和爪床缺材质分层，适合表现整犬的中景。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/french-bulldog",
+      "upstreamSHA256": "768297a110bfc7e79853c2b440b7a5d1008bbe1a990d2a3665ceb5e9e4074627",
+      "files": {
+        "model": {
+          "path": "candidates/DW0217/DW0217.glb",
+          "sha256": "0f2162b5ab44456e0e1443422797de7ce6efac3ea6502b5640ae05cb4e7351b0",
+          "gitBlob": "8f77df4e6f1b31c1b651cc0e71851bbe93d83ff6",
+          "bytes": 1903264
+        },
+        "source": {
+          "path": "candidates/DW0217/source.zip",
+          "sha256": "ce1ce22412dd4ea3cfab3142c1e38d134dec141850b4cae1382bf6e66bed707e",
+          "gitBlob": "fd4198dd8ea83a13746919d459e4252b5bf813e1",
+          "bytes": 1621026
+        },
+        "whole": {
+          "path": "candidates/DW0217/whole.webp",
+          "sha256": "9f4c747b95be84d422f9e216a66e86ad6f146aa70ba75e3e7fc3685ce6bd8c30",
+          "gitBlob": "1e18738ec1e2c2ea387256fc5a46ebb719537313",
+          "bytes": 30432
+        },
+        "head": {
+          "path": "candidates/DW0217/head.webp",
+          "sha256": "03bd0d41dd00e578085aac1e1a174dfc2c7d4a6b64487049b0a7af75f303500b",
+          "gitBlob": "c0b188755d15001964291d5cb7601f0ae09b91ad",
+          "bytes": 43542
+        },
+        "feet": {
+          "path": "candidates/DW0217/feet.webp",
+          "sha256": "77803598938bec2213158c6ae51a37351457f09adc621518577ee931c8d1a480",
+          "gitBlob": "7d4ce51be4dd57e5bdd27f5b71705dde34dfaff0",
+          "bytes": 38570
+        },
+        "credit": {
+          "path": "candidates/DW0217/README.md",
+          "sha256": "e5d6323f9c7a0486a24b6d395394a4674ee6adcc6cf100a8c8c649c8a88c05d1",
+          "gitBlob": "52071478cd32e8864ef20f4351d920d353056f04",
+          "bytes": 832
+        }
+      }
+    },
+    {
+      "intake": "DW0218",
+      "name": "德国牧羊犬",
+      "id": "animals-v4-domestic-german-shepherd-dog",
+      "status": "适合中远景",
+      "reason": "直立双耳、长吻与背腰斜线便于辨认德牧；侧面可见漆黑口鼻连成一块，脸颊毛纹平铺、趾端的黑色难与实爪分开。适合庭院全身中景。",
+      "author": "Mint",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://mint.gg/free-3d-models/german-shepherd-dog",
+      "upstreamSHA256": "87272e2510ffacf7e69b786211333b0acdec1a9032c40ff0eead8758f747af66",
+      "files": {
+        "model": {
+          "path": "candidates/DW0218/DW0218.glb",
+          "sha256": "5b0d649fb713cebc0e01ffa21b0049869b2d0af1e1814c7509d347f69b44267e",
+          "gitBlob": "f7b3b717381318ab3aa6baf5773874cedc21d5be",
+          "bytes": 2103888
+        },
+        "source": {
+          "path": "candidates/DW0218/source.zip",
+          "sha256": "6856842412a6bc9beeae34028c18b237006de6ae18a954910c95dcef45e479d3",
+          "gitBlob": "b450c6b1b99587ac7d069341da8db94b18fc8de3",
+          "bytes": 1817813
+        },
+        "whole": {
+          "path": "candidates/DW0218/whole.webp",
+          "sha256": "1007fe01de480540deb1304dd72d8ca7d7b5128e2bd179e1775083a8b1d208dc",
+          "gitBlob": "d90757b7e1c0876dad1a18a4dca085a89394d1f3",
+          "bytes": 39112
+        },
+        "head": {
+          "path": "candidates/DW0218/head.webp",
+          "sha256": "c845bcd1f58815b5b878a114ca298fd49febd503bea6e0c2b2f017b22374fd01",
+          "gitBlob": "963962d126c2e4b2804331b9d390bd974c42382c",
+          "bytes": 55692
+        },
+        "feet": {
+          "path": "candidates/DW0218/feet.webp",
+          "sha256": "a227b20b14b69b42ff803ba6d1cb13f11b4bc2b6c6d7a172026f62df6c777ac4",
+          "gitBlob": "46d458e9b3c187b47bf49baf29aac5ae4fb3ba1b",
+          "bytes": 33702
+        },
+        "credit": {
+          "path": "candidates/DW0218/README.md",
+          "sha256": "419bc661012867f44ee4abc15a04c934db3b930e08ff24743bcdd49ce093749a",
+          "gitBlob": "9332026484b2b9ca5503f0501df85c748e56402a",
+          "bytes": 851
+        }
+      }
+    },
+    {
+      "intake": "DW0219",
+      "name": "牛头梗",
+      "id": "animals-v4-domestic-bull-terrier-sculpt",
+      "status": "适合中远景",
+      "reason": "肌肉前胸、卵形头、弯下的长鼻梁和跃步的受力方向清楚。口周褶纹与耳廓可读，足部放大后数趾熔成一块，黑白毛面和眼周有粗糙的采样斑，适合整犬动作中景；近景应重做趾爪与眼睑。",
+      "author": "marcelo_ramos_lopez",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceURL": "https://sketchfab.com/3d-models/bull-terrier-7982ea44c07a4408b40ff6e7e3397121",
+      "upstreamSHA256": "dab8c18507df45f0a2f4cf504cfea68d3fb37b34237365ba1a5a6650fc063ebe",
+      "files": {
+        "model": {
+          "path": "candidates/DW0219/DW0219.glb",
+          "sha256": "ad5fba9e97bfeded0be114abd025af31347ad736588053f7ad88809b90083b46",
+          "gitBlob": "0dac814a0761f33981e1267f6b66a76eef484211",
+          "bytes": 2716940
+        },
+        "source": {
+          "path": "candidates/DW0219/source.zip",
+          "sha256": "1b4cab435b26278dafa5fd4e6601436113ec3c7b8dd9115654e4aec4bab90293",
+          "gitBlob": "63263f77c2d414ad32a75218422b3ea9c077e89a",
+          "bytes": 2505447
+        },
+        "whole": {
+          "path": "candidates/DW0219/whole.webp",
+          "sha256": "093c14a1bc75cd5530fd13585273207a1e9baa180c9712c724507f052a9dedaf",
+          "gitBlob": "b9c5f162ad516bf9f566d5f316bfed363b44b6c7",
+          "bytes": 52294
+        },
+        "head": {
+          "path": "candidates/DW0219/head.webp",
+          "sha256": "9f2209a102accec3c135f1ea3f29eb7d7d980c25193f5bf4020f30ca48988711",
+          "gitBlob": "ea015470ea756a797e8733a15f2de7235b1057bb",
+          "bytes": 42424
+        },
+        "feet": {
+          "path": "candidates/DW0219/feet.webp",
+          "sha256": "06132fe212b8dc14d4d3916c69c018b8c06cf526f27d9e7a77434a220d342d9b",
+          "gitBlob": "7b2814c2b106ed8af64396fd82c5c62b20b6b295",
+          "bytes": 34530
+        },
+        "credit": {
+          "path": "candidates/DW0219/README.md",
+          "sha256": "c6ff451088412b90f903c54ced9a08217410ae7f7ac621dbe19dd9e9765e95fa",
+          "gitBlob": "92f60272c5de0da02814c6e41fec12e956a96c48",
+          "bytes": 952
+        }
+      }
+    }
+  ]
+}
