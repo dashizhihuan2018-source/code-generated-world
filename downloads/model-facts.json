@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "bc0af1a0123df4e54ad6a1d0a7590312444da04b9cca048d6bb70380bf2bc1d3",
+  "catalog_sha256": "cd568f0c2931c550ea0cb82ccf4b1e7b2ec29223e796efe380611c3b4262bf21",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "6898b8766d5cfc17c060dda8e660ef417e0d6c89109341f0641522d56d140618",
@@ -40526,6 +40526,40 @@
         ]
       ],
       "maxTextureEdge": 4096
+    },
+    "animals-v4-domestic-french-bulldog-garden": {
+      "sha256": "c029561f2df24937d06cd0461c99ea3614ca5bb157d2ac614ce7652368d98993",
+      "bytes": 10064232,
+      "format": "GLB",
+      "sceneTriangles": 74457,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 74457,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "maxTextureEdge": 2048
     }
   }
 }

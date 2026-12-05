@@ -33200,5 +33200,42 @@
       "id": "animals-v4-domestic-bengal-cat-davidos"
     },
     "number": "DW0112"
+  },
+  {
+    "id": "animals-v4-domestic-french-bulldog-garden",
+    "name": "法国斗牛犬（草地侧卧）",
+    "category": "animals",
+    "description": "真实犬侧卧草地，短吻、宽颊、蝙蝠耳和露出的四肢。原作者以法斗命名，记录院中侧卧实犬与草地。侧脸和趾端贴地，适合俯视休息场景；地面边界属于扫描的一部分。",
+    "structure": "真实犬侧卧草地，短吻、宽颊、蝙蝠耳和露出的四肢",
+    "origin": "derived",
+    "author": "RuhrpottStyleink",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "city": "杭州",
+    "scene": "杭州庭院草地休息布景",
+    "season": "全年布景",
+    "localNote": "杭州住宅布景；未核实该品种在杭州的数量或排名。 模型个体产地未确认。",
+    "use": "限保留原草地的整犬侧卧俯拍近景。",
+    "attribution": "RuhrpottStyleink · Dog frenchbully frenchbulldog Garden Video Mode · CC BY 4.0。动物组封装 GLB、调整原点并将纹理缩至 2048 像素，保留扫描草地。",
+    "url": "https://poly.cam/explore/capture/3CE38155-7603-4D98-8560-B3706CD008DE/Dog%2Bfrenchbully%2Bfrenchbulldog%2BGarden%2BVideo%2BMode",
+    "hash": "c029561f2df24937d06cd0461c99ea3614ca5bb157d2ac614ce7652368d98993",
+    "format": "GLB",
+    "bytes": 10064232,
+    "review": "推荐近景",
+    "viewNote": "限保留原草地的侧卧整犬俯拍近景。立耳的耳缘、短吻褶皱、颈部皮褶和侧腹短毛可辨。贴地一侧的眼鼻被遮挡，前足趾端偏软，低机位可见草皮切边和拉伸。",
+    "preview": "media/animals-v4-domestic-french-bulldog-garden-c029561f2df24937-full-0c62aa83.webp",
+    "detail": "media/animals-v4-domestic-french-bulldog-garden-c029561f2df24937-detail-f3854e48.webp",
+    "triangles": 74457,
+    "extensions": [],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/628e5d6811fcf46a9a7045ee592838da1d5135af/animals-v4-domestic-french-bulldog-garden-c029561f2df24937.glb",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/628e5d6811fcf46a9a7045ee592838da1d5135af/source-animals-38a19e919f63915f277d.zip",
+    "generator": {
+      "archive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world/628e5d6811fcf46a9a7045ee592838da1d5135af/source-animals-38a19e919f63915f277d.zip",
+      "sha256": "38a19e919f63915f277d81d939e1b32baffd588ed4cf3f3e5ab9ceacbac08dbb",
+      "entry": "build_one.py",
+      "id": "animals-v4-domestic-french-bulldog-garden"
+    },
+    "number": "DW0113"
   }
 ]
