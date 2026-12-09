@@ -185,9 +185,6 @@ body { background: var(--exhibit-paper); }
 }
 .case-shelf { padding-bottom: 10px; }
 #case-cards { margin-top: 17px; row-gap: 20px; }
-@media (min-width: 1000px) {
-  #case-cards { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-}
 .case-index { padding-bottom: 52px; }
 .case-index h1 { font-size: clamp(32px, 5vw, 58px); letter-spacing: -.045em; margin: 0 0 10px; }
 .case-index-intro { max-width: 68ch; line-height: 1.7; margin-bottom: 28px; }
