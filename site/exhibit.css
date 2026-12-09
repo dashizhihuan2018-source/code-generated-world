@@ -235,3 +235,22 @@ body { background: var(--exhibit-paper); }
 @media (max-width: 470px) {
   .world-mark { width: 28px; height: 28px; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .world-mark-draw > * {
+    stroke-dasharray: 1;
+    animation: draw-world-mark 360ms ease-out backwards;
+  }
+  .world-mark-draw > .world-mark-meridian {
+    animation-duration: 260ms;
+    animation-delay: 360ms;
+  }
+  .world-mark-draw > .world-mark-equator {
+    animation-duration: 160ms;
+    animation-delay: 620ms;
+  }
+}
+@keyframes draw-world-mark {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
