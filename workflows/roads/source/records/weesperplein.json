@@ -1,0 +1,102 @@
+{
+  "id": "weesperplein",
+  "name": "阿姆斯特丹 · Weesperstraat 街段",
+  "subtype": "road",
+  "span_m": 60,
+  "center_east_north_m": [
+    122330,
+    486090
+  ],
+  "crs": "EPSG:28992",
+  "elevation_range_m": [
+    -1.97160005569458,
+    1.8250499963760376
+  ],
+  "height_grid": [
+    121,
+    121
+  ],
+  "color_grid": [
+    750,
+    750
+  ],
+  "ortho": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?service=WMS&request=GetMap&version=1.1.1&layers=2024_orthoHR&styles=&srs=EPSG%3A28992&bbox=122300.0%2C486060.0%2C122360.0%2C486120.0&width=750&height=750&format=image%2Fpng",
+  "dtm": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCoverage&version=1.0.0&coverage=dtm_05m&crs=EPSG%3A28992&bbox=122299.75%2C486059.75%2C122360.25%2C486120.25&width=121&height=121&format=GeoTIFF",
+  "footprints": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.90714404%2C52.36145707%2C4.90803067%2C52.36199988&limit=1000&f=json",
+  "source_ids": [
+    "G0363.24c7f63a171442ef84f7e3f6499ba214",
+    "G0363.a70a035d3eb940879b7c30406e4ec617",
+    "G0363.1749493904b24d1480d13b08ddc25001",
+    "G0363.576f29f6af9a416e9d824819eb2c97a5",
+    "G0363.9e38187b80064bc595cd53952ce565de",
+    "G0363.a2704fe4167840afa76d892cde3d14f1",
+    "G0363.24fa246b3d4046ccb59d87ea89e8b166",
+    "G0363.6a20681c4d80490a8661b32add2ae1ea",
+    "G0363.3163c0a9b3c541f39f310827b4fc33d9",
+    "G0363.a38d760f67e34463a2ebf0a992636552",
+    "G0363.d5ed23f632fe4a6cb6c31e4df9172405",
+    "G0363.891592a1ec0a4487b1d1aa0bfac03271",
+    "G0363.a84da1411c6e4e7599cd9f12ba9e39be",
+    "G0363.ad8215bbfe44425293ad8a1b3d413179",
+    "G0363.1c543a6547fb46ce8723bdac2d10dead",
+    "G0363.99144a5d18124f3092c330bafd8684c3",
+    "G0363.9dba5864fdc94e289b5e4b4e03788217",
+    "G0363.a70d4a2579df4f599e537cf7856b86db",
+    "G0363.c74aa6c53f0a413bad12736f62b21b7c",
+    "G0363.f2dd6b24a6674dbd91656216881c31b6",
+    "G0363.fb371d5dcf9043409783e33b1528564c",
+    "G0363.5f5fc13998f2415b8014b4b671208f61",
+    "G0363.29ef0bc173934f8f91119964147178cb"
+  ],
+  "authorities": [
+    "G0363"
+  ],
+  "filled_fraction": 0.07082849532135783,
+  "detail_sources": {
+    "put": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/put/items?bbox=4.90714404%2C52.36145707%2C4.90803067%2C52.36199988&limit=1000&f=json",
+    "spoor": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/spoor/items?bbox=4.90714404%2C52.36145707%2C4.90803067%2C52.36199988&limit=1000&f=json",
+    "paal": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/paal/items?bbox=4.90714404%2C52.36145707%2C4.90803067%2C52.36199988&limit=1000&f=json"
+  },
+  "detail_ids": [
+    "G0363.2656e599778846c1b0ce6c7d24f14e4e",
+    "G0363.4ddea525fffe4f95ba44cabef559cbef",
+    "G0363.b8fbebca185542fb85ffbdfdb39426f3",
+    "G0363.df22b5ef23d9406b8aee5f91c8bb8fe4",
+    "G0363.7f73abecac464ad4bd8fa3c046cd0b7f",
+    "G0363.f888a85b628a47a996c55d970af8c89e",
+    "G0363.2ceb0bf58cf9446fa49077e7d57c6eef",
+    "G0363.aa68a98bb6e3422da8b568bd41aa9e73",
+    "G0363.e78746cbe12344df92e8cb5e5f9f3d91"
+  ],
+  "landscape_sources": {
+    "begroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/begroeidterreindeel/items?bbox=4.90714404%2C52.36145707%2C4.90803067%2C52.36199988&limit=1000&f=json",
+    "ondersteunendwegdeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/ondersteunendwegdeel/items?bbox=4.90714404%2C52.36145707%2C4.90803067%2C52.36199988&limit=1000&f=json",
+    "onbegroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/onbegroeidterreindeel/items?bbox=4.90714404%2C52.36145707%2C4.90803067%2C52.36199988&limit=1000&f=json"
+  },
+  "landscape_ids": [
+    "G0363.b5e1f7dc58314de6bac702f87ef4925f",
+    "G0363.b0ca40d173764e4c9eee29ad6f55145f",
+    "G0363.ff2f546ff502451f80c2a2f2b662095f",
+    "G0363.00a75440334444ee9976a06f4bdb9c53",
+    "G0363.6ff111e1e89f4f6a805a95b9b4b136eb",
+    "G0363.b45172da5bd5458b8620e5c516b09128",
+    "G0363.d29481c52f494c9d8b46ac021477329a",
+    "G0363.f7d135cc1e984c84a3b7800dc376c684",
+    "G0363.140fb229c80147b2a17aad8b949f2580",
+    "G0363.39993448a2b242c6af771a4310255cd5",
+    "G0363.58043511f17449729a03482758544bc2",
+    "G0363.aa5afb16d99143e3b6c3e1ab915ad5ec",
+    "G0363.b5d0fcd6287a483a819cd35026c4735a",
+    "G0363.f4e557c1c96946b0a078370f14ba5f8d",
+    "G0363.181c20a67eef4ddb83c1770eee5e51f7",
+    "G0363.58bd3a0432054fa2b010adcf44b00541",
+    "G0363.815a5f3a74bc430b9a8637dc21600661",
+    "G0363.8578aed8da8e4e928977ed0d3e1c0498",
+    "G0363.bd75ae09dfd745dfb19d3f80c308c8e9",
+    "G0363.cfa57998a1b9417a8f8631190f4f33ca",
+    "G0363.d27dbca35e0b4237ba75e4d79fc10b12",
+    "G0363.2741d017fe924efa8e71fe7273b40e6b",
+    "G0363.3ffd802e48224428b816986517edc0af",
+    "G0363.8ae142bdc6e34ca8af36e319d65b38eb"
+  ]
+}

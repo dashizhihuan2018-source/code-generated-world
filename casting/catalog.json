@@ -1,0 +1,34 @@
+[
+  {
+    "id": "casting-shanghai-lady",
+    "name": "戴眼镜的民国上海女郎",
+    "title": "Shang Hai Style Lady in glasses",
+    "file": "media/shanghai-817f7cde.glb",
+    "format": "GLB",
+    "bytes": 5718364,
+    "hash": "817f7cde0697ed2404b35b8433eb445f0c71e94b542aa6af8f63156eb38b2d80",
+    "author": "aribb",
+    "url": "https://sketchfab.com/3d-models/shang-hai-style-lady-in-glasses-2e4260a3cdd5402f954ed2d932536e7d",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution": "https://assets.keeno.dev/asset/2e4260a3cdd5402f954ed2d932536e7d",
+    "use": "风格化坐姿选角；现场另配椅子。",
+    "clip": "W4 · 单帧定姿，时长 0 秒"
+  },
+  {
+    "id": "casting-valid-m1-casual",
+    "name": "便装男角动作样件",
+    "title": "VALID Asian_M_1_Casual",
+    "file": "valid-motion/valid-casual.glb",
+    "format": "GLB",
+    "bytes": 1865952,
+    "hash": "3c361282746abaf800ecd86a060ccbca9cb1a1d2dcb66f0061ddcee1032d9a0f",
+    "author": "Tiffany Do (VALID), glTF conversion by c-frame",
+    "license": "MIT",
+    "licenseUrl": "valid-motion/LICENSE.txt",
+    "url": "https://github.com/xrtlab/Validated-Avatar-Library-for-Inclusion-and-Diversity---VALID/tree/31faed0138b7c0dd97e380ab04921c70a5d5c9f8/Avatars/Asian",
+    "redistribution": "https://github.com/c-frame/valid-avatars-glb/blob/c4719df7a2b60a96cc7f56d67e247674b68c4ea7/avatars/Asian/Asian_M_1_Casual.glb",
+    "use": "独立动作选角；成年亚洲男性，作者未注明国籍。",
+    "clip": "Idle / LookAround / Nod / Greet"
+  }
+]

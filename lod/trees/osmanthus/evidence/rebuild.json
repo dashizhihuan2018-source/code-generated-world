@@ -1,0 +1,19 @@
+{
+  "id": "trees-proc-hz-osmanthus",
+  "masterSHA256": "39634987def403d38da0db5f2600977530e12566871c9ea03ee5ab4664d67077",
+  "sourceSHA256": "c5be1f3b0257d625425bc0d452e06336533260a95259d6ecf39b1cdef224d35e",
+  "levels": [
+    {
+      "lod": 1,
+      "modelSHA256": "5c4d5851610561db9d18b6261bf621a07e41a421b7794af9433d2be3de784856",
+      "rebuiltSHA256": "5c4d5851610561db9d18b6261bf621a07e41a421b7794af9433d2be3de784856",
+      "match": true
+    },
+    {
+      "lod": 2,
+      "modelSHA256": "e33a149280144c51438f878c59b9991e821da08fd7c4c4592088e0bc57409ed9",
+      "rebuiltSHA256": "e33a149280144c51438f878c59b9991e821da08fd7c4c4592088e0bc57409ed9",
+      "match": true
+    }
+  ]
+}

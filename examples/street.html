@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生成写实街角 · 代码生成世界</title><link rel="stylesheet" href="../site/style.css"><script type="importmap">{"imports":{"three":"../site/vendor/three.module.min.js"}}</script>
+<style>main{padding:24px 0}#stage{display:block;width:100%;height:min(60vh,620px);background:#d6d7cf;margin:14px 0;border-radius:6px;touch-action:none}.controls{gap:14px}.controls button{padding:7px 12px}summary{cursor:pointer}.labels a{text-decoration:underline;margin-right:12px}#msg{font-size:14px}</style></head><body>
+<header class="mast"><div class="shell mastline"><a class="brand" href="../">◈ 代码生成世界</a><a href="../#library">返回图鉴 ↗</a></div></header>
+<main class="shell"><div class="eyebrow ink">SCENE STUDY</div><h1>公交站旁的街角</h1><p>米制街段内组合车辆、行人、候车亭和垃圾桶。种子控制车型、朝向与落点。</p>
+<div class="controls"><label>种子 <input type="number" id="seed" value="42" step="1"></label><button id="generate">生成街角</button><button id="save" disabled>保存摆放参数</button></div>
+<p id="msg" role="status">正在准备模型…</p><canvas id="stage" aria-label="可旋转的街角场景"></canvas><details><summary>场景用到的模型和材质</summary><p id="sources" class="labels"></p><p>沥青路面来自 Rob Tuytel，步道铺装来自 Jan Burghardt，均按原始覆盖尺寸重复铺设。<a href="https://polyhaven.com/a/asphalt_02">Asphalt 02 ↗</a> · <a href="https://polyhaven.com/a/pavement_05">Pavement 05 ↗</a></p></details>
+</main><script type="module">
+import {createStreet} from './street.js';
+import {studio,disposeObject} from '../site/studio.js';
+import {GLTFLoader,MeshoptDecoder} from '../site/vendor/viewer-tools.js';
+const $=s=>document.querySelector(s),canvas=$('#stage'),engine=studio(canvas,{interactive:true}),loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const catalog=await (await fetch('../catalog.json')).json(),byId=new Map(catalog.map(a=>[a.id,a]));
+let current;
+async function generate(){
+  $('#generate').disabled=true;$('#msg').textContent='正在下载模型与路面贴图…';
+  try{
+    const root=await createStreet($('#seed').valueAsNumber,async id=>(await loader.loadAsync(byId.get(id).file)).scene);
+    await engine.environmentReady;
+    if(current)disposeObject(current);current=root;
+    engine.show(root,{direction:[.85,.55,1.8],margin:1.06,background:'#d6d7cf'});
+    draw();$('#save').disabled=false;$('#msg').textContent='已生成。拖动旋转，滚轮缩放。';
+    $('#sources').replaceChildren(...root.userData.placements.map(({id})=>{const a=document.createElement('a');a.href=byId.get(id).url;a.textContent=byId.get(id).name;return a;}));
+  }catch(e){$('#msg').textContent='生成失败。'+e.message;}finally{$('#generate').disabled=false;}
+}
+function draw(){if(!current)return;const w=canvas.clientWidth,h=canvas.clientHeight;if(w!==canvas.width||h!==canvas.height)engine.resize(w,h);engine.draw();}
+function loop(){draw();requestAnimationFrame(loop);}loop();
+$('#generate').onclick=generate;$('#save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(current.userData,null,2)],{type:'application/json'}));a.download='street-'+current.userData.seed+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
+generate();
+</script></body></html>

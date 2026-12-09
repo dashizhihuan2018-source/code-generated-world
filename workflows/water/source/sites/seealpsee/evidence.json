@@ -1,0 +1,37 @@
+{
+  "name": "塞阿尔卑湖 · 草甸浅湾",
+  "boundsLV95": [
+    2748338.7,
+    1237171.1,
+    2748460.7,
+    1237293.1
+  ],
+  "ground": [
+    {
+      "item": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2026_2748-1237",
+      "file": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2026_2748-1237/swissalti3d_2026_2748-1237_0.5_2056_5728.tif",
+      "epoch": "2026-01-01T00:00:00Z",
+      "sha256": "6c483097451e3933fa3619f26218c3c66a49d882f2468310de01466a5250370a"
+    }
+  ],
+  "surface": [
+    {
+      "item": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swisssurface3d-raster/items/swisssurface3d-raster_2024_2748-1237",
+      "file": "https://data.geo.admin.ch/ch.swisstopo.swisssurface3d-raster/swisssurface3d-raster_2024_2748-1237/swisssurface3d-raster_2024_2748-1237_0.5_2056_5728.tif",
+      "epoch": "2024-01-01T00:00:00Z",
+      "sha256": "fc8966ac09659cd69de0be2c00a02d1fa9c8bbbc89cfa3764f3cd92973c02d7f"
+    }
+  ],
+  "outlines": [
+    {
+      "url": "https://vectortiles.geo.admin.ch/tiles/ch.swisstopo.base.vt/v1.0.0/14/8619/5744.pbf",
+      "sha256": "30d55486520002f511e5250aae6c30145d1d4d47a71f29ed80536c7fe4705a81"
+    }
+  ],
+  "orthophoto": {
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=ch.swisstopo.swissimage&STYLES=&SRS=EPSG%3A2056&BBOX=2748338.7%2C1237171.1%2C2748460.7%2C1237293.1&WIDTH=2048&HEIGHT=2048&FORMAT=image%2Fjpeg",
+    "sha256": "747a2fb0bb36d769bc9c403b0a1df349af83d35dcc35137d2921b67e17f0f5cd"
+  },
+  "surveySHA256": "2159cc7400e00342d7486ae878861ec5e705b488470e77d80ff200eb79f1da79",
+  "waterFraction": 0.6943
+}

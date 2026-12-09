@@ -1,0 +1,253 @@
+[
+  {
+    "id": "trees-hq-silver-birch",
+    "sourceNode": "Branches + Leaves",
+    "sourceChecksums": {
+      "sha256": "f04ec308f8089c26227f2d45b6798797bb4195f30e56ea9484ec2280463b2b92"
+    },
+    "glbSHA256": "7e2e6df031369f62ebc8431e9249411b2638d809e1dc0510be54f1e5938891b2",
+    "triangles": 1218999,
+    "bytes": 43636128,
+    "embeddedImages": 12,
+    "imageSizes": [
+      "1024 × 1024"
+    ],
+    "maskedMaterials": 2,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-jacaranda-tree",
+    "sourceNode": "jacaranda_tree_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "b204f429a52213e7bdc110a674738c95",
+      "bufferMD5": "ae25eacd5e67ea2e9bbbaa2854b6ed99"
+    },
+    "glbSHA256": "2f04bae40e43cf34398a0a2cdaf234af4554af9bfb84b4aa86027f18d5f759ba",
+    "triangles": 1133618,
+    "bytes": 63588184,
+    "embeddedImages": 9,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-tree-small-02",
+    "sourceNode": "tree_small_02_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "7b77f2ca02edf5d7964ca3514e66c6b7",
+      "bufferMD5": "7a7019a87e6fe0d7475c0fa2e08d8962"
+    },
+    "glbSHA256": "b318e3ee8eb0d6ecd2dc1ec000d38562635beaa7931a2102280938a3d9d427a8",
+    "triangles": 1149995,
+    "bytes": 58002744,
+    "embeddedImages": 9,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-fir-tree-01-a",
+    "sourceNode": "fir_tree_01_a_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "937cc3176a17f40d47d655c54571dbd7",
+      "bufferMD5": "26d2bf6d4d2e32d3524e8fa3760f643f"
+    },
+    "glbSHA256": "2bb27bdf7f80e9983e0b042abcab13310bb64455e3950025c8867bc79e240828",
+    "triangles": 754781,
+    "bytes": 65687300,
+    "embeddedImages": 12,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-fir-tree-01-b",
+    "sourceNode": "fir_tree_01_b_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "937cc3176a17f40d47d655c54571dbd7",
+      "bufferMD5": "26d2bf6d4d2e32d3524e8fa3760f643f"
+    },
+    "glbSHA256": "dc9829d6f2cb3c71a32bd11420345da11aab5a145b2ff83e4a82b85e287f2064",
+    "triangles": 750284,
+    "bytes": 68534108,
+    "embeddedImages": 12,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-fir-tree-01-c",
+    "sourceNode": "fir_tree_01_c_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "937cc3176a17f40d47d655c54571dbd7",
+      "bufferMD5": "26d2bf6d4d2e32d3524e8fa3760f643f"
+    },
+    "glbSHA256": "2854326f184e19a6c60706c4203c4ebaf075eabe586c6b4e9ab66193521f7bbf",
+    "triangles": 505494,
+    "bytes": 53419144,
+    "embeddedImages": 12,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-pine-tree-01-a",
+    "sourceNode": "pine_tree_01_a_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "001c1a0eb6748333f000d3fa0db5e278",
+      "bufferMD5": "3079e56cc48c57d8ba530d005e86bae6"
+    },
+    "glbSHA256": "361319176efed60d76f4f3a17b76a54c9ebe2b8954c9c984684acbee66109c18",
+    "triangles": 757312,
+    "bytes": 66306512,
+    "embeddedImages": 12,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-pine-tree-01-b",
+    "sourceNode": "pine_tree_01_b_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "001c1a0eb6748333f000d3fa0db5e278",
+      "bufferMD5": "3079e56cc48c57d8ba530d005e86bae6"
+    },
+    "glbSHA256": "4008f9edf7ac41e3ffe550ecfad42283e3b1d8d6112828cf5e6d8e7c1e906e65",
+    "triangles": 754602,
+    "bytes": 64857064,
+    "embeddedImages": 12,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-pine-tree-01-c",
+    "sourceNode": "pine_tree_01_c_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "001c1a0eb6748333f000d3fa0db5e278",
+      "bufferMD5": "3079e56cc48c57d8ba530d005e86bae6"
+    },
+    "glbSHA256": "9dfae21e0e7eb0244f2db076f7333b4c85fceca83d9fdead5ca591e6af7b2fe6",
+    "triangles": 756761,
+    "bytes": 66088648,
+    "embeddedImages": 12,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-island-tree-01",
+    "sourceNode": "island_tree_01_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "5facbb0c10b6bce8956bba1c179bfdad",
+      "bufferMD5": "8271f2d12c2727bd647ce0c242acdcec"
+    },
+    "glbSHA256": "ffefd12fdb064690b53ff24092a8cd0b6c1d96be7e153276e4a1ce90006316f4",
+    "triangles": 1148559,
+    "bytes": 54291616,
+    "embeddedImages": 9,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-island-tree-02",
+    "sourceNode": "island_tree_02_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "8f26ebaa1648086a1958ce67a8154e64",
+      "bufferMD5": "7fa9d6ee752b670cabb65053a5c6395b"
+    },
+    "glbSHA256": "49dfe4a244300cbf8dfdc1c4e5f6dd777b4a63ea339fb783f838b3b080bb406b",
+    "triangles": 1072213,
+    "bytes": 50466508,
+    "embeddedImages": 9,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-island-tree-03",
+    "sourceNode": "island_tree_03_LOD0",
+    "sourceChecksums": {
+      "gltfMD5": "9b20befb448eee719f97bd29e2c8fae3",
+      "bufferMD5": "fc2c29ce9665baa6964ea137d1f25ec7"
+    },
+    "glbSHA256": "698e76b3e06b4c7c44a6bf8c81640926df5da5fdf624f96ee7c8aa457144c51d",
+    "triangles": 1147374,
+    "bytes": 54420396,
+    "embeddedImages": 9,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 1,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-quiver-tree-01",
+    "sourceNode": "quiver_tree_01",
+    "sourceChecksums": {
+      "gltfMD5": "e52d346140a73feeac75b1fd1e08f237",
+      "bufferMD5": "4d02b6a0e57a20fbaee31c6b7820b0f2"
+    },
+    "glbSHA256": "43cbe737a51b5d95e068a6513be99004d10a51379546bd25c47ce5ec2f835911",
+    "triangles": 150124,
+    "bytes": 20503448,
+    "embeddedImages": 6,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 0,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "trees-hq-quiver-tree-02",
+    "sourceNode": "quiver_tree_02",
+    "sourceChecksums": {
+      "gltfMD5": "ca906b93677cf1d6491ddcfd25ade1f8",
+      "bufferMD5": "63635d61c58151eb4fb0b2caaf6b373c"
+    },
+    "glbSHA256": "5e3745971f78976dba361932db377a1e96215ca9cadd178a40c1fdaa7d9c9b89",
+    "triangles": 82074,
+    "bytes": 10511320,
+    "embeddedImages": 3,
+    "imageSizes": [
+      "2048 × 2048"
+    ],
+    "maskedMaterials": 0,
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  }
+]

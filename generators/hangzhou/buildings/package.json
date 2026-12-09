@@ -1,0 +1,10 @@
+{
+  "name": "hangzhou-lab-buildings-previews",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "three": "0.180.0",
+    "playwright": "1.56.1"
+  }
+}

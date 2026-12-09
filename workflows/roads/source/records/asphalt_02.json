@@ -1,0 +1,27 @@
+{
+  "id": "asphalt_02",
+  "author": "Rob Tuytel",
+  "url": "https://polyhaven.com/a/asphalt_02",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    3000.000238418579,
+    3000
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 3075676,
+      "md5": "336af399fd98a39ab986d8b3bf73b4ff",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg"
+    },
+    "nor_gl": {
+      "size": 4943950,
+      "md5": "77ebd1cc0b020ccaa1c6b58f103d1f75",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_gl_2k.jpg"
+    },
+    "arm": {
+      "size": 1299186,
+      "md5": "152c0fb79ad6f33040b79779fea98664",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_arm_2k.jpg"
+    }
+  }
+}

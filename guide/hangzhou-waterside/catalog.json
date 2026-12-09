@@ -1,0 +1,155 @@
+[
+  {
+    "id": "wen-er-pond",
+    "name": "杭州文二西路 · 林荫塘岸",
+    "subject": "2022年夏季的滨水林冠、水岸小径与塘湾。",
+    "origin": "正射影像",
+    "site": "杭州",
+    "sourceTitle": "文二西路 - 2022/8/8",
+    "author": "ROKY",
+    "license": "CC-BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "acquired": "2022-08-08T23:27:18.000Z",
+    "sourceUrl": "https://api.openaerialmap.org/meta/62f3bad0fb3bec0006dbeb05",
+    "sourceDownload": "https://oin-hotosm-temp.s3.amazonaws.com/62f3ba1efb3bec0006dbeb03/0/62f3ba1efb3bec0006dbeb04.tif",
+    "sourceSha256": "5e21279f8254e84424b64771222149b8636813df3e73a4cfb236854ca00a4fb7",
+    "sourceBytes": 37623532,
+    "groundSampleDistanceMetres": 0.0199999996101,
+    "sourceCropPixels": [
+      5227,
+      7661,
+      4716,
+      2847
+    ],
+    "sourceCrs": "PROJCS[\"WGS 84 / UTM zone 51N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32651\"]]",
+    "cropCornersLonLat": [
+      [
+        120.05815576406711,
+        30.28251579431411
+      ],
+      [
+        120.05913516284791,
+        30.282537818149233
+      ],
+      [
+        120.05915048005441,
+        30.28202465817922
+      ],
+      [
+        120.05817108635678,
+        30.28200263479478
+      ]
+    ],
+    "boundsLonLat": [
+      120.05815576406711,
+      30.28200263479478,
+      120.05915048005441,
+      30.282537818149233
+    ],
+    "image": "wen-er-pond.jpg",
+    "imageSha256": "92776ac97ef2fc06a7a44016418e9eb46eb9d4a74d5d5a244cf0cee5a693c2f5",
+    "use": "平面纹理、岸线判读和场景参考。无原始高程/测深，不能计三维模型。"
+  },
+  {
+    "id": "xixi-campus",
+    "name": "杭州西溪附近园区 · 条形水岛",
+    "subject": "2017年园区人工水岸、条形岛和相邻园路。",
+    "origin": "正射影像",
+    "site": "杭州",
+    "sourceTitle": "XiXi",
+    "author": "pav5000",
+    "license": "CC-BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "acquired": "2017-11-22T01:50:00.000Z",
+    "sourceUrl": "https://api.openaerialmap.org/meta/5a17a028bac48e5b1c2f0399",
+    "sourceDownload": "https://oin-hotosm-temp.s3.amazonaws.com/5a179f9431eff4000c38062e/0/b6959461-ed69-410a-a6f0-f0fe947a2272.tif",
+    "sourceSha256": "f94c148776bcf79714b851e115bcf5768d3525f2c61fb725bfccc585c0d490c2",
+    "sourceBytes": 36941966,
+    "groundSampleDistanceMetres": 0.03637956371910416,
+    "sourceCropPixels": [
+      10891,
+      8449,
+      3808,
+      2821
+    ],
+    "sourceCrs": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]]",
+    "cropCornersLonLat": [
+      [
+        120.0203091567306,
+        30.281458699694877
+      ],
+      [
+        120.02215284550303,
+        30.281458699694877
+      ],
+      [
+        120.02215284550303,
+        30.280273307432733
+      ],
+      [
+        120.0203091567306,
+        30.280273307432733
+      ]
+    ],
+    "boundsLonLat": [
+      120.0203091567306,
+      30.280273307432733,
+      120.02215284550303,
+      30.281458699694877
+    ],
+    "image": "xixi-campus.jpg",
+    "imageSha256": "b55bb463ee7658772578286382b18a453b1249cc7e4a57e2b67341caa733c258",
+    "use": "平面纹理、岸线判读和场景参考。无原始高程/测深，不能计三维模型。"
+  },
+  {
+    "id": "lejia-pond",
+    "name": "杭州乐佳地块 · 桥头水道",
+    "subject": "2017年城市水道与沿河步道及桥头。",
+    "origin": "正射影像",
+    "site": "杭州",
+    "sourceTitle": "Lejia",
+    "author": "pav5000",
+    "license": "CC-BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "acquired": "2017-10-31T06:10:00.000Z",
+    "sourceUrl": "https://api.openaerialmap.org/meta/5a01ce9ebac48e5b1cf9ed29",
+    "sourceDownload": "https://oin-hotosm-temp.s3.amazonaws.com/5a01ce4b31eff4000c38058d/0/f34d920f-f668-4817-814e-5b7ba95391cf.tif",
+    "sourceSha256": "5751700e55e7a72745a6d3731f3cbf8cffaf17874b41ac860487f874a6727584",
+    "sourceBytes": 9023839,
+    "groundSampleDistanceMetres": 0.044554964873831905,
+    "sourceCropPixels": [
+      3052,
+      2815,
+      2469,
+      2012
+    ],
+    "sourceCrs": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4326\"]]",
+    "cropCornersLonLat": [
+      [
+        120.0034471053097,
+        30.283282419645932
+      ],
+      [
+        120.00452408894695,
+        30.283282419645932
+      ],
+      [
+        120.00452408894695,
+        30.28252072594533
+      ],
+      [
+        120.0034471053097,
+        30.28252072594533
+      ]
+    ],
+    "boundsLonLat": [
+      120.0034471053097,
+      30.28252072594533,
+      120.00452408894695,
+      30.283282419645932
+    ],
+    "image": "lejia-pond.jpg",
+    "imageSha256": "6b991d8f8facec4f3aced0b0e2dce2331c10fe49fd54f0d297a1092ed5da7dcd",
+    "use": "平面纹理、岸线判读和场景参考。无原始高程/测深，不能计三维模型。"
+  }
+]

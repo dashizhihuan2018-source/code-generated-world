@@ -1,0 +1,38 @@
+{
+  "id": "rock_face_02",
+  "url": "https://polyhaven.com/a/rock_face_02",
+  "author": "Dario Barresi, Rico Cilliers",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    4870.411515235901,
+    3472.859501838684,
+    4734.235167503357
+  ],
+  "files": {
+    "rock_face_02.gltf": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/rock_face_02/rock_face_02_2k.gltf",
+      "md5": "7b1b847ea6973314a45fb4ff2c392a03",
+      "size": 2794
+    },
+    "textures/rock_face_02_arm_2k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_face_02/rock_face_02_arm_2k.jpg",
+      "md5": "f97d2c8c50734f828cd3e2d5c1d70f85",
+      "size": 2973304
+    },
+    "textures/rock_face_02_diff_2k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_face_02/rock_face_02_diff_2k.jpg",
+      "md5": "263a22b1df5710561739ab3fe891df1d",
+      "size": 3399918
+    },
+    "textures/rock_face_02_nor_gl_2k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_face_02/rock_face_02_nor_gl_2k.jpg",
+      "md5": "75fefd78ed2907afe5226b2e135e3a3d",
+      "size": 4023813
+    },
+    "rock_face_02.bin": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_face_02/rock_face_02.bin",
+      "md5": "add01c9b573fdddd688acb6378c78c3b",
+      "size": 702068
+    }
+  }
+}

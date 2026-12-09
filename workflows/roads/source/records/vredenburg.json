@@ -1,0 +1,87 @@
+{
+  "id": "vredenburg",
+  "name": "乌得勒支 · Hollandse Toren 街段",
+  "subtype": "road",
+  "span_m": 50,
+  "center_east_north_m": [
+    136314,
+    456059
+  ],
+  "crs": "EPSG:28992",
+  "elevation_range_m": [
+    3.5099000930786133,
+    4.326699733734131
+  ],
+  "height_grid": [
+    101,
+    101
+  ],
+  "color_grid": [
+    625,
+    625
+  ],
+  "ortho": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?service=WMS&request=GetMap&version=1.1.1&layers=2024_orthoHR&styles=&srs=EPSG%3A28992&bbox=136289.0%2C456034.0%2C136339.0%2C456084.0&width=625&height=625&format=image%2Fpng",
+  "dtm": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCoverage&version=1.0.0&coverage=dtm_05m&crs=EPSG%3A28992&bbox=136288.75%2C456033.75%2C136339.25%2C456084.25&width=101&height=101&format=GeoTIFF",
+  "footprints": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=5.11416900%2C52.09224616%2C5.11490133%2C52.09269724&limit=1000&f=json",
+  "source_ids": [
+    "G0344.49a11d155b3e4a21921e0466e77142f4",
+    "G0344.59878928845d4adb9c1de7b845e713c7",
+    "G0344.d0634ee11dc14349a1e30a1b812abeac",
+    "G0344.9da12c5dcf844b5193fa4514aab84737",
+    "G0344.aa73dfb17c30405eb21a8f8d17a2f348",
+    "G0344.7b469d1d970848ec90b9a8b9dbff0f65",
+    "G0344.c0c7f607a1fa4b8ca2e843dd13548377",
+    "G0344.da550b7a2d354e41a91ce7af1ac69211",
+    "G0344.4bd0fbee8d094c328060af710e3bf243"
+  ],
+  "authorities": [
+    "G0344"
+  ],
+  "filled_fraction": 0.3181060680325458,
+  "detail_sources": {
+    "put": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/put/items?bbox=5.11416900%2C52.09224616%2C5.11490133%2C52.09269724&limit=1000&f=json",
+    "spoor": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/spoor/items?bbox=5.11416900%2C52.09224616%2C5.11490133%2C52.09269724&limit=1000&f=json",
+    "paal": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/paal/items?bbox=5.11416900%2C52.09224616%2C5.11490133%2C52.09269724&limit=1000&f=json"
+  },
+  "detail_ids": [
+    "G0344.be9b40d7544f48cf86a76de6f6c7c32d",
+    "G0344.a1437ef0236e4957a49287522366d846",
+    "G0344.c369cd54a1524a3b90f77a71d5e1376a",
+    "G0344.5d369970bf174c6392500230a97330ef",
+    "G0344.b63283d4c5d34f0ebe40a3e7efa2f04b",
+    "G0344.f861b807f4214ff6b9901684f735f11d",
+    "G0344.02e40f97ad4b45f9aa4140ec37e560cb",
+    "G0344.046707edf55042bcabaad77e8abcecd7",
+    "G0344.0555da4ea70646e39f7f02775fea87be",
+    "G0344.0d64b8f1a7de484b81cda520c9bcae62",
+    "G0344.217d3a2c59e84bff8ff6b8febe15f36a",
+    "G0344.62385e47141e41a089a32e4e02b8c267",
+    "G0344.64da1241547a45398ba657cfc6c47926",
+    "G0344.680b48581bf441288d3f510872172063",
+    "G0344.a3eac316b0f444d9878c22f6f07df17b",
+    "G0344.ac4ec2fadf7a4f6daa591f88f9606ee8",
+    "G0344.b3dd4218f8b34cd699a93886d55d0d2a",
+    "G0344.d8978bdca4164af0b3d85a80e031b05b",
+    "G0344.da8ef90de1604785bfd0023e501f18dc",
+    "G0344.e35d58e9680e4373a16a937515bfda9d",
+    "G0344.b65e1ff3556949ce80dafc2c607be392",
+    "G0344.41971acd536b4bd8994411af899d5719",
+    "G0344.9e2f12f231944a1f9149eac247224673",
+    "G0344.ac78a421257d4f2082aaf89a8d26b80a",
+    "G0344.1465c99c90d3430f9017c12ff2231266",
+    "G0344.22bfd70e8abc406183e5d4953bfc91ea",
+    "G0344.7437d161e95a4e85be4b9b75d853772a",
+    "G0344.f677c705bb564640a92a95fb962ab733"
+  ],
+  "landscape_sources": {
+    "begroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/begroeidterreindeel/items?bbox=5.11416900%2C52.09224616%2C5.11490133%2C52.09269724&limit=1000&f=json",
+    "ondersteunendwegdeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/ondersteunendwegdeel/items?bbox=5.11416900%2C52.09224616%2C5.11490133%2C52.09269724&limit=1000&f=json",
+    "onbegroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/onbegroeidterreindeel/items?bbox=5.11416900%2C52.09224616%2C5.11490133%2C52.09269724&limit=1000&f=json"
+  },
+  "landscape_ids": [
+    "G0344.52914fad79e84aff8b0088d46a02f959",
+    "G0344.ae7286ac777d47ee980a72d71492d4f1",
+    "G0344.999b7dc6906b46b98a3062af2f423ee5",
+    "G0344.ad254245d52143a1be9a9fad366878f1"
+  ]
+}

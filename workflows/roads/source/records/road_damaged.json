@@ -1,0 +1,40 @@
+{
+  "id": "road_damaged",
+  "author": "Dimitrios Savva",
+  "url": "https://polyhaven.com/a/road_damaged",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    2200.000047683716,
+    2200.000047683716
+  ],
+  "files": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/road_damaged/road_damaged_diff_2k.jpg",
+      "md5": "3a4dd0a783f4e3dd7f10462132279e33",
+      "size": 3590993
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/road_damaged/road_damaged_nor_gl_2k.jpg",
+      "md5": "7b50f7492091f370a35da27bd79cc1a1",
+      "size": 3867036
+    },
+    "arm": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/road_damaged/road_damaged_arm_2k.jpg",
+      "md5": "b192f3b33c8fa71db76ed4b7a550c8bd",
+      "size": 3299640
+    }
+  },
+  "reliefSources": {
+    "height.png": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/road_damaged/road_damaged_disp_2k.png",
+      "md5": "4596753707093a304bbb1f38aaafe1b6",
+      "size": 6222965
+    },
+    "surface.mtlx": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/mtlx/2k/road_damaged/road_damaged_2k.mtlx",
+      "md5": "57b7e95e165280d83a0b3f4d9b35bb77",
+      "size": 4622
+    }
+  },
+  "source_displacement_scale": 0.01
+}

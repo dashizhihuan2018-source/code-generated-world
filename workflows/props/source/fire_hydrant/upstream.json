@@ -1,0 +1,96 @@
+{
+  "model": {
+    "include": {
+      "textures/fire_hydrant_aged_nor_gl_2k.jpg": {
+        "size": 2097229,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_aged_nor_gl_2k.jpg",
+        "md5": "c81733bb9a71d3cd59681b1ec422432d"
+      },
+      "fire_hydrant.bin": {
+        "size": 1928772,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fire_hydrant/fire_hydrant.bin",
+        "md5": "636cd237cd1c9a793e3fc3edbf7f6a15"
+      },
+      "textures/fire_hydrant_arm_2k.jpg": {
+        "size": 2322663,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_arm_2k.jpg",
+        "md5": "254425b57f8d70f3410d3cc5a27a25f3"
+      },
+      "textures/fire_hydrant_diff_2k.jpg": {
+        "size": 2012585,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_diff_2k.jpg",
+        "md5": "2baa646929446dd229c1859ec3923de0"
+      },
+      "textures/fire_hydrant_nor_gl_2k.jpg": {
+        "size": 1847102,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_nor_gl_2k.jpg",
+        "md5": "44a25b6356f63335369af805d65b899d"
+      },
+      "textures/fire_hydrant_aged_arm_2k.jpg": {
+        "size": 2268350,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_aged_arm_2k.jpg",
+        "md5": "9af5c05ceced3edee35dcda0a0f69b1c"
+      },
+      "textures/fire_hydrant_aged_diff_2k.jpg": {
+        "size": 2191944,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_aged_diff_2k.jpg",
+        "md5": "6de3683836cd0e6a39fdc58df2d61bf0"
+      }
+    },
+    "size": 20926,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/fire_hydrant/fire_hydrant_2k.gltf",
+    "md5": "1b90a8106f3d5827016a9e792eddab4d"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/fire_hydrant_rough_2k.exr": {
+          "size": 1974220,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/fire_hydrant/fire_hydrant_rough_2k.exr",
+          "md5": "9f4fc6d88aa17335474bfbcf769246ad"
+        },
+        "textures/fire_hydrant_aged_diff_2k.png": {
+          "size": 22770195,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/fire_hydrant/fire_hydrant_aged_diff_2k.png",
+          "md5": "93ca8b9a949331661ee0a8e6f1e34d4e"
+        },
+        "textures/fire_hydrant_diff_2k.jpg": {
+          "size": 2012585,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_diff_2k.jpg",
+          "md5": "2baa646929446dd229c1859ec3923de0"
+        },
+        "textures/fire_hydrant_aged_metal_2k.png": {
+          "size": 11394657,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/fire_hydrant/fire_hydrant_aged_metal_2k.png",
+          "md5": "e27d221acaedc02562d5cda46b2546bf"
+        },
+        "textures/fire_hydrant_aged_nor_gl_2k.png": {
+          "size": 21642382,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/fire_hydrant/fire_hydrant_aged_nor_gl_2k.png",
+          "md5": "404794f8555201c4931501efdd4794c2"
+        },
+        "textures/fire_hydrant_metal_2k.exr": {
+          "size": 2865559,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/fire_hydrant/fire_hydrant_metal_2k.exr",
+          "md5": "0e22e263f8c2b9148b7e2ea5607dc02a"
+        },
+        "textures/fire_hydrant_aged_rough_2k.png": {
+          "size": 13821598,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/fire_hydrant/fire_hydrant_aged_rough_2k.png",
+          "md5": "e1d7b2d426a1bf5bf46745dbd130ad50"
+        },
+        "textures/fire_hydrant_nor_gl_2k.exr": {
+          "size": 3940547,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/fire_hydrant/fire_hydrant_nor_gl_2k.exr",
+          "md5": "6e1da5c8774ae72cb38a178d26f2b0f2"
+        }
+      },
+      "size": 2121232,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/fire_hydrant/fire_hydrant_2k.blend",
+      "md5": "f10d36412d1141e89d3262285b1d6bc7"
+    }
+  },
+  "author": "Gonçalo Felício",
+  "url": "https://polyhaven.com/a/fire_hydrant",
+  "license": "CC0-1.0"
+}

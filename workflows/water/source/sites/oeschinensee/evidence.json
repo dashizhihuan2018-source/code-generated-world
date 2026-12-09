@@ -1,0 +1,37 @@
+{
+  "name": "厄希嫩湖 · 石滩湾",
+  "boundsLV95": [
+    2621136.6,
+    1149443.3,
+    2621284.6,
+    1149591.3
+  ],
+  "ground": [
+    {
+      "item": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2025_2621-1149",
+      "file": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2025_2621-1149/swissalti3d_2025_2621-1149_0.5_2056_5728.tif",
+      "epoch": "2025-01-01T00:00:00Z",
+      "sha256": "08d2c6f05a8bd636f9cf4a2cd7ad5b6bb38a1931833020b53474f491b3b810b1"
+    }
+  ],
+  "surface": [
+    {
+      "item": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swisssurface3d-raster/items/swisssurface3d-raster_2022_2621-1149",
+      "file": "https://data.geo.admin.ch/ch.swisstopo.swisssurface3d-raster/swisssurface3d-raster_2022_2621-1149/swisssurface3d-raster_2022_2621-1149_0.5_2056_5728.tif",
+      "epoch": "2022-01-01T00:00:00Z",
+      "sha256": "5d92f9db40af05a09dffb41e964798a00604bdbbdd6702cb499b6f45317c1d8b"
+    }
+  ],
+  "outlines": [
+    {
+      "url": "https://vectortiles.geo.admin.ch/tiles/ch.swisstopo.base.vt/v1.0.0/14/8543/5796.pbf",
+      "sha256": "44a1819bb4bc6fc9dc193ec834c90bf0b79b569b63a6f1555263875b1c620ca0"
+    }
+  ],
+  "orthophoto": {
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=ch.swisstopo.swissimage&STYLES=&SRS=EPSG%3A2056&BBOX=2621136.6%2C1149443.3%2C2621284.6%2C1149591.3&WIDTH=2048&HEIGHT=2048&FORMAT=image%2Fjpeg",
+    "sha256": "68786cc2a8eeb40284a28c85f81f195ada3caceb6372a80f0383f3bd64edf3ce"
+  },
+  "surveySHA256": "3e04e45cd8cd66a5f0964e7bea31eb597ff2ffc3b0bf8d4ae9fdfed24d78c12a",
+  "waterFraction": 0.4013
+}

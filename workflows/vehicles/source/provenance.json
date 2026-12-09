@@ -1,0 +1,423 @@
+[
+  {
+    "id": "vehicles-hq-aec-regent",
+    "sourceTitle": "AEC Regent III",
+    "originalCredit": "Rene Koh (https://sketchfab.com/ReneKoh)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/aec-regent-iii-b5748f1728cd48d09b7eed65cfbca4da",
+    "sourceApi": "https://api.sketchfab.com/v3/models/b5748f1728cd48d09b7eed65cfbca4da",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-129/b5748f1728cd48d09b7eed65cfbca4da.glb",
+    "sourceSha256": "590e074b288d8c2f70581c79f0bfa7b20bcb378a9f398acb2f68f4425f75983f",
+    "deliveredSha256": "3299ca3455a3602e877b80a65c5760e88f540af6c277215c5ee15d6c626df3c3",
+    "previewSha256": "d4cb335d546078e01fed46d8de9a77c6d8aec9ab934dc8a481d45ce3ec2a5cf7",
+    "bytes": 26054996,
+    "triangles": 509146,
+    "widthHeightLengthMetres": [
+      2.980822100201029,
+      4.2464608908692005,
+      8.1857
+    ],
+    "embeddedImages": 0,
+    "maxImageDimension": 0,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。调整玻璃、漆面和轮胎的物理材质参数，保留驾驶席及上下层客席。"
+  },
+  {
+    "id": "vehicles-hq-defender-110",
+    "sourceTitle": "Land Rover Defender 110",
+    "originalCredit": "meeww (https://sketchfab.com/meeww)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/land-rover-defender-110-5773ec04488b46148816b5f7a9f3f44f",
+    "sourceApi": "https://api.sketchfab.com/v3/models/5773ec04488b46148816b5f7a9f3f44f",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-016/5773ec04488b46148816b5f7a9f3f44f.glb",
+    "sourceSha256": "bf4ee0ac0b810050756ea1ced596cfb35b5cd1e823c0ffa4b325c375c4a42115",
+    "deliveredSha256": "d0463c8dba3fb43faf5c44f97757662d3e2bc0ce3490ac15fc85fdcae5808636",
+    "previewSha256": "bcc184775e039d62adc738e7f87703c79b0477c3b33dd2167eda332247a1d09c",
+    "bytes": 40373672,
+    "triangles": 650814,
+    "widthHeightLengthMetres": [
+      2.353345585344144,
+      2.3868723698761123,
+      4.72
+    ],
+    "embeddedImages": 13,
+    "maxImageDimension": 2048,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。移除车旁的罩衣道具 Object_669，保留车顶行李架与车内座椅。 分开漆面、镀铬、窗玻璃、塑料格栅和棕色座椅；四轮按轴心展开 512 × 2048 胎纹法线，双前灯重新投射压纹玻璃法线。",
+    "previousHash": "2f097de8e9c0d3d7543cf70a3e55a0a73f3dab6dc220ba731b1f5b4026bd189d",
+    "detailSha256": {
+      "lamp-wheel": "d4df67612b5903febab4e741841d81bc0136bd8a38b486a573a06bc5e37a770e",
+      "cabin": "a7d54d544233d7df861cf4cebe217be0a599704cbcd108a9c97f9639cd34dc0e"
+    }
+  },
+  {
+    "id": "vehicles-hq-fiat-nuova",
+    "sourceTitle": "Fiat Nuova 500F",
+    "originalCredit": "freeReef (https://sketchfab.com/freeReef)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/fiat-nuova-500f-0d1548037b7641f2b8fb32da8556018e",
+    "sourceApi": "https://api.sketchfab.com/v3/models/0d1548037b7641f2b8fb32da8556018e",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-084/0d1548037b7641f2b8fb32da8556018e.glb",
+    "sourceSha256": "e284ae8136e2cc8eeb1837b41c6429f9d43eb28c4d092e6328dd6716379ce21e",
+    "deliveredSha256": "5dc8ea8b83919eb4c292c85511ade66169fefd0f42b0b33b2f68897b5e830bf3",
+    "previewSha256": "295aca5ed451119c9ca4639d5ae651b452b43edb4f73849a0b5494ab7ab1a3fa",
+    "bytes": 3220352,
+    "triangles": 48844,
+    "widthHeightLengthMetres": [
+      1.3158514754105843,
+      1.3657821192430328,
+      2.97
+    ],
+    "embeddedImages": 3,
+    "maxImageDimension": 1024,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。保留原件的几何与材质外观。"
+  },
+  {
+    "id": "vehicles-hq-mercedes-170s",
+    "sourceTitle": "mercedes benz 170s (Free Model )",
+    "originalCredit": "javadbayat (https://sketchfab.com/javadbayat)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/mercedes-benz-170s-free-model-0e105d035e4f47f2b42ca6a430b9960a",
+    "sourceApi": "https://api.sketchfab.com/v3/models/0e105d035e4f47f2b42ca6a430b9960a",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-064/0e105d035e4f47f2b42ca6a430b9960a.glb",
+    "sourceSha256": "6062a5abf4aa0320cabdf80a5138de803e8fdf69e2073e0fb4f07680afef63be",
+    "deliveredSha256": "991a6903a0b045c66bc4c78c0fa028ef7d3efdd976b30c13634b29003a63ca91",
+    "previewSha256": "e06eda2c8fdba7576bcf907c16e4a9fdce48cedc4729c426d0db5d9c038f6080",
+    "bytes": 16925536,
+    "triangles": 172440,
+    "widthHeightLengthMetres": [
+      1.6606675801777573,
+      1.4382821735174327,
+      4.27
+    ],
+    "embeddedImages": 40,
+    "maxImageDimension": 1024,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。保留原件的几何与材质外观。"
+  },
+  {
+    "id": "vehicles-hq-mustang-mach1",
+    "sourceTitle": "Ford Mustang Mach 1",
+    "originalCredit": "BaldGuyMartin (https://sketchfab.com/BaldGuyMartin)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/ford-mustang-mach-1-fd8d342bb5ad45a999c5908fa0311b58",
+    "sourceApi": "https://api.sketchfab.com/v3/models/fd8d342bb5ad45a999c5908fa0311b58",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-015/fd8d342bb5ad45a999c5908fa0311b58.glb",
+    "sourceSha256": "464312c5ce31b8c57cfab9087bca2d4436355f802861ef1ebf4d2703e2e26fe5",
+    "deliveredSha256": "2952d86c0090c9093e8055bf588221dfbb7c8d5f1982d189119b8f7da9b1f42f",
+    "previewSha256": "a08ea96183d0911a12f8d21eb9459f2d5d34372cd9e17ca60b7b6db4f5fba1a3",
+    "bytes": 32145996,
+    "triangles": 398184,
+    "widthHeightLengthMetres": [
+      2.506456122502992,
+      1.3844517039979154,
+      4.76
+    ],
+    "embeddedImages": 27,
+    "maxImageDimension": 1024,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。保留原作者的开门展示姿态，包围盒宽度包含打开的车门。"
+  },
+  {
+    "id": "vehicles-hq-toyota-ae86",
+    "sourceTitle": "Toyota AE86 Sprinter Trueno Zenki",
+    "originalCredit": "Martin Trafas (https://sketchfab.com/Bexxie)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/toyota-ae86-sprinter-trueno-zenki-a5737bf3cc9b4179a6e5ebe173ff70d9",
+    "sourceApi": "https://api.sketchfab.com/v3/models/a5737bf3cc9b4179a6e5ebe173ff70d9",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-136/a5737bf3cc9b4179a6e5ebe173ff70d9.glb",
+    "sourceSha256": "35cdd3bf6f094f14ef34a60b37f454931bc50e2a60e5984542c2e0bf862a4e6a",
+    "deliveredSha256": "457f2c255f38d47f0a6d4b8dbfb3530608a680773ed0b2d28d21ffe2ead23063",
+    "previewSha256": "4065be99c201eb0e719863de96f6ee8bdb723d2c5488f40778d5cf82e3934d56",
+    "bytes": 43453856,
+    "triangles": 706032,
+    "widthHeightLengthMetres": [
+      1.9230795968292267,
+      1.276210859820953,
+      4.21
+    ],
+    "embeddedImages": 32,
+    "maxImageDimension": 1024,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。移除原展示用投影平面。作者说明车门内侧未完整制作，适合闭门展示。 保留轮圈纹理细节，重映射为缎面合金；分开腰线和格栅明度，改用通透车窗及反光碗，给翻灯加光学棱纹。",
+    "previousHash": "967c80090ad25b7d6dc837c242580ed868e55adb11586a885810f7bd019faebc",
+    "detailSha256": {
+      "lamp-wheel": "537e8636511ba21caf578c1dda8b1b4ee76bc06e4ef569f2c4e209c73f2b2349",
+      "cabin": "b3f4a9e71285310280a85d86331e47353147edc5110fad371bf615442dc8878a"
+    }
+  },
+  {
+    "id": "vehicles-hq-volvo-pv36",
+    "sourceTitle": "Volvo PV36 Carioca 1936",
+    "originalCredit": "Libau Media (https://sketchfab.com/robinmikart)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/volvo-pv36-carioca-1936-774a87886269421ba8e52f0419c3bd4e",
+    "sourceApi": "https://api.sketchfab.com/v3/models/774a87886269421ba8e52f0419c3bd4e",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-072/774a87886269421ba8e52f0419c3bd4e.glb",
+    "sourceSha256": "141824243aff75a11d36f026e5cd761071b3985474144ffa7199618d37ece99c",
+    "deliveredSha256": "a5a8736ca6b41a8d1768aa316eb0ae7d13b02f806eeef69eb5f4ef194e8ec6fe",
+    "previewSha256": "5744316ed316aacb2c2525172c27ae3871042a4cd8c9a5ba945b44fc7ec34f0c",
+    "bytes": 5312024,
+    "triangles": 60023,
+    "widthHeightLengthMetres": [
+      1.9055915497267724,
+      1.7798181248421099,
+      5
+    ],
+    "embeddedImages": 7,
+    "maxImageDimension": 1024,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。移除卵石地台，保留座椅与车体网格。"
+  },
+  {
+    "id": "vehicles-hq-zis-sport",
+    "sourceTitle": "ZIS-101A Sport (1938)",
+    "originalCredit": "Comrade1280 (https://sketchfab.com/comrade1280)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/zis-101a-sport-1938-a361c0f7b7e041fc8f3437a5cbec681a",
+    "sourceApi": "https://api.sketchfab.com/v3/models/a361c0f7b7e041fc8f3437a5cbec681a",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-132/a361c0f7b7e041fc8f3437a5cbec681a.glb",
+    "sourceSha256": "3c345a943742c6efcc152ae6549a6dc8fe09d9a7021c5f29a4c606f22790ebbc",
+    "deliveredSha256": "f6bbc20920b302901ebcff345de1e557cad8a6d7e2041001072319f1e2135f55",
+    "previewSha256": "c5a8b2aff4f76505ecce616bb6b9a303b978b8d65c9a91b1765c056eba270599",
+    "bytes": 34156604,
+    "triangles": 707430,
+    "widthHeightLengthMetres": [
+      1.7635729245502818,
+      1.4370438779062917,
+      5.065
+    ],
+    "embeddedImages": 19,
+    "maxImageDimension": 1024,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。移除原展示阴影面，仅保留跑车。作者说明历史资料有限，座舱为其个人设计。"
+  },
+  {
+    "id": "vehicles-hq-datsun-240z",
+    "sourceTitle": "Nissan Datsun 240Z",
+    "originalCredit": "Mikhail_Zelenov (https://sketchfab.com/Mikhail_Zelenov)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/nissan-datsun-240z-25200998b5e64c278aa45606fc978eaf",
+    "sourceApi": "https://api.sketchfab.com/v3/models/25200998b5e64c278aa45606fc978eaf",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-007/25200998b5e64c278aa45606fc978eaf.glb",
+    "sourceSha256": "e86e223a6c5c5b158d87cd7df6572adf4a2ba64ca58ac630564ef6011c7f84c4",
+    "deliveredSha256": "fda36d6967e5eb9f84a6633c3aa0c4cd581bb2bc4e4cc718b8f49381bbce682e",
+    "previewSha256": "04da269c559ab9d4557d0962737bd7451f8a0ef1bfde4a33d0bfbdfd5a766d6b",
+    "bytes": 70322232,
+    "triangles": 1046496,
+    "widthHeightLengthMetres": [
+      1.853300853709092,
+      1.1504797011150523,
+      4.14
+    ],
+    "embeddedImages": 18,
+    "maxImageDimension": 1024,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。保留原件的几何与材质外观。"
+  },
+  {
+    "id": "vehicles-hq-isuzu-fargo",
+    "sourceTitle": "DraftPunk HW#8: New-Old-Ruined (Isuzu Fargo ‘80)",
+    "originalCredit": "nyancube (https://sketchfab.com/N01506)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/isuzu-fargo-80-time-travel-4aa50e3ad47b4fdb84ee8f9e1e00c8cc",
+    "sourceApi": "https://api.sketchfab.com/v3/models/4aa50e3ad47b4fdb84ee8f9e1e00c8cc",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-078/4aa50e3ad47b4fdb84ee8f9e1e00c8cc.glb",
+    "sourceSha256": "9fcdf57c35279286d921ee4cc8a3f3dfbd2b187ca96b659d9dbb034a6cf23edc",
+    "deliveredSha256": "188ddf49187749d25c17836fcd48e440815e3b1b4c2e79414bef23dcd42238d9",
+    "previewSha256": "74e9ff1922b86c2c6e529c49f176d29442ee2df9e45e35c3c3364ed0f35cbd9d",
+    "bytes": 8225064,
+    "triangles": 177318,
+    "widthHeightLengthMetres": [
+      1.847572665311128,
+      2.032324672298859,
+      4.5
+    ],
+    "embeddedImages": 0,
+    "maxImageDimension": 0,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、地面原点及车头方向。仅提取原场景的完整车辆节点 polySurface11456，独立保留四轮、镜面和座舱。调整漆面、轮胎、金属轮圈、车灯与玻璃的材质参数。"
+  },
+  {
+    "id": "vehicles-hq-honda-e",
+    "sourceTitle": "FREE // Honda E (Detailed Interior) 2021",
+    "originalCredit": "Xlay3D (https://sketchfab.com/Xlay3D)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/free-honda-e-detailed-interior-2021-814cf3f8cfd64594b1c4f96e873c3cef",
+    "sourceApi": "https://api.sketchfab.com/v3/models/814cf3f8cfd64594b1c4f96e873c3cef",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-149/814cf3f8cfd64594b1c4f96e873c3cef.glb",
+    "sourceSha256": "d61490caac2b8a89997ab0cf25656c310783b35243d1af34cd79c47ca3c770f9",
+    "deliveredSha256": "42d114ab235e5a84d66a267a29b1869955220d9bfe99cf2da46edb69e678aec1",
+    "previewSha256": "4381d8f4fbf07224d26ba7a940491917aeb48677f8114236fbe45f3c605f0f3d",
+    "bytes": 64311292,
+    "triangles": 1937620,
+    "widthHeightLengthMetres": [
+      1.7340950843351834,
+      1.5236320768906775,
+      3.8949993956648146
+    ],
+    "embeddedImages": 37,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、车头朝 +Z 并在地面居中。从作者归档版移除展示地片，重新设置车漆、轮圈及车窗透光，顶点位置采用 16 位量化并保留原纹理。",
+    "detailSha256": {
+      "lamp-wheel": "754c3440caabb4cad216a7af06ff9275b8c4d7cc7a4a4fca6865efa19218ee4c",
+      "cabin": "438e03f0d6d32c431494c892bd146482b36bc645da8ef72270041ee24b069e3d",
+      "driver": "f20c69b36991c2e05fcdd6270706cdc6140bdce3381212efa7e5fd8cfa51be2d"
+    },
+    "maxImageDimension": 1024
+  },
+  {
+    "id": "vehicles-hq-ford-model-b",
+    "sourceTitle": "Ford Model B Pickup (1932)",
+    "originalCredit": "Voronin_37 (https://sketchfab.com/Voronin_37)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/ford-model-b-pickup-1932-e3ecbcbb25fa42e482d4f4bdf37ccaff",
+    "sourceApi": "https://api.sketchfab.com/v3/models/e3ecbcbb25fa42e482d4f4bdf37ccaff",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/e3ecbcbb25fa42e482d4f4bdf37ccaff.glb",
+    "sourceSha256": "b350e23527fb5f17640d8f16eea9ef6f521a81e644752df2d1c8ede6a89642b9",
+    "deliveredSha256": "13192ee9e6762e5562221549de200dcd49ec6cb12601fb1399ace540f3b3f3c6",
+    "previewSha256": "8c1f651d2c52d62a2ff6ae12ea5ff6f4b19b33fa123c7fb03ec2cc89b2c8285b",
+    "bytes": 74659664,
+    "triangles": 901570,
+    "widthHeightLengthMetres": [
+      1.6724289239178818,
+      1.8042400915888275,
+      4.32
+    ],
+    "embeddedImages": 20,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、车头朝 +Z 并在地面居中。拆分车窗透明材质，重建两盏前灯的反光碗、灯泡、密封圈和带棱纹的玻璃，保留旧漆与货箱贴图。",
+    "detailSha256": {
+      "lamp-wheel": "87d45105f87c6d9f3475cab9ed848879a914d288f0b7d3abd0baf163206c5d98",
+      "cabin": "2fbbaf9517384536be8eb9f1ede12ad0061d36ba50d7ad1a7333e6183e6fd4b1",
+      "driver": "127bfcbd5369b84a85be65711cb082c90eb9820154844e2f12fc0a2d3d902ac2"
+    },
+    "maxImageDimension": 1024
+  },
+  {
+    "id": "vehicles-hq-alfa-spider",
+    "sourceTitle": "Alfa Romeo Spider",
+    "originalCredit": "Nommoc (https://sketchfab.com/kikumi)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/alfa-romeo-spider-c7d2ea0a66094d1aa68c2715722a090b",
+    "sourceApi": "https://api.sketchfab.com/v3/models/c7d2ea0a66094d1aa68c2715722a090b",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-096/c7d2ea0a66094d1aa68c2715722a090b.glb",
+    "sourceSha256": "dda731adfde6bb27c1530c8c74cfaadceb66eccb26a173fe17d2a0856d724aae",
+    "deliveredSha256": "edaec6905c5985ee096a47be87615671efcb8fb52cd1df39c83fbb7d56448f54",
+    "previewSha256": "3342db1a49f74800a857252bf803dcf70421b39652f32991fdee6570e93ed86d",
+    "bytes": 10317316,
+    "triangles": 151796,
+    "widthHeightLengthMetres": [
+      1.739083023695137,
+      1.1431222367048586,
+      4.119999999999999
+    ],
+    "embeddedImages": 7,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、车头朝 +Z 并在地面居中。换红色清漆与透明风挡，在原灯罩内部补入独立反光碗、压纹玻璃和灯泡。",
+    "detailSha256": {
+      "lamp-wheel": "9a5e065421f978a11fc9701f01b20a2eb3099ca728feee200419e5382e1c6002",
+      "cabin": "1139b03cd67d78b37f317c7daaea4f94f43218051e8ee1be4a73ac4dff872d79"
+    },
+    "maxImageDimension": 1024
+  },
+  {
+    "id": "vehicles-hq-v8-hot-rod",
+    "sourceTitle": "Hot Rod Pickup",
+    "originalCredit": "Fredrik (https://sketchfab.com/kird3rf)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/hot-rod-pickup-7b882dc2d7ed407689f8e851d5f8250f",
+    "sourceApi": "https://api.sketchfab.com/v3/models/7b882dc2d7ed407689f8e851d5f8250f",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-006/7b882dc2d7ed407689f8e851d5f8250f.glb",
+    "sourceSha256": "31b9649ecd948edc5660bb3c3de0ee68fce730b9efa82d938680cdcfc9e595d4",
+    "deliveredSha256": "01ae949f35294735931317a6283ce672986d55031ce8bdf72abbfe81399601f3",
+    "previewSha256": "1b35d1a401bd772a219b4b601c5f125bb59548eb9722003f72187ce2918c7db7",
+    "bytes": 39583000,
+    "triangles": 531676,
+    "widthHeightLengthMetres": [
+      2.111762447337859,
+      1.5671676154738057,
+      4.1
+    ],
+    "embeddedImages": 15,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、车头朝 +Z 并在地面居中。分离轮组、动力总成、车身和窗片的透明绘制，单独设置风挡、后玻璃、侧玻璃与仪表盖板。",
+    "detailSha256": {
+      "lamp-wheel": "520b6da733022c92424546239fadb096ae14c656bf246c7835071ba4496af5c1",
+      "cabin": "7687e090145d2973426ed1206b4048d75713c51dff6b50e69d439ee8f23568c3",
+      "driver": "c931a8b7906f8e124ec2390cfe48bb772a90feacbd559e8b23ee35515c7786f3"
+    },
+    "maxImageDimension": 1024
+  },
+  {
+    "id": "vehicles-hq-shelby-cobra-427",
+    "sourceTitle": "Shelby Cobra 427",
+    "originalCredit": "dmitry04 (https://sketchfab.com/dmitry04)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/shelby-cobra-427-452789440b5e46c682cb827eaed538d2",
+    "sourceApi": "https://api.sketchfab.com/v3/models/452789440b5e46c682cb827eaed538d2",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-055/452789440b5e46c682cb827eaed538d2.glb",
+    "sourceSha256": "339c216183d28c4a807a1db2f9f7cc5b2db922195b85c104aefc22cbdc5a1188",
+    "deliveredSha256": "f91159f1a5bd1a6925749656484d0c7bb0fa0acf1b209f1b5ec66e3f92967538",
+    "previewSha256": "51868d4865546a0c3b2f852da2cbb144cefaf085f8635c058778ff21cb7ed21c",
+    "bytes": 5917848,
+    "triangles": 153391,
+    "widthHeightLengthMetres": [
+      1.7666319244067825,
+      1.2773546665330646,
+      3.96
+    ],
+    "embeddedImages": 8,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、车头朝 +Z 并在地面居中。保留静态展示，平滑前翼子板连续法线，区分座椅与地板，替换前灯的自发光盘为灯泡、反光碗与压纹玻璃。",
+    "detailSha256": {
+      "lamp-wheel": "b06c37c33067f4540b2a5695838fcbbe938687215ed9934726b6098c103ee296",
+      "cabin": "7113fc121060fbcf511d3a4b6833478c94b846bd540c23e2fa9e832b5bdb97cb"
+    },
+    "maxImageDimension": 1024
+  },
+  {
+    "id": "vehicles-hq-lotus-elise",
+    "sourceTitle": "3K FOLLOWERS",
+    "originalCredit": "Stéphane Agullo (https://sketchfab.com/sa3d)",
+    "sourceLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "originalModelUrl": "https://sketchfab.com/3d-models/3k-followers-d244c2298cc74fdb9a5bef4ebb661b5c",
+    "sourceApi": "https://api.sketchfab.com/v3/models/d244c2298cc74fdb9a5bef4ebb661b5c",
+    "originalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-139/d244c2298cc74fdb9a5bef4ebb661b5c.glb",
+    "sourceSha256": "d0ab4e155901f70f133d7b9914f81dc58cfc2d6098c73458ad223f7f9a5c034d",
+    "deliveredSha256": "fd1e1f952d4519abfb7527e2f15e138b97fe9e4e49fc6635a3c9fc1c2960dd17",
+    "previewSha256": "8818f0772f2d6c9fc43543c25c01038ee3fc7c7d0fbeb61a246c77a2e4723a83",
+    "bytes": 22627644,
+    "triangles": 754378,
+    "widthHeightLengthMetres": [
+      3.298752573360633,
+      1.1818275253152066,
+      3.7999999999999994
+    ],
+    "embeddedImages": 4,
+    "gltfValidatorErrors": 0,
+    "gltfValidatorWarnings": 0,
+    "changes": "统一米制、车头朝 +Z 并在地面居中。采用作者发布的静态版本。移除可拆顶篷，使用原有运动座椅补齐副驾驶席，调整漆面、内饰及车窗。",
+    "detailSha256": {
+      "lamp-wheel": "900280198a904436f813d56dc31426b09597d701c8e393ae6f66203c17eb9466",
+      "cabin": "2d4ce2e61304294072c87b05509442c181e6515d9c30941f087ae9e9bb5bb007"
+    },
+    "maxImageDimension": 512
+  }
+]

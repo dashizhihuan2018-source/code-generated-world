@@ -1,0 +1,333 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "sites": [
+    {
+      "id": "water-hq-shore-pebble-spring",
+      "bytes": 24822916,
+      "modelSHA256": "bd3381e26b52b47f92e09015b2b2bb9bd5ecef5f94073b1715b66e019ced8bec",
+      "embeddedTextures": 7,
+      "waterSurfaceTriangles": 21014,
+      "maxDepthMetres": 0.629,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.83,
+          "targetDistanceMetres": 1.534
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.86,
+          "targetDistanceMetres": 1.721
+        }
+      ],
+      "previews": {
+        "preview": "5e554a82dcdcf4b2066fdc57029ff3a0222bda2dd2b8d3be4b19a20ff8ff2c30",
+        "alternatePreview": "e1f57f26a12b982287a9482d43ff9c114af7a235ace0ad96d8d3e7ef11ca181a",
+        "wholePreview": "83f97d1496a598de20b71128685581510c6e2cb2e92cda47b8f3b43c75f14174"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-moss-riffle",
+      "bytes": 21832020,
+      "modelSHA256": "d01d616763798af2d95519e55d7582732d60b45bf4bd728ee624c1320f138588",
+      "embeddedTextures": 8,
+      "waterSurfaceTriangles": 35029,
+      "maxDepthMetres": 0.289,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.75,
+          "targetDistanceMetres": 1.56
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.88,
+          "targetDistanceMetres": 1.735
+        }
+      ],
+      "previews": {
+        "preview": "0829c6ac4d8aac172e0de2bf6a609ca0a8033831b30f6117226b788456fbc97b",
+        "alternatePreview": "70be02691c9436da3a7162435bf25d46dfd8a49114be6a5cc0f25587ee8cf4a7",
+        "wholePreview": "db3834dd6f1d90c1b1d035c43f5366996714a5f361b46413ae7f1a7cc68c712f"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-stair-cascade",
+      "bytes": 25942756,
+      "modelSHA256": "2645c8b6c38a21c82a0fd600dc21763b5622c415516d0c08ce25becf66560053",
+      "embeddedTextures": 8,
+      "waterSurfaceTriangles": 33138,
+      "maxDepthMetres": 0.321,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.88,
+          "targetDistanceMetres": 1.8
+        },
+        {
+          "eyeHeightAboveDatumMetres": 1.12,
+          "targetDistanceMetres": 1.824
+        }
+      ],
+      "previews": {
+        "preview": "536e87e77771be6a93b64477d4d30427c8d4eb8ccd2ee9fe6561eb8bee6f0ffc",
+        "alternatePreview": "e7d37eedc7c89a2b0a852de3bfc94877795dd2f4dcdecf2693fc6b552b705fff",
+        "wholePreview": "ccf63f1244d9b02d447515d4043ddd6d1218038d76be956fb0f3ae1d1b368b3f"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-braided-bar",
+      "bytes": 40320300,
+      "modelSHA256": "e8d7686bceca245ad309858240f66bce1d378489b30fbc691f0ed62b47bfca70",
+      "embeddedTextures": 8,
+      "waterSurfaceTriangles": 49817,
+      "maxDepthMetres": 0.322,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.64,
+          "targetDistanceMetres": 1.379
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.92,
+          "targetDistanceMetres": 2.481
+        }
+      ],
+      "previews": {
+        "preview": "7a83ab98391903c66535f97cc6f2ec8e115d92d4c91321f21c7923de7d605cb0",
+        "alternatePreview": "038dd51361ad6cd6363387f41f1c728440cff777420934418c4b7b2c4246c52e",
+        "wholePreview": "187a1b4ea5a44fc219b84d7ccc399be757543145033e5a95198106cd0fe3ffc8"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-rock-tidepool",
+      "bytes": 28662112,
+      "modelSHA256": "0dd4db66d3cc7871145153c2ee7f849357273f4d7133dd38d85bc2e38832847c",
+      "embeddedTextures": 8,
+      "waterSurfaceTriangles": 22377,
+      "maxDepthMetres": 0.567,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.89,
+          "targetDistanceMetres": 1.83
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.84,
+          "targetDistanceMetres": 1.793
+        }
+      ],
+      "previews": {
+        "preview": "2264cc1c6d7fcbcbf9b6c72f40af073fe738efae66d437c0da20ceccf759474e",
+        "alternatePreview": "a5629e422081a1b10cffc2d1dd73361be8a4f798b80554a89567b4bf99270700",
+        "wholePreview": "c236fa7004a41a6f6ab0d92e21b257304cf85d0f04a1f7eab13cc75e02e7374c"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-tidal-runnels",
+      "bytes": 34688984,
+      "modelSHA256": "6177385d3bb4d75e73749b80e079d5fc20137b3712cb13390c774385cb521c96",
+      "embeddedTextures": 7,
+      "waterSurfaceTriangles": 73802,
+      "maxDepthMetres": 0.241,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.54,
+          "targetDistanceMetres": 1.09
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.85,
+          "targetDistanceMetres": 2.011
+        }
+      ],
+      "previews": {
+        "preview": "84298432f25f20e54414164defef612d576698703614083958425e7eee0472f5",
+        "alternatePreview": "fde2aec600ff391c512dbf82dd6eee42f831546691e66f07e7a11e2472a15f65",
+        "wholePreview": "91b641f505326f1cb4e4b7dd841289db62165110a3c147b2afe4c1a024930a83"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-shingle-swash",
+      "bytes": 29513028,
+      "modelSHA256": "5a81b805633208e562cf4e13863485e1df08052ff98405ba5c2764e917946646",
+      "embeddedTextures": 8,
+      "waterSurfaceTriangles": 51472,
+      "maxDepthMetres": 0.734,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.83,
+          "targetDistanceMetres": 1.888
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.83,
+          "targetDistanceMetres": 1.626
+        }
+      ],
+      "previews": {
+        "preview": "46e389bc2ddbd6717e47cea49342d0ce48e8e797898cabbdd0005cd35fb9a365",
+        "alternatePreview": "06cbb5f4e2328bfaa48716eedda0fd6ca97310142bba8293ed963d48ed8b0259",
+        "wholePreview": "797e1dfab12d3d55e98946fd3180e02a37248c67692674f2f981e3d63d1df980"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-bedrock-kettle",
+      "bytes": 24243960,
+      "modelSHA256": "a245c4922ed7abe4809f62a09d7cdbf9601669ff2aeddd81b15fa8280aa5c062",
+      "embeddedTextures": 7,
+      "waterSurfaceTriangles": 10766,
+      "maxDepthMetres": 0.915,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.79,
+          "targetDistanceMetres": 1.775
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.78,
+          "targetDistanceMetres": 1.567
+        }
+      ],
+      "previews": {
+        "preview": "88705635ffcd29ce2e8f2460e289a56984da2ee06272fd4e9b055c28c5e986e5",
+        "alternatePreview": "d1d53a12e2bf1b0fcdd6a4e1bed038ad893a726aab6f53078c296ba7fe4f40d5",
+        "wholePreview": "cf955f3d46b06521015fa874ed43199c5a4f66d82458294a4cbecb101cd93963"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-snag-backwater",
+      "bytes": 28439564,
+      "modelSHA256": "68948a6092eb70a0679a1fb5c5e1724b4a4d1c55ec812968f8a422f50c13e18c",
+      "embeddedTextures": 7,
+      "waterSurfaceTriangles": 37140,
+      "maxDepthMetres": 0.52,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.79,
+          "targetDistanceMetres": 1.962
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.76,
+          "targetDistanceMetres": 1.939
+        }
+      ],
+      "previews": {
+        "preview": "d200fa2217e1bbc7d9097215585ebb4443554a337e16bd52400f5de2848b42b5",
+        "alternatePreview": "dd4f2ca9f8b2a063e47daf81d0796a0b78ff8202345932a8439318fb3a90867f",
+        "wholePreview": "66daf0aab76bfaf98858969dfb3989e36627ba37560435d27966447187c311d6"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-plunge-ledge",
+      "bytes": 23505796,
+      "modelSHA256": "39d92394bc8b28ea331f9ac46a206e0c47ec71ad6dd05b654edd6f569a473428",
+      "embeddedTextures": 8,
+      "waterSurfaceTriangles": 27705,
+      "maxDepthMetres": 0.883,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 1.03,
+          "targetDistanceMetres": 2.195
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.94,
+          "targetDistanceMetres": 1.75
+        }
+      ],
+      "previews": {
+        "preview": "84574db2027cabb2b499ab786e4ef298bbf8a9ae9e9f716832b31ae366cd181c",
+        "alternatePreview": "81188709c95ada7e36b4d9aa2cd350ad756e0d747abb0f0ea6d689f2ab875ce2",
+        "wholePreview": "1d609d664c0d14a126e8420586d3e2d57aed68b6e4b84281f9b0a7fc3bb3b277"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-moss-seep",
+      "bytes": 24780028,
+      "modelSHA256": "40d6695607660ab73077b828febdefcd558fb6c0b244426bf954ad1e179340ed",
+      "embeddedTextures": 7,
+      "waterSurfaceTriangles": 30955,
+      "maxDepthMetres": 0.224,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.53,
+          "targetDistanceMetres": 1.348
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.71,
+          "targetDistanceMetres": 1.329
+        }
+      ],
+      "previews": {
+        "preview": "3a978f6bb0ce0950dff53c45d4d25fb5e086844dd49bf7f465ef09e5a3a9780d",
+        "alternatePreview": "a4993157a51c5367d71d4d64f70aa2b08bad8048910e4667e5d264fb346d5dbd",
+        "wholePreview": "e7dffbfc55d5b43e34c0ac692c5fcb48904cc36201f988ec591225ad714ac3a8",
+        "original1": "5e92697773f5bc03ed3abc885fbfa4bd380a31d0634de1255abfc8d772e15bb3",
+        "original2": "294e892aba690b0da57cd93ac74ed1dd089e9dc2a7ea6543a7a3efc246d882de"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "id": "water-hq-shore-rain-ruts",
+      "bytes": 30564016,
+      "modelSHA256": "427bf1e7db71366ccb77a15726ad204e526d7ccaa40a6cad78c8e1ab3d354226",
+      "embeddedTextures": 8,
+      "waterSurfaceTriangles": 54045,
+      "maxDepthMetres": 0.178,
+      "shots": [
+        {
+          "eyeHeightAboveDatumMetres": 0.56,
+          "targetDistanceMetres": 0.973
+        },
+        {
+          "eyeHeightAboveDatumMetres": 0.83,
+          "targetDistanceMetres": 1.348
+        }
+      ],
+      "previews": {
+        "preview": "721ff55169c508d6aa446915ccd21978e0346a8b3d817a0f6d930241bfa31342",
+        "alternatePreview": "cc3fd9bf27dcfe904d69d38b84c9d0a2a40451f1626a10de27108cf5b5e1f84c",
+        "wholePreview": "09bc8cd489bdd2490c8c696aa961164cf0b34fbce116d9ac9169cbfd2284280b",
+        "original1": "1c9ff7fec13b656243f99558a145c4c9f6881e6bd4af9c526bca0ecdbd81bd13",
+        "original2": "ef04fc4e883020f5a831a118e044251da680283b231eb7490b36ce48d6339a95"
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    }
+  ]
+}

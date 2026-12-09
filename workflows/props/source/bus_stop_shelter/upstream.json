@@ -1,0 +1,13 @@
+{
+  "author": "Grab3D",
+  "url": "https://grab3d.com/models/city/bus-stop-shelter/",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://grab3d.com/license/",
+  "original": "https://grab3d.com/dl/bus-stop-shelter/bus-stop-shelter.glb",
+  "blend": {
+    "blend": {
+      "url": "https://grab3d.com/dl/bus-stop-shelter/bus-stop-shelter.blend"
+    }
+  },
+  "sourceSha256": "7d716f09ae2d63d4b85618ee956803b59eb8aaae2c58328629545eb79bcd260c"
+}

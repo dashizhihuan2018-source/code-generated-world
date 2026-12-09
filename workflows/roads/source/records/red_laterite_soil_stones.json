@@ -1,0 +1,40 @@
+{
+  "id": "red_laterite_soil_stones",
+  "author": "Amal Kumar",
+  "url": "https://polyhaven.com/a/red_laterite_soil_stones",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    2000,
+    2000
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 3593564,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_laterite_soil_stones/red_laterite_soil_stones_diff_2k.jpg",
+      "md5": "4ad08edd225b77462fca6f4329e96cb1"
+    },
+    "nor_gl": {
+      "size": 5924499,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_laterite_soil_stones/red_laterite_soil_stones_nor_gl_2k.jpg",
+      "md5": "b034f4899e0d606e23f9cad992df00ea"
+    },
+    "arm": {
+      "size": 4050156,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_laterite_soil_stones/red_laterite_soil_stones_arm_2k.jpg",
+      "md5": "7816376370def0b720fa6272b50d85a1"
+    }
+  },
+  "reliefSources": {
+    "height.png": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/red_laterite_soil_stones/red_laterite_soil_stones_disp_2k.png",
+      "md5": "5546baeb9a18bc9a8c36f4fbb1bfa1bb",
+      "size": 7184249
+    },
+    "surface.mtlx": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/mtlx/2k/red_laterite_soil_stones/red_laterite_soil_stones_2k.mtlx",
+      "md5": "7a73041967e3ff36a651621550252a92",
+      "size": 4859
+    }
+  },
+  "source_displacement_scale": 0.01
+}

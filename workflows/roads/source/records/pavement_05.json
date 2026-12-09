@@ -1,0 +1,27 @@
+{
+  "id": "pavement_05",
+  "author": "Jan Burghardt",
+  "url": "https://polyhaven.com/a/pavement_05",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    3449.9998092651367,
+    3449.9998092651367
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 4326824,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pavement_05/pavement_05_diff_2k.jpg",
+      "md5": "b64cf2175999d397d06f9ad763b6b6aa"
+    },
+    "nor_gl": {
+      "size": 3162242,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pavement_05/pavement_05_nor_gl_2k.jpg",
+      "md5": "74573bd94748f0089accd90ee734bc5c"
+    },
+    "arm": {
+      "size": 3872907,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pavement_05/pavement_05_arm_2k.jpg",
+      "md5": "2338fca199c442dd37988551ac95c36c"
+    }
+  }
+}

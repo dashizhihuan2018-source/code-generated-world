@@ -1,0 +1,66 @@
+{
+  "author": "James Ray Cock, Jenelle van Heerden",
+  "roles": {
+    "James Ray Cock": "Textures",
+    "Jenelle van Heerden": "Photography & Model"
+  },
+  "url": "https://polyhaven.com/a/vintage_video_camera",
+  "license": "CC0-1.0",
+  "captureEvidence": "https://blenderartists.org/t/vintage-camera-poly-haven/1594908",
+  "model": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/vintage_video_camera/vintage_video_camera_2k.gltf",
+    "md5": "2f1ca1d738deddf6664696efbf247fa0",
+    "size": 4620,
+    "include": {
+      "textures/vintage_video_camera_nor_gl_2k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_video_camera/vintage_video_camera_nor_gl_2k.jpg",
+        "md5": "53f34b50395dde03b7ad6340dd5e6460",
+        "size": 2135486
+      },
+      "textures/vintage_video_camera_diff_2k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_video_camera/vintage_video_camera_diff_2k.jpg",
+        "md5": "eaf0aa51bb4f575cb2d323b4f884adaa",
+        "size": 2287250
+      },
+      "textures/vintage_video_camera_arm_2k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_video_camera/vintage_video_camera_arm_2k.jpg",
+        "md5": "dcd8c356f67e4ae5a7a4800924f5188f",
+        "size": 2937238
+      },
+      "vintage_video_camera.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/vintage_video_camera/vintage_video_camera.bin",
+        "md5": "30a9520c76eae50889bf257c67ac76cc",
+        "size": 712956
+      }
+    }
+  },
+  "blend": {
+    "blend": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/vintage_video_camera/vintage_video_camera_2k.blend",
+      "md5": "7f2be68fab6a50ac7bff586d4754394e",
+      "size": 704492,
+      "include": {
+        "textures/vintage_video_camera_diff_2k.jpg": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_video_camera/vintage_video_camera_diff_2k.jpg",
+          "md5": "eaf0aa51bb4f575cb2d323b4f884adaa",
+          "size": 2287250
+        },
+        "textures/vintage_video_camera_metal_2k.exr": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/vintage_video_camera/vintage_video_camera_metal_2k.exr",
+          "md5": "377ec44083f1be129f4cd4db0e7ac53a",
+          "size": 1460724
+        },
+        "textures/vintage_video_camera_nor_gl_2k.exr": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/vintage_video_camera/vintage_video_camera_nor_gl_2k.exr",
+          "md5": "755b5a458b169d5623dfeae727ec81c8",
+          "size": 4963954
+        },
+        "textures/vintage_video_camera_rough_2k.exr": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/vintage_video_camera/vintage_video_camera_rough_2k.exr",
+          "md5": "dd867e3c999f40ede3996a33f1d3e488",
+          "size": 2433839
+        }
+      }
+    }
+  }
+}

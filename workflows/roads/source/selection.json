@@ -1,0 +1,137 @@
+{
+  "roads-hq-damrak": {
+    "hash": "5894f8870a61411b5bd7623bcb5dfc7dcb5c048056a9aa7f1ab401589281ca4c",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-muntplein": {
+    "hash": "c3436f8ea01c5600dc6311414dd6c25f91cc5ea92b54b2b99a7c9f9c728f2c32",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-leidseplein": {
+    "hash": "8eb4c982dc1a5fc8af9de79eae614babf1e5c5d1598bc1c81057f16c4ac2c994",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-weesperplein": {
+    "hash": "f8468a5fa910786057ba7594c900720dbf0d312d34c1afcae7f243d71252bba1",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-rokin": {
+    "hash": "4089b75aecc3d84b1f3c8a7cfe9149e6d5d097975d59ee2fe534a8cfc2018f18",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-hofplein": {
+    "hash": "86a2bb9bf29c50bc98ceab422dea9f7f5de63076316d348c37fa99887b9305a6",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "标线重绘，制作侧复验"
+  },
+  "roads-hq-blaak": {
+    "hash": "e944ac3fc38bb6ca483743a88523ff76db68880ae9a35640d1e42152d900012a",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-coolsingel": {
+    "hash": "e20f006de115bbcea3f86726792531aaa7ffcda6a4b5ac007f90ba158050f822",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-vredenburg": {
+    "hash": "a184eb41550c1e566d5281305d4e693ca489b87ef98572ea11caf1aa168d38d5",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-neude": {
+    "hash": "f337265b91d1fb7e80937e008be27d319d58bc38d32f54e2ea571d60f0bedddd",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-gorner": {
+    "hash": "c8954a6cdcfe4bc0501a1a95e2f2b7973f60c25221b5a3ca0a68437b520400a6",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-aletsch": {
+    "hash": "6726fa38f9181d0fc6eeac84d4a7d9b2c50bd9c7d4661c39cc643fe12376f398",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-saentis": {
+    "hash": "01d69126e42dffaffae4d3b97f91cde0ca9644184137a1ab1f979d55d3e4c655",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-rhone": {
+    "hash": "9bb85e906e3203a4ef0374c6f398ec8230c7e5e4897e587bc5b74642ebe49702",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-tsanfleuron": {
+    "hash": "947ea80cb3172f98cfc48d8e61fb63f2ab7424be10befd65e33d0b6034df6f2b",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-bernina": {
+    "hash": "a7c157972a0c54b74f9106b10cbee6f7cdf1242d85887afb0f5787ec4f23882b",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-cobblestone-embedded-asphalt": {
+    "hash": "a7ddaa3809c4b3a0f15160cc7ec3f7fbe53223e300217f50b66f3ae9184f2bd2",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-road-damaged": {
+    "hash": "d0593aa92b3238bc4c49e835ec62cca62a2292e150f5bb8b18f5c537e90208d2",
+    "qualityLevel": "适合中远景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-asphalt-snow": {
+    "hash": "f628cef3f5d71b576e0bcd4e3f04cea0597d060bcfdca7e20b55695c47a20312",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-forest-ground-06": {
+    "hash": "a53b6000954446c45f78693a00141e59d4f291eceb9360946dc742532beb1a55",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-red-laterite-soil-stones": {
+    "hash": "e4837045b52abb9302669abde211e5994d423b9b481cd224f66a12f826526de8",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-rock-boulder-cracked": {
+    "hash": "2df04cfe21f7d3eaac557877ad763779ff50d0e9bf4435f169455ed95721c3fa",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "已独立复核"
+  },
+  "roads-hq-fractured-kerb": {
+    "hash": "cf34b9ea2119d4f1ee9744e0b4e5b1a9796d9bfa93e0eee54c539d1047934621",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "制作侧复验"
+  },
+  "roads-hq-gully-sett-fan": {
+    "hash": "18315c22765eca23d53e358d25436ad74a56de0d1064cd30deb9ec3564f534ac",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "制作侧复验"
+  },
+  "roads-hq-split-rock-face": {
+    "hash": "43653c7daf057c0755ebc488d17db81c892d97d8e3ea1d3027b6df3289a3ba5e",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "制作侧复验"
+  },
+  "roads-hq-tidal-rock-shelf": {
+    "hash": "232cf5688c61494e862863abf5e62d46ba74f5f78c5bfc5e0db8b5f6e98ad4e3",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "制作侧复验"
+  },
+  "roads-hq-water-valve-repair": {
+    "hash": "95accc55fb7bc528f2d5b83f9beac57176aa541bcab4c122ec1fca422d8cf1ed",
+    "qualityLevel": "推荐近景",
+    "reviewStatus": "制作侧复验"
+  }
+}

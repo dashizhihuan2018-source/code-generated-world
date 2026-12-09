@@ -1,0 +1,90 @@
+{
+  "id": "neude",
+  "name": "乌得勒支 · 讷德广场",
+  "subtype": "road",
+  "span_m": 46,
+  "center_east_north_m": [
+    136609,
+    456142
+  ],
+  "crs": "EPSG:28992",
+  "elevation_range_m": [
+    2.9025001525878906,
+    3.7950000762939453
+  ],
+  "height_grid": [
+    93,
+    93
+  ],
+  "color_grid": [
+    575,
+    575
+  ],
+  "ortho": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?service=WMS&request=GetMap&version=1.1.1&layers=2024_orthoHR&styles=&srs=EPSG%3A28992&bbox=136586.0%2C456119.0%2C136632.0%2C456165.0&width=575&height=575&format=image%2Fpng",
+  "dtm": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCoverage&version=1.0.0&coverage=dtm_05m&crs=EPSG%3A28992&bbox=136585.75%2C456118.75%2C136632.25%2C456165.25&width=93&height=93&format=GeoTIFF",
+  "footprints": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=5.11849845%2C52.09302009%2C5.11917218%2C52.09343506&limit=1000&f=json",
+  "source_ids": [
+    "G0344.0a9fdc27aee841c7ae8eb5b4550a73af",
+    "G0344.61c67551ceed40bb87a6ef10b316d04a",
+    "G0344.572fc5cf9dce46328126df694e485d05",
+    "G0344.5bb2b5a0d6d44bdbaf8a3a661a06416b",
+    "G0344.8316d2482b4b40138fc1b8e35de0daec",
+    "G0344.de337d2dbdf64ec39286b4e5504f9d05",
+    "G0344.12feb76d98fa4a369486eb7e71768e78",
+    "G0344.cd7e27fecce9478da9c3036530d45aa5"
+  ],
+  "authorities": [
+    "G0344"
+  ],
+  "filled_fraction": 0.19031101861486877,
+  "detail_sources": {
+    "put": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/put/items?bbox=5.11849845%2C52.09302009%2C5.11917218%2C52.09343506&limit=1000&f=json",
+    "spoor": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/spoor/items?bbox=5.11849845%2C52.09302009%2C5.11917218%2C52.09343506&limit=1000&f=json",
+    "paal": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/paal/items?bbox=5.11849845%2C52.09302009%2C5.11917218%2C52.09343506&limit=1000&f=json"
+  },
+  "detail_ids": [
+    "G0344.6ca3e1d7953a454182517cb130239e18",
+    "G0344.300e128d220c450bbcd81bcb4d75d8c3",
+    "G0344.71c4fc994a09421ea2c401c587a62c3b",
+    "G0344.8fd196f5460042cb99593906535f24a6",
+    "G0344.bd9a2d2360b64cbfb89dacb9a5d47077",
+    "G0344.cc5d45d513b6481da7bc244292225492",
+    "G0344.008c5bc5a23b49d2b7cecd6567494109",
+    "G0344.276dbdbe383543f0bfb5f98bf7d530ae",
+    "G0344.3cf03a3b3b634c43b4d63b0394e62821",
+    "G0344.ad6b3a4428344c419c7a4d5e4faf6f6e",
+    "G0344.c1efd0d5b577420e9c5d9b7fae9344ec",
+    "G0344.673623c0833443279428994335aa8e58",
+    "G0344.2c6bf39d6b2f4c2080198de2139eca77",
+    "G0344.3d2db6e559964db081b1d69b2f9525ca",
+    "G0344.4f5d234271274e5aa0b74b3f198c52c4",
+    "G0344.5ce1fd429e344f70b0f0055766de6875",
+    "G0344.5d07b978bb414227bf71f96ba6a56d25",
+    "G0344.86fb289417a642b4ad8099187617ae8b",
+    "G0344.a43ba49d4a8142eab08da765640ab36d",
+    "G0344.d01f6cbf301140ce9f4f46b772160891",
+    "G0344.e90cf596972a4c9abb0eaeecfbb6ab83",
+    "G0344.779f99fe18844add88d03dacc9dee3e2",
+    "G0344.0051ab6120004a4ab475b488502a8324",
+    "G0344.3c9bbc8c5b6e4150b49463fa8daa2c68",
+    "G0344.7054ebe8c0d641dc83ee5e4f9795fa65",
+    "G0344.93ca139949af452d9e0c5731187049f9"
+  ],
+  "landscape_sources": {
+    "begroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/begroeidterreindeel/items?bbox=5.11849845%2C52.09302009%2C5.11917218%2C52.09343506&limit=1000&f=json",
+    "ondersteunendwegdeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/ondersteunendwegdeel/items?bbox=5.11849845%2C52.09302009%2C5.11917218%2C52.09343506&limit=1000&f=json",
+    "onbegroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/onbegroeidterreindeel/items?bbox=5.11849845%2C52.09302009%2C5.11917218%2C52.09343506&limit=1000&f=json"
+  },
+  "landscape_ids": [
+    "G0344.2ea11b00872f4e229057ae2cbdc4eaff",
+    "G0344.a6e9d9e76e0440dabff2676489c6e6bf",
+    "G0344.b89847c910304a1a9542ef96ece2dcc7",
+    "G0344.facb2ab546324d06b707d487a0e52bbe",
+    "G0344.0a1046922b1b408e9b722d43b2bed8e8",
+    "G0344.ce8fffbf53af42199453be280f902204",
+    "G0344.e0f5cc6df65c44a58d8be19beb69dab4",
+    "G0344.460dee70011043b384a6f68e22c5d172",
+    "G0344.510d9686ae8d4e7db514d89b78d356d7",
+    "G0344.7c98682c0f35434295de4aa31c6c4568"
+  ]
+}

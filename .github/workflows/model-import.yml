@@ -1,0 +1,70 @@
+name: Import verified portal snapshot
+on:
+  workflow_dispatch:
+    inputs:
+      category:
+        description: Portal snapshot
+        required: true
+        type: choice
+        options: [portal]
+      revision:
+        description: Expected Git commit (40 hex digits)
+        required: true
+      digest:
+        description: SHA-256 of the uploaded Git bundle
+        required: true
+      transfer_tag:
+        description: Draft release holding the verified bundle
+        required: false
+        default: atlas-transfer
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Verify and publish model snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CATEGORY: ${{ inputs.category }}
+          REVISION: ${{ inputs.revision }}
+          TRANSFER_TAG: ${{ inputs.transfer_tag }}
+          DIGEST: ${{ inputs.digest }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$REVISION" =~ ^[0-9a-f]{40}$ && "$DIGEST" =~ ^[0-9a-f]{64}$ ]]
+          [[ "$TRANSFER_TAG" =~ ^atlas-transfer(-[a-zA-Z0-9.-]+)?$ ]]
+          [[ "$CATEGORY" == portal ]]
+          BRANCH=main
+          mkdir "$RUNNER_TEMP/parts"
+          cd "$RUNNER_TEMP/parts"
+          export PREFIX="$CATEGORY-$REVISION."
+          release_id=$(gh release view "$TRANSFER_TAG" --repo "$GITHUB_REPOSITORY" --json databaseId --jq .databaseId)
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$release_id/assets?per_page=100" \
+            --jq '.[] | [.id,.name,.digest] | @tsv' | awk -v prefix="$PREFIX" 'index($2,prefix)==1' > parts.tsv
+          test -s parts.tsv
+          while read -r asset_id filename checksum; do
+            [[ "$filename" == "$PREFIX"* && "$filename" != */* ]]
+            for attempt in 1 2 3 4; do
+              if gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$asset_id" > "$filename" &&
+                 echo "${checksum#sha256:}  $filename" | sha256sum --check --status; then break; fi
+              sleep "$attempt"
+            done
+            echo "${checksum#sha256:}  $filename" | sha256sum --check --status
+          done < parts.tsv
+          cat "$CATEGORY-$REVISION".* > "$RUNNER_TEMP/assets.bundle"
+          echo "$DIGEST  $RUNNER_TEMP/assets.bundle" | sha256sum --check -
+          cd "$GITHUB_WORKSPACE"
+          if git ls-remote --exit-code origin "refs/heads/$BRANCH" >/dev/null; then
+            git fetch --no-tags origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
+          fi
+          git bundle verify "$RUNNER_TEMP/assets.bundle"
+          git fetch "$RUNNER_TEMP/assets.bundle" "refs/heads/$BRANCH:refs/remotes/imported/$BRANCH"
+          test "$(git rev-parse "refs/remotes/imported/$BRANCH")" = "$REVISION"
+          git show "$REVISION:catalog.json" | python3 tools/check_category_catalog.py
+          git push origin "$REVISION:refs/heads/$BRANCH"

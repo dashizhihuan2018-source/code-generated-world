@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "0": 22792160,
+    "1": 81206,
+    "2": 40942
+  },
+  "calls": {
+    "0": 76,
+    "1": 2,
+    "2": 2
+  },
+  "masterSinglePass": 11396080,
+  "rowTriangles": 491304,
+  "rowCalls": 24,
+  "extraRowDownloads": 0,
+  "coldStreetDownloads": 2
+}

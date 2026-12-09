@@ -1,0 +1,40 @@
+{
+  "id": "rock_boulder_cracked",
+  "author": "Dario Barresi, Dimitrios Savva",
+  "url": "https://polyhaven.com/a/rock_boulder_cracked",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    1389.9999856948853,
+    1390.0001049041748
+  ],
+  "files": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_boulder_cracked/rock_boulder_cracked_diff_2k.jpg",
+      "size": 3962095,
+      "md5": "91b7d0b3d18b1d7b7705cd493149c969"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_boulder_cracked/rock_boulder_cracked_nor_gl_2k.jpg",
+      "size": 4144084,
+      "md5": "978143a19ebc1a6acea5c4c52e954b9b"
+    },
+    "arm": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_boulder_cracked/rock_boulder_cracked_arm_2k.jpg",
+      "size": 2027858,
+      "md5": "5d45570c35652255441c2d5760c329f6"
+    }
+  },
+  "reliefSources": {
+    "height.png": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rock_boulder_cracked/rock_boulder_cracked_disp_2k.png",
+      "md5": "0c3c829a32f13eb6051a020536ad65d6",
+      "size": 5691525
+    },
+    "surface.mtlx": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/mtlx/2k/rock_boulder_cracked/rock_boulder_cracked_2k.mtlx",
+      "md5": "cf7c68621845b2ffcaaf7379812fd1da",
+      "size": 4807
+    }
+  },
+  "source_displacement_scale": 0.01
+}

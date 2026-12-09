@@ -1,0 +1,115 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "assets": [
+    {
+      "id": "water-hq-rhine-falls",
+      "modelSHA256": "4b6dc51b2452cc124620feaecb7108ff27d66b417935b8d7d294209dd3f73a56",
+      "previewSHA256": "ee37d876758d08f1e09111721b32176609291a8ef8a5de0b99f18f176231de55",
+      "bytes": 21418544,
+      "triangles": 177716,
+      "waterTriangles": 156000,
+      "embeddedTextures": 8,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    {
+      "id": "water-hq-verzasca",
+      "modelSHA256": "02f9f7b3d6894db2b01adbe1690b2dec35d17814e26cbbde4d0952908af27823",
+      "previewSHA256": "15492f40fe276a9b16f19ea1afb4ea6fdc4f6eeb130acb5e0b7b0c5ba37d7c04",
+      "bytes": 13104256,
+      "triangles": 24708,
+      "waterTriangles": 4364,
+      "embeddedTextures": 8,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    {
+      "id": "water-hq-maggia",
+      "modelSHA256": "00fe3aa3d52f8e34374319695df518a57fe73d80517eea5ba128c4464329d08c",
+      "previewSHA256": "e1784e510e4a90816f34888dc905bc9c7ada2bae6ce0c9808b9c075c0ced15e7",
+      "bytes": 16154860,
+      "triangles": 50028,
+      "waterTriangles": 6825,
+      "embeddedTextures": 8,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    {
+      "id": "water-hq-jonction",
+      "modelSHA256": "9be506a4f6b14097e8d79b0577ab40d5af872cdf5a3875c908cb01446e0244a6",
+      "previewSHA256": "57564a9131a0152ba77231833283c93bf0b06df3c06630693120928bc6cf489d",
+      "bytes": 15196516,
+      "triangles": 265616,
+      "waterTriangles": 199092,
+      "embeddedTextures": 5,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    {
+      "id": "water-hq-caumasee",
+      "modelSHA256": "e096978b6059410dd6e34554b397e01836de940ae566cf1320a9b3ffc7885191",
+      "previewSHA256": "a07a95bda43033a65f90d0299eff50955cbc4cffdea85b233f65807b24e34d51",
+      "bytes": 9611908,
+      "triangles": 144936,
+      "waterTriangles": 99017,
+      "embeddedTextures": 5,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    {
+      "id": "water-hq-oeschinensee",
+      "modelSHA256": "1f9ca1f803ebf5e0c9a9159d53cdf3e471023935e4ff4a1c4699f1902eca653d",
+      "previewSHA256": "f1c90886f0cb72e2afec7ece734eeec1c0bd6442b2611d4b44482c0b789eefe1",
+      "bytes": 13525668,
+      "triangles": 203744,
+      "waterTriangles": 78048,
+      "embeddedTextures": 5,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    {
+      "id": "water-hq-seealpsee",
+      "modelSHA256": "4d00bb8af925fd51521972e37b63d1ebfd0242e469b175505899737df5336e43",
+      "previewSHA256": "b2274a4003476f516e0bf5ed5e0e4b151a511d2127a5d1ed1a6cda33d15d29d5",
+      "bytes": 8340124,
+      "triangles": 120920,
+      "waterTriangles": 83254,
+      "embeddedTextures": 5,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    {
+      "id": "water-hq-derborence",
+      "modelSHA256": "32c6e49c74c5043b0e235f57e319eb74d675823155bd43b62f7f767029a3a5f7",
+      "previewSHA256": "707728c7ef6a4522297e1eb1ef8cf203e457c0ed0eb263b2b53d51d2e9a8b69f",
+      "bytes": 8360140,
+      "triangles": 124592,
+      "waterTriangles": 81042,
+      "embeddedTextures": 5,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    {
+      "id": "water-hq-kander-delta",
+      "modelSHA256": "9c7b00bdbcb65eb078058d1b7fa743624a043ddf7ec721d242c23571f8cf6cad",
+      "previewSHA256": "168952eb91b62ad8bab67afc8d09b0e3909ff0616b8d3258908958f2dba35451",
+      "bytes": 13797192,
+      "triangles": 228012,
+      "waterTriangles": 129919,
+      "embeddedTextures": 5,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    {
+      "id": "water-hq-reichenau",
+      "modelSHA256": "f12adcfe02a2f982ed1f61d81b9bd55e5f39d7a128cc3e9b598652457b016847",
+      "previewSHA256": "fae2b88733a127b8537d2557fc88f626a12e41d0a5f82fab0e83a82fed11d80b",
+      "bytes": 10488848,
+      "triangles": 166776,
+      "waterTriangles": 100115,
+      "embeddedTextures": 5,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    }
+  ]
+}

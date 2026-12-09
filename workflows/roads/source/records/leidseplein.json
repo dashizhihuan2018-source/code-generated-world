@@ -1,0 +1,74 @@
+{
+  "id": "leidseplein",
+  "name": "阿姆斯特丹 · 莱顿广场",
+  "subtype": "road",
+  "span_m": 52,
+  "center_east_north_m": [
+    120646,
+    486381
+  ],
+  "crs": "EPSG:28992",
+  "elevation_range_m": [
+    1.053725004196167,
+    2.1110000610351562
+  ],
+  "height_grid": [
+    105,
+    105
+  ],
+  "color_grid": [
+    650,
+    650
+  ],
+  "ortho": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?service=WMS&request=GetMap&version=1.1.1&layers=2024_orthoHR&styles=&srs=EPSG%3A28992&bbox=120620.0%2C486355.0%2C120672.0%2C486407.0&width=650&height=650&format=image%2Fpng",
+  "dtm": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCoverage&version=1.0.0&coverage=dtm_05m&crs=EPSG%3A28992&bbox=120619.75%2C486354.75%2C120672.25%2C486407.25&width=105&height=105&format=GeoTIFF",
+  "footprints": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.88245194%2C52.36400575%2C4.88322066%2C52.36447634&limit=1000&f=json",
+  "source_ids": [
+    "G0363.4d0ba849d5de43fc9f5ce3f2276632b5",
+    "G0363.26797cab5e7a47268bcece644c15b979",
+    "G0363.148da18e3ae6431a8e9ae7d62fd9002b",
+    "G0363.710dc9dbb8694877b38526b03b567728",
+    "G0363.8d143dc6a9e54700930af013e1c42f22",
+    "G0363.64d83abc3536491da70369f54086da68",
+    "G0363.9437470e99cb4ce58113ec72d89502a5",
+    "G0363.ecd851ce1af5408c9eb8d48558ae3ff7"
+  ],
+  "authorities": [
+    "G0363"
+  ],
+  "filled_fraction": 0.029659863945578232,
+  "detail_sources": {
+    "put": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/put/items?bbox=4.88245194%2C52.36400575%2C4.88322066%2C52.36447634&limit=1000&f=json",
+    "spoor": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/spoor/items?bbox=4.88245194%2C52.36400575%2C4.88322066%2C52.36447634&limit=1000&f=json",
+    "paal": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/paal/items?bbox=4.88245194%2C52.36400575%2C4.88322066%2C52.36447634&limit=1000&f=json"
+  },
+  "detail_ids": [
+    "G0363.350bcb1efeb449f194197c4b7282d0b3",
+    "G0363.e5fb0639bb584d65b06f60741ccf294e",
+    "G0363.0068c7765661497e80c5720698a3fe45",
+    "G0363.0ea3e8f7208646999475cd9e662601de",
+    "G0363.3c2f9794aee341a895c0e08335607ec2",
+    "G0363.6048f69da70440fbb32d144d5ce80e26",
+    "G0363.6e4eff631c7f478dad89aa3f74be909c",
+    "G0363.8451b77f8e244ca4801b6c36f2556f56",
+    "G0363.968309a532e94975bd305fa9ccbfc1e5",
+    "G0363.b0bafd20c1c044a2a511f3aa2bfaeb67",
+    "G0363.d2caa3b95a1f4cb89628adb4cd435cb1"
+  ],
+  "landscape_sources": {
+    "begroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/begroeidterreindeel/items?bbox=4.88245194%2C52.36400575%2C4.88322066%2C52.36447634&limit=1000&f=json",
+    "ondersteunendwegdeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/ondersteunendwegdeel/items?bbox=4.88245194%2C52.36400575%2C4.88322066%2C52.36447634&limit=1000&f=json",
+    "onbegroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/onbegroeidterreindeel/items?bbox=4.88245194%2C52.36400575%2C4.88322066%2C52.36447634&limit=1000&f=json"
+  },
+  "landscape_ids": [
+    "G0363.0cac05f4bb9d494a9a821ae937446051",
+    "G0363.28bf089a4042404ab65a2d146a641e01",
+    "G0363.44762f751f034d48a02d96a9a57e4d1b",
+    "G0363.45824ec66f6645b286c455a7ba85e4a6",
+    "G0363.7306c6a48e794872a103e39b5facf5fa",
+    "G0363.7bfcbd5d015d4ca5b5af9a0d486d95d0",
+    "G0363.80af9554c7574f33aac728df50cad15b",
+    "G0363.a44bc6848e2f4148b58f5a58e48833fb",
+    "G0363.72c203837997431c818e5a0df8ed1147"
+  ]
+}

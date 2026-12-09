@@ -1,0 +1,27 @@
+{
+  "id": "asphalt_04",
+  "author": "Jenelle van Heerden, Sergej Majboroda",
+  "url": "https://polyhaven.com/a/asphalt_04",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    4039.9999618530273,
+    4039.9999618530273
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 3999385,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+      "md5": "a9c6f84cfd568368607898351fce9b51"
+    },
+    "nor_gl": {
+      "size": 4581129,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_nor_gl_2k.jpg",
+      "md5": "7c908104ea09ed7749d287a85bdae485"
+    },
+    "arm": {
+      "size": 2548131,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_arm_2k.jpg",
+      "md5": "86aa0c868aa1a4c3a0bc0e96732b506a"
+    }
+  }
+}

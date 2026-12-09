@@ -1,0 +1,32 @@
+{
+  "name": "code-generated-world",
+  "version": "4.0.57",
+  "description": "代码生成世界 · 可复现的三维素材库",
+  "type": "module",
+  "exports": "./runtime.js",
+  "peerDependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright": "1.56.1",
+    "three": "0.180.0"
+  },
+  "files": [
+    "runtime.js",
+    "catalog.json",
+    "world.py",
+    "README.md",
+    "LICENSE",
+    "downloads/asset-numbers.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "vendor": "node tools/vendor.mjs"
+  }
+}

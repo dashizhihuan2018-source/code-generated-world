@@ -1,0 +1,51 @@
+{
+  "retainedAssetsVerified": 14,
+  "retainedFilesVerified": 40,
+  "replaced": [
+    {
+      "id": "water-hq-shore-stair-cascade",
+      "priorHash": "1745f6960b6c9dfc00eba43861a03999140d38cd8cbda1622b3ea0406801a040",
+      "hash": "2645c8b6c38a21c82a0fd600dc21763b5622c415516d0c08ce25becf66560053",
+      "closedWaterTongues": 10,
+      "clasts": null,
+      "sand": null
+    },
+    {
+      "id": "water-hq-shore-braided-bar",
+      "priorHash": "31d5d0974f4b09bdf9971e5e0d3511822329a7f53b3ba305d6718446e9194cb1",
+      "hash": "e8d7686bceca245ad309858240f66bce1d378489b30fbc691f0ed62b47bfca70",
+      "closedWaterTongues": 0,
+      "clasts": {
+        "count": 1365,
+        "scanCrownShapes": 387,
+        "longAxisRangeMetres": [
+          0.022,
+          0.192
+        ]
+      },
+      "sand": null
+    },
+    {
+      "id": "water-hq-shore-tidal-runnels",
+      "priorHash": "e7dd9ac1e6f2f30f4db99f6ed7d0bfe6f1ae7adc46b7675408f1e1293d46f89b",
+      "hash": "6177385d3bb4d75e73749b80e079d5fc20137b3712cb13390c774385cb521c96",
+      "closedWaterTongues": 0,
+      "clasts": null,
+      "sand": {
+        "nominalRipplePitchMetres": 0.117,
+        "shellChipTargetMetres": [
+          0.004,
+          0.0244
+        ]
+      }
+    },
+    {
+      "id": "water-hq-shore-plunge-ledge",
+      "priorHash": "af64c7c6fd58f91d6e5d75c58d716d424331724ae82636de2e9319c2c7aeffeb",
+      "hash": "39d92394bc8b28ea331f9ac46a206e0c47ec71ad6dd05b654edd6f569a473428",
+      "closedWaterTongues": 5,
+      "clasts": null,
+      "sand": null
+    }
+  ]
+}

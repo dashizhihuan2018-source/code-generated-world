@@ -1,0 +1,27 @@
+{
+  "id": "brown_mud",
+  "author": "Rob Tuytel",
+  "url": "https://polyhaven.com/a/brown_mud",
+  "license": "CC0-1.0",
+  "dimensions_mm": [
+    1299.996018409729,
+    1299.996018409729
+  ],
+  "files": {
+    "Diffuse": {
+      "size": 2093509,
+      "md5": "d0c4ee4434b871483e28ad9caecdc54c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_diff_2k.jpg"
+    },
+    "nor_gl": {
+      "size": 3073051,
+      "md5": "8aae228fc929498090cd61613533828e",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_nor_gl_2k.jpg"
+    },
+    "arm": {
+      "size": 853175,
+      "md5": "621cff0bbee0ec2f979a1237e3262020",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_arm_2k.jpg"
+    }
+  }
+}

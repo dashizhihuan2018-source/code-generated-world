@@ -1,0 +1,331 @@
+[
+  {
+    "id": "props-hq-rusted-wheel-rim-01",
+    "triangles": 16440,
+    "bytes": 7862052,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-vintage-video-camera",
+    "triangles": 18682,
+    "bytes": 8376700,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-bus-stop-shelter",
+    "triangles": 47076,
+    "bytes": 3479540,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        1024,
+        1600
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-modular-street-seating",
+    "triangles": 12500,
+    "bytes": 21291512,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-street-lamp-01",
+    "triangles": 30610,
+    "bytes": 8727464,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-fire-hydrant",
+    "triangles": 43158,
+    "bytes": 8076012,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-concrete-road-barrier",
+    "triangles": 60928,
+    "bytes": 11473900,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-korean-public-payphone-01",
+    "triangles": 48132,
+    "bytes": 8834608,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-metal-trash-can",
+    "triangles": 7532,
+    "bytes": 9503260,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-water-manhole-cover",
+    "triangles": 6301,
+    "bytes": 8036932,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-utility-box-01",
+    "triangles": 4404,
+    "bytes": 7112092,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-planter-box-01",
+    "triangles": 8094,
+    "bytes": 8091012,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  },
+  {
+    "id": "props-hq-standing-chalkboard-01",
+    "triangles": 2372,
+    "bytes": 9554556,
+    "imageSizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "validatorErrors": 0,
+    "validatorWarnings": 0
+  }
+]

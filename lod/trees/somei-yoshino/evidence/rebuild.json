@@ -1,0 +1,19 @@
+{
+  "id": "trees-proc-hz-somei-yoshino",
+  "masterSHA256": "ada18f81cbdce4ce8aef04cd241a42a22da57e105a28a3c2f2040375644a887f",
+  "sourceSHA256": "c5be1f3b0257d625425bc0d452e06336533260a95259d6ecf39b1cdef224d35e",
+  "levels": [
+    {
+      "lod": 1,
+      "modelSHA256": "dce9c6e759ab908b2fca20f453cceb709cbb56f8fbb5002794cb26ef9bb2884c",
+      "rebuiltSHA256": "dce9c6e759ab908b2fca20f453cceb709cbb56f8fbb5002794cb26ef9bb2884c",
+      "match": true
+    },
+    {
+      "lod": 2,
+      "modelSHA256": "e6acde70378881b85d451b51319f569ea9b1779f6cc966cd2c0ec7c6344b476a",
+      "rebuiltSHA256": "e6acde70378881b85d451b51319f569ea9b1779f6cc966cd2c0ec7c6344b476a",
+      "match": true
+    }
+  ]
+}

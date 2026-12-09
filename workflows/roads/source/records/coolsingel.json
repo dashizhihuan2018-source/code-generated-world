@@ -1,0 +1,102 @@
+{
+  "id": "coolsingel",
+  "name": "鹿特丹 · 库尔辛格尔大道",
+  "subtype": "road",
+  "span_m": 56,
+  "center_east_north_m": [
+    92558,
+    437325
+  ],
+  "crs": "EPSG:28992",
+  "elevation_range_m": [
+    0.06650000065565109,
+    0.5414999723434448
+  ],
+  "height_grid": [
+    113,
+    113
+  ],
+  "color_grid": [
+    700,
+    700
+  ],
+  "ortho": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?service=WMS&request=GetMap&version=1.1.1&layers=2024_orthoHR&styles=&srs=EPSG%3A28992&bbox=92530.0%2C437297.0%2C92586.0%2C437353.0&width=700&height=700&format=image%2Fpng",
+  "dtm": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCoverage&version=1.0.0&coverage=dtm_05m&crs=EPSG%3A28992&bbox=92529.75%2C437296.75%2C92586.25%2C437353.25&width=113&height=113&format=GeoTIFF",
+  "footprints": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.47909648%2C51.92064433%2C4.47992060%2C51.92115391&limit=1000&f=json",
+  "source_ids": [
+    "G0599.170ade24405e92d73e050210a7e24429",
+    "G0599.7c8f0fb2e39346d08815652835dc882c",
+    "G0599.01884495fbab49648c9c92b4b497c551",
+    "G0599.127c93a1d918463db6322c5450a14e04",
+    "G0599.9fa5abc1da27423aab7569a3f132fc52",
+    "G0599.97a5cd74d4ad4c6ea8d6bce33a5010ac",
+    "G0599.170ade2330cf62d73e050210a7e24429",
+    "G0599.170ade2330d002d73e050210a7e24429",
+    "G0599.e2129ee6e2694c96a7563e529f8a3688",
+    "G0599.86ed539b364e4d719ccdb39745cb7a61",
+    "G0599.170ade2330d022d73e050210a7e24429",
+    "G0599.170ade24405f12d73e050210a7e24429",
+    "G0599.13c4c2bd1ae742afb682197f65a33440",
+    "G0599.7eb473c6e11c40268b905777d9e838ae",
+    "G0599.98cf54af30954e0ea7475dd6c9e3b9df",
+    "G0599.1ec2186e06954a3bab98306a68d04248",
+    "G0599.b4b05fbd4da64fd8aa2eb049ca7fe0a9",
+    "G0599.fc2842e7d06b4471ab3beb6afd033822",
+    "G0599.170ade24406182d73e050210a7e24429"
+  ],
+  "authorities": [
+    "G0599"
+  ],
+  "filled_fraction": 0.10188738350693084,
+  "detail_sources": {
+    "put": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/put/items?bbox=4.47909648%2C51.92064433%2C4.47992060%2C51.92115391&limit=1000&f=json",
+    "spoor": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/spoor/items?bbox=4.47909648%2C51.92064433%2C4.47992060%2C51.92115391&limit=1000&f=json",
+    "paal": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/paal/items?bbox=4.47909648%2C51.92064433%2C4.47992060%2C51.92115391&limit=1000&f=json"
+  },
+  "detail_ids": [
+    "G0599.0b6c8e1ac8f145bf9a63119e8a666f28",
+    "G0599.16fd016ddf54ccac9e050210a7e24119",
+    "G0599.2864158de74749a297b048ac8985bf36",
+    "G0599.365ffbe74b79451099c6073b518d9b11",
+    "G0599.36c07a8c675a456f9eecb5c29608eec1",
+    "G0599.588537e3733144e3b1b6e59a2de817f9",
+    "G0599.937f1e0c17bc4d94b963ea23ca0feda7",
+    "G0599.c269687621114de38745eac6206d6356",
+    "G0599.dfdc4cb1cf0241aa9cdb06c3e21c29bd",
+    "G0599.fb308ba57daa4e9e9d1f858a01476a44",
+    "G0599.5c1fcca28dcc41e688d52a19000ced53",
+    "G0599.c51ca38f25eb448a81fc5cbbb75f2212",
+    "G0599.cb014c8a6e374773b9fd8d79c26eb767",
+    "G0599.d7ac811a75724665997a44689628e866",
+    "G0599.0790db80c9cf4d3a8348378c2ce5de14",
+    "G0599.2fc10464f7f7404b8c0e539cdc431d21",
+    "G0599.47430d3271bf43d3a9a728fd5e2b432d",
+    "G0599.516bc2b11e834e44b621d16cb59ec400",
+    "G0599.8597e84f43bf4dc1b6f48087ed071f3f",
+    "G0599.9d34b72f7960402fab135b7f58db1ce9",
+    "G0599.c7fcfb50d7dd4a31b8de97c8ba2c4833",
+    "G0599.f139ed21e22f42cdb6945dd214117e01"
+  ],
+  "landscape_sources": {
+    "begroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/begroeidterreindeel/items?bbox=4.47909648%2C51.92064433%2C4.47992060%2C51.92115391&limit=1000&f=json",
+    "ondersteunendwegdeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/ondersteunendwegdeel/items?bbox=4.47909648%2C51.92064433%2C4.47992060%2C51.92115391&limit=1000&f=json",
+    "onbegroeidterreindeel": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/onbegroeidterreindeel/items?bbox=4.47909648%2C51.92064433%2C4.47992060%2C51.92115391&limit=1000&f=json"
+  },
+  "landscape_ids": [
+    "G0599.819b72443a8c4530a6ab2b7cbc15e5e6",
+    "G0599.7725ac9fff8c4bcfa2f3dee59a557ccf",
+    "G0599.4256cc1a3233416ead19a2f588029c5e",
+    "G0599.68400519d5c548ea8b16a5e48d0b779e",
+    "G0599.a10e35b3a12647988d41462e1d423bc5",
+    "G0599.e67326fe42c54208a821d49a38289e1c",
+    "G0599.fa0315d9c56a44b69b5f02ae35e2fe34",
+    "G0599.bd4dd6d2400e48329f6074c3e8d90180",
+    "G0599.e3528301d79947818e787c515cf60efe",
+    "G0599.f7435aaee6214dcf90b830e981385785",
+    "G0599.5c272f9a5cbb4b48860784ee0e041140",
+    "G0599.762fe0a652c047d393905e040dcef5bc",
+    "G0599.7b205f28ad594f3482aa1f8e24cb5cc4",
+    "G0599.e25eea0df0574c88a283c678797699a8",
+    "G0599.f67a0ac39c844646a9c1e13e6419bcf9"
+  ]
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "id": "roads-hq-damrak",
+    "bytes": 25673616,
+    "sha256": "5894f8870a61411b5bd7623bcb5dfc7dcb5c048056a9aa7f1ab401589281ca4c",
+    "triangles": 10936,
+    "dimensions_m": [
+      48.17,
+      5.905,
+      48.197
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-muntplein",
+    "bytes": 22353672,
+    "sha256": "c3436f8ea01c5600dc6311414dd6c25f91cc5ea92b54b2b99a7c9f9c728f2c32",
+    "triangles": 19268,
+    "dimensions_m": [
+      54.135,
+      1.929,
+      54.049
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-leidseplein",
+    "bytes": 16378316,
+    "sha256": "8eb4c982dc1a5fc8af9de79eae614babf1e5c5d1598bc1c81057f16c4ac2c994",
+    "triangles": 14284,
+    "dimensions_m": [
+      52.163,
+      6.239,
+      52.057
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-weesperplein",
+    "bytes": 30204008,
+    "sha256": "f8468a5fa910786057ba7594c900720dbf0d312d34c1afcae7f243d71252bba1",
+    "triangles": 19951,
+    "dimensions_m": [
+      60.234,
+      8.528,
+      60.027
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-rokin",
+    "bytes": 25625692,
+    "sha256": "4089b75aecc3d84b1f3c8a7cfe9149e6d5d097975d59ee2fe534a8cfc2018f18",
+    "triangles": 6743,
+    "dimensions_m": [
+      44.125,
+      3.135,
+      44
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-blaak",
+    "bytes": 23721936,
+    "sha256": "e944ac3fc38bb6ca483743a88523ff76db68880ae9a35640d1e42152d900012a",
+    "triangles": 12807,
+    "dimensions_m": [
+      56.122,
+      5.877,
+      56.12
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-coolsingel",
+    "bytes": 20763928,
+    "sha256": "e20f006de115bbcea3f86726792531aaa7ffcda6a4b5ac007f90ba158050f822",
+    "triangles": 27857,
+    "dimensions_m": [
+      56.12,
+      5.728,
+      56.165
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-vredenburg",
+    "bytes": 18044380,
+    "sha256": "a184eb41550c1e566d5281305d4e693ca489b87ef98572ea11caf1aa168d38d5",
+    "triangles": 14978,
+    "dimensions_m": [
+      50.152,
+      5.682,
+      50.35
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-neude",
+    "bytes": 17709964,
+    "sha256": "f337265b91d1fb7e80937e008be27d319d58bc38d32f54e2ea571d60f0bedddd",
+    "triangles": 11738,
+    "dimensions_m": [
+      46.014,
+      5.877,
+      46.008
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-gorner",
+    "bytes": 30066780,
+    "sha256": "c8954a6cdcfe4bc0501a1a95e2f2b7973f60c25221b5a3ca0a68437b520400a6",
+    "triangles": 294912,
+    "dimensions_m": [
+      192,
+      75.819,
+      192
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-aletsch",
+    "bytes": 32514364,
+    "sha256": "6726fa38f9181d0fc6eeac84d4a7d9b2c50bd9c7d4661c39cc643fe12376f398",
+    "triangles": 332928,
+    "dimensions_m": [
+      204,
+      178.988,
+      204
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-saentis",
+    "bytes": 27708456,
+    "sha256": "01d69126e42dffaffae4d3b97f91cde0ca9644184137a1ab1f979d55d3e4c655",
+    "triangles": 259200,
+    "dimensions_m": [
+      180,
+      107.914,
+      180
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-rhone",
+    "bytes": 29509840,
+    "sha256": "9bb85e906e3203a4ef0374c6f398ec8230c7e5e4897e587bc5b74642ebe49702",
+    "triangles": 294912,
+    "dimensions_m": [
+      192,
+      59.569,
+      192
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-tsanfleuron",
+    "bytes": 28435608,
+    "sha256": "947ea80cb3172f98cfc48d8e61fb63f2ab7424be10befd65e33d0b6034df6f2b",
+    "triangles": 247808,
+    "dimensions_m": [
+      176,
+      191.023,
+      176
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-bernina",
+    "bytes": 23687132,
+    "sha256": "a7c157972a0c54b74f9106b10cbee6f7cdf1242d85887afb0f5787ec4f23882b",
+    "triangles": 288800,
+    "dimensions_m": [
+      190,
+      252.72,
+      190
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-cobblestone-embedded-asphalt",
+    "bytes": 8614368,
+    "sha256": "a7ddaa3809c4b3a0f15160cc7ec3f7fbe53223e300217f50b66f3ae9184f2bd2",
+    "triangles": 64620,
+    "dimensions_m": [
+      1.9,
+      0.008,
+      1.9
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-road-damaged",
+    "bytes": 7480356,
+    "sha256": "d0593aa92b3238bc4c49e835ec62cca62a2292e150f5bb8b18f5c537e90208d2",
+    "triangles": 64954,
+    "dimensions_m": [
+      2.2,
+      0.005,
+      2.2
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-asphalt-snow",
+    "bytes": 10301236,
+    "sha256": "f628cef3f5d71b576e0bcd4e3f04cea0597d060bcfdca7e20b55695c47a20312",
+    "triangles": 64654,
+    "dimensions_m": [
+      2,
+      0.008,
+      2
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-forest-ground-06",
+    "bytes": 9761784,
+    "sha256": "a53b6000954446c45f78693a00141e59d4f291eceb9360946dc742532beb1a55",
+    "triangles": 64734,
+    "dimensions_m": [
+      2.11,
+      0.009,
+      2.11
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-red-laterite-soil-stones",
+    "bytes": 10071348,
+    "sha256": "e4837045b52abb9302669abde211e5994d423b9b481cd224f66a12f826526de8",
+    "triangles": 64726,
+    "dimensions_m": [
+      2,
+      0.01,
+      2
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-rock-boulder-cracked",
+    "bytes": 7428380,
+    "sha256": "2df04cfe21f7d3eaac557877ad763779ff50d0e9bf4435f169455ed95721c3fa",
+    "triangles": 64384,
+    "dimensions_m": [
+      1.39,
+      0.007,
+      1.39
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-fractured-kerb",
+    "bytes": 20455228,
+    "sha256": "cf34b9ea2119d4f1ee9744e0b4e5b1a9796d9bfa93e0eee54c539d1047934621",
+    "triangles": 114266,
+    "dimensions_m": [
+      2.4,
+      0.201,
+      1.69
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-gully-sett-fan",
+    "bytes": 24277056,
+    "sha256": "18315c22765eca23d53e358d25436ad74a56de0d1064cd30deb9ec3564f534ac",
+    "triangles": 156424,
+    "dimensions_m": [
+      1.46,
+      0.038,
+      1.31
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-split-rock-face",
+    "bytes": 11363692,
+    "sha256": "43653c7daf057c0755ebc488d17db81c892d97d8e3ea1d3027b6df3289a3ba5e",
+    "triangles": 29564,
+    "dimensions_m": [
+      2.711,
+      2.472,
+      2.127
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-tidal-rock-shelf",
+    "bytes": 39996716,
+    "sha256": "232cf5688c61494e862863abf5e62d46ba74f5f78c5bfc5e0db8b5f6e98ad4e3",
+    "triangles": 771724,
+    "dimensions_m": [
+      4.039,
+      1.331,
+      3.748
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-hofplein",
+    "bytes": 20655488,
+    "sha256": "86a2bb9bf29c50bc98ceab422dea9f7f5de63076316d348c37fa99887b9305a6",
+    "triangles": 14253,
+    "dimensions_m": [
+      72,
+      0.413,
+      72
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "id": "roads-hq-water-valve-repair",
+    "bytes": 23644620,
+    "sha256": "95accc55fb7bc528f2d5b83f9beac57176aa541bcab4c122ec1fca422d8cf1ed",
+    "triangles": 7617,
+    "dimensions_m": [
+      2.6,
+      0.068,
+      1.83
+    ],
+    "errors": 0,
+    "warnings": 0
+  }
+]

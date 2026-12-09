@@ -1,0 +1,460 @@
+[
+  {
+    "id": "people-hq-stripe-walker",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0015-Body-035",
+        "personId": "HSR0015",
+        "poseId": "HSR0015-Body-035",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0015/HSR0015-Body-035",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0015/HSR0015-Body-035/scans/HSR0015-Body-035-Scan-LOD1.zip",
+        "archiveSha256": "62f15a13ebacc6621f3782632ff44f81595b3c5551f0f20cb4502dcd09f1e97f"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 99863,
+    "dimensionsMeters": [
+      0.5978,
+      1.713,
+      0.5427
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 11323716,
+    "previewBytes": 79384,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-striped-polo",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0023-Body-052",
+        "personId": "HSR0023",
+        "poseId": "HSR0023-Body-052",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0023/HSR0023-Body-052",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0023/HSR0023-Body-052/scans/HSR0023-Body-052-Scan-LOD1.zip",
+        "archiveSha256": "3c11f51492e0666244fb1d705af64d06e8ead819beb5c676dde2310b4e72d0c0"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 100006,
+    "dimensionsMeters": [
+      0.7452,
+      1.6671,
+      0.4951
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 8759040,
+    "previewBytes": 65990,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-winter-commuter",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0027-Body-006",
+        "personId": "HSR0027",
+        "poseId": "HSR0027-Body-006",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0027/HSR0027-Body-006",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0027/HSR0027-Body-006/scans/HSR0027-Body-006-Scan-LOD1.zip",
+        "archiveSha256": "3ad21cccde0c26eb66da405fdff6f6b559c269d768efe68516c79093aa97715a"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 99972,
+    "dimensionsMeters": [
+      0.6245,
+      1.6574,
+      0.4735
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 9639588,
+    "previewBytes": 72994,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-jogger",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0028-Body-093",
+        "personId": "HSR0028",
+        "poseId": "HSR0028-Body-093",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0028/HSR0028-Body-093",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0028/HSR0028-Body-093/scans/HSR0028-Body-093-Scan-LOD1.zip",
+        "archiveSha256": "b8e090869e5085c726a8ba50e106f7668b3b9aee764b638a3ae4f96d908dc7b6"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 99993,
+    "dimensionsMeters": [
+      0.4994,
+      1.5784,
+      0.9219
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 8496356,
+    "previewBytes": 51786,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-waving-neighbor",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0040-Body-039",
+        "personId": "HSR0040",
+        "poseId": "HSR0040-Body-039",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0040/HSR0040-Body-039",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0040/HSR0040-Body-039/scans/HSR0040-Body-039-Scan-LOD1.zip",
+        "archiveSha256": "b20ba8c24b50fc36698568ae570dd1fc050884596c14c79d7791683c8e93a823"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 99996,
+    "dimensionsMeters": [
+      0.7717,
+      1.8701,
+      0.4078
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 11935372,
+    "previewBytes": 110810,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-varsity-jacket",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0042-Body-014",
+        "personId": "HSR0042",
+        "poseId": "HSR0042-Body-014",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0042/HSR0042-Body-014",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0042/HSR0042-Body-014/scans/HSR0042-Body-014-Scan-LOD1.zip",
+        "archiveSha256": "ebb125acc3e5cc92773f19725b8a8d7157ab752d7482eef2d34597c0cc8b20dc"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 99974,
+    "dimensionsMeters": [
+      0.8057,
+      1.7885,
+      0.5249
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 9029580,
+    "previewBytes": 67516,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-pointing-guide",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0081-Body-033",
+        "personId": "HSR0081",
+        "poseId": "HSR0081-Body-033",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0081/HSR0081-Body-033",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0081/HSR0081-Body-033/scans/HSR0081-Body-033-Scan-LOD1.zip",
+        "archiveSha256": "74309fc814549b51eaf72d712023bbfd1a6df82daa755f9edc0410a356fe262d"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 99995,
+    "dimensionsMeters": [
+      0.7781,
+      1.7408,
+      0.5495
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 11526784,
+    "previewBytes": 113614,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-stretching-athlete",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0102-Body-073",
+        "personId": "HSR0102",
+        "poseId": "HSR0102-Body-073",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0102/HSR0102-Body-073",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0102/HSR0102-Body-073/scans/HSR0102-Body-073-Scan-LOD1.zip",
+        "archiveSha256": "3397709067f09f8e9ce53c4d35c5bc1046cb535faf9c33dae17c59298c01c100"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 100010,
+    "dimensionsMeters": [
+      0.5424,
+      1.7121,
+      0.6381
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 9044616,
+    "previewBytes": 54732,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-cardigan-walker",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0112-Body-036",
+        "personId": "HSR0112",
+        "poseId": "HSR0112-Body-036",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0112/HSR0112-Body-036",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0112/HSR0112-Body-036/scans/HSR0112-Body-036-Scan-LOD1.zip",
+        "archiveSha256": "09ace025d35900c5bfeca4bb21226276e542bbd0f6ebff0138e8aedf1a6ab345"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 99986,
+    "dimensionsMeters": [
+      0.4938,
+      1.6724,
+      0.5265
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 9391636,
+    "previewBytes": 79662,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-coat-carrier",
+    "sources": [
+      {
+        "author": "Digital Reality Lab",
+        "work": "HSRD-100 (2025) / HSR0161-Body-015",
+        "personId": "HSR0161",
+        "poseId": "HSR0161-Body-015",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/README.md",
+        "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0161/HSR0161-Body-015",
+        "editorDownload": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0161/HSR0161-Body-015/scans/HSR0161-Body-015-Scan-LOD1.zip",
+        "archiveSha256": "9f6f4fb9c4d7cfdf27b78d132f8bbcd56620c33cd99c6df18d4496e65bc0480d"
+      }
+    ],
+    "changes": "保留扫描 LOD1 三角形与 UV，生成平滑法线，调整落点和朝向。原始 8192 像素漫反射图缩至 4096，JPEG 质量 95，4:4:4。",
+    "triangles": 100002,
+    "dimensionsMeters": [
+      0.7315,
+      1.7904,
+      0.4226
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 9201084,
+    "previewBytes": 83316,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  },
+  {
+    "id": "people-hq-artec-plaid-shirt",
+    "sources": [
+      {
+        "author": "Artec Group inc. / Artec 3D",
+        "work": "Full body scan",
+        "license": "CC BY 3.0 Unported",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "licenseEvidence": "source/ARTEC-LICENSE.txt",
+        "alternateWebLicense": "CC BY 4.0",
+        "webLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.artec3d.com/3d-models/full-body-scan",
+        "editorDownload": "https://prod-cdn.artec3d.com/content-hub-3dmodels/full_body_obj.zip?VersionId=S9mYd33C2zSWqiJkOErbUJAkC6uiJzWS",
+        "archiveSha256": "e49dcb84926465a25de2b7552207d4b92a0a4007711950efc2c5294f6e3a9f33"
+      }
+    ],
+    "changes": "按照原作毫米尺寸换算为米，Y 向上、落点在地面，输出内嵌 JPEG 图集的 GLB。清除扫描木台，使用台面法向扶正整个人物、封闭两处鞋底并重新贴地。保留原始 4096 像素图集。",
+    "triangles": 277040,
+    "dimensionsMeters": [
+      0.9015,
+      1.7421,
+      0.3947
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 13261876,
+    "previewBytes": 118788,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {
+        "UNUSED_OBJECT": 1
+      }
+    }
+  },
+  {
+    "id": "people-hq-artec-flexing-athlete",
+    "sources": [
+      {
+        "author": "Artec Group inc. / Artec 3D",
+        "work": "Body scan",
+        "license": "CC BY 3.0 Unported",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "licenseEvidence": "source/ARTEC-LICENSE.txt",
+        "alternateWebLicense": "CC BY 4.0",
+        "webLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.artec3d.com/3d-models/body-scan",
+        "editorDownload": "https://prod-cdn.artec3d.com/content-hub-3dmodels/3d-body-scan.zip?VersionId=EA9mxOXJFoZeMpLc_IMh0QR1914D8WG1",
+        "archiveSha256": "a931d512a7ee87970d61d6731f556ed1d841af2140c7bead6c3ff38909f304b2"
+      }
+    ],
+    "changes": "按照原作毫米尺寸换算为米，Y 向上、落点在地面，输出内嵌 JPEG 图集的 GLB。保留原作 764,896 个三角面，将 8192 像素漫反射图缩至 4096。",
+    "triangles": 764896,
+    "dimensionsMeters": [
+      0.998,
+      1.7894,
+      0.3057
+    ],
+    "textureSizes": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "fileBytes": 26892244,
+    "previewBytes": 59086,
+    "gltfValidator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "issues": {}
+    }
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "model": {
+    "include": {
+      "textures/utility_box_01_nor_gl_2k.jpg": {
+        "size": 2362673,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/utility_box_01/utility_box_01_nor_gl_2k.jpg",
+        "md5": "bd7197b3f036caf082d639ed4b3ed9fa"
+      },
+      "utility_box_01.bin": {
+        "size": 142552,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/utility_box_01/utility_box_01.bin",
+        "md5": "5fa84789b367c3f04786e3ba92333c50"
+      },
+      "textures/utility_box_01_arm_2k.jpg": {
+        "size": 2563064,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/utility_box_01/utility_box_01_arm_2k.jpg",
+        "md5": "e76524df06a634c01af0b6db9ca1f6e7"
+      },
+      "textures/utility_box_01_diff_2k.jpg": {
+        "size": 1983621,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/utility_box_01/utility_box_01_diff_2k.jpg",
+        "md5": "744dfa07f09368dad8124a6af1360176"
+      }
+    },
+    "size": 2766,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/utility_box_01/utility_box_01_2k.gltf",
+    "md5": "edf20949e134fa9ee2e3ab74fac4f538"
+  },
+  "blend": {
+    "blend": {
+      "include": {
+        "textures/utility_box_01_metal_2k.exr": {
+          "size": 2374865,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/utility_box_01/utility_box_01_metal_2k.exr",
+          "md5": "0b80fc20dbd9eb51a52d02f23a8e57aa"
+        },
+        "textures/utility_box_01_nor_gl_2k.exr": {
+          "size": 5526573,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/utility_box_01/utility_box_01_nor_gl_2k.exr",
+          "md5": "af944e4de6ad12b9df6e86aedfde0d82"
+        },
+        "textures/utility_box_01_rough_2k.exr": {
+          "size": 3853864,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/utility_box_01/utility_box_01_rough_2k.exr",
+          "md5": "96907ad83fc2d96f92db50d7f6290633"
+        },
+        "textures/utility_box_01_diff_2k.jpg": {
+          "size": 1983621,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/utility_box_01/utility_box_01_diff_2k.jpg",
+          "md5": "744dfa07f09368dad8124a6af1360176"
+        }
+      },
+      "size": 230211,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/utility_box_01/utility_box_01_2k.blend",
+      "md5": "27b1e515a0213336d77ae76db1f33f5a"
+    }
+  },
+  "author": "James Ray Cock",
+  "url": "https://polyhaven.com/a/utility_box_01",
+  "license": "CC0-1.0"
+}
