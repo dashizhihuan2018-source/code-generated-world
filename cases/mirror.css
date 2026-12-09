@@ -1,0 +1,15 @@
+.atlas-case-credit {
+  position: fixed;
+  z-index: 20;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  left: max(12px, env(safe-area-inset-left));
+  color: #fff;
+  background: #172a22e8;
+  text-decoration: none;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font: 12px/1.35 system-ui, sans-serif;
+}
+.atlas-case-credit:hover { text-decoration: underline; }
+.atlas-case-credit:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+:where(body.clean, body.fullscreen) .atlas-case-credit { display: none; }

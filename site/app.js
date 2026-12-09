@@ -1,4 +1,4 @@
-import {mountExhibit} from './exhibit.js';
+import {mountExhibit} from './exhibit.js?v=20261209-gallery';
 
 // 32° perspective views from the component review of these exact GLBs.
 const componentViews = {
@@ -247,6 +247,7 @@ async function preview(autoOrbit = false) {
 $('#detail').addEventListener('close',async () => {
   const url=new URL(location.href);
   url.searchParams.delete('asset');
+  url.searchParams.delete('preview');
   history.replaceState(null,'',url);
   ++generation;cancelAnimationFrame(frame);
   setOrbit(false);
@@ -317,7 +318,7 @@ try {
   if (Object.hasOwn(labels, requestedCategory)) category = requestedCategory;
   mountExhibit(catalog, labels, (asset, live) => {
     inspect(asset);
-    if (live) preview(true);
+    if (live) preview(asset.format === 'GLB');
   });
   if (params.get('collection')==='hangzhou-rebuildable') {
     $('#source').value='hangzhou-rebuildable';
@@ -325,5 +326,10 @@ try {
   render();
   const shared=params.get('asset');
   const linked=catalog.find(asset=>asset.id===shared || (shared && asset.number===shared.toUpperCase()));
-  if (linked) inspect(linked,false);
+  if (linked) {
+    inspect(linked, false);
+    if (params.get('preview') === '1' && (linked.format === 'GLB' || linked.volume)) {
+      preview(linked.format === 'GLB');
+    }
+  }
 }catch(e){$('#count').textContent='素材目录加载失败，请刷新页面。';}
