@@ -15,6 +15,42 @@ function sourceLabel(asset) {
 }
 let catalog = [], category = '', selected, studio, object, frame, generation = 0;
 let modelProfiles;
+let project = '';
+const collections = {
+  tuisi: ['退思园','同里退思园的屋宇、门窗、山石、花木与铺地。形制与尺寸为选型推拟，可用 TS01 等原编号查找。'],
+  seu: ['东大数字孪生','东南大学四牌楼与九龙湖的建筑外观和校园植物。局部为估绘，供组景与外观比对。']
+};
+function setProject(value, update = true) {
+  project = value;
+  if (update) {
+    const url = new URL(location.href);
+    url.searchParams.delete('category');
+    if (project) url.searchParams.set('collection',project);
+    else url.searchParams.delete('collection');
+    history.replaceState(null,'',url);
+    category = '';
+    $('input[type=search]').value = '';
+    for(const id of ['source','landform','place','vehicle-use','animal-use']) $('#'+id).value = '';
+  }
+  $('#rebuildOnly').checked = false;
+  $('#closeOnly').checked = !project;
+  for (const button of $('#projects').children) {
+    const active=button.dataset.project===project;
+    button.classList.toggle('active',active);
+    button.setAttribute('aria-pressed',active);
+  }
+  $('#projectLinks').hidden = $('#projectNote').hidden = !project;
+  if(project) {
+    const [label,note]=collections[project];
+    const count=catalog.filter(a=>a.project===project).length;
+    $('#projectNote').textContent=note+' 配套材质来自 Poly Haven，供试配，未烘入模型。';
+    $('#bundle').href='./downloads/'+project+'-models-v1.zip';
+    $('#bundle').textContent='下载'+label+'全套模型（'+count+' 件）';
+    $('#textures').href='./downloads/'+project+'-textures-v1.zip';
+  }
+  if(update) render();
+}
+for(const button of $('#projects').children) button.onclick=()=>setProject(button.dataset.project);
 let orbit = false;
 function el(tag, text, className) {
   const node = document.createElement(tag);
@@ -57,13 +93,14 @@ function render() {
   const animalMenu=$('#animal-use');
   animalMenu.hidden=category!=='animals';
   const numbered=/^[a-z]{2}[0-9]{4}$/i.test(query);
-  const items = numbered ? catalog.filter(a=>a.number===query.toUpperCase()) : catalog.filter(a => (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!$('#closeOnly').checked || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
-    [a.id,a.name,a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
-  $('#count').textContent = numbered ? (items.length ? '找到编号 '+items[0].number+' · '+items[0].name : '没有这个素材编号') : items.length ? items.length + (shortlist?' 种杭州可重建近景':$('#closeOnly').checked?' 件近景推荐':' 件素材')+' · 全库 '+catalog.length+' 件' : '没有匹配的素材，可清除搜索、切换分类或取消近景筛选。';
+  const closeOnly = $('#closeOnly').checked;
+  const items = numbered ? catalog.filter(a=>a.number===query.toUpperCase()) : catalog.filter(a => (!project || a.project===project) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
+    [a.id,a.name,a.projectCode,a.project==='seu'?'东大数字孪生':a.project==='tuisi'?'苏园 退思园':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
+  $('#count').textContent = numbered ? (items.length ? '找到编号 '+items[0].number+' · '+items[0].name : '没有这个素材编号') : items.length ? items.length + (shortlist?' 种杭州可重建近景':closeOnly?' 件近景推荐':' 件素材')+' · 全库 '+catalog.length+' 件' : '没有匹配的素材，可清除搜索、切换分类或取消近景筛选。';
   $('#categories').querySelectorAll('button').forEach(b => {
     const active=b.dataset.value===category;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active);
   });
-  const showMedusa = (category === 'people' || (!category && query && '美杜莎 彩鳞 medusa'.includes(query))) &&
+  const showMedusa = !project && (category === 'people' || (!category && query && '美杜莎 彩鳞 medusa'.includes(query))) &&
     (!query || '美杜莎 彩鳞 medusa 人物 动作'.includes(query)) && !source && !$('#rebuildOnly').checked;
   const cards = items.map((a,i) => {
     const card = el('button',null,'card');
@@ -112,6 +149,7 @@ function inspect(asset, updateURL=true) {
 
   if(asset.number)specs.unshift(['素材编号',asset.number]);
   $('#copy-number').hidden=!asset.number;
+  if(asset.projectCode)specs.push(['选材原编号',asset.projectCode]);
   if(asset.scene)specs.push(['适用场景',asset.scene]);
   if(asset.season)specs.push(['适用时节',asset.season]);
   const vehicle=asset.vehicleUse;
@@ -308,7 +346,17 @@ $('#command').onclick=()=>{
   const suffix=level && level!=='detail' ? '-'+level : '';
   return copy("curl -fL '"+new URL($('#tree-lod')?.value || selected.file,document.baseURI).href+"' -o '"+selected.id+suffix+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
 };
-$('#vehicle-use').onchange=render;$('#animal-use').onchange=render;$('#rebuildOnly').onchange=render;$('#place').onchange=render;$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=render;$('input[type=search]').oninput=render;
+$('#vehicle-use').onchange=render;$('#animal-use').onchange=render;$('#rebuildOnly').onchange=render;$('#place').onchange=render;$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=()=>{
+  if(project && $('#source').value.startsWith('hangzhou')) {
+    const source=$('#source').value;
+    setProject('');
+    $('#source').value=source;
+  }
+  render();
+};$('input[type=search]').oninput=event=>{
+  if (/^(?:退思园|苏园|东大|东南大学|东大数字孪生|(?:ts|[gsvp])\d{2})/i.test(event.target.value.trim())) $('#closeOnly').checked=false;
+  render();
+};
 try {
   const response=await fetch('./catalog.json');
   if (!response.ok) throw new Error(response.status);
@@ -320,6 +368,7 @@ try {
     inspect(asset);
     if (live) preview(asset.format === 'GLB');
   });
+  setProject(Object.hasOwn(collections,params.get('collection')) ? params.get('collection') : '',false);
   if (params.get('collection')==='hangzhou-rebuildable') {
     $('#source').value='hangzhou-rebuildable';
   }

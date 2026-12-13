@@ -2,21 +2,25 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **826 件三维素材**，包括 260 件原创程序模型、374 件作者原作、192 件数据重建或授权改编模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选，勾选「可从源码重建」可查看附带重建命令的模型。
+共 **914 件三维素材**，包括 348 件原创程序模型、374 件作者原作、192 件数据重建或授权改编模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选，勾选「可从源码重建」可查看附带重建命令的模型。
+
+[退思园 42 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=tuisi#library) · [东大数字孪生 46 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu#library)
+
+两个项目均可预览、按编号下载或整包取用。建筑、构件和树形含推拟，供选型与组景，未计入近景推荐。项目模型按各自署名页保留权利。另附 [Poly Haven](https://polyhaven.com/license) 的 CC0 通用材质，每个项目 4 套，来源和尺寸见包内索引。
 
 ![从模型实渲的素材选页](media/hangzhou-selection.webp)
 
 | 类别 | 全部来源 | 推荐近景 | 近景结构（扣除已签认同型） | 可从源文件重建 | 杭州场景 | 杭州可重建近景结构 |
 |---|---:|---:|---:|---:|---:|---:|
-| 树木 | 58 | 57 | 57 | 38 | 26 | 26 |
+| 树木 | 69 | 57 | 57 | 38 | 26 | 26 |
 | 车辆 | 110 | 109 | 108 | 38 | 89 | 30 |
 | 人物 | 12 | 10 | 10 | 0 | 0 | 0 |
-| 街道配景 | 121 | 121 | 120 | 45 | 111 | 34 |
+| 街道配景 | 130 | 121 | 120 | 45 | 111 | 34 |
 | 天气 | 79 | 66 | 66 | 52 | 46 | 41 |
 | 水体 | 102 | 90 | 87 | 82 | 75 | 72 |
 | 动物 | 113 | 97 | 97 | 41 | 91 | 26 |
-| 建筑 | 91 | 84 | 84 | 42 | 32 | 32 |
-| 道路与地形 | 140 | 128 | 128 | 123 | 103 | 103 |
+| 建筑 | 156 | 84 | 84 | 42 | 32 | 32 |
+| 道路与地形 | 143 | 128 | 128 | 123 | 103 | 103 |
 
 [浏览杭州可重建近景](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=hangzhou-rebuildable#library)可按类型和地点选择独立结构。下载 SQLite 后，可用 `SELECT number, name, scene FROM hangzhou_rebuildable ORDER BY number;` 读取同一批素材。
 
@@ -70,7 +74,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.57.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.58.tgz three@0.180.0
 ```
 
 ```js
