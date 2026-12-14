@@ -1,6 +1,6 @@
 {
   "name": "code-generated-world",
-  "version": "4.0.59",
+  "version": "4.0.60",
   "description": "代码生成世界 · 可复现的三维素材库",
   "type": "module",
   "exports": "./runtime.js",
@@ -19,7 +19,8 @@
     "world.py",
     "README.md",
     "LICENSE",
-    "downloads/asset-numbers.json"
+    "downloads/asset-numbers.json",
+    "downloads/scene-collections.json"
   ],
   "repository": {
     "type": "git",

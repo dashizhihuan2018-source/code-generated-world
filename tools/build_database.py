@@ -20,6 +20,13 @@ FIELDS = (
 )
 
 SCHEMA = """
+CREATE TABLE scene_collection (id TEXT PRIMARY KEY, label TEXT NOT NULL);
+CREATE TABLE model_scene (
+    scene TEXT NOT NULL REFERENCES scene_collection(id),
+    number TEXT NOT NULL REFERENCES asset(number), position INTEGER NOT NULL, topic TEXT,
+    PRIMARY KEY (scene,number), UNIQUE (scene,position)
+);
+CREATE INDEX scenes_by_number ON model_scene(number);
 CREATE TABLE category (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 CREATE TABLE asset (
     id TEXT PRIMARY KEY, category TEXT NOT NULL REFERENCES category(id),
@@ -129,7 +136,7 @@ def build(catalog, output, facts_path):
             connection.executescript(SCHEMA)
             connection.executemany("INSERT INTO category VALUES (?, ?)", GROUPS.items())
             connection.executemany("INSERT INTO metadata VALUES (?, ?)", [
-                ("schema_version", "6"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
+                ("schema_version", "7"), ("catalog_sha256", hashlib.sha256(raw).hexdigest()),
                 ("relative_url_base", "https://dashizhihuan2018-source.github.io/code-generated-world/"),
             ])
             placeholders = ",".join("?" for _ in range(len(FIELDS) + 1))
@@ -143,6 +150,20 @@ def build(catalog, output, facts_path):
                         record["id"], recipe["archive"], recipe["sha256"], recipe["entry"], recipe["id"],
                     ))
             write_specs(connection, records, raw, facts_path)
+            scenes = catalog.parent / 'downloads' / 'scene-collections.json'
+            if scenes.exists():
+                for key, group in json.loads(scenes.read_bytes()).items():
+                    connection.execute("INSERT INTO scene_collection VALUES (?,?)", (key, group['label']))
+                    numbers = group['numbers']
+                    if not numbers or set(group.get('topics', {})) - set(numbers):
+                        raise ValueError(f"场景成员不完整 {key}")
+                    for name, ids in group.get('sets', {}).items():
+                        if not ids or len(ids) != len(set(ids)) or set(ids) - set(numbers):
+                            raise ValueError(f"组合编号重复或越界 {key} {name}")
+                    connection.executemany("INSERT INTO model_scene VALUES (?,?,?,?)", (
+                        (key, number, i, group.get('topics', {}).get(number))
+                        for i, number in enumerate(numbers)
+                    ))
             connection.commit()
             restored = [json.loads(row[0]) for row in connection.execute("SELECT record_json FROM asset ORDER BY rowid")]
             if restored != records or connection.execute("PRAGMA integrity_check").fetchone() != ("ok",):

@@ -17,3 +17,38 @@
 #projects button.active{background:var(--green);color:white}
 #projectLinks a{font-size:14px;color:var(--green);text-decoration:underline;text-underline-offset:4px}
 #projectNote{font-size:14px;line-height:1.65;color:var(--muted);margin:12px 0 0}
+
+.mast #sceneJump {
+  margin:0 auto 0 24px;padding:7px 10px;max-width:9.8em;
+  background:transparent;color:var(--green);font-weight:600;font-size:14px;
+  border:1px solid var(--line);border-radius:5px;
+}
+#categories .tally {margin-left:6px;font:12px var(--mono);opacity:.78}
+#categories button:disabled {opacity:.55;cursor:default}
+#showcase {max-width:300px;margin-bottom:24px}
+#housingPanel {margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;color:var(--green);font-size:14px}
+#housingSet {background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:7px 10px}
+#housingTools[open] {width:100%}
+#housingTools summary {cursor:pointer;padding-block:8px;font-weight:600}
+#housingTools p {margin:14px 0;line-height:1.7;color:var(--muted)}
+#housingTools .stages {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#housingTools .stages img {width:100%;display:block;aspect-ratio:16/9;object-fit:contain;margin-bottom:6px}
+#housingLinks {display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));max-height:55vh;overflow:auto;border-block:1px solid var(--line);padding:12px 10px 12px 0}
+#housingLinks h3 {font-size:14px;margin:0 0 5px}
+#housingLinks section a {display:flex;justify-content:space-between;gap:6px;align-items:center;min-height:38px;border-top:1px solid var(--line);font-size:13px;padding-block:5px;overflow-wrap:anywhere}
+#housingTools a:hover {text-decoration:underline}
+#housingLinks small {font:11px var(--mono);color:var(--muted);flex-shrink:0;max-width:40%}
+@media(max-width:1120px){.mast nav{gap:14px}.mast nav [download]{display:none}}
+@media(max-width:820px){
+  .mast .mastline {flex-wrap:wrap;padding-block:10px;row-gap:10px}
+  .mast #sceneJump {margin:0 0 0 auto;font-size:13px;padding:6px;width:9em}
+  .mast nav {width:100%;justify-content:space-between}
+  .mast nav a[href="#featured"],.mast nav a[href="#notes"],.mast nav a.gitlink {display:inline-flex}
+}
+@media(max-width:460px){
+  .mast nav a.gitlink {display:none}
+  #categories button{padding:6px 8px}
+  #projects button{font-size:12px;padding:7px}
+  #housingPanel,#housingSet {font-size:13px}
+  #housingTools .stages {grid-template-columns:1fr}
+}

@@ -2,9 +2,11 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-共 **930 件三维素材**，包括 364 件原创程序模型、374 件作者原作、192 件数据重建或授权改编模型。图鉴默认展示所有来源的近景推荐。选择「杭州场景」可按地点筛选，勾选「可从源码重建」可查看附带重建命令的模型。
+总库按固定编号收录 **1015 件三维素材**，包括 398 件原创程序模型、425 件作者原作、192 件数据重建或授权改编模型。首页可按类别浏览全部模型，近景推荐与源码重建可单独筛选。
 
-[住宅更新](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=housing#library) 提供 [16 件原创模型](downloads/housing-models-v1.zip) 与 [Python 源码](downloads/housing-source-v1.zip)，另列 3 件已有行人模型，按各自署名页单独下载。住宅、树木和道路用于方案选型，尺寸为假定。以 Python 3.10 或更高版本运行 `python3 world.py --rebuild JZ0157` 可复现五层坡顶旧楼。
+[场景库](downloads/scene-collections.json) 按编号引用总库。同一件模型可以用于多个场景，统计时只计一次。新增场景从总库选取编号，新增模型通过 `tools/assign_asset_numbers.py` 登记。SQLite 可用 `SELECT a.number,a.name FROM model_scene m JOIN asset a USING(number) WHERE m.scene='housing' ORDER BY m.position` 读取住宅场景。
+
+[原拆原建住宅 · 267 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=housing#library) 涵盖九类模型，含 [50 件原创模型多格式包](downloads/housing/housing-50.zip) 与 [生成器](downloads/housing/generators.zip)。尺寸用于方案示意，需按项目复核。运行 `python3 world.py --rebuild JZ0175` 可复现回迁板楼。其他模型逐件查看署名与许可。知末选材链接、材质和场景合成单独列出。
 
 [退思园 42 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=tuisi#library) · [东大数字孪生 46 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu#library)
 
@@ -14,15 +16,15 @@
 
 | 类别 | 全部来源 | 推荐近景 | 近景结构（扣除已签认同型） | 可从源文件重建 | 杭州场景 | 杭州可重建近景结构 |
 |---|---:|---:|---:|---:|---:|---:|
-| 树木 | 72 | 57 | 57 | 41 | 26 | 26 |
-| 车辆 | 110 | 109 | 108 | 38 | 89 | 30 |
+| 树木 | 79 | 57 | 57 | 41 | 26 | 26 |
+| 车辆 | 111 | 109 | 108 | 38 | 89 | 30 |
 | 人物 | 12 | 10 | 10 | 0 | 0 | 0 |
-| 街道配景 | 134 | 121 | 120 | 49 | 111 | 34 |
+| 街道配景 | 179 | 121 | 120 | 61 | 111 | 34 |
 | 天气 | 79 | 66 | 66 | 52 | 46 | 41 |
-| 水体 | 102 | 90 | 87 | 82 | 75 | 72 |
+| 水体 | 103 | 90 | 87 | 83 | 75 | 72 |
 | 动物 | 113 | 97 | 97 | 41 | 91 | 26 |
-| 建筑 | 162 | 84 | 84 | 48 | 32 | 32 |
-| 道路与地形 | 146 | 128 | 128 | 126 | 103 | 103 |
+| 建筑 | 190 | 84 | 84 | 66 | 32 | 32 |
+| 道路与地形 | 149 | 128 | 128 | 129 | 103 | 103 |
 
 [浏览杭州可重建近景](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=hangzhou-rebuildable#library)可按类型和地点选择独立结构。下载 SQLite 后，可用 `SELECT number, name, scene FROM hangzhou_rebuildable ORDER BY number;` 读取同一批素材。
 
@@ -76,7 +78,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.59.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.60.tgz three@0.180.0
 ```
 
 ```js
