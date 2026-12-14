@@ -16,7 +16,12 @@ function sourceLabel(asset) {
 let catalog = [], category = '', selected, studio, object, frame, generation = 0;
 let modelProfiles;
 let project = '';
+const residents = new Set(['RW0001','RW0002','RW0009']);
+function belongsToProject(asset) {
+  return !project || asset.project===project || (project==='housing' && residents.has(asset.number));
+}
 const collections = {
+  housing: ['住宅更新','原拆原建选材，含新旧多层住宅、外挂电梯、公共空间、乔灌木与道路。16 件原创模型按米建模，尺寸为示意。另选 3 件行人供单独下载，使用时请署名 Digital Reality Lab（CC BY 4.0）。'],
   tuisi: ['退思园','同里退思园的屋宇、门窗、山石、花木与铺地。形制与尺寸为选型推拟，可用 TS01 等原编号查找。'],
   seu: ['东大数字孪生','东南大学四牌楼与九龙湖的建筑外观和校园植物。局部为估绘，供组景与外观比对。']
 };
@@ -43,10 +48,12 @@ function setProject(value, update = true) {
   if(project) {
     const [label,note]=collections[project];
     const count=catalog.filter(a=>a.project===project).length;
-    $('#projectNote').textContent=note+' 配套材质来自 Poly Haven，供试配，未烘入模型。';
+    const housing=project==='housing';
+    $('#projectNote').textContent=note+(housing?'':' 配套材质来自 Poly Haven，供试配，未烘入模型。');
     $('#bundle').href='./downloads/'+project+'-models-v1.zip';
-    $('#bundle').textContent='下载'+label+'全套模型（'+count+' 件）';
-    $('#textures').href='./downloads/'+project+'-textures-v1.zip';
+    $('#bundle').textContent=housing?'下载原创模型（'+count+' 件）':'下载'+label+'全套模型（'+count+' 件）';
+    $('#textures').href='./downloads/'+project+(housing?'-source-v1.zip':'-textures-v1.zip');
+    $('#textures').textContent=housing?'下载 Python 源码':'下载 2K 材质包';
   }
   if(update) render();
 }
@@ -94,8 +101,9 @@ function render() {
   animalMenu.hidden=category!=='animals';
   const numbered=/^[a-z]{2}[0-9]{4}$/i.test(query);
   const closeOnly = $('#closeOnly').checked;
-  const items = numbered ? catalog.filter(a=>a.number===query.toUpperCase()) : catalog.filter(a => (!project || a.project===project) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
-    [a.id,a.name,a.projectCode,a.project==='seu'?'东大数字孪生':a.project==='tuisi'?'苏园 退思园':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
+  const items = numbered ? catalog.filter(a=>a.number===query.toUpperCase()) : catalog.filter(a => belongsToProject(a) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
+    [a.id,a.name,a.projectCode,a.project==='housing'?'住宅更新 原拆原建 多层住宅小区':residents.has(a.number)?'居民 行人':a.project==='seu'?'东大数字孪生':a.project==='tuisi'?'苏园 退思园':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
+  if(project==='housing') items.sort((a,b)=>Number(residents.has(a.number))-Number(residents.has(b.number)));
   $('#count').textContent = numbered ? (items.length ? '找到编号 '+items[0].number+' · '+items[0].name : '没有这个素材编号') : items.length ? items.length + (shortlist?' 种杭州可重建近景':closeOnly?' 件近景推荐':' 件素材')+' · 全库 '+catalog.length+' 件' : '没有匹配的素材，可清除搜索、切换分类或取消近景筛选。';
   $('#categories').querySelectorAll('button').forEach(b => {
     const active=b.dataset.value===category;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active);
@@ -235,6 +243,10 @@ function inspect(asset, updateURL=true) {
   $('#ref').href=asset.url;$('#ref').target='_blank';$('#ref').rel='noopener';
   $('#license').href='https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/'+asset.id+'.md';
   $('#ref').textContent='原始资料 ↗';
+  if(asset.project==='housing'){
+    $('#ref').href='./downloads/housing-source-v1.zip';
+    $('#ref').textContent='下载生成器 ↗';
+  }
   $('#poster').hidden=false;$('#canvas').hidden=true;$('#view').hidden=false;$('#status').textContent='';
   $('#detail').showModal();
 }
@@ -313,7 +325,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4059').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -354,11 +366,11 @@ $('#vehicle-use').onchange=render;$('#animal-use').onchange=render;$('#rebuildOn
   }
   render();
 };$('input[type=search]').oninput=event=>{
-  if (/^(?:退思园|苏园|东大|东南大学|东大数字孪生|(?:ts|[gsvp])\d{2})/i.test(event.target.value.trim())) $('#closeOnly').checked=false;
+  if (/^(?:住宅|老旧|原拆原建|单元门|加装电梯|外挂电梯|宅间|小区|邻里|退思园|苏园|东大|东南大学|东大数字孪生|(?:ts|[gsvp])\d{2})/i.test(event.target.value.trim())) $('#closeOnly').checked=false;
   render();
 };
 try {
-  const response=await fetch('./catalog.json');
+  const response=await fetch('./catalog.json?v=4059');
   if (!response.ok) throw new Error(response.status);
   catalog=await response.json();
   const params = new URLSearchParams(location.search);

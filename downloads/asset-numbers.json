@@ -925,6 +925,22 @@
     "seu-student-activity-group": "JZ0153",
     "seu-juyuan-canteen": "JZ0154",
     "seu-meiyuan-canteen": "JZ0155",
-    "seu-jiulonghu-hotel": "JZ0156"
+    "seu-jiulonghu-hotel": "JZ0156",
+    "housing-gable": "JZ0157",
+    "housing-slab": "JZ0158",
+    "housing-infill": "JZ0159",
+    "housing-court": "JZ0160",
+    "housing-entry": "JZ0161",
+    "housing-lift": "JZ0162",
+    "housing-pergola": "PJ0131",
+    "housing-bikes": "PJ0132",
+    "housing-seat": "PJ0133",
+    "housing-planter": "PJ0134",
+    "housing-lane": "DL0144",
+    "housing-walk": "DL0145",
+    "housing-parking": "DL0146",
+    "housing-camphor": "SM0070",
+    "housing-photinia": "SM0071",
+    "housing-shrub": "SM0072"
   }
 }
