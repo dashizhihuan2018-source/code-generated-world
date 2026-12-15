@@ -2,13 +2,15 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-总库按固定编号收录 **1015 件三维素材**，包括 398 件原创程序模型、425 件作者原作、192 件数据重建或授权改编模型。首页可按类别浏览全部模型，近景推荐与源码重建可单独筛选。
+总库按固定编号收录 **1025 件三维素材**，包括 398 件原创程序模型、425 件作者原作、202 件数据重建或授权改编模型。首页可按类别浏览全部模型，近景推荐与源码重建可单独筛选。
 
 [场景库](downloads/scene-collections.json) 按编号引用总库。同一件模型可以用于多个场景，统计时只计一次。新增场景从总库选取编号，新增模型通过 `tools/assign_asset_numbers.py` 登记。SQLite 可用 `SELECT a.number,a.name FROM model_scene m JOIN asset a USING(number) WHERE m.scene='housing' ORDER BY m.position` 读取住宅场景。
 
 [原拆原建住宅 · 267 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=housing#library) 涵盖九类模型，含 [50 件原创模型多格式包](downloads/housing/housing-50.zip) 与 [生成器](downloads/housing/generators.zip)。尺寸用于方案示意，需按项目复核。运行 `python3 world.py --rebuild JZ0175` 可复现回迁板楼。其他模型逐件查看署名与许可。知末选材链接、材质和场景合成单独列出。
 
-[退思园 42 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=tuisi#library) · [东大数字孪生 46 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu#library)
+[退思园 42 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=tuisi#library) · [东大数字孪生 56 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu#library)
+
+[校园行人](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&category=people#library) 新增 10 件 Microsoft Rocketbox 成人角色。可在 3D 预览中切换行走与站立。每件 GLB 含 Walk、Idle 两段动画，Y 向上，+Z 朝前，沿路径播放时按 `gltf.scene.userData.stride` 米推进一个行走周期。模型和动作沿用微软 MIT 许可。
 
 两个项目均可预览、按编号下载或整包取用。建筑、构件和树形含推拟，供选型与组景，未计入近景推荐。项目模型按各自署名页保留权利。另附 [Poly Haven](https://polyhaven.com/license) 的 CC0 通用材质，每个项目 4 套，来源和尺寸见包内索引。
 
@@ -18,7 +20,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 树木 | 79 | 57 | 57 | 41 | 26 | 26 |
 | 车辆 | 111 | 109 | 108 | 38 | 89 | 30 |
-| 人物 | 12 | 10 | 10 | 0 | 0 | 0 |
+| 人物 | 22 | 10 | 10 | 0 | 0 | 0 |
 | 街道配景 | 179 | 121 | 120 | 61 | 111 | 34 |
 | 天气 | 79 | 66 | 66 | 52 | 46 | 41 |
 | 水体 | 103 | 90 | 87 | 83 | 75 | 72 |
@@ -78,7 +80,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.60.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.61.tgz three@0.180.0
 ```
 
 ```js

@@ -170,6 +170,7 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
 export function disposeObject(root) {
   const resources = new Set();
   root?.traverse(node => {
+    if (node.isSkinnedMesh) resources.add(node.skeleton);
     if (node.geometry) resources.add(node.geometry);
     for (const material of [].concat(node.material || [])) {
       resources.add(material);

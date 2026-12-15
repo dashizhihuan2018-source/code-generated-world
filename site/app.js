@@ -21,7 +21,7 @@ const scope = new Map(), sceneTags = new Map();
 const notes = {
   housing: '住宅更新从拆前现状、施工临设到回迁入住。尺寸供方案选型，使用前按项目复核。人物等共享素材请逐件查看署名与许可。',
   tuisi: '同里退思园的屋宇、门窗、山石、花木与铺地。形制与尺寸为选型推拟，可用 TS01 等原编号查找。',
-  seu: '东南大学四牌楼与九龙湖的建筑外观和校园植物。局部为估绘，供组景与外观比对。',
+  seu: '东南大学四牌楼与九龙湖的建筑、植物及带有行走和站立动画的校园行人。局部为估绘，供组景与外观比对。',
   hangzhou: '杭州街巷、园林与水岸模型。可按地点筛选，查看每件模型的适用场景和依据。'
 };
 function buildCollections(data) {
@@ -86,7 +86,7 @@ function setProject(value, update = true) {
   $('#projectNote').textContent=notes[project] || '';
   $('#projectLinks').hidden=!['housing','tuisi','seu'].includes(project);
   if(!$('#projectLinks').hidden) {
-    $('#bundle').href='./downloads/'+(housing?'housing/housing-50.zip':project+'-models-v1.zip');
+    $('#bundle').href='./downloads/'+(housing?'housing/housing-50.zip':project+(project==='seu'?'-models-v2.zip':'-models-v1.zip'));
     $('#bundle').textContent=housing?'50 件原创模型 · GLB / IFC / OBJ ↓':'下载'+collections[project].label+'模型（'+models.length+' 件）';
     $('#textures').href='./downloads/'+(housing?'housing/generators.zip':project+'-textures-v1.zip');
     $('#textures').textContent=housing?'配套生成器 ↓':'下载 2K 材质包';
@@ -123,7 +123,7 @@ $('#housingTools').ontoggle=async event=>{
   const target=$('#housingLinks');
   target.textContent='正在读取来源…';
   try {
-    const {zn,materials}=await readJSON('./downloads/housing/links.json?v=4060');
+    const {zn,materials}=await readJSON('./downloads/housing/links.json?v=4061');
     const groups=new Map();
     for(const row of [...materials,...zn]) {
       const label=row.cat || row.topic;
@@ -236,6 +236,8 @@ function inspect(asset, updateURL=true) {
   selected = asset;
   setOrbit(false);
   $('#orbit-motion').hidden = true;
+  $('#gait').hidden=true;
+  $('#gait').onclick=null;
   $('#focus3d').hidden=true;
   $('#focus3d').textContent='查看三维局部';
   if (updateURL) {
@@ -355,9 +357,31 @@ async function preview(autoOrbit = false) {
   try {
     const asset=selected;
     $('#status').textContent='正在读取 '+asset.format+' 模型…';
-    const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js'),import('./vendor/viewer-tools.js')]);
-    const next = asset.volume ? await (await import('./volume.js')).loadVolume(asset.volume)
-      : (await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync($('#tree-lod')?.value || asset.file)).scene;
+    const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js?v=4061'),import('./vendor/viewer-tools.js')]);
+    const model = asset.volume
+      ? {scene:await (await import('./volume.js')).loadVolume(asset.volume)}
+      : await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync($('#tree-lod')?.value || asset.file);
+    const next = model.scene;
+    let mixer;
+    const walk = model.animations?.find(clip=>clip.name==='Walk');
+    const idle = model.animations?.find(clip=>clip.name==='Idle');
+    if (asset.walkCycle && walk && idle) {
+      const {AnimationMixer} = await import('three');
+      if (revision!==generation) {disposeObject(next);return;}
+      mixer = new AnimationMixer(next);
+      const gait = $('#gait');
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function pose(moving) {
+        mixer.stopAllAction();
+        mixer.clipAction(moving ? walk : idle).play();
+        mixer.update(0);
+        next.updateMatrixWorld(true);
+        gait.textContent = moving ? '切换为站立' : '切换为行走';
+        gait.onclick = () => { mixer.timeScale=1; pose(!moving); };
+      }
+      pose(!reduced);
+      if(reduced) mixer.timeScale=0;
+    }
     if (revision!==generation) {disposeObject(next);return;}
     studio ??= makeStudio($('#canvas'),{interactive:true});
     if(object)disposeObject(object);
@@ -367,6 +391,7 @@ async function preview(autoOrbit = false) {
     const reviewedView=asset.componentView;
     const componentView=reviewedView?.modelSHA256===asset.hash ? reviewedView : componentViews[asset.hash];
     studio.show(object,{componentView,background:asset.volume?'#63819d':'#d6d7cf',shadows:!asset.volume,direction:asset.direction});
+    $('#gait').hidden=!mixer;
     $('#orbit-motion').hidden = asset.format !== 'GLB';
     setOrbit(autoOrbit && !matchMedia('(prefers-reduced-motion: reduce)').matches);
     const focusButton=$('#focus3d');
@@ -381,7 +406,9 @@ async function preview(autoOrbit = false) {
       const stage=$('.stage'), ratio=Math.min(2,window.devicePixelRatio || 1);
       const w=Math.max(1,Math.round(stage.clientWidth*ratio)),h=Math.max(1,Math.round(stage.clientHeight*ratio));
       if ($('#canvas').width!==w || $('#canvas').height!==h) studio.resize(w,h);
-      studio.draw(previousTime === undefined ? 0 : Math.min((t - previousTime) / 1000, 0.05));
+      const dt = previousTime === undefined ? 0 : Math.min((t - previousTime) / 1000, 0.05);
+      mixer?.update(dt);
+      studio.draw(dt);
       previousTime = t;
       frame=requestAnimationFrame(draw);
     }
@@ -394,9 +421,10 @@ $('#detail').addEventListener('close',async () => {
   url.searchParams.delete('preview');
   history.replaceState(null,'',url);
   ++generation;cancelAnimationFrame(frame);
+  $('#gait').onclick=null;
   setOrbit(false);
   const previous=object;object=null;
-  if(previous)(await import('./studio.js')).disposeObject(previous);
+  if(previous)(await import('./studio.js?v=4061')).disposeObject(previous);
 });
 $('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close();});
 $('#detailpic').onclick=()=>{const zoom=$('#detailpic').textContent==='查看局部';$('#poster').src=zoom?selected.detail:selected.preview;$('#detailpic').textContent=zoom?'查看全貌':'查看局部';};
@@ -419,7 +447,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4060').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4061').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -470,8 +498,8 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4060'),
-    readJSON('./downloads/scene-collections.json?v=4060').catch(()=>({}))
+    readJSON('./catalog.json?v=4061'),
+    readJSON('./downloads/scene-collections.json?v=4061').catch(()=>({}))
   ]);
   catalog=models;
   buildCollections(scenes);

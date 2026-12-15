@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "e95bd04776195047a555d91d787f986e6d69fec49e45da46e51a160d7381bd16",
+  "catalog_sha256": "dcdce499ba428ed56cd7ca8dd4e99d541288f74898453ae3b91b3cc97ded2e64",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "6898b8766d5cfc17c060dda8e660ef417e0d6c89109341f0641522d56d140618",
@@ -44701,6 +44701,246 @@
       "embeddedImages": 0,
       "imageDimensions": [],
       "maxTextureEdge": null
+    },
+    "people-rocketbox-f01": {
+      "sha256": "dca7b2d54fed3323b7e4dec070feae8586abe23db77c166e13a76a7b816f82df",
+      "bytes": 965084,
+      "format": "GLB",
+      "sceneTriangles": 8732,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8732,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
+    },
+    "people-rocketbox-f04": {
+      "sha256": "3d8300afcaa6021b3230cb02738985674635bab3abd86a7b0464ccc827a59fc2",
+      "bytes": 994912,
+      "format": "GLB",
+      "sceneTriangles": 9284,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9284,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
+    },
+    "people-rocketbox-f05": {
+      "sha256": "91ab5bad0f9f50d25d580219589bf3d533ae87dc6bcf7243c0beb0f265b4a747",
+      "bytes": 1040372,
+      "format": "GLB",
+      "sceneTriangles": 8288,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8288,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
+    },
+    "people-rocketbox-f07": {
+      "sha256": "e89f996386daf6e16471cc7f53d8dc0ab3d37b4aaa50fcb04537b1a3cb8ef1e6",
+      "bytes": 932104,
+      "format": "GLB",
+      "sceneTriangles": 8308,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8308,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
+    },
+    "people-rocketbox-f17": {
+      "sha256": "5295a01d5f0d27fc67c92275ddcf8fa540cf7ac0e5846ac42633cd6998d003f1",
+      "bytes": 936072,
+      "format": "GLB",
+      "sceneTriangles": 8516,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8516,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
+    },
+    "people-rocketbox-m03": {
+      "sha256": "2cc5e9ce2f852133001055b344a7b2e31eaf3855553e16f66447e1fb8ad3a835",
+      "bytes": 993116,
+      "format": "GLB",
+      "sceneTriangles": 7200,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7200,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
+    },
+    "people-rocketbox-m06": {
+      "sha256": "7d88b56ddbe62a4b1f28e94fe141ceaf8e2dec92829886fffc329574e09a3cb2",
+      "bytes": 898788,
+      "format": "GLB",
+      "sceneTriangles": 7456,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7456,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
+    },
+    "people-rocketbox-m07": {
+      "sha256": "d58c352e4c452ad3ca323260c1526ee7f273ba24ea65e1da087882071e0338e1",
+      "bytes": 782744,
+      "format": "GLB",
+      "sceneTriangles": 7588,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7588,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
+    },
+    "people-rocketbox-m10": {
+      "sha256": "3a5d9fb16a7154a4eec3eecd658848c03c573bcbbdd72ea96c01815e24cc99c5",
+      "bytes": 726100,
+      "format": "GLB",
+      "sceneTriangles": 6732,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6732,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
+    },
+    "people-rocketbox-m12": {
+      "sha256": "73ffc6cae2e7329ff6b101d18bc31919725683db13e3fcfbf3266ae563e9c19b",
+      "bytes": 760500,
+      "format": "GLB",
+      "sceneTriangles": 6722,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6722,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1536,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1536
     }
   }
 }
