@@ -40051,5 +40051,4100 @@
       "stride": 1.4958643913269043
     },
     "number": "RW0022"
+  },
+  {
+    "id": "people-rocketbox-business-female-01",
+    "name": "商务女士 01",
+    "category": "people",
+    "description": "Business_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/a5741b3498d224049f54/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "a5741b3498d224049f54a37787674f57a9b0cf43b5bedf023f808718d55308bd",
+    "format": "GLB",
+    "bytes": 1111888,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-female-01-a5741b3498d2.webp",
+    "triangles": 8966,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/a5741b3498d224049f54/people-rocketbox-business-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0023"
+  },
+  {
+    "id": "people-rocketbox-business-female-02",
+    "name": "商务女士 02",
+    "category": "people",
+    "description": "Business_Female_02 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/16b3df8ff56321bb47ee/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Female_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "16b3df8ff56321bb47eefebf28a0aceedac2498032c1d8894cb16ce83942c2cd",
+    "format": "GLB",
+    "bytes": 1562732,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-female-02-16b3df8ff563.webp",
+    "triangles": 8640,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/16b3df8ff56321bb47ee/people-rocketbox-business-female-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0024"
+  },
+  {
+    "id": "people-rocketbox-business-female-03",
+    "name": "商务女士 03",
+    "category": "people",
+    "description": "Business_Female_03 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/7262d6007b928a1b5324/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Female_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "7262d6007b928a1b53243e8a1e9d6032b68348ab33ea84be6f4ed793e3738faa",
+    "format": "GLB",
+    "bytes": 1044240,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-female-03-7262d6007b92.webp",
+    "triangles": 8438,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/7262d6007b928a1b5324/people-rocketbox-business-female-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0025"
+  },
+  {
+    "id": "people-rocketbox-business-female-04",
+    "name": "商务女士 04",
+    "category": "people",
+    "description": "Business_Female_04 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6b904c69b61208532739/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Female_04",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "6b904c69b612085327392feb53249b7bccbbe26762488bdaca9e9b4370db6759",
+    "format": "GLB",
+    "bytes": 810244,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-female-04-6b904c69b612.webp",
+    "triangles": 8270,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6b904c69b61208532739/people-rocketbox-business-female-04.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0026"
+  },
+  {
+    "id": "people-rocketbox-business-male-01",
+    "name": "商务男士 01",
+    "category": "people",
+    "description": "Business_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1b913d452fba75495d77/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "1b913d452fba75495d778ce4ca2470018fe0fb25130ae7ac14d62db2240c3864",
+    "format": "GLB",
+    "bytes": 880072,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-male-01-1b913d452fba.webp",
+    "triangles": 7435,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1b913d452fba75495d77/people-rocketbox-business-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0027"
+  },
+  {
+    "id": "people-rocketbox-business-male-02",
+    "name": "商务男士 02",
+    "category": "people",
+    "description": "Business_Male_02 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/43c89e8fde29b10dc970/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "43c89e8fde29b10dc97096a550eb1a522cf7b51168fe25a99068bda4d69bfd23",
+    "format": "GLB",
+    "bytes": 815672,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-male-02-43c89e8fde29.webp",
+    "triangles": 7448,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/43c89e8fde29b10dc970/people-rocketbox-business-male-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0028"
+  },
+  {
+    "id": "people-rocketbox-business-male-03",
+    "name": "商务男士 03",
+    "category": "people",
+    "description": "Business_Male_03 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ec540988ad82ae818ba8/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "ec540988ad82ae818ba8d2915a2ddf9a5afc409a122b7df4cd17842d26ba94a3",
+    "format": "GLB",
+    "bytes": 978900,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-male-03-ec540988ad82.webp",
+    "triangles": 7810,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ec540988ad82ae818ba8/people-rocketbox-business-male-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0029"
+  },
+  {
+    "id": "people-rocketbox-business-male-04",
+    "name": "商务男士 04",
+    "category": "people",
+    "description": "Business_Male_04 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/a645bd5a1f0cac15e78a/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_04",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "a645bd5a1f0cac15e78adb163eb05e41e4a39534f980992a4a5a5ea90f7ed6fb",
+    "format": "GLB",
+    "bytes": 615996,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-male-04-a645bd5a1f0c.webp",
+    "triangles": 7326,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/a645bd5a1f0cac15e78a/people-rocketbox-business-male-04.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0030"
+  },
+  {
+    "id": "people-rocketbox-business-male-05",
+    "name": "商务男士 05",
+    "category": "people",
+    "description": "Business_Male_05 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/68f7dfb7d75e413509b9/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_05",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "68f7dfb7d75e413509b9f2ff2657bbf2c6385889afbef548b63b8526162611ff",
+    "format": "GLB",
+    "bytes": 637732,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-male-05-68f7dfb7d75e.webp",
+    "triangles": 7164,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/68f7dfb7d75e413509b9/people-rocketbox-business-male-05.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0031"
+  },
+  {
+    "id": "people-rocketbox-business-male-06",
+    "name": "商务男士 06",
+    "category": "people",
+    "description": "Business_Male_06 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1cdfabf5eb172c90d2d2/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_06",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "1cdfabf5eb172c90d2d272c13b3201c531d7d2084f336b8d9d9e4abda954453d",
+    "format": "GLB",
+    "bytes": 579180,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-male-06-1cdfabf5eb17.webp",
+    "triangles": 6950,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1cdfabf5eb172c90d2d2/people-rocketbox-business-male-06.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0032"
+  },
+  {
+    "id": "people-rocketbox-business-male-07",
+    "name": "商务男士 07",
+    "category": "people",
+    "description": "Business_Male_07 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ab7bc6c336865b1d48cb/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_07",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "ab7bc6c336865b1d48cb1455d9a33854316872d46d464c738d9cacff44c9a8c3",
+    "format": "GLB",
+    "bytes": 699068,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-business-male-07-ab7bc6c33686.webp",
+    "triangles": 6722,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ab7bc6c336865b1d48cb/people-rocketbox-business-male-07.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0033"
+  },
+  {
+    "id": "people-rocketbox-chef-female-01",
+    "name": "厨师 · 女 01",
+    "category": "people",
+    "description": "Chef_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6965f868515c836039c3/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Chef_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "6965f868515c836039c3384c5f2e4608f404ef9108909fefb10e3ff5b6968a87",
+    "format": "GLB",
+    "bytes": 639356,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-chef-female-01-6965f868515c.webp",
+    "triangles": 7460,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6965f868515c836039c3/people-rocketbox-chef-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0034"
+  },
+  {
+    "id": "people-rocketbox-construction-female-01",
+    "name": "建筑工人 · 女 01",
+    "category": "people",
+    "description": "Construction_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/fe7203b507ec108bbcc4/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "fe7203b507ec108bbcc4d217598d09a7e6c58e9f54d28fce2b1a0a3c9866e2d7",
+    "format": "GLB",
+    "bytes": 785396,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-construction-female-01-fe7203b507ec.webp",
+    "triangles": 8662,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/fe7203b507ec108bbcc4/people-rocketbox-construction-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0035"
+  },
+  {
+    "id": "people-rocketbox-construction-male-01",
+    "name": "建筑工人 · 男 01",
+    "category": "people",
+    "description": "Construction_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/75109cd43936f69fbf83/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "75109cd43936f69fbf83ee47ce0d2bc8926dfde457cadfbd793fa5b7c1cf9c61",
+    "format": "GLB",
+    "bytes": 1215696,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-construction-male-01-75109cd43936.webp",
+    "triangles": 10260,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 5,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/75109cd43936f69fbf83/people-rocketbox-construction-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0036"
+  },
+  {
+    "id": "people-rocketbox-construction-male-02",
+    "name": "建筑工人 · 男 02",
+    "category": "people",
+    "description": "Construction_Male_02 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/9f175cf3ab243e9d6626/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "9f175cf3ab243e9d66261e75ce3a4454bb9ffa403208a20596d49556e87f9a9d",
+    "format": "GLB",
+    "bytes": 718544,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-construction-male-02-9f175cf3ab24.webp",
+    "triangles": 8152,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/9f175cf3ab243e9d6626/people-rocketbox-construction-male-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0037"
+  },
+  {
+    "id": "people-rocketbox-construction-male-03",
+    "name": "建筑工人 · 男 03",
+    "category": "people",
+    "description": "Construction_Male_03 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/135d16d47bac937f4e38/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "135d16d47bac937f4e387e17b186b28ff1fb8070e9835d379a3fe5dc0a32938d",
+    "format": "GLB",
+    "bytes": 842612,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-construction-male-03-135d16d47bac.webp",
+    "triangles": 9376,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/135d16d47bac937f4e38/people-rocketbox-construction-male-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0038"
+  },
+  {
+    "id": "people-rocketbox-construction-male-04",
+    "name": "建筑工人 · 男 04",
+    "category": "people",
+    "description": "Construction_Male_04 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/8126e5c7eba52e023105/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_04",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "8126e5c7eba52e023105ce44413d3247af944d8efe9fd3fe659f8f4f1da43dab",
+    "format": "GLB",
+    "bytes": 877476,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-construction-male-04-8126e5c7eba5.webp",
+    "triangles": 9988,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/8126e5c7eba52e023105/people-rocketbox-construction-male-04.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0039"
+  },
+  {
+    "id": "people-rocketbox-construction-male-05",
+    "name": "建筑工人 · 男 05",
+    "category": "people",
+    "description": "Construction_Male_05 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/4c69f17ab96e85390159/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_05",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "4c69f17ab96e853901598e9008063bf565f3a46d531346724f1f144d8a5cdb1f",
+    "format": "GLB",
+    "bytes": 685348,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-construction-male-05-4c69f17ab96e.webp",
+    "triangles": 7848,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/4c69f17ab96e85390159/people-rocketbox-construction-male-05.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0040"
+  },
+  {
+    "id": "people-rocketbox-construction-male-06",
+    "name": "建筑工人 · 男 06",
+    "category": "people",
+    "description": "Construction_Male_06 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1ecd53085c428e7b0f04/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_06",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "1ecd53085c428e7b0f04a58016df4b3495a5938af5bd0759f62c6324ad859f12",
+    "format": "GLB",
+    "bytes": 822804,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-construction-male-06-1ecd53085c42.webp",
+    "triangles": 9498,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1ecd53085c428e7b0f04/people-rocketbox-construction-male-06.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0041"
+  },
+  {
+    "id": "people-rocketbox-construction-male-07",
+    "name": "建筑工人 · 男 07",
+    "category": "people",
+    "description": "Construction_Male_07 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/67ea4644c11f7b8afcc6/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "67ea4644c11f7b8afcc6d7acb4ad8c02afd2c1dbc1d8efb54ccbbfe7ef2e794f",
+    "format": "GLB",
+    "bytes": 699132,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-construction-male-07-67ea4644c11f.webp",
+    "triangles": 8058,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/67ea4644c11f7b8afcc6/people-rocketbox-construction-male-07.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0042"
+  },
+  {
+    "id": "people-rocketbox-construction-male-08",
+    "name": "建筑工人 · 男 08",
+    "category": "people",
+    "description": "Construction_Male_08 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/e2725bb384f34fd7cd1e/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_08",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "e2725bb384f34fd7cd1e6d00158dc40d1841ccdf1400d688c41581387d86ed17",
+    "format": "GLB",
+    "bytes": 779640,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-construction-male-08-e2725bb384f3.webp",
+    "triangles": 8474,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/e2725bb384f34fd7cd1e/people-rocketbox-construction-male-08.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0043"
+  },
+  {
+    "id": "people-rocketbox-delivery-male-01",
+    "name": "配送员 · 男 01",
+    "category": "people",
+    "description": "Delivery_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/84723ed3c221e1a8d53e/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Delivery_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "84723ed3c221e1a8d53e0f781b417566947cef8ab5fdacc9a31f3bc960db3ba6",
+    "format": "GLB",
+    "bytes": 800932,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-delivery-male-01-84723ed3c221.webp",
+    "triangles": 6800,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/84723ed3c221e1a8d53e/people-rocketbox-delivery-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0044"
+  },
+  {
+    "id": "people-rocketbox-fire-female-01",
+    "name": "消防员 · 女 01",
+    "category": "people",
+    "description": "Fire_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/8e00e2272544850d9620/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "8e00e2272544850d962032c187ba8933181d574f90848ced0c116bd013c4851d",
+    "format": "GLB",
+    "bytes": 1276336,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-female-01-8e00e2272544.webp",
+    "triangles": 11988,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/8e00e2272544850d9620/people-rocketbox-fire-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0045"
+  },
+  {
+    "id": "people-rocketbox-fire-female-02",
+    "name": "消防员 · 女 02",
+    "category": "people",
+    "description": "Fire_Female_02 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/fc43b43b90a668fa6e2a/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Female_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "fc43b43b90a668fa6e2a67221a5dd3a04525426ee458a1b977c810970be952dd",
+    "format": "GLB",
+    "bytes": 1226368,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-female-02-fc43b43b90a6.webp",
+    "triangles": 11932,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/fc43b43b90a668fa6e2a/people-rocketbox-fire-female-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0046"
+  },
+  {
+    "id": "people-rocketbox-fire-female-03",
+    "name": "消防员 · 女 03",
+    "category": "people",
+    "description": "Fire_Female_03 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/7a1e5d32b554fa05f298/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Female_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "7a1e5d32b554fa05f2988f283229787c42f0a5c65cec432b92208af835e25317",
+    "format": "GLB",
+    "bytes": 1351276,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-female-03-7a1e5d32b554.webp",
+    "triangles": 11950,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/7a1e5d32b554fa05f298/people-rocketbox-fire-female-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0047"
+  },
+  {
+    "id": "people-rocketbox-fire-male-01",
+    "name": "消防员 · 男 01",
+    "category": "people",
+    "description": "Fire_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/916f613e2043b625e109/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "916f613e2043b625e109252b0c6651c90d6fdcacbd43ac507f513ca5d67f1636",
+    "format": "GLB",
+    "bytes": 773844,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-male-01-916f613e2043.webp",
+    "triangles": 8551,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/916f613e2043b625e109/people-rocketbox-fire-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0048"
+  },
+  {
+    "id": "people-rocketbox-fire-male-02",
+    "name": "消防员 · 男 02",
+    "category": "people",
+    "description": "Fire_Male_02 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/562a59a7ed39da7e6fa3/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Male_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "562a59a7ed39da7e6fa309c388a71ca645d7f0f739c5d8edc07394a3be972395",
+    "format": "GLB",
+    "bytes": 834468,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-male-02-562a59a7ed39.webp",
+    "triangles": 8084,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/562a59a7ed39da7e6fa3/people-rocketbox-fire-male-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0049"
+  },
+  {
+    "id": "people-rocketbox-fire-male-03",
+    "name": "消防员 · 男 03",
+    "category": "people",
+    "description": "Fire_Male_03 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/56a90a98f5d1eea35a9d/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Male_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "56a90a98f5d1eea35a9d22632596ccbf64c0f5db58b7d52a0de934eba96ba756",
+    "format": "GLB",
+    "bytes": 860772,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-male-03-56a90a98f5d1.webp",
+    "triangles": 8645,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/56a90a98f5d1eea35a9d/people-rocketbox-fire-male-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0050"
+  },
+  {
+    "id": "people-rocketbox-fire-male-04",
+    "name": "消防员 · 男 04",
+    "category": "people",
+    "description": "Fire_Male_04 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/248b2230a4d5696b9e95/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Male_04",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "248b2230a4d5696b9e955bad1c1fc4c17091db1e43e55aaaf52e607baa5d884c",
+    "format": "GLB",
+    "bytes": 1298624,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-male-04-248b2230a4d5.webp",
+    "triangles": 13197,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/248b2230a4d5696b9e95/people-rocketbox-fire-male-04.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0051"
+  },
+  {
+    "id": "people-rocketbox-fire-male-05",
+    "name": "消防员 · 男 05",
+    "category": "people",
+    "description": "Fire_Male_05 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c39a4c98034557e68ff5/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Male_05",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "c39a4c98034557e68ff56df386e3c66af702e53d24848a05bf28d124b82baaa9",
+    "format": "GLB",
+    "bytes": 804716,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-male-05-c39a4c980345.webp",
+    "triangles": 7516,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c39a4c98034557e68ff5/people-rocketbox-fire-male-05.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0052"
+  },
+  {
+    "id": "people-rocketbox-fire-male-06",
+    "name": "消防员 · 男 06",
+    "category": "people",
+    "description": "Fire_Male_06 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/124cb7e114264bff743e/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Male_06",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "124cb7e114264bff743e50c98f787283342fb5558ee6dd95697f0dd4b8213874",
+    "format": "GLB",
+    "bytes": 778940,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-male-06-124cb7e11426.webp",
+    "triangles": 7678,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/124cb7e114264bff743e/people-rocketbox-fire-male-06.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0053"
+  },
+  {
+    "id": "people-rocketbox-fire-male-07",
+    "name": "消防员 · 男 07",
+    "category": "people",
+    "description": "Fire_Male_07 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/9029dde12629d4262fa8/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Fire_Male_07",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "9029dde12629d4262fa8bdfb2a738457a029565708ec1a40bfb8f39be75e99d0",
+    "format": "GLB",
+    "bytes": 1221808,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-fire-male-07-9029dde12629.webp",
+    "triangles": 13053,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/9029dde12629d4262fa8/people-rocketbox-fire-male-07.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0054"
+  },
+  {
+    "id": "people-rocketbox-gardener-male-01",
+    "name": "园艺工 · 男 01",
+    "category": "people",
+    "description": "Gardener_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/b6930438a73a2da3b9fc/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Gardener_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "b6930438a73a2da3b9fc05fa42c6c0efa6baabc574d7fa33c26c33bd68fe0d8b",
+    "format": "GLB",
+    "bytes": 1056628,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-gardener-male-01-b6930438a73a.webp",
+    "triangles": 7470,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/b6930438a73a2da3b9fc/people-rocketbox-gardener-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0055"
+  },
+  {
+    "id": "people-rocketbox-medical-female-01",
+    "name": "医护人员 · 女 01",
+    "category": "people",
+    "description": "Medical_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/18de2c7a63add114fae5/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Medical_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "18de2c7a63add114fae558b01970dbf82ee7de4b44a20750f962de93ceda8df2",
+    "format": "GLB",
+    "bytes": 1001632,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-medical-female-01-18de2c7a63ad.webp",
+    "triangles": 8328,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/18de2c7a63add114fae5/people-rocketbox-medical-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0056"
+  },
+  {
+    "id": "people-rocketbox-medical-female-02",
+    "name": "医护人员 · 女 02",
+    "category": "people",
+    "description": "Medical_Female_02 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/bb2eb4133972d717872c/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Medical_Female_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "bb2eb4133972d717872c259e1e15d4d9c2b31af78dc4b7e08b82d734a4dd6f6e",
+    "format": "GLB",
+    "bytes": 853252,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-medical-female-02-bb2eb4133972.webp",
+    "triangles": 9264,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/bb2eb4133972d717872c/people-rocketbox-medical-female-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0057"
+  },
+  {
+    "id": "people-rocketbox-medical-female-03",
+    "name": "医护人员 · 女 03",
+    "category": "people",
+    "description": "Medical_Female_03 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/d892c75eadd31b5f15d1/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Medical_Female_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "d892c75eadd31b5f15d11eed18b62ecbc76cf62b06b978a086027fbd86f69bc5",
+    "format": "GLB",
+    "bytes": 1085324,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-medical-female-03-d892c75eadd3.webp",
+    "triangles": 7536,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/d892c75eadd31b5f15d1/people-rocketbox-medical-female-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0058"
+  },
+  {
+    "id": "people-rocketbox-medical-male-01",
+    "name": "医护人员 · 男 01",
+    "category": "people",
+    "description": "Medical_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/e95e103edfdd21bca7e7/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Medical_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "e95e103edfdd21bca7e7b63d62494ed9f7b977cfe44be6648f2aee1a4c501f70",
+    "format": "GLB",
+    "bytes": 939512,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-medical-male-01-e95e103edfdd.webp",
+    "triangles": 7581,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/e95e103edfdd21bca7e7/people-rocketbox-medical-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0059"
+  },
+  {
+    "id": "people-rocketbox-medical-male-02",
+    "name": "医护人员 · 男 02",
+    "category": "people",
+    "description": "Medical_Male_02 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/467c9f7b6067ebc66b6a/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Medical_Male_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "467c9f7b6067ebc66b6a7057e08549d8088998c17a13151d42c64096af86b059",
+    "format": "GLB",
+    "bytes": 1224628,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-medical-male-02-467c9f7b6067.webp",
+    "triangles": 7514,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/467c9f7b6067ebc66b6a/people-rocketbox-medical-male-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0060"
+  },
+  {
+    "id": "people-rocketbox-medical-male-03",
+    "name": "医护人员 · 男 03",
+    "category": "people",
+    "description": "Medical_Male_03 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/b16f9ad64a6d3a4d3276/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Medical_Male_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "b16f9ad64a6d3a4d32764a961c9c14c689f56cf638f2eb5fb76f2a994e168e6e",
+    "format": "GLB",
+    "bytes": 689772,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-medical-male-03-b16f9ad64a6d.webp",
+    "triangles": 8126,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/b16f9ad64a6d3a4d3276/people-rocketbox-medical-male-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0061"
+  },
+  {
+    "id": "people-rocketbox-medical-male-04",
+    "name": "医护人员 · 男 04",
+    "category": "people",
+    "description": "Medical_Male_04 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/075a77ef5a63c19a054f/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Medical_Male_04",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "075a77ef5a63c19a054ffb27ee2f7afb3809233fb301d54feb48c956492b369b",
+    "format": "GLB",
+    "bytes": 795036,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-medical-male-04-075a77ef5a63.webp",
+    "triangles": 8240,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/075a77ef5a63c19a054f/people-rocketbox-medical-male-04.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0062"
+  },
+  {
+    "id": "people-rocketbox-medical-male-05",
+    "name": "医护人员 · 男 05",
+    "category": "people",
+    "description": "Medical_Male_05 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/d9c88e67d27af4de5ed6/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Medical_Male_05",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "d9c88e67d27af4de5ed6188dc6e9f3ffb299db55581933c84d9ad7f2a12b4d97",
+    "format": "GLB",
+    "bytes": 874840,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-medical-male-05-d9c88e67d27a.webp",
+    "triangles": 9158,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/d9c88e67d27af4de5ed6/people-rocketbox-medical-male-05.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0063"
+  },
+  {
+    "id": "people-rocketbox-military-female-01",
+    "name": "军人 · 女 01",
+    "category": "people",
+    "description": "Military_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/009f34e1b1160032520a/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Military_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "009f34e1b1160032520a705dbba6a7ae0faaad4d2dd1fdef1e2b19603406fd75",
+    "format": "GLB",
+    "bytes": 1510244,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-military-female-01-009f34e1b116.webp",
+    "triangles": 13015,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/009f34e1b1160032520a/people-rocketbox-military-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0064"
+  },
+  {
+    "id": "people-rocketbox-military-female-02",
+    "name": "军人 · 女 02",
+    "category": "people",
+    "description": "Military_Female_02 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/9623ac242ca806e9636b/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Military_Female_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "9623ac242ca806e9636b26194ba532c0e318fbe23113434cde5de6f3d8dc3d90",
+    "format": "GLB",
+    "bytes": 1512748,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-military-female-02-9623ac242ca8.webp",
+    "triangles": 12957,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/9623ac242ca806e9636b/people-rocketbox-military-female-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0065"
+  },
+  {
+    "id": "people-rocketbox-military-male-01",
+    "name": "军人 · 男 01",
+    "category": "people",
+    "description": "Military_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/f32aab0eff6800b12f25/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Military_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "f32aab0eff6800b12f253c9eec6f6f261fdc2fd86104773e75b687e7fc1fb771",
+    "format": "GLB",
+    "bytes": 1653624,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-military-male-01-f32aab0eff68.webp",
+    "triangles": 15387,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 5,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/f32aab0eff6800b12f25/people-rocketbox-military-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0066"
+  },
+  {
+    "id": "people-rocketbox-military-male-02",
+    "name": "军人 · 男 02",
+    "category": "people",
+    "description": "Military_Male_02 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1177ea95a8abafceebec/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Military_Male_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "1177ea95a8abafceebecc915c87a22d63026afe11aed9161f67b0dbe7e57b981",
+    "format": "GLB",
+    "bytes": 1015064,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-military-male-02-1177ea95a8ab.webp",
+    "triangles": 8231,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1177ea95a8abafceebec/people-rocketbox-military-male-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0067"
+  },
+  {
+    "id": "people-rocketbox-military-male-03",
+    "name": "军人 · 男 03",
+    "category": "people",
+    "description": "Military_Male_03 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/51e0922bd62ef68b5655/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Military_Male_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "51e0922bd62ef68b5655315229d128ed6c6076141945d496cb0f3866bb4921e7",
+    "format": "GLB",
+    "bytes": 1592404,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-military-male-03-51e0922bd62e.webp",
+    "triangles": 15517,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 5,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/51e0922bd62ef68b5655/people-rocketbox-military-male-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0068"
+  },
+  {
+    "id": "people-rocketbox-military-male-04",
+    "name": "军人 · 男 04",
+    "category": "people",
+    "description": "Military_Male_04 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/dbe839df6f0c647110e5/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Military_Male_04",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "dbe839df6f0c647110e5b3816753502aff90d6b5ddf611dca31f755f6e9844bc",
+    "format": "GLB",
+    "bytes": 1547736,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-military-male-04-dbe839df6f0c.webp",
+    "triangles": 14907,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/dbe839df6f0c647110e5/people-rocketbox-military-male-04.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0069"
+  },
+  {
+    "id": "people-rocketbox-military-male-05",
+    "name": "军人 · 男 05",
+    "category": "people",
+    "description": "Military_Male_05 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6c6d3bb5d9dea4afa51c/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Military_Male_05",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "6c6d3bb5d9dea4afa51ccf48909303b4fb19bcb2d58085cee8f5821e3470676b",
+    "format": "GLB",
+    "bytes": 932824,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-military-male-05-6c6d3bb5d9de.webp",
+    "triangles": 7510,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6c6d3bb5d9dea4afa51c/people-rocketbox-military-male-05.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0070"
+  },
+  {
+    "id": "people-rocketbox-military-male-06",
+    "name": "军人 · 男 06",
+    "category": "people",
+    "description": "Military_Male_06 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6f07e87105763ab19f90/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Military_Male_06",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "6f07e87105763ab19f906619df930f004f7e939b37fa20dab755b7c1ff9d0c30",
+    "format": "GLB",
+    "bytes": 888260,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-military-male-06-6f07e8710576.webp",
+    "triangles": 7386,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6f07e87105763ab19f90/people-rocketbox-military-male-06.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0071"
+  },
+  {
+    "id": "people-rocketbox-pilot-female-01",
+    "name": "飞行员 · 女 01",
+    "category": "people",
+    "description": "Pilot_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/4731d74d05c818199b57/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Pilot_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "4731d74d05c818199b57e76d6c873e80e6df959bf192852035d8b472d16bd9ee",
+    "format": "GLB",
+    "bytes": 718372,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-pilot-female-01-4731d74d05c8.webp",
+    "triangles": 8288,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/4731d74d05c818199b57/people-rocketbox-pilot-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0072"
+  },
+  {
+    "id": "people-rocketbox-pilot-female-02",
+    "name": "飞行员 · 女 02",
+    "category": "people",
+    "description": "Pilot_Female_02 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/caa78d09ed00ffae911d/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Pilot_Female_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "caa78d09ed00ffae911d71612e66c7f54656bc79af49ff53f1bc5632b38eb798",
+    "format": "GLB",
+    "bytes": 749020,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-pilot-female-02-caa78d09ed00.webp",
+    "triangles": 8458,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/caa78d09ed00ffae911d/people-rocketbox-pilot-female-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0073"
+  },
+  {
+    "id": "people-rocketbox-pilot-male-01",
+    "name": "飞行员 · 男 01",
+    "category": "people",
+    "description": "Pilot_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/d05e8d3b1631f35a2ede/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Pilot_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "d05e8d3b1631f35a2ede5723e8fe989b5bb04eb772d144a577cfc3b91eb42113",
+    "format": "GLB",
+    "bytes": 591068,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-pilot-male-01-d05e8d3b1631.webp",
+    "triangles": 7664,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/d05e8d3b1631f35a2ede/people-rocketbox-pilot-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0074"
+  },
+  {
+    "id": "people-rocketbox-pilot-male-02",
+    "name": "飞行员 · 男 02",
+    "category": "people",
+    "description": "Pilot_Male_02 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/379fab7e94b1c4ad9387/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Pilot_Male_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "379fab7e94b1c4ad938754874d96573ac9c3f06a439c84a9de3c69b348fcc739",
+    "format": "GLB",
+    "bytes": 615712,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-pilot-male-02-379fab7e94b1.webp",
+    "triangles": 7798,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/379fab7e94b1c4ad9387/people-rocketbox-pilot-male-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0075"
+  },
+  {
+    "id": "people-rocketbox-pilot-male-03",
+    "name": "飞行员 · 男 03",
+    "category": "people",
+    "description": "Pilot_Male_03 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/42cfd27577ad9ecb12e1/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Pilot_Male_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "42cfd27577ad9ecb12e18467239e788cfe174cbddd52ac50263b30d4ff93f4a9",
+    "format": "GLB",
+    "bytes": 688980,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-pilot-male-03-42cfd27577ad.webp",
+    "triangles": 7816,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/42cfd27577ad9ecb12e1/people-rocketbox-pilot-male-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0076"
+  },
+  {
+    "id": "people-rocketbox-police-female-01",
+    "name": "警员 · 女 01",
+    "category": "people",
+    "description": "Police_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/cce269ae93deb3d88c97/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Police_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "64 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "cce269ae93deb3d88c9724b07208c2c88db19a54957b774226b2a0eebc42910f",
+    "format": "GLB",
+    "bytes": 1550976,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-police-female-01-cce269ae93de.webp",
+    "triangles": 13514,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 8,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/cce269ae93deb3d88c97/people-rocketbox-police-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0077"
+  },
+  {
+    "id": "people-rocketbox-police-male-01",
+    "name": "警员 · 男 01",
+    "category": "people",
+    "description": "Police_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/5497641ed0009fdab206/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Police_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "5497641ed0009fdab2060e135b33592b8a1c61d28f985062ae4532c58275b770",
+    "format": "GLB",
+    "bytes": 782532,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-police-male-01-5497641ed000.webp",
+    "triangles": 8687,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/5497641ed0009fdab206/people-rocketbox-police-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0078"
+  },
+  {
+    "id": "people-rocketbox-police-male-02",
+    "name": "警员 · 男 02",
+    "category": "people",
+    "description": "Police_Male_02 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/5030d1f5a44d034c5015/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Police_Male_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "64 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "5030d1f5a44d034c5015ce2e26463b6129499348be257e8f330102a646ad0681",
+    "format": "GLB",
+    "bytes": 975148,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-police-male-02-5030d1f5a44d.webp",
+    "triangles": 10881,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 6,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/5030d1f5a44d034c5015/people-rocketbox-police-male-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0079"
+  },
+  {
+    "id": "people-rocketbox-police-male-03",
+    "name": "警员 · 男 03",
+    "category": "people",
+    "description": "Police_Male_03 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/45498d81197ed40db695/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Police_Male_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "45498d81197ed40db695b504bedfe782ef09b453fac2de2b6e1934affdb2dedd",
+    "format": "GLB",
+    "bytes": 1052348,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-police-male-03-45498d81197e.webp",
+    "triangles": 12445,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/45498d81197ed40db695/people-rocketbox-police-male-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0080"
+  },
+  {
+    "id": "people-rocketbox-police-male-04",
+    "name": "警员 · 男 04",
+    "category": "people",
+    "description": "Police_Male_04 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1e1b8052706d9bc2764f/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Police_Male_04",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "1e1b8052706d9bc2764f125c756d95e870b9fd15cbeaa5ceb2142ced7d9747c0",
+    "format": "GLB",
+    "bytes": 1102408,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-police-male-04-1e1b8052706d.webp",
+    "triangles": 12858,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/1e1b8052706d9bc2764f/people-rocketbox-police-male-04.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0081"
+  },
+  {
+    "id": "people-rocketbox-police-male-05",
+    "name": "警员 · 男 05",
+    "category": "people",
+    "description": "Police_Male_05 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/718fb37f524b365fb625/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Police_Male_05",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "718fb37f524b365fb6251716e0e1fb861489a88a95cb7ede0e22ec164d9e7f31",
+    "format": "GLB",
+    "bytes": 633608,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-police-male-05-718fb37f524b.webp",
+    "triangles": 7694,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/718fb37f524b365fb625/people-rocketbox-police-male-05.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0082"
+  },
+  {
+    "id": "people-rocketbox-police-male-06",
+    "name": "警员 · 男 06",
+    "category": "people",
+    "description": "Police_Male_06 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6e318b595afb33f64ba8/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Police_Male_06",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "6e318b595afb33f64ba8cd3bc082071a9e4f8c9f83a7fafff8ff9f247c6256a7",
+    "format": "GLB",
+    "bytes": 677372,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-police-male-06-6e318b595afb.webp",
+    "triangles": 7492,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6e318b595afb33f64ba8/people-rocketbox-police-male-06.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0083"
+  },
+  {
+    "id": "people-rocketbox-police-male-07",
+    "name": "警员 · 男 07",
+    "category": "people",
+    "description": "Police_Male_07 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/90fc64cbfe5bbde55f62/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Police_Male_07",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "90fc64cbfe5bbde55f62216e7e49c238e2ede94dff7993ec97943be9cc7cf09d",
+    "format": "GLB",
+    "bytes": 662708,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-police-male-07-90fc64cbfe5b.webp",
+    "triangles": 7597,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/90fc64cbfe5bbde55f62/people-rocketbox-police-male-07.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0084"
+  },
+  {
+    "id": "people-rocketbox-security-female-01",
+    "name": "保安 · 女 01",
+    "category": "people",
+    "description": "Security_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/22eedf459bd52cbf78be/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Security_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "22eedf459bd52cbf78bee891bce11771a05b84453dbda16cc1520095b4794eaa",
+    "format": "GLB",
+    "bytes": 812848,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-security-female-01-22eedf459bd5.webp",
+    "triangles": 8973,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 4,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/22eedf459bd52cbf78be/people-rocketbox-security-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0085"
+  },
+  {
+    "id": "people-rocketbox-security-male-01",
+    "name": "保安 · 男 01",
+    "category": "people",
+    "description": "Security_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c1780916c857778149b1/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Security_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "c1780916c857778149b120b5aca569c0e79daeb8307c73c360c88a082f9f9c9b",
+    "format": "GLB",
+    "bytes": 890884,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-security-male-01-c1780916c857.webp",
+    "triangles": 9515,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c1780916c857778149b1/people-rocketbox-security-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0086"
+  },
+  {
+    "id": "people-rocketbox-sports-female-01",
+    "name": "运动女士 01",
+    "category": "people",
+    "description": "Sports_Female_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/29b56ccd2265ac4be26b/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Sports_Female_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "29b56ccd2265ac4be26b896aa00971a100602d1ef73f1a3e1834a59b939bb11f",
+    "format": "GLB",
+    "bytes": 718988,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-sports-female-01-29b56ccd2265.webp",
+    "triangles": 8480,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/29b56ccd2265ac4be26b/people-rocketbox-sports-female-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0087"
+  },
+  {
+    "id": "people-rocketbox-sports-female-02",
+    "name": "运动女士 02",
+    "category": "people",
+    "description": "Sports_Female_02 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/dcc9cd8b2d127eae27c1/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Sports_Female_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "dcc9cd8b2d127eae27c1c2a49aaa8f3397d9256c3f4a643f85cd2c07ce912e72",
+    "format": "GLB",
+    "bytes": 1051032,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-sports-female-02-dcc9cd8b2d12.webp",
+    "triangles": 8580,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/dcc9cd8b2d127eae27c1/people-rocketbox-sports-female-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0088"
+  },
+  {
+    "id": "people-rocketbox-sports-male-01",
+    "name": "运动男士 01",
+    "category": "people",
+    "description": "Sports_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c2e52516af44f97f6af7/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Sports_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "c2e52516af44f97f6af7f4bdc05cb31bfa49dc5c0e849b44f758be47c4965091",
+    "format": "GLB",
+    "bytes": 641028,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-sports-male-01-c2e52516af44.webp",
+    "triangles": 7358,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c2e52516af44f97f6af7/people-rocketbox-sports-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0089"
+  },
+  {
+    "id": "people-rocketbox-sports-male-02",
+    "name": "运动男士 02",
+    "category": "people",
+    "description": "Sports_Male_02 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/a20e30f187d4add87968/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Sports_Male_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "a20e30f187d4add8796828548354e6e63b539d99e8695a13e874adc68c10fb0b",
+    "format": "GLB",
+    "bytes": 710492,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-sports-male-02-a20e30f187d4.webp",
+    "triangles": 8146,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/a20e30f187d4add87968/people-rocketbox-sports-male-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0090"
+  },
+  {
+    "id": "people-rocketbox-sports-male-03",
+    "name": "运动男士 03",
+    "category": "people",
+    "description": "Sports_Male_03 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ffb6bd809b8e1bd6db63/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Sports_Male_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "ffb6bd809b8e1bd6db63ffb6352afb03f280639107e47d14ca3ddd82bbcb2224",
+    "format": "GLB",
+    "bytes": 932364,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-sports-male-03-ffb6bd809b8e.webp",
+    "triangles": 9534,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ffb6bd809b8e1bd6db63/people-rocketbox-sports-male-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0091"
+  },
+  {
+    "id": "people-rocketbox-sports-male-04",
+    "name": "运动男士 04",
+    "category": "people",
+    "description": "Sports_Male_04 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/a07cc0a2523a031ab710/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Sports_Male_04",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "a07cc0a2523a031ab710882c666712aee18c8ef616fedd3514b10eaa24f54982",
+    "format": "GLB",
+    "bytes": 668164,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-sports-male-04-a07cc0a2523a.webp",
+    "triangles": 7520,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/a07cc0a2523a031ab710/people-rocketbox-sports-male-04.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0092"
+  },
+  {
+    "id": "people-rocketbox-wood-male-01",
+    "name": "林业工人 · 男 01",
+    "category": "people",
+    "description": "Wood_Male_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/32fd8b19a5eacbf5c314/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Wood_Male_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "32fd8b19a5eacbf5c31405d42688d2e6111712ebe4246b588eddf408708fc79f",
+    "format": "GLB",
+    "bytes": 758264,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-wood-male-01-32fd8b19a5ea.webp",
+    "triangles": 7108,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/32fd8b19a5eacbf5c314/people-rocketbox-wood-male-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0093"
+  },
+  {
+    "id": "people-rocketbox-female-adult-02",
+    "name": "日常女士 02",
+    "category": "people",
+    "description": "Female_Adult_02 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c5cb53df9f1cbc2941a2/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "c5cb53df9f1cbc2941a25ea28821e017667af881aa9ea3b83cb8c6b139b53b41",
+    "format": "GLB",
+    "bytes": 1129472,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-02-c5cb53df9f1c.webp",
+    "triangles": 8940,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c5cb53df9f1cbc2941a2/people-rocketbox-female-adult-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0094"
+  },
+  {
+    "id": "people-rocketbox-female-adult-03",
+    "name": "日常女士 03",
+    "category": "people",
+    "description": "Female_Adult_03 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/37bd360552654f1809a9/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_03",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "37bd360552654f1809a9d20ec5c7752b49a81eb445964938e2976461f1e7ce76",
+    "format": "GLB",
+    "bytes": 1259380,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-03-37bd36055265.webp",
+    "triangles": 9208,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/37bd360552654f1809a9/people-rocketbox-female-adult-03.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0095"
+  },
+  {
+    "id": "people-rocketbox-female-adult-06",
+    "name": "日常女士 06",
+    "category": "people",
+    "description": "Female_Adult_06 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/702207e5354f2b9fd6d3/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "702207e5354f2b9fd6d31f1b474e226b27c35e40910b9aca07f1175c65041160",
+    "format": "GLB",
+    "bytes": 766192,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-06-702207e5354f.webp",
+    "triangles": 6992,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/702207e5354f2b9fd6d3/people-rocketbox-female-adult-06.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0096"
+  },
+  {
+    "id": "people-rocketbox-female-adult-08",
+    "name": "日常女士 08",
+    "category": "people",
+    "description": "Female_Adult_08 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/5b4b7632f6f0037dde13/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_08",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "5b4b7632f6f0037dde134137ae34e56f5a73369c539e93a6599f32efda7f2842",
+    "format": "GLB",
+    "bytes": 1123152,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-08-5b4b7632f6f0.webp",
+    "triangles": 8276,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/5b4b7632f6f0037dde13/people-rocketbox-female-adult-08.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0097"
+  },
+  {
+    "id": "people-rocketbox-female-adult-09",
+    "name": "日常女士 09",
+    "category": "people",
+    "description": "Female_Adult_09 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/5473d206e34fecfa4404/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_09",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "5473d206e34fecfa44041734a092df8592479f0bb294f4181329d757302a872d",
+    "format": "GLB",
+    "bytes": 1190596,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-09-5473d206e34f.webp",
+    "triangles": 9032,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/5473d206e34fecfa4404/people-rocketbox-female-adult-09.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0098"
+  },
+  {
+    "id": "people-rocketbox-female-adult-10",
+    "name": "日常女士 10",
+    "category": "people",
+    "description": "Female_Adult_10 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/536ddf582ad9a9d5fc89/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_10",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "536ddf582ad9a9d5fc89eea056a38c09b7eb48576feff0ca4447cb0b546c0728",
+    "format": "GLB",
+    "bytes": 560116,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-10-536ddf582ad9.webp",
+    "triangles": 6460,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/536ddf582ad9a9d5fc89/people-rocketbox-female-adult-10.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0099"
+  },
+  {
+    "id": "people-rocketbox-female-adult-11",
+    "name": "日常女士 11",
+    "category": "people",
+    "description": "Female_Adult_11 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c0ebedb162dd11ef8dd1/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_11",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "c0ebedb162dd11ef8dd185dd289cb90153c9b519a1e888ac21f300abc994902f",
+    "format": "GLB",
+    "bytes": 1127148,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-11-c0ebedb162dd.webp",
+    "triangles": 8896,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c0ebedb162dd11ef8dd1/people-rocketbox-female-adult-11.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0100"
+  },
+  {
+    "id": "people-rocketbox-female-adult-12",
+    "name": "日常女士 12",
+    "category": "people",
+    "description": "Female_Adult_12 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/71e470b95793a9e68f4f/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_12",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "71e470b95793a9e68f4f4b72d6c220b925ce28d78baf0fbd05a2954e454da9e0",
+    "format": "GLB",
+    "bytes": 1112412,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-12-71e470b95793.webp",
+    "triangles": 8774,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/71e470b95793a9e68f4f/people-rocketbox-female-adult-12.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0101"
+  },
+  {
+    "id": "people-rocketbox-female-adult-13",
+    "name": "日常女士 13",
+    "category": "people",
+    "description": "Female_Adult_13 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/093c943ac4ce0ff10832/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_13",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "093c943ac4ce0ff10832610607c2f2e119633494d4e2c6b82d64993585d0accf",
+    "format": "GLB",
+    "bytes": 1238012,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-13-093c943ac4ce.webp",
+    "triangles": 8708,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/093c943ac4ce0ff10832/people-rocketbox-female-adult-13.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0102"
+  },
+  {
+    "id": "people-rocketbox-female-adult-14",
+    "name": "日常女士 14",
+    "category": "people",
+    "description": "Female_Adult_14 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6a0b48eaa5bc6a35857d/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_14",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "6a0b48eaa5bc6a35857d8aa71df6bf05c24f5572b306f2f39046c2149fb5651f",
+    "format": "GLB",
+    "bytes": 1383352,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-14-6a0b48eaa5bc.webp",
+    "triangles": 8724,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6a0b48eaa5bc6a35857d/people-rocketbox-female-adult-14.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0103"
+  },
+  {
+    "id": "people-rocketbox-female-adult-15",
+    "name": "日常女士 15",
+    "category": "people",
+    "description": "Female_Adult_15 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/7644244568b77cc4cfbd/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_15",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "7644244568b77cc4cfbd27fb94021d89fdec3f244c98722b14c43b79cd4d21ae",
+    "format": "GLB",
+    "bytes": 1256792,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-15-7644244568b7.webp",
+    "triangles": 9832,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/7644244568b77cc4cfbd/people-rocketbox-female-adult-15.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0104"
+  },
+  {
+    "id": "people-rocketbox-female-adult-16",
+    "name": "日常女士 16",
+    "category": "people",
+    "description": "Female_Adult_16 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/39f2ea998da7602d8766/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_16",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "53 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "39f2ea998da7602d87668cd9b48c47f5ca95814e1adf1a0662945d68f6fb0517",
+    "format": "GLB",
+    "bytes": 453376,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-adult-16-39f2ea998da7.webp",
+    "triangles": 4344,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 1,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/39f2ea998da7602d8766/people-rocketbox-female-adult-16.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0105"
+  },
+  {
+    "id": "people-rocketbox-female-party-01",
+    "name": "聚会女士 01",
+    "category": "people",
+    "description": "Female_Party_01 · 行走与站立。每周期前进 1.60 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/84f0cb05f3e1bacd2a07/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Party_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "84f0cb05f3e1bacd2a07b8b607072e5e191200f3d8d648492c1f95df8bdf9609",
+    "format": "GLB",
+    "bytes": 1459952,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-party-01-84f0cb05f3e1.webp",
+    "triangles": 10254,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/84f0cb05f3e1bacd2a07/people-rocketbox-female-party-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.5966254472732544
+    },
+    "number": "RW0106"
+  },
+  {
+    "id": "people-rocketbox-female-party-02",
+    "name": "聚会女士 02",
+    "category": "people",
+    "description": "Female_Party_02 · 行走与站立。每周期前进 1.46 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ac780650964ce34adcdb/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Party_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "ac780650964ce34adcdb782e3e37a636c432765333793edd6329d21ac5564ca2",
+    "format": "GLB",
+    "bytes": 1388644,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-female-party-02-ac780650964c.webp",
+    "triangles": 9874,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ac780650964ce34adcdb/people-rocketbox-female-party-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.4565207958221436
+    },
+    "number": "RW0107"
+  },
+  {
+    "id": "people-rocketbox-male-adult-01",
+    "name": "日常男士 01",
+    "category": "people",
+    "description": "Male_Adult_01 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ba19b4775bc93cf8b55a/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "ba19b4775bc93cf8b55a84f3b119b3b50cc8ec7a4c6c3a19efb07e8794d104a4",
+    "format": "GLB",
+    "bytes": 1089816,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-01-ba19b4775bc9.webp",
+    "triangles": 7440,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/ba19b4775bc93cf8b55a/people-rocketbox-male-adult-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0108"
+  },
+  {
+    "id": "people-rocketbox-male-adult-02",
+    "name": "日常男士 02",
+    "category": "people",
+    "description": "Male_Adult_02 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/26d317a19dc856769cb0/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "26d317a19dc856769cb06c18945c3a605366fa151cb92e0a63e1312029b91a9d",
+    "format": "GLB",
+    "bytes": 944532,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-02-26d317a19dc8.webp",
+    "triangles": 7312,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/26d317a19dc856769cb0/people-rocketbox-male-adult-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0109"
+  },
+  {
+    "id": "people-rocketbox-male-adult-04",
+    "name": "日常男士 04",
+    "category": "people",
+    "description": "Male_Adult_04 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/cd87f430dcb15d1fdb92/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_04",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "cd87f430dcb15d1fdb92182207c7c8e7180c76ac1ff385eb6b3beac008084c31",
+    "format": "GLB",
+    "bytes": 1187600,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-04-cd87f430dcb1.webp",
+    "triangles": 8684,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/cd87f430dcb15d1fdb92/people-rocketbox-male-adult-04.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0110"
+  },
+  {
+    "id": "people-rocketbox-male-adult-05",
+    "name": "日常男士 05",
+    "category": "people",
+    "description": "Male_Adult_05 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c86f9537864746bc0b07/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_05",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "c86f9537864746bc0b0706e15e40e1f1bdd1b2e211834da661765e10265f79f0",
+    "format": "GLB",
+    "bytes": 1120796,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-05-c86f95378647.webp",
+    "triangles": 7836,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/c86f9537864746bc0b07/people-rocketbox-male-adult-05.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0111"
+  },
+  {
+    "id": "people-rocketbox-male-adult-08",
+    "name": "日常男士 08",
+    "category": "people",
+    "description": "Male_Adult_08 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/857a4b31430d5aef189a/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_08",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "857a4b31430d5aef189a1e1e6d1b8025900867658afd3b2bcef0bde28a0c0551",
+    "format": "GLB",
+    "bytes": 1032052,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-08-857a4b31430d.webp",
+    "triangles": 7364,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/857a4b31430d5aef189a/people-rocketbox-male-adult-08.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0112"
+  },
+  {
+    "id": "people-rocketbox-male-adult-09",
+    "name": "日常男士 09",
+    "category": "people",
+    "description": "Male_Adult_09 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/7ff1adb69daf8bee460c/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_09",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "7ff1adb69daf8bee460c833d579e4fa082a0e6f880caf51fecaf77780250f93e",
+    "format": "GLB",
+    "bytes": 906184,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-09-7ff1adb69daf.webp",
+    "triangles": 7426,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/7ff1adb69daf8bee460c/people-rocketbox-male-adult-09.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0113"
+  },
+  {
+    "id": "people-rocketbox-male-adult-11",
+    "name": "日常男士 11",
+    "category": "people",
+    "description": "Male_Adult_11 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/826be13026466d246681/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_11",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "826be13026466d246681ec57698cd8ca31f06408f9f6889cbd263ddb9838cc44",
+    "format": "GLB",
+    "bytes": 662860,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-11-826be1302646.webp",
+    "triangles": 6740,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/826be13026466d246681/people-rocketbox-male-adult-11.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0114"
+  },
+  {
+    "id": "people-rocketbox-male-adult-13",
+    "name": "日常男士 13",
+    "category": "people",
+    "description": "Male_Adult_13 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/b1c79083657b96ac897f/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_13",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "b1c79083657b96ac897f4b8a663e230747389ee4fc50b65ff12cb9a48c1f08dc",
+    "format": "GLB",
+    "bytes": 718936,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-13-b1c79083657b.webp",
+    "triangles": 6710,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/b1c79083657b96ac897f/people-rocketbox-male-adult-13.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0115"
+  },
+  {
+    "id": "people-rocketbox-male-adult-14",
+    "name": "日常男士 14",
+    "category": "people",
+    "description": "Male_Adult_14 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/bfd379320ee571c783e0/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "bfd379320ee571c783e0f3017f2465008697eb1bc113709d9685810c02f81dfc",
+    "format": "GLB",
+    "bytes": 658328,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-14-bfd379320ee5.webp",
+    "triangles": 6842,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/bfd379320ee571c783e0/people-rocketbox-male-adult-14.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0116"
+  },
+  {
+    "id": "people-rocketbox-male-adult-15",
+    "name": "日常男士 15",
+    "category": "people",
+    "description": "Male_Adult_15 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/cb868441b9b378a63991/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_15",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "cb868441b9b378a63991a3107662161e7ba15fd201933558c6b2f26c3f7a3060",
+    "format": "GLB",
+    "bytes": 661116,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-15-cb868441b9b3.webp",
+    "triangles": 7292,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/cb868441b9b378a63991/people-rocketbox-male-adult-15.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0117"
+  },
+  {
+    "id": "people-rocketbox-male-adult-16",
+    "name": "日常男士 16",
+    "category": "people",
+    "description": "Male_Adult_16 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/fbb59238ef562d19fe7d/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_16",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "fbb59238ef562d19fe7d1c37d065013635b6be15e25e17b97f1424f427ae82ab",
+    "format": "GLB",
+    "bytes": 695808,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-16-fbb59238ef56.webp",
+    "triangles": 7064,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/fbb59238ef562d19fe7d/people-rocketbox-male-adult-16.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0118"
+  },
+  {
+    "id": "people-rocketbox-male-adult-17",
+    "name": "日常男士 17",
+    "category": "people",
+    "description": "Male_Adult_17 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/77d2eac0c8543178e3f9/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_17",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "77d2eac0c8543178e3f95a2cf3efcfeeaa1a735d7b71846fc4c87e63ae103069",
+    "format": "GLB",
+    "bytes": 693324,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-17-77d2eac0c854.webp",
+    "triangles": 7084,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/77d2eac0c8543178e3f9/people-rocketbox-male-adult-17.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0119"
+  },
+  {
+    "id": "people-rocketbox-male-adult-18",
+    "name": "日常男士 18",
+    "category": "people",
+    "description": "Male_Adult_18 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/2c2f294144fef61f19b0/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_18",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "2c2f294144fef61f19b027e91756049c98312428fae0a13411bcca2d4748b581",
+    "format": "GLB",
+    "bytes": 578212,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-18-2c2f294144fe.webp",
+    "triangles": 6434,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/2c2f294144fef61f19b0/people-rocketbox-male-adult-18.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0120"
+  },
+  {
+    "id": "people-rocketbox-male-adult-19",
+    "name": "日常男士 19",
+    "category": "people",
+    "description": "Male_Adult_19 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/3b1fc4816fb050b16242/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_19",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "3b1fc4816fb050b16242f140b5898dff0d59466d817ffc17d98ccb5889dabce0",
+    "format": "GLB",
+    "bytes": 733672,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-19-3b1fc4816fb0.webp",
+    "triangles": 6732,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/3b1fc4816fb050b16242/people-rocketbox-male-adult-19.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0121"
+  },
+  {
+    "id": "people-rocketbox-male-adult-20",
+    "name": "日常男士 20",
+    "category": "people",
+    "description": "Male_Adult_20 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/8b6424f7ed1505516ae2/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "8b6424f7ed1505516ae232bce616437f148d198f4ad7603caf0e69c97f8d8425",
+    "format": "GLB",
+    "bytes": 648588,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-20-8b6424f7ed15.webp",
+    "triangles": 7120,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/8b6424f7ed1505516ae2/people-rocketbox-male-adult-20.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0122"
+  },
+  {
+    "id": "people-rocketbox-male-adult-21",
+    "name": "日常男士 21",
+    "category": "people",
+    "description": "Male_Adult_21 · 行走与站立。每周期前进 1.21 米。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/bdc5025ff9855e6ad952/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_21",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "bdc5025ff9855e6ad9526adf0e082ad0f92f4cdc97fdb86a39688c53df27ebc3",
+    "format": "GLB",
+    "bytes": 788332,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。",
+    "preview": "media/people-rocketbox-male-adult-21-bdc5025ff985.webp",
+    "triangles": 6682,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/bdc5025ff9855e6ad952/people-rocketbox-male-adult-21.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.2140403985977173
+    },
+    "number": "RW0123"
+  },
+  {
+    "id": "people-rocketbox-female-child-01",
+    "name": "儿童 · 女 01",
+    "category": "people",
+    "description": "Female_Child_01 · 行走与站立。每周期前进 1.31 米。采用按身高缩放的成人步态。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6c887bb7f8aeb18ffdd5/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "6c887bb7f8aeb18ffdd5c97249bcceb417b79ed59a6b5c1daebda8ab8266feb3",
+    "format": "GLB",
+    "bytes": 662684,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。采用按身高缩放的成人步态。",
+    "preview": "media/people-rocketbox-female-child-01-6c887bb7f8ae.webp",
+    "triangles": 7102,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6c887bb7f8aeb18ffdd5/people-rocketbox-female-child-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.3096363544464111
+    },
+    "number": "RW0124"
+  },
+  {
+    "id": "people-rocketbox-female-child-02",
+    "name": "儿童 · 女 02",
+    "category": "people",
+    "description": "Female_Child_02 · 行走与站立。每周期前进 1.19 米。采用按身高缩放的成人步态。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/83ad22dfc8709a6a663c/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "83ad22dfc8709a6a663ca276c3dcfff4f312c7aa7fa4b71e15dfa9d83b364e3f",
+    "format": "GLB",
+    "bytes": 610624,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。采用按身高缩放的成人步态。",
+    "preview": "media/people-rocketbox-female-child-02-83ad22dfc870.webp",
+    "triangles": 6870,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/83ad22dfc8709a6a663c/people-rocketbox-female-child-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 1.194715142250061
+    },
+    "number": "RW0125"
+  },
+  {
+    "id": "people-rocketbox-male-child-01",
+    "name": "儿童 · 男 01",
+    "category": "people",
+    "description": "Male_Child_01 · 行走与站立。每周期前进 0.96 米。采用按身高缩放的成人步态。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/b958323cc01e5b56a534/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "b958323cc01e5b56a534b90793e1f35a1f5223dd8c4acae3c104e7d5a6b9223b",
+    "format": "GLB",
+    "bytes": 610332,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。采用按身高缩放的成人步态。",
+    "preview": "media/people-rocketbox-male-child-01-b958323cc01e.webp",
+    "triangles": 6660,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/b958323cc01e5b56a534/people-rocketbox-male-child-01.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 0.9590970277786255
+    },
+    "number": "RW0126"
+  },
+  {
+    "id": "people-rocketbox-male-child-02",
+    "name": "儿童 · 男 02",
+    "category": "people",
+    "description": "Male_Child_02 · 行走与站立。每周期前进 0.96 米。采用按身高缩放的成人步态。",
+    "origin": "derived",
+    "author": "Microsoft Rocketbox",
+    "modifier": "代码生成世界 contributors",
+    "attribution": "Copyright (c) 2020 Microsoft · MIT · via CodePawl",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/312664087c606ead4025/LICENSE.txt",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_02",
+    "scene": "微软人物库",
+    "use": "数字孪生场景人流",
+    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
+    "hash": "312664087c606ead4025da5ee3167bcd9e9e454711f99fb368dde411d6ebe11b",
+    "format": "GLB",
+    "bytes": 640176,
+    "review": "适合中远景",
+    "viewNote": "已简化表情通道。采用按身高缩放的成人步态。",
+    "preview": "media/people-rocketbox-male-child-02-312664087c60.webp",
+    "triangles": 7310,
+    "extensions": [
+      "EXT_texture_webp"
+    ],
+    "imageCount": 2,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/312664087c606ead4025/people-rocketbox-male-child-02.glb",
+    "direction": [
+      0.58,
+      0.16,
+      1
+    ],
+    "walkCycle": {
+      "walk": "Walk",
+      "idle": "Idle",
+      "stride": 0.9590970277786255
+    },
+    "number": "RW0127"
   }
 ]

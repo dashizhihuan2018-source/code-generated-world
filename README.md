@@ -2,7 +2,7 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-总库按固定编号收录 **1025 件三维素材**，包括 398 件原创程序模型、425 件作者原作、202 件数据重建或授权改编模型。首页可按类别浏览全部模型，近景推荐与源码重建可单独筛选。
+总库按固定编号收录 **1130 件三维素材**，包括 398 件原创程序模型、425 件作者原作、307 件数据重建或授权改编模型。首页可按类别浏览全部模型，近景推荐与源码重建可单独筛选。
 
 [场景库](downloads/scene-collections.json) 按编号引用总库。同一件模型可以用于多个场景，统计时只计一次。新增场景从总库选取编号，新增模型通过 `tools/assign_asset_numbers.py` 登记。SQLite 可用 `SELECT a.number,a.name FROM model_scene m JOIN asset a USING(number) WHERE m.scene='housing' ORDER BY m.position` 读取住宅场景。
 
@@ -20,7 +20,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 树木 | 79 | 57 | 57 | 41 | 26 | 26 |
 | 车辆 | 111 | 109 | 108 | 38 | 89 | 30 |
-| 人物 | 22 | 10 | 10 | 0 | 0 | 0 |
+| 人物 | 127 | 10 | 10 | 0 | 0 | 0 |
 | 街道配景 | 179 | 121 | 120 | 61 | 111 | 34 |
 | 天气 | 79 | 66 | 66 | 52 | 46 | 41 |
 | 水体 | 103 | 90 | 87 | 83 | 75 | 72 |
@@ -29,6 +29,8 @@
 | 道路与地形 | 149 | 128 | 128 | 129 | 103 | 103 |
 
 [浏览杭州可重建近景](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=hangzhou-rebuildable#library)可按类型和地点选择独立结构。下载 SQLite 后，可用 `SELECT number, name, scene FROM hangzhou_rebuildable ORDER BY number;` 读取同一批素材。
+
+[微软人物库 · 115 人](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=rocketbox#library) 以 RW0013 至 RW0127 收录全部不同人物，含前述 10 名校园行人。可按原名或编号检索，或从 [按编号读取的 JSON](downloads/rocketbox.json) 取得 GLB、步幅、周期、许可与 SHA-256。使用 `python3 world.py RW0023` 单独下载。儿童使用缩放后的成人动作，建议用于中远景。
 
 ## 按编号调用
 
@@ -80,7 +82,7 @@ python3 world.py --rebuild props-proc-hz-tea-tray --out ./assets
 在使用 Three.js 的项目目录运行一次。工具包按 ID 加载选定的模型。
 
 ```sh
-npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.61.tgz three@0.180.0
+npm install https://dashizhihuan2018-source.github.io/code-generated-world/downloads/code-generated-world-4.0.62.tgz three@0.180.0
 ```
 
 ```js

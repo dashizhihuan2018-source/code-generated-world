@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "dcdce499ba428ed56cd7ca8dd4e99d541288f74898453ae3b91b3cc97ded2e64",
+  "catalog_sha256": "2b5800603b4381369402204a0cf6440616a26ed0f8f57b531d6357383aeb435c",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "6898b8766d5cfc17c060dda8e660ef417e0d6c89109341f0641522d56d140618",
@@ -44941,6 +44941,3402 @@
         ]
       ],
       "maxTextureEdge": 1536
+    },
+    "people-rocketbox-business-female-01": {
+      "sha256": "a5741b3498d224049f54a37787674f57a9b0cf43b5bedf023f808718d55308bd",
+      "bytes": 1111888,
+      "format": "GLB",
+      "sceneTriangles": 8966,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8966,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-female-02": {
+      "sha256": "16b3df8ff56321bb47eefebf28a0aceedac2498032c1d8894cb16ce83942c2cd",
+      "bytes": 1562732,
+      "format": "GLB",
+      "sceneTriangles": 8640,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8640,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          256
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-female-03": {
+      "sha256": "7262d6007b928a1b53243e8a1e9d6032b68348ab33ea84be6f4ed793e3738faa",
+      "bytes": 1044240,
+      "format": "GLB",
+      "sceneTriangles": 8438,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8438,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-female-04": {
+      "sha256": "6b904c69b612085327392feb53249b7bccbbe26762488bdaca9e9b4370db6759",
+      "bytes": 810244,
+      "format": "GLB",
+      "sceneTriangles": 8270,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8270,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-male-01": {
+      "sha256": "1b913d452fba75495d778ce4ca2470018fe0fb25130ae7ac14d62db2240c3864",
+      "bytes": 880072,
+      "format": "GLB",
+      "sceneTriangles": 7435,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7435,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-male-02": {
+      "sha256": "43c89e8fde29b10dc97096a550eb1a522cf7b51168fe25a99068bda4d69bfd23",
+      "bytes": 815672,
+      "format": "GLB",
+      "sceneTriangles": 7448,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7448,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-male-03": {
+      "sha256": "ec540988ad82ae818ba8d2915a2ddf9a5afc409a122b7df4cd17842d26ba94a3",
+      "bytes": 978900,
+      "format": "GLB",
+      "sceneTriangles": 7810,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7810,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-male-04": {
+      "sha256": "a645bd5a1f0cac15e78adb163eb05e41e4a39534f980992a4a5a5ea90f7ed6fb",
+      "bytes": 615996,
+      "format": "GLB",
+      "sceneTriangles": 7326,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7326,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-male-05": {
+      "sha256": "68f7dfb7d75e413509b9f2ff2657bbf2c6385889afbef548b63b8526162611ff",
+      "bytes": 637732,
+      "format": "GLB",
+      "sceneTriangles": 7164,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7164,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-male-06": {
+      "sha256": "1cdfabf5eb172c90d2d272c13b3201c531d7d2084f336b8d9d9e4abda954453d",
+      "bytes": 579180,
+      "format": "GLB",
+      "sceneTriangles": 6950,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6950,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-business-male-07": {
+      "sha256": "ab7bc6c336865b1d48cb1455d9a33854316872d46d464c738d9cacff44c9a8c3",
+      "bytes": 699068,
+      "format": "GLB",
+      "sceneTriangles": 6722,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6722,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-chef-female-01": {
+      "sha256": "6965f868515c836039c3384c5f2e4608f404ef9108909fefb10e3ff5b6968a87",
+      "bytes": 639356,
+      "format": "GLB",
+      "sceneTriangles": 7460,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7460,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-construction-female-01": {
+      "sha256": "fe7203b507ec108bbcc4d217598d09a7e6c58e9f54d28fce2b1a0a3c9866e2d7",
+      "bytes": 785396,
+      "format": "GLB",
+      "sceneTriangles": 8662,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8662,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-construction-male-01": {
+      "sha256": "75109cd43936f69fbf83ee47ce0d2bc8926dfde457cadfbd793fa5b7c1cf9c61",
+      "bytes": 1215696,
+      "format": "GLB",
+      "sceneTriangles": 10260,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 10260,
+      "meshes": 1,
+      "primitives": 5,
+      "materials": 5,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 5,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          256
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-construction-male-02": {
+      "sha256": "9f175cf3ab243e9d66261e75ce3a4454bb9ffa403208a20596d49556e87f9a9d",
+      "bytes": 718544,
+      "format": "GLB",
+      "sceneTriangles": 8152,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8152,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-construction-male-03": {
+      "sha256": "135d16d47bac937f4e387e17b186b28ff1fb8070e9835d379a3fe5dc0a32938d",
+      "bytes": 842612,
+      "format": "GLB",
+      "sceneTriangles": 9376,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9376,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-construction-male-04": {
+      "sha256": "8126e5c7eba52e023105ce44413d3247af944d8efe9fd3fe659f8f4f1da43dab",
+      "bytes": 877476,
+      "format": "GLB",
+      "sceneTriangles": 9988,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9988,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-construction-male-05": {
+      "sha256": "4c69f17ab96e853901598e9008063bf565f3a46d531346724f1f144d8a5cdb1f",
+      "bytes": 685348,
+      "format": "GLB",
+      "sceneTriangles": 7848,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7848,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-construction-male-06": {
+      "sha256": "1ecd53085c428e7b0f04a58016df4b3495a5938af5bd0759f62c6324ad859f12",
+      "bytes": 822804,
+      "format": "GLB",
+      "sceneTriangles": 9498,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9498,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-construction-male-07": {
+      "sha256": "67ea4644c11f7b8afcc6d7acb4ad8c02afd2c1dbc1d8efb54ccbbfe7ef2e794f",
+      "bytes": 699132,
+      "format": "GLB",
+      "sceneTriangles": 8058,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8058,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-construction-male-08": {
+      "sha256": "e2725bb384f34fd7cd1e6d00158dc40d1841ccdf1400d688c41581387d86ed17",
+      "bytes": 779640,
+      "format": "GLB",
+      "sceneTriangles": 8474,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8474,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-delivery-male-01": {
+      "sha256": "84723ed3c221e1a8d53e0f781b417566947cef8ab5fdacc9a31f3bc960db3ba6",
+      "bytes": 800932,
+      "format": "GLB",
+      "sceneTriangles": 6800,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6800,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-female-01": {
+      "sha256": "8e00e2272544850d962032c187ba8933181d574f90848ced0c116bd013c4851d",
+      "bytes": 1276336,
+      "format": "GLB",
+      "sceneTriangles": 11988,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 11988,
+      "meshes": 1,
+      "primitives": 6,
+      "materials": 6,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-female-02": {
+      "sha256": "fc43b43b90a668fa6e2a67221a5dd3a04525426ee458a1b977c810970be952dd",
+      "bytes": 1226368,
+      "format": "GLB",
+      "sceneTriangles": 11932,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 11932,
+      "meshes": 1,
+      "primitives": 6,
+      "materials": 6,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-female-03": {
+      "sha256": "7a1e5d32b554fa05f2988f283229787c42f0a5c65cec432b92208af835e25317",
+      "bytes": 1351276,
+      "format": "GLB",
+      "sceneTriangles": 11950,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 11950,
+      "meshes": 1,
+      "primitives": 6,
+      "materials": 6,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-male-01": {
+      "sha256": "916f613e2043b625e109252b0c6651c90d6fdcacbd43ac507f513ca5d67f1636",
+      "bytes": 773844,
+      "format": "GLB",
+      "sceneTriangles": 8551,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8551,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-male-02": {
+      "sha256": "562a59a7ed39da7e6fa309c388a71ca645d7f0f739c5d8edc07394a3be972395",
+      "bytes": 834468,
+      "format": "GLB",
+      "sceneTriangles": 8084,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8084,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          256
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-male-03": {
+      "sha256": "56a90a98f5d1eea35a9d22632596ccbf64c0f5db58b7d52a0de934eba96ba756",
+      "bytes": 860772,
+      "format": "GLB",
+      "sceneTriangles": 8645,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8645,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-male-04": {
+      "sha256": "248b2230a4d5696b9e955bad1c1fc4c17091db1e43e55aaaf52e607baa5d884c",
+      "bytes": 1298624,
+      "format": "GLB",
+      "sceneTriangles": 13197,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 13197,
+      "meshes": 1,
+      "primitives": 6,
+      "materials": 6,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-male-05": {
+      "sha256": "c39a4c98034557e68ff56df386e3c66af702e53d24848a05bf28d124b82baaa9",
+      "bytes": 804716,
+      "format": "GLB",
+      "sceneTriangles": 7516,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7516,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-male-06": {
+      "sha256": "124cb7e114264bff743e50c98f787283342fb5558ee6dd95697f0dd4b8213874",
+      "bytes": 778940,
+      "format": "GLB",
+      "sceneTriangles": 7678,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7678,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-fire-male-07": {
+      "sha256": "9029dde12629d4262fa8bdfb2a738457a029565708ec1a40bfb8f39be75e99d0",
+      "bytes": 1221808,
+      "format": "GLB",
+      "sceneTriangles": 13053,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 13053,
+      "meshes": 1,
+      "primitives": 6,
+      "materials": 6,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-gardener-male-01": {
+      "sha256": "b6930438a73a2da3b9fc05fa42c6c0efa6baabc574d7fa33c26c33bd68fe0d8b",
+      "bytes": 1056628,
+      "format": "GLB",
+      "sceneTriangles": 7470,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7470,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-medical-female-01": {
+      "sha256": "18de2c7a63add114fae558b01970dbf82ee7de4b44a20750f962de93ceda8df2",
+      "bytes": 1001632,
+      "format": "GLB",
+      "sceneTriangles": 8328,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8328,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-medical-female-02": {
+      "sha256": "bb2eb4133972d717872c259e1e15d4d9c2b31af78dc4b7e08b82d734a4dd6f6e",
+      "bytes": 853252,
+      "format": "GLB",
+      "sceneTriangles": 9264,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9264,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          256
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-medical-female-03": {
+      "sha256": "d892c75eadd31b5f15d11eed18b62ecbc76cf62b06b978a086027fbd86f69bc5",
+      "bytes": 1085324,
+      "format": "GLB",
+      "sceneTriangles": 7536,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7536,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-medical-male-01": {
+      "sha256": "e95e103edfdd21bca7e7b63d62494ed9f7b977cfe44be6648f2aee1a4c501f70",
+      "bytes": 939512,
+      "format": "GLB",
+      "sceneTriangles": 7581,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7581,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-medical-male-02": {
+      "sha256": "467c9f7b6067ebc66b6a7057e08549d8088998c17a13151d42c64096af86b059",
+      "bytes": 1224628,
+      "format": "GLB",
+      "sceneTriangles": 7514,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7514,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-medical-male-03": {
+      "sha256": "b16f9ad64a6d3a4d32764a961c9c14c689f56cf638f2eb5fb76f2a994e168e6e",
+      "bytes": 689772,
+      "format": "GLB",
+      "sceneTriangles": 8126,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8126,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          256
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-medical-male-04": {
+      "sha256": "075a77ef5a63c19a054ffb27ee2f7afb3809233fb301d54feb48c956492b369b",
+      "bytes": 795036,
+      "format": "GLB",
+      "sceneTriangles": 8240,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8240,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-medical-male-05": {
+      "sha256": "d9c88e67d27af4de5ed6188dc6e9f3ffb299db55581933c84d9ad7f2a12b4d97",
+      "bytes": 874840,
+      "format": "GLB",
+      "sceneTriangles": 9158,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9158,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-military-female-01": {
+      "sha256": "009f34e1b1160032520a705dbba6a7ae0faaad4d2dd1fdef1e2b19603406fd75",
+      "bytes": 1510244,
+      "format": "GLB",
+      "sceneTriangles": 13015,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 13015,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-military-female-02": {
+      "sha256": "9623ac242ca806e9636b26194ba532c0e318fbe23113434cde5de6f3d8dc3d90",
+      "bytes": 1512748,
+      "format": "GLB",
+      "sceneTriangles": 12957,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 12957,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-military-male-01": {
+      "sha256": "f32aab0eff6800b12f253c9eec6f6f261fdc2fd86104773e75b687e7fc1fb771",
+      "bytes": 1653624,
+      "format": "GLB",
+      "sceneTriangles": 15387,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 15387,
+      "meshes": 1,
+      "primitives": 5,
+      "materials": 5,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 5,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-military-male-02": {
+      "sha256": "1177ea95a8abafceebecc915c87a22d63026afe11aed9161f67b0dbe7e57b981",
+      "bytes": 1015064,
+      "format": "GLB",
+      "sceneTriangles": 8231,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8231,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-military-male-03": {
+      "sha256": "51e0922bd62ef68b5655315229d128ed6c6076141945d496cb0f3866bb4921e7",
+      "bytes": 1592404,
+      "format": "GLB",
+      "sceneTriangles": 15517,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 15517,
+      "meshes": 1,
+      "primitives": 5,
+      "materials": 5,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 5,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-military-male-04": {
+      "sha256": "dbe839df6f0c647110e5b3816753502aff90d6b5ddf611dca31f755f6e9844bc",
+      "bytes": 1547736,
+      "format": "GLB",
+      "sceneTriangles": 14907,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 14907,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-military-male-05": {
+      "sha256": "6c6d3bb5d9dea4afa51ccf48909303b4fb19bcb2d58085cee8f5821e3470676b",
+      "bytes": 932824,
+      "format": "GLB",
+      "sceneTriangles": 7510,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7510,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-military-male-06": {
+      "sha256": "6f07e87105763ab19f906619df930f004f7e939b37fa20dab755b7c1ff9d0c30",
+      "bytes": 888260,
+      "format": "GLB",
+      "sceneTriangles": 7386,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7386,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-pilot-female-01": {
+      "sha256": "4731d74d05c818199b57e76d6c873e80e6df959bf192852035d8b472d16bd9ee",
+      "bytes": 718372,
+      "format": "GLB",
+      "sceneTriangles": 8288,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8288,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-pilot-female-02": {
+      "sha256": "caa78d09ed00ffae911d71612e66c7f54656bc79af49ff53f1bc5632b38eb798",
+      "bytes": 749020,
+      "format": "GLB",
+      "sceneTriangles": 8458,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8458,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-pilot-male-01": {
+      "sha256": "d05e8d3b1631f35a2ede5723e8fe989b5bb04eb772d144a577cfc3b91eb42113",
+      "bytes": 591068,
+      "format": "GLB",
+      "sceneTriangles": 7664,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7664,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-pilot-male-02": {
+      "sha256": "379fab7e94b1c4ad938754874d96573ac9c3f06a439c84a9de3c69b348fcc739",
+      "bytes": 615712,
+      "format": "GLB",
+      "sceneTriangles": 7798,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7798,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-pilot-male-03": {
+      "sha256": "42cfd27577ad9ecb12e18467239e788cfe174cbddd52ac50263b30d4ff93f4a9",
+      "bytes": 688980,
+      "format": "GLB",
+      "sceneTriangles": 7816,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7816,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-police-female-01": {
+      "sha256": "cce269ae93deb3d88c9724b07208c2c88db19a54957b774226b2a0eebc42910f",
+      "bytes": 1550976,
+      "format": "GLB",
+      "sceneTriangles": 13514,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 13514,
+      "meshes": 1,
+      "primitives": 8,
+      "materials": 8,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 8,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-police-male-01": {
+      "sha256": "5497641ed0009fdab2060e135b33592b8a1c61d28f985062ae4532c58275b770",
+      "bytes": 782532,
+      "format": "GLB",
+      "sceneTriangles": 8687,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8687,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-police-male-02": {
+      "sha256": "5030d1f5a44d034c5015ce2e26463b6129499348be257e8f330102a646ad0681",
+      "bytes": 975148,
+      "format": "GLB",
+      "sceneTriangles": 10881,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 10881,
+      "meshes": 1,
+      "primitives": 6,
+      "materials": 6,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-police-male-03": {
+      "sha256": "45498d81197ed40db695b504bedfe782ef09b453fac2de2b6e1934affdb2dedd",
+      "bytes": 1052348,
+      "format": "GLB",
+      "sceneTriangles": 12445,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 12445,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-police-male-04": {
+      "sha256": "1e1b8052706d9bc2764f125c756d95e870b9fd15cbeaa5ceb2142ced7d9747c0",
+      "bytes": 1102408,
+      "format": "GLB",
+      "sceneTriangles": 12858,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 12858,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-police-male-05": {
+      "sha256": "718fb37f524b365fb6251716e0e1fb861489a88a95cb7ede0e22ec164d9e7f31",
+      "bytes": 633608,
+      "format": "GLB",
+      "sceneTriangles": 7694,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7694,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-police-male-06": {
+      "sha256": "6e318b595afb33f64ba8cd3bc082071a9e4f8c9f83a7fafff8ff9f247c6256a7",
+      "bytes": 677372,
+      "format": "GLB",
+      "sceneTriangles": 7492,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7492,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-police-male-07": {
+      "sha256": "90fc64cbfe5bbde55f62216e7e49c238e2ede94dff7993ec97943be9cc7cf09d",
+      "bytes": 662708,
+      "format": "GLB",
+      "sceneTriangles": 7597,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7597,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-security-female-01": {
+      "sha256": "22eedf459bd52cbf78bee891bce11771a05b84453dbda16cc1520095b4794eaa",
+      "bytes": 812848,
+      "format": "GLB",
+      "sceneTriangles": 8973,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8973,
+      "meshes": 1,
+      "primitives": 4,
+      "materials": 4,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-security-male-01": {
+      "sha256": "c1780916c857778149b120b5aca569c0e79daeb8307c73c360c88a082f9f9c9b",
+      "bytes": 890884,
+      "format": "GLB",
+      "sceneTriangles": 9515,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9515,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-sports-female-01": {
+      "sha256": "29b56ccd2265ac4be26b896aa00971a100602d1ef73f1a3e1834a59b939bb11f",
+      "bytes": 718988,
+      "format": "GLB",
+      "sceneTriangles": 8480,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8480,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-sports-female-02": {
+      "sha256": "dcc9cd8b2d127eae27c1c2a49aaa8f3397d9256c3f4a643f85cd2c07ce912e72",
+      "bytes": 1051032,
+      "format": "GLB",
+      "sceneTriangles": 8580,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8580,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-sports-male-01": {
+      "sha256": "c2e52516af44f97f6af7f4bdc05cb31bfa49dc5c0e849b44f758be47c4965091",
+      "bytes": 641028,
+      "format": "GLB",
+      "sceneTriangles": 7358,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7358,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-sports-male-02": {
+      "sha256": "a20e30f187d4add8796828548354e6e63b539d99e8695a13e874adc68c10fb0b",
+      "bytes": 710492,
+      "format": "GLB",
+      "sceneTriangles": 8146,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8146,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-sports-male-03": {
+      "sha256": "ffb6bd809b8e1bd6db63ffb6352afb03f280639107e47d14ca3ddd82bbcb2224",
+      "bytes": 932364,
+      "format": "GLB",
+      "sceneTriangles": 9534,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9534,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-sports-male-04": {
+      "sha256": "a07cc0a2523a031ab710882c666712aee18c8ef616fedd3514b10eaa24f54982",
+      "bytes": 668164,
+      "format": "GLB",
+      "sceneTriangles": 7520,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7520,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-wood-male-01": {
+      "sha256": "32fd8b19a5eacbf5c31405d42688d2e6111712ebe4246b588eddf408708fc79f",
+      "bytes": 758264,
+      "format": "GLB",
+      "sceneTriangles": 7108,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7108,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-02": {
+      "sha256": "c5cb53df9f1cbc2941a25ea28821e017667af881aa9ea3b83cb8c6b139b53b41",
+      "bytes": 1129472,
+      "format": "GLB",
+      "sceneTriangles": 8940,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8940,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-03": {
+      "sha256": "37bd360552654f1809a9d20ec5c7752b49a81eb445964938e2976461f1e7ce76",
+      "bytes": 1259380,
+      "format": "GLB",
+      "sceneTriangles": 9208,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9208,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-06": {
+      "sha256": "702207e5354f2b9fd6d31f1b474e226b27c35e40910b9aca07f1175c65041160",
+      "bytes": 766192,
+      "format": "GLB",
+      "sceneTriangles": 6992,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6992,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          256
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-08": {
+      "sha256": "5b4b7632f6f0037dde134137ae34e56f5a73369c539e93a6599f32efda7f2842",
+      "bytes": 1123152,
+      "format": "GLB",
+      "sceneTriangles": 8276,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8276,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-09": {
+      "sha256": "5473d206e34fecfa44041734a092df8592479f0bb294f4181329d757302a872d",
+      "bytes": 1190596,
+      "format": "GLB",
+      "sceneTriangles": 9032,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9032,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-10": {
+      "sha256": "536ddf582ad9a9d5fc89eea056a38c09b7eb48576feff0ca4447cb0b546c0728",
+      "bytes": 560116,
+      "format": "GLB",
+      "sceneTriangles": 6460,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6460,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          256
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-11": {
+      "sha256": "c0ebedb162dd11ef8dd185dd289cb90153c9b519a1e888ac21f300abc994902f",
+      "bytes": 1127148,
+      "format": "GLB",
+      "sceneTriangles": 8896,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8896,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-12": {
+      "sha256": "71e470b95793a9e68f4f4b72d6c220b925ce28d78baf0fbd05a2954e454da9e0",
+      "bytes": 1112412,
+      "format": "GLB",
+      "sceneTriangles": 8774,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8774,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-13": {
+      "sha256": "093c943ac4ce0ff10832610607c2f2e119633494d4e2c6b82d64993585d0accf",
+      "bytes": 1238012,
+      "format": "GLB",
+      "sceneTriangles": 8708,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8708,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-14": {
+      "sha256": "6a0b48eaa5bc6a35857d8aa71df6bf05c24f5572b306f2f39046c2149fb5651f",
+      "bytes": 1383352,
+      "format": "GLB",
+      "sceneTriangles": 8724,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8724,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-15": {
+      "sha256": "7644244568b77cc4cfbd27fb94021d89fdec3f244c98722b14c43b79cd4d21ae",
+      "bytes": 1256792,
+      "format": "GLB",
+      "sceneTriangles": 9832,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9832,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-adult-16": {
+      "sha256": "39f2ea998da7602d87668cd9b48c47f5ca95814e1adf1a0662945d68f6fb0517",
+      "bytes": 453376,
+      "format": "GLB",
+      "sceneTriangles": 4344,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 4344,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-party-01": {
+      "sha256": "84f0cb05f3e1bacd2a07b8b607072e5e191200f3d8d648492c1f95df8bdf9609",
+      "bytes": 1459952,
+      "format": "GLB",
+      "sceneTriangles": 10254,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 10254,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-party-02": {
+      "sha256": "ac780650964ce34adcdb782e3e37a636c432765333793edd6329d21ac5564ca2",
+      "bytes": 1388644,
+      "format": "GLB",
+      "sceneTriangles": 9874,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9874,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-01": {
+      "sha256": "ba19b4775bc93cf8b55a84f3b119b3b50cc8ec7a4c6c3a19efb07e8794d104a4",
+      "bytes": 1089816,
+      "format": "GLB",
+      "sceneTriangles": 7440,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7440,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-02": {
+      "sha256": "26d317a19dc856769cb06c18945c3a605366fa151cb92e0a63e1312029b91a9d",
+      "bytes": 944532,
+      "format": "GLB",
+      "sceneTriangles": 7312,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7312,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-04": {
+      "sha256": "cd87f430dcb15d1fdb92182207c7c8e7180c76ac1ff385eb6b3beac008084c31",
+      "bytes": 1187600,
+      "format": "GLB",
+      "sceneTriangles": 8684,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8684,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-05": {
+      "sha256": "c86f9537864746bc0b0706e15e40e1f1bdd1b2e211834da661765e10265f79f0",
+      "bytes": 1120796,
+      "format": "GLB",
+      "sceneTriangles": 7836,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7836,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-08": {
+      "sha256": "857a4b31430d5aef189a1e1e6d1b8025900867658afd3b2bcef0bde28a0c0551",
+      "bytes": 1032052,
+      "format": "GLB",
+      "sceneTriangles": 7364,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7364,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-09": {
+      "sha256": "7ff1adb69daf8bee460c833d579e4fa082a0e6f880caf51fecaf77780250f93e",
+      "bytes": 906184,
+      "format": "GLB",
+      "sceneTriangles": 7426,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7426,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-11": {
+      "sha256": "826be13026466d246681ec57698cd8ca31f06408f9f6889cbd263ddb9838cc44",
+      "bytes": 662860,
+      "format": "GLB",
+      "sceneTriangles": 6740,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6740,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-13": {
+      "sha256": "b1c79083657b96ac897f4b8a663e230747389ee4fc50b65ff12cb9a48c1f08dc",
+      "bytes": 718936,
+      "format": "GLB",
+      "sceneTriangles": 6710,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6710,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-14": {
+      "sha256": "bfd379320ee571c783e0f3017f2465008697eb1bc113709d9685810c02f81dfc",
+      "bytes": 658328,
+      "format": "GLB",
+      "sceneTriangles": 6842,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6842,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-15": {
+      "sha256": "cb868441b9b378a63991a3107662161e7ba15fd201933558c6b2f26c3f7a3060",
+      "bytes": 661116,
+      "format": "GLB",
+      "sceneTriangles": 7292,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7292,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-16": {
+      "sha256": "fbb59238ef562d19fe7d1c37d065013635b6be15e25e17b97f1424f427ae82ab",
+      "bytes": 695808,
+      "format": "GLB",
+      "sceneTriangles": 7064,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7064,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-17": {
+      "sha256": "77d2eac0c8543178e3f95a2cf3efcfeeaa1a735d7b71846fc4c87e63ae103069",
+      "bytes": 693324,
+      "format": "GLB",
+      "sceneTriangles": 7084,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7084,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-18": {
+      "sha256": "2c2f294144fef61f19b027e91756049c98312428fae0a13411bcca2d4748b581",
+      "bytes": 578212,
+      "format": "GLB",
+      "sceneTriangles": 6434,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6434,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-19": {
+      "sha256": "3b1fc4816fb050b16242f140b5898dff0d59466d817ffc17d98ccb5889dabce0",
+      "bytes": 733672,
+      "format": "GLB",
+      "sceneTriangles": 6732,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6732,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-20": {
+      "sha256": "8b6424f7ed1505516ae232bce616437f148d198f4ad7603caf0e69c97f8d8425",
+      "bytes": 648588,
+      "format": "GLB",
+      "sceneTriangles": 7120,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7120,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-adult-21": {
+      "sha256": "bdc5025ff9855e6ad9526adf0e082ad0f92f4cdc97fdb86a39688c53df27ebc3",
+      "bytes": 788332,
+      "format": "GLB",
+      "sceneTriangles": 6682,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6682,
+      "meshes": 1,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-child-01": {
+      "sha256": "6c887bb7f8aeb18ffdd5c97249bcceb417b79ed59a6b5c1daebda8ab8266feb3",
+      "bytes": 662684,
+      "format": "GLB",
+      "sceneTriangles": 7102,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7102,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-female-child-02": {
+      "sha256": "83ad22dfc8709a6a663ca276c3dcfff4f312c7aa7fa4b71e15dfa9d83b364e3f",
+      "bytes": 610624,
+      "format": "GLB",
+      "sceneTriangles": 6870,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6870,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-child-01": {
+      "sha256": "b958323cc01e5b56a534b90793e1f35a1f5223dd8c4acae3c104e7d5a6b9223b",
+      "bytes": 610332,
+      "format": "GLB",
+      "sceneTriangles": 6660,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 6660,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
+    },
+    "people-rocketbox-male-child-02": {
+      "sha256": "312664087c606ead4025da5ee3167bcd9e9e454711f99fb368dde411d6ebe11b",
+      "bytes": 640176,
+      "format": "GLB",
+      "sceneTriangles": 7310,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7310,
+      "meshes": 1,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 2,
+      "skins": 1,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "embeddedImages": 2,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "maxTextureEdge": 1024
     }
   }
 }

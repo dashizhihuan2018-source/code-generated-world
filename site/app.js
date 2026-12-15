@@ -19,6 +19,7 @@ let project = '';
 let collections = {};
 const scope = new Map(), sceneTags = new Map();
 const notes = {
+  rocketbox: '40 名成人、71 名职业角色、4 名儿童。可按 RW 编号或微软原名搜索，打开 3D 预览可切换行走与站立。',
   housing: '住宅更新从拆前现状、施工临设到回迁入住。尺寸供方案选型，使用前按项目复核。人物等共享素材请逐件查看署名与许可。',
   tuisi: '同里退思园的屋宇、门窗、山石、花木与铺地。形制与尺寸为选型推拟，可用 TS01 等原编号查找。',
   seu: '东南大学四牌楼与九龙湖的建筑、植物及带有行走和站立动画的校园行人。局部为估绘，供组景与外观比对。',
@@ -85,7 +86,13 @@ function setProject(value, update = true) {
   $('#projectNote').hidden=!notes[project];
   $('#projectNote').textContent=notes[project] || '';
   $('#projectLinks').hidden=!['housing','tuisi','seu'].includes(project);
-  if(!$('#projectLinks').hidden) {
+  if(project==='rocketbox'){
+    $('#projectLinks').hidden=false;
+    $('#bundle').href='./downloads/rocketbox.json';
+    $('#bundle').textContent='按编号调用 · JSON ↓';
+    $('#textures').href='https://github.com/dashizhihuan2018-source/code-generated-world-people/blob/main/catalogs/rocketbox-115.json';
+    $('#textures').textContent='原始素材与动作清单';
+  } else if(!$('#projectLinks').hidden) {
     $('#bundle').href='./downloads/'+(housing?'housing/housing-50.zip':project+(project==='seu'?'-models-v2.zip':'-models-v1.zip'));
     $('#bundle').textContent=housing?'50 件原创模型 · GLB / IFC / OBJ ↓':'下载'+collections[project].label+'模型（'+models.length+' 件）';
     $('#textures').href='./downloads/'+(housing?'housing/generators.zip':project+'-textures-v1.zip');
@@ -123,7 +130,7 @@ $('#housingTools').ontoggle=async event=>{
   const target=$('#housingLinks');
   target.textContent='正在读取来源…';
   try {
-    const {zn,materials}=await readJSON('./downloads/housing/links.json?v=4061');
+    const {zn,materials}=await readJSON('./downloads/housing/links.json?v=4062');
     const groups=new Map();
     for(const row of [...materials,...zn]) {
       const label=row.cat || row.topic;
@@ -357,7 +364,7 @@ async function preview(autoOrbit = false) {
   try {
     const asset=selected;
     $('#status').textContent='正在读取 '+asset.format+' 模型…';
-    const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js?v=4061'),import('./vendor/viewer-tools.js')]);
+    const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js?v=4062'),import('./vendor/viewer-tools.js')]);
     const model = asset.volume
       ? {scene:await (await import('./volume.js')).loadVolume(asset.volume)}
       : await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync($('#tree-lod')?.value || asset.file);
@@ -424,7 +431,7 @@ $('#detail').addEventListener('close',async () => {
   $('#gait').onclick=null;
   setOrbit(false);
   const previous=object;object=null;
-  if(previous)(await import('./studio.js?v=4061')).disposeObject(previous);
+  if(previous)(await import('./studio.js?v=4062')).disposeObject(previous);
 });
 $('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close();});
 $('#detailpic').onclick=()=>{const zoom=$('#detailpic').textContent==='查看局部';$('#poster').src=zoom?selected.detail:selected.preview;$('#detailpic').textContent=zoom?'查看全貌':'查看局部';};
@@ -447,7 +454,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4061').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4062').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -498,8 +505,8 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4061'),
-    readJSON('./downloads/scene-collections.json?v=4061').catch(()=>({}))
+    readJSON('./catalog.json?v=4062'),
+    readJSON('./downloads/scene-collections.json?v=4062').catch(()=>({}))
   ]);
   catalog=models;
   buildCollections(scenes);
