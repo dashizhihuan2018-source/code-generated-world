@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "2b5800603b4381369402204a0cf6440616a26ed0f8f57b531d6357383aeb435c",
+  "catalog_sha256": "2142f35bd9c3124089cd235151544a6ba4175579c03c1b97665e1571d649c773",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "6898b8766d5cfc17c060dda8e660ef417e0d6c89109341f0641522d56d140618",
@@ -44895,28 +44895,36 @@
       "maxTextureEdge": 1536
     },
     "people-rocketbox-m10": {
-      "sha256": "3a5d9fb16a7154a4eec3eecd658848c03c573bcbbdd72ea96c01815e24cc99c5",
-      "bytes": 726100,
+      "sha256": "8ec6ca0713fc3157d32ee90388d3eac63ad6df8f6db4ed6817baff4b685b0eff",
+      "bytes": 7890896,
       "format": "GLB",
-      "sceneTriangles": 6732,
-      "sceneMeshInstances": 1,
-      "trianglesAllMeshes": 6732,
-      "meshes": 1,
-      "primitives": 1,
-      "materials": 1,
-      "animations": 2,
+      "sceneTriangles": 98292,
+      "sceneMeshInstances": 14,
+      "trianglesAllMeshes": 85304,
+      "meshes": 12,
+      "primitives": 12,
+      "materials": 12,
+      "animations": 5,
       "skins": 1,
       "extensions": [
         "EXT_texture_webp"
       ],
-      "embeddedImages": 1,
+      "embeddedImages": 3,
       "imageDimensions": [
         [
-          1536,
-          1024
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          256,
+          256
         ]
       ],
-      "maxTextureEdge": 1536
+      "maxTextureEdge": 4096
     },
     "people-rocketbox-m12": {
       "sha256": "73ffc6cae2e7329ff6b101d18bc31919725683db13e3fcfbf3266ae563e9c19b",
@@ -48337,6 +48345,23 @@
         ]
       ],
       "maxTextureEdge": 1024
+    },
+    "vehicles-seu-campus-touring": {
+      "sha256": "9473ea08af10bf0e9e2319baba610a86e4b23135ff7323167d49157b6448e822",
+      "bytes": 1276508,
+      "format": "GLB",
+      "sceneTriangles": 43876,
+      "sceneMeshInstances": 9,
+      "trianglesAllMeshes": 30888,
+      "meshes": 7,
+      "primitives": 7,
+      "materials": 7,
+      "animations": 1,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 0,
+      "imageDimensions": [],
+      "maxTextureEdge": null
     }
   }
 }

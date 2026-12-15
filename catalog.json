@@ -39970,45 +39970,61 @@
   },
   {
     "id": "people-rocketbox-m10",
-    "name": "红色运动外套男行人",
+    "name": "建筑系学生 · 芥黄外套与图筒",
     "category": "people",
-    "description": "红色拉链上衣、黑色运动裤和白鞋。可切换行走与自然站立，行走一个周期对应 1.214 米。",
+    "description": "黑色细框眼镜、芥黄色外套和背包图筒。可切换骑行、步行、慢跑、冲刺和站立，骑行时自带通勤自行车。",
     "origin": "derived",
     "author": "Microsoft Rocketbox",
     "modifier": "代码生成世界 contributors",
     "attribution": "Copyright (c) 2020 Microsoft · MIT",
     "license": "MIT",
-    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/18471e5b7721f88928152f83f4e031256ffafa44/assets/3a5d9fb16a7154a4eec3/LICENSE.txt",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/8ae78c46d86f92f07a94513c35fff47994c809d6/campus-studio/LICENSE.md",
     "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10",
     "city": "南京",
     "scene": "东南大学 · 四牌楼",
     "project": "seu",
     "localNote": "模拟校园行人，未按在校师生建模。",
-    "use": "校园漫游与街景人流",
-    "structure": "80 骨蒙皮，Walk 原地循环和 Idle 站立。米制，Y 向上，正 Z 朝前。",
-    "hash": "3a5d9fb16a7154a4eec3eecd658848c03c573bcbbdd72ea96c01815e24cc99c5",
+    "use": "校园人物跟拍与骑行",
+    "structure": "80 骨蒙皮，眼镜、发束、背包和图筒随人物运动。米制，Y 向上，+Z 朝前。",
+    "hash": "8ec6ca0713fc3157d32ee90388d3eac63ad6df8f6db4ed6817baff4b685b0eff",
     "format": "GLB",
-    "bytes": 726100,
-    "review": "适合中远景",
-    "viewNote": "适合道路与广场的人流展示，面部细节有限。",
-    "preview": "media/people-rocketbox-m10-3a5d9fb16a71.webp",
-    "triangles": 6732,
+    "bytes": 7890896,
+    "review": "推荐近景",
+    "viewNote": "人物原型沿用 Male_Adult_10。肩带、指尖和车座在极端姿态下可能局部穿插。",
+    "preview": "media/people-rocketbox-m10-8ec6ca0713fc.webp",
+    "triangles": 98292,
     "extensions": [
       "EXT_texture_webp"
     ],
-    "imageCount": 1,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/18471e5b7721f88928152f83f4e031256ffafa44/assets/3a5d9fb16a7154a4eec3/people-rocketbox-m10.glb",
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/8ae78c46d86f92f07a94513c35fff47994c809d6/campus-studio/RW0021.glb",
     "direction": [
-      0.58,
-      0.16,
+      -0.68,
+      0.14,
       1
     ],
     "walkCycle": {
       "walk": "Walk",
       "idle": "Idle",
-      "stride": 1.2140403985977173
+      "stride": 1.1703349442481994
     },
-    "number": "RW0021"
+    "number": "RW0021",
+    "legacy": {
+      "name": "红色运动外套男行人",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/18471e5b7721f88928152f83f4e031256ffafa44/assets/3a5d9fb16a7154a4eec3/people-rocketbox-m10.glb",
+      "hash": "3a5d9fb16a7154a4eec3eecd658848c03c573bcbbdd72ea96c01815e24cc99c5",
+      "bytes": 726100
+    },
+    "previewClips": [
+      "Ride",
+      "Walk",
+      "Run",
+      "Sprint",
+      "Idle"
+    ],
+    "detail": "media/people-rocketbox-m10-8ec6ca0713fc-detail.webp",
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/8ae78c46d86f92f07a94513c35fff47994c809d6/campus-studio/source-362be155397d84e0.zip",
+    "sourceHash": "362be155397d84e0e3299b4be3f44ddc23bd00f33740d170cf9fa227dae914d3"
   },
   {
     "id": "people-rocketbox-m12",
@@ -44146,5 +44162,43 @@
       "stride": 0.9590970277786255
     },
     "number": "RW0127"
+  },
+  {
+    "id": "vehicles-seu-campus-touring",
+    "name": "四牌楼 · 墨绿通勤自行车",
+    "category": "vehicles",
+    "description": "细钢管车架、棕色握把、辐条轮与反光片。可单独播放曲柄、踏板和车轮联动，也可搭配 RW0021 使用。",
+    "origin": "generated",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "city": "南京",
+    "scene": "东南大学 · 四牌楼",
+    "project": "seu",
+    "use": "校园道路、停车区与骑行镜头",
+    "structure": "轮径 0.68 米，曲柄长 0.16 米。米制，Y 向上，+Z 朝前。",
+    "viewNote": "原创通勤车，尺寸为设计值。动画展示传动关系，未做动力学模拟。",
+    "direction": [
+      -1,
+      0.25,
+      0.51
+    ],
+    "previewClips": [
+      "Ride"
+    ],
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world-vehicles/tree/b7ccc372c379b1204e526f22a5e0a02dfc0b5700/campus-studio",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-vehicles/b7ccc372c379b1204e526f22a5e0a02dfc0b5700/campus-studio/bicycle.glb",
+    "hash": "9473ea08af10bf0e9e2319baba610a86e4b23135ff7323167d49157b6448e822",
+    "bytes": 1276508,
+    "format": "GLB",
+    "licenseUrl": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-vehicles/b7ccc372c379b1204e526f22a5e0a02dfc0b5700/campus-studio/LICENSE",
+    "review": "推荐近景",
+    "preview": "media/vehicles-seu-campus-touring-9473ea08af10.webp",
+    "detail": "media/vehicles-seu-campus-touring-9473ea08af10-detail.webp",
+    "triangles": 43876,
+    "imageCount": 0,
+    "extensions": [],
+    "sourceArchive": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-vehicles/b7ccc372c379b1204e526f22a5e0a02dfc0b5700/campus-studio/source-a463cde0662dba46.zip",
+    "sourceHash": "a463cde0662dba46f3a99668608de107bd482a8deb8ba0bac35ef12259566c29",
+    "number": "CL0112"
   }
 ]

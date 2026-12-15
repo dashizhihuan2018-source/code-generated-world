@@ -22,7 +22,7 @@ const notes = {
   rocketbox: '40 名成人、71 名职业角色、4 名儿童。可按 RW 编号或微软原名搜索，打开 3D 预览可切换行走与站立。',
   housing: '住宅更新从拆前现状、施工临设到回迁入住。尺寸供方案选型，使用前按项目复核。人物等共享素材请逐件查看署名与许可。',
   tuisi: '同里退思园的屋宇、门窗、山石、花木与铺地。形制与尺寸为选型推拟，可用 TS01 等原编号查找。',
-  seu: '东南大学四牌楼与九龙湖的建筑、植物及带有行走和站立动画的校园行人。局部为估绘，供组景与外观比对。',
+  seu: '东南大学四牌楼与九龙湖的建筑、植物及校园行人与通勤自行车。局部为估绘，供组景与外观比对。',
   hangzhou: '杭州街巷、园林与水岸模型。可按地点筛选，查看每件模型的适用场景和依据。'
 };
 function buildCollections(data) {
@@ -85,6 +85,7 @@ function setProject(value, update = true) {
   $('#housingTools').open=false;
   $('#projectNote').hidden=!notes[project];
   $('#projectNote').textContent=notes[project] || '';
+  $('#cyclingPack')?.remove();
   $('#projectLinks').hidden=!['housing','tuisi','seu'].includes(project);
   if(project==='rocketbox'){
     $('#projectLinks').hidden=false;
@@ -95,6 +96,14 @@ function setProject(value, update = true) {
   } else if(!$('#projectLinks').hidden) {
     $('#bundle').href='./downloads/'+(housing?'housing/housing-50.zip':project+(project==='seu'?'-models-v2.zip':'-models-v1.zip'));
     $('#bundle').textContent=housing?'50 件原创模型 · GLB / IFC / OBJ ↓':'下载'+collections[project].label+'模型（'+models.length+' 件）';
+    if (project==='seu') {
+      $('#bundle').textContent='东大基础包 · 56 件（含旧版 RW0021）↓';
+      const cycling=$('#bundle').cloneNode(false);
+      cycling.id='cyclingPack';
+      cycling.href='./downloads/seu-cycling-v1.zip';
+      cycling.textContent='骑行更新包 · RW0021 精修与 CL0112 新增 ↓';
+      $('#bundle').after(cycling);
+    }
     $('#textures').href='./downloads/'+(housing?'housing/generators.zip':project+'-textures-v1.zip');
     $('#textures').textContent=housing?'配套生成器 ↓':'下载 2K 材质包';
     if(!housing) $('#projectNote').textContent+=' 配套材质来自 Poly Haven，供试配，未烘入模型。';
@@ -339,7 +348,7 @@ function inspect(asset, updateURL=true) {
       link.href=url;link.target='_blank';link.rel='noopener';$('#extras').append(link);
     }
   }
-  for (const [url,label] of [[(wildlife || vehicle) ? null : asset.localSource,asset.city ? asset.city+'地点与尺度依据' : '地点与尺度依据'],[asset.sourceArchive,'下载重建源包'],[asset.editor,'作者编辑源件']]) {
+  for (const [url,label] of [[(wildlife || vehicle) ? null : asset.localSource,asset.city ? asset.city+'地点与尺度依据' : '地点与尺度依据'],[asset.sourceArchive,'下载重建源包'],[asset.legacy?.file,'下载原版 · '+(asset.legacy?.name || '')],[asset.editor,'作者编辑源件']]) {
     if(!url)continue;
     const link=el('a',label+' ↗','ref');link.href=url;link.target='_blank';link.rel='noopener';$('#extras').append(link);
   }
@@ -372,7 +381,31 @@ async function preview(autoOrbit = false) {
     let mixer;
     const walk = model.animations?.find(clip=>clip.name==='Walk');
     const idle = model.animations?.find(clip=>clip.name==='Idle');
-    if (asset.walkCycle && walk && idle) {
+    if (asset.previewClips?.length) {
+      const {AnimationMixer} = await import('three');
+      if (revision!==generation) {disposeObject(next);return;}
+      const labels={Idle:'站立',Walk:'步行',Run:'慢跑',Sprint:'冲刺',Ride:'骑行'};
+      const clips=asset.previewClips.map(name=>model.animations.find(c=>c.name===name)).filter(Boolean);
+      const gait=$('#gait');
+      const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+      mixer=new AnimationMixer(next);
+      function selectClip(i) {
+        mixer.stopAllAction();
+        mixer.clipAction(clips[i]).play();
+        mixer.update(0);
+        next.updateMatrixWorld(true);
+        const after=(i+1)%clips.length;
+        gait.textContent=clips.length===1 ? (mixer.timeScale?'暂停传动':'播放传动') :
+          (labels[clips[i].name]+' → '+labels[clips[after].name]);
+        gait.onclick=()=>{
+          mixer.timeScale=clips.length===1 && mixer.timeScale ? 0 : 1;
+          if (clips.length===1) gait.textContent=mixer.timeScale?'暂停传动':'播放传动';
+          else selectClip(after);
+        };
+      }
+      mixer.timeScale=reduced ? 0 : 1;
+      selectClip(0);
+    } else if (asset.walkCycle && walk && idle) {
       const {AnimationMixer} = await import('three');
       if (revision!==generation) {disposeObject(next);return;}
       mixer = new AnimationMixer(next);
@@ -454,7 +487,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4062').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4063').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -505,8 +538,8 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4062'),
-    readJSON('./downloads/scene-collections.json?v=4062').catch(()=>({}))
+    readJSON('./catalog.json?v=4063'),
+    readJSON('./downloads/scene-collections.json?v=4063').catch(()=>({}))
   ]);
   catalog=models;
   buildCollections(scenes);

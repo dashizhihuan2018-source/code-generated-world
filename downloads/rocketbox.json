@@ -96,16 +96,29 @@
     "riggedSource": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/0df5f539f8a243eca03e3eff5ef0e0297059e381/objects/male-adult-07/male-adult-07.glb"
   },
   "RW0021": {
-    "name": "红色运动外套男行人",
+    "name": "建筑系学生 · 芥黄外套与图筒",
     "sourceName": "Male_Adult_10",
-    "glb": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/18471e5b7721f88928152f83f4e031256ffafa44/assets/3a5d9fb16a7154a4eec3/people-rocketbox-m10.glb",
-    "bytes": 726100,
-    "sha256": "3a5d9fb16a7154a4eec3eecd658848c03c573bcbbdd72ea96c01815e24cc99c5",
-    "stride": 1.2140403985977173,
+    "glb": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/8ae78c46d86f92f07a94513c35fff47994c809d6/campus-studio/RW0021.glb",
+    "bytes": 7890896,
+    "sha256": "8ec6ca0713fc3157d32ee90388d3eac63ad6df8f6db4ed6817baff4b685b0eff",
+    "stride": 1.1703349442481994,
     "walkSeconds": 1.2000000476837158,
-    "license": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/18471e5b7721f88928152f83f4e031256ffafa44/assets/3a5d9fb16a7154a4eec3/LICENSE.txt",
+    "license": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/8ae78c46d86f92f07a94513c35fff47994c809d6/campus-studio/LICENSE.md",
     "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10",
-    "riggedSource": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/0df5f539f8a243eca03e3eff5ef0e0297059e381/objects/male-adult-10/male-adult-10.glb"
+    "riggedSource": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/0df5f539f8a243eca03e3eff5ef0e0297059e381/objects/male-adult-10/male-adult-10.glb",
+    "legacy": {
+      "name": "红色运动外套男行人",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/18471e5b7721f88928152f83f4e031256ffafa44/assets/3a5d9fb16a7154a4eec3/people-rocketbox-m10.glb",
+      "hash": "3a5d9fb16a7154a4eec3eecd658848c03c573bcbbdd72ea96c01815e24cc99c5",
+      "bytes": 726100
+    },
+    "clips": [
+      "Ride",
+      "Walk",
+      "Run",
+      "Sprint",
+      "Idle"
+    ]
   },
   "RW0022": {
     "name": "牛仔夹克男行人",
