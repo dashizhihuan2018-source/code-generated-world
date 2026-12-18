@@ -11,6 +11,7 @@ const labels = {trees:'树木',vehicles:'车辆',people:'人物',props:'街道�
 const repository = 'https://github.com/dashizhihuan2018-source/code-generated-world';
 const sourceNames = {generated:'原创生成',collected:'作者原作',derived:'数据重建'};
 function sourceLabel(asset) {
+  if (asset.sourcePlatform==='Sketchfab') return 'Sketchfab';
   return asset.origin==='derived' && asset.modifier ? '授权模型改编' : sourceNames[asset.origin];
 }
 let catalog = [], category = '', selected, studio, object, frame, generation = 0;
@@ -59,7 +60,7 @@ function setProject(value, update = true) {
   project=value;
   if(update) {
     const url=new URL(location.href);
-    for (const key of ['category','asset','preview','collection']) url.searchParams.delete(key);
+    for (const key of ['category','asset','preview','collection','source']) url.searchParams.delete(key);
     if(project) url.searchParams.set('collection',project);
     url.hash='library';
     if(location.href!==url.href) history.pushState(null,'',url);
@@ -119,6 +120,7 @@ window.addEventListener('popstate',()=>{
   const key=params.get('collection');
   $('input[type=search]').value='';
   for(const id of ['source','landform','place','vehicle-use','animal-use']) $('#'+id).value='';
+  restoreSource(params);
   if(key==='hangzhou-rebuildable') $('#source').value=key;
   category=Object.hasOwn(labels,params.get('category'))?params.get('category'):'';
   setProject(scope.has(key)?key:'',false);
@@ -207,8 +209,8 @@ function render() {
   const models=scope.get(project);
   const subset=project==='housing' && collections.housing.sets[$('#housingSet').value];
   const items = numbered ? models.filter(a=>a.number===query.toUpperCase()) : models.filter(a =>
-    (!subset || subset.includes(a.number)) && (!placesEnabled || !menu.value || a.scene===menu.value) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : a.origin===source)) &&
-    [a.id,a.name,a.projectCode,...(sceneTags.get(a.number) || []),a.category==='people'?'居民 行人':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
+    (!subset || subset.includes(a.number)) && (!placesEnabled || !menu.value || a.scene===menu.value) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : source==='sketchfab-selection' ? a.selection==='seu-housing-01' : source==='sketchfab' ? /^(https?:\/\/)(www\.)?sketchfab\.com\//i.test(a.url) : a.origin===source)) &&
+    [a.id,a.name,a.sourcePlatform,a.projectCode,...(sceneTags.get(a.number) || []),a.category==='people'?'居民 行人':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
   if(subset) items.sort((a,b)=>subset.indexOf(a.number)-subset.indexOf(b.number));
   const label=project?collections[project].label:'总库';
   const scopeText=label+' '+models.length+' 件'+(project?' · 总库 '+catalog.length+' 件':'');
@@ -487,7 +489,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4063').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4064').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -521,6 +523,10 @@ $('#command').onclick=()=>{
   return copy("curl -fL '"+new URL($('#tree-lod')?.value || selected.file,document.baseURI).href+"' -o '"+selected.id+suffix+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
 };
 $('#vehicle-use').onchange=render;$('#animal-use').onchange=render;$('#rebuildOnly').onchange=render;$('#place').onchange=render;$('#closeOnly').onchange=render;$('#landform').onchange=render;$('#source').onchange=()=>{
+  const url=new URL(location.href);
+  if ($('#source').value.startsWith('sketchfab')) url.searchParams.set('source',$('#source').value);
+  else url.searchParams.delete('source');
+  history.replaceState(null,'',url);
   if(project && project!=='hangzhou' && $('#source').value.startsWith('hangzhou')) {
     const source=$('#source').value;
     setProject('');
@@ -531,6 +537,10 @@ $('#vehicle-use').onchange=render;$('#animal-use').onchange=render;$('#rebuildOn
   if (/^(?:住宅|老旧|原拆原建|单元门|加装电梯|外挂电梯|宅间|小区|邻里|退思园|苏园|东大|东南大学|东大数字孪生|(?:ts|[gsvp])\d{2})/i.test(event.target.value.trim())) $('#closeOnly').checked=false;
   render();
 };
+function restoreSource(params) {
+  const src=params.get('source');
+  if (src==='sketchfab' || src==='sketchfab-selection') $('#source').value=src;
+}
 async function readJSON(path) {
   const response=await fetch(path);
   if(!response.ok) throw new Error(response.status);
@@ -538,12 +548,13 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4063'),
-    readJSON('./downloads/scene-collections.json?v=4063').catch(()=>({}))
+    readJSON('./catalog.json?v=4064'),
+    readJSON('./downloads/scene-collections.json?v=4064').catch(()=>({}))
   ]);
   catalog=models;
   buildCollections(scenes);
   const params = new URLSearchParams(location.search);
+  restoreSource(params);
   const requestedCategory = params.get('category');
   if (Object.hasOwn(labels, requestedCategory)) category = requestedCategory;
   mountExhibit(catalog, labels, (asset, live) => {
