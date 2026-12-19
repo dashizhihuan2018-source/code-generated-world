@@ -23,7 +23,7 @@ const notes = {
   rocketbox: '40 名成人、71 名职业角色、4 名儿童。可按 RW 编号或微软原名搜索，打开 3D 预览可切换行走与站立。',
   housing: '住宅更新从拆前现状、施工临设到回迁入住。尺寸供方案选型，使用前按项目复核。人物等共享素材请逐件查看署名与许可。',
   tuisi: '同里退思园的屋宇、门窗、山石、花木与铺地。形制与尺寸为选型推拟，可用 TS01 等原编号查找。',
-  seu: '东南大学四牌楼与九龙湖的建筑、植物及校园行人与通勤自行车。局部为估绘，供组景与外观比对。',
+  seu: '东南大学四牌楼与九龙湖的建筑、植物、行人、通勤自行车与人文楼家具。搜索“人文楼”查看 49 件室内素材。局部为估绘，供组景与外观比对。',
   hangzhou: '杭州街巷、园林与水岸模型。可按地点筛选，查看每件模型的适用场景和依据。'
 };
 function buildCollections(data) {
@@ -304,6 +304,12 @@ function inspect(asset, updateURL=true) {
   $('#download').href=asset.file;$('#download').textContent='下载 '+asset.format;
   $('#rebuild').hidden=!asset.generator;
   $('#extras').replaceChildren();
+  const roomAsset=collections.seu?.furniture?.[asset.number];
+  if (roomAsset && project==='seu') {
+    const link=el('a','人文楼 '+roomAsset.code+' · 查看项目版 GLB ↗','ref');
+    link.href='https://dashizhihuan2018-source.github.io/seu-digital-twin/furniture/#'+roomAsset.code;
+    link.target='_blank';link.rel='noopener';$('#extras').append(link);
+  }
   const gallery=asset.inspectionGallery || asset.interiorGallery;
   if(gallery?.modelSHA256===asset.hash){
     const details=el('details');
@@ -489,7 +495,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4064').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4064-seu49').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -548,8 +554,8 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4064'),
-    readJSON('./downloads/scene-collections.json?v=4064').catch(()=>({}))
+    readJSON('./catalog.json?v=4064-seu49'),
+    readJSON('./downloads/scene-collections.json?v=4064-seu49').catch(()=>({}))
   ]);
   catalog=models;
   buildCollections(scenes);
