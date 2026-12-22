@@ -23,7 +23,7 @@ const notes = {
   rocketbox: '40 名成人、71 名职业角色、4 名儿童。可按 RW 编号或微软原名搜索，打开 3D 预览可切换行走与站立。',
   housing: '住宅更新从拆前现状、施工临设到回迁入住。尺寸供方案选型，使用前按项目复核。人物等共享素材请逐件查看署名与许可。',
   tuisi: '同里退思园的屋宇、门窗、山石、花木与铺地。形制与尺寸为选型推拟，可用 TS01 等原编号查找。',
-  seu: '东南大学四牌楼与九龙湖的建筑、植物、行人、通勤自行车与人文楼家具。搜索“人文楼”查看 49 件室内素材。局部为估绘，供组景与外观比对。',
+  seu: '东南大学四牌楼与九龙湖的建筑、植物、行人、通勤自行车与人文楼家具。搜索“人文楼”查看 49 件室内素材，输入 JZ0191 查看新文科大楼外观。局部为估绘，供组景与外观比对。',
   hangzhou: '杭州街巷、园林与水岸模型。可按地点筛选，查看每件模型的适用场景和依据。'
 };
 function buildCollections(data) {
@@ -87,6 +87,13 @@ function setProject(value, update = true) {
   $('#projectNote').hidden=!notes[project];
   $('#projectNote').textContent=notes[project] || '';
   $('#cyclingPack')?.remove();
+  $('#sceneKit')?.remove();
+  if(project==='seu'||project==='housing'){
+    const kit=el('a',project==='seu'?'新文科大楼与配景 ↗':'住宅配景调用清单 ↓','ref');
+    kit.id='sceneKit';
+    kit.href=project==='seu'?'https://dashizhihuan2018-source.github.io/seu-digital-twin/scene-kit/':'./downloads/sketchfab-housing.json';
+    $('#projectLinks').append(kit);
+  }
   $('#projectLinks').hidden=!['housing','tuisi','seu'].includes(project);
   if(project==='rocketbox'){
     $('#projectLinks').hidden=false;
@@ -209,7 +216,7 @@ function render() {
   const models=scope.get(project);
   const subset=project==='housing' && collections.housing.sets[$('#housingSet').value];
   const items = numbered ? models.filter(a=>a.number===query.toUpperCase()) : models.filter(a =>
-    (!subset || subset.includes(a.number)) && (!placesEnabled || !menu.value || a.scene===menu.value) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : source==='sketchfab-selection' ? a.selection==='seu-housing-01' : source==='sketchfab' ? /^(https?:\/\/)(www\.)?sketchfab\.com\//i.test(a.url) : a.origin===source)) &&
+    (!subset || subset.includes(a.number)) && (!placesEnabled || !menu.value || a.scene===menu.value) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : source==='sketchfab-02' ? a.selection==='seu-housing-02' : source==='sketchfab-selection' ? ['seu-housing-01','seu-housing-02'].includes(a.selection) : source==='sketchfab' ? /^(https?:\/\/)(www\.)?sketchfab\.com\//i.test(a.url) : a.origin===source)) &&
     [a.id,a.name,a.sourcePlatform,a.projectCode,...(sceneTags.get(a.number) || []),a.category==='people'?'居民 行人':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
   if(subset) items.sort((a,b)=>subset.indexOf(a.number)-subset.indexOf(b.number));
   const label=project?collections[project].label:'总库';
@@ -495,7 +502,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4064-seu49').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4065').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -545,7 +552,7 @@ $('#vehicle-use').onchange=render;$('#animal-use').onchange=render;$('#rebuildOn
 };
 function restoreSource(params) {
   const src=params.get('source');
-  if (src==='sketchfab' || src==='sketchfab-selection') $('#source').value=src;
+  if (src==='sketchfab-02' || src==='sketchfab' || src==='sketchfab-selection') $('#source').value=src;
 }
 async function readJSON(path) {
   const response=await fetch(path);
@@ -554,8 +561,8 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4064-seu49'),
-    readJSON('./downloads/scene-collections.json?v=4064-seu49').catch(()=>({}))
+    readJSON('./catalog.json?v=4065'),
+    readJSON('./downloads/scene-collections.json?v=4065').catch(()=>({}))
   ]);
   catalog=models;
   buildCollections(scenes);

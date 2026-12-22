@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "030959662300d658f6a92e325d40971afeb80144d094b2d0f9a0ef0494f0fc43",
+  "catalog_sha256": "bb4fedf54a5e04fffb6d9c7a13e05c0868fbe0728dcb86da00fc4c052319490a",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "6898b8766d5cfc17c060dda8e660ef417e0d6c89109341f0641522d56d140618",
@@ -50151,6 +50151,816 @@
         ]
       ],
       "maxTextureEdge": 1792
+    },
+    "sketchfab-b68c2c8c85dd41dda8fa020e954322e1": {
+      "sha256": "c2d59d2dac62617f6cca67bb2076fb26ea76a9d1ca6615e332df376c359f10dd",
+      "bytes": 6377872,
+      "format": "GLB",
+      "sceneTriangles": 53108,
+      "sceneMeshInstances": 8,
+      "trianglesAllMeshes": 53108,
+      "meshes": 8,
+      "primitives": 8,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-9562226299a045bab13c3d66f8593208": {
+      "sha256": "4fd56e510f07649424d4ebd469522de10eceaaffb2c0b825657c46699224be6c",
+      "bytes": 2498788,
+      "format": "GLB",
+      "sceneTriangles": 11643,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 11643,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_clearcoat"
+      ],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-f27b6bc0cac8456c937a5b27b343ede5": {
+      "sha256": "a6c4dae4564a37971683072eab234b4d938b6f21c1d05694e2b599e40fdb26e1",
+      "bytes": 4922912,
+      "format": "GLB",
+      "sceneTriangles": 24102,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 24102,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-b9458e04d30e4b6284d46d35880a9b95": {
+      "sha256": "e046ac3ddf4ef742fa373d45d11a61a21a08c8a224214dcc139c566d336d474c",
+      "bytes": 3257896,
+      "format": "GLB",
+      "sceneTriangles": 7570,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 7570,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-af2f07d06f6349158c1d24d87f5ceb95": {
+      "sha256": "d28a51aa565c638a1e776bd5d2f4f8ec07e351f10678b9b48d594accc1a6149d",
+      "bytes": 3668064,
+      "format": "GLB",
+      "sceneTriangles": 28768,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 28768,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-7f731275e50143b49dca4a1f224f98ec": {
+      "sha256": "17067bcabfbcaf47e9595fb8e4cf10f3e9087c103915e9c67e880c02b3eaf41b",
+      "bytes": 6437992,
+      "format": "GLB",
+      "sceneTriangles": 25070,
+      "sceneMeshInstances": 3,
+      "trianglesAllMeshes": 25070,
+      "meshes": 3,
+      "primitives": 3,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission"
+      ],
+      "embeddedImages": 11,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-4d33a847fcb04bc5a4f1cbacc5c09a03": {
+      "sha256": "6f986a79cbac347fbcfa8af5b7754788716eebda6d5780b2c3f8ed65a746333d",
+      "bytes": 2366904,
+      "format": "GLB",
+      "sceneTriangles": 3992,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 3992,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-1ab9bf841df04c07b1819be596327629": {
+      "sha256": "a5fdf79738a912557ef9029b8fc9a476a2d12955d17635203fc4155d21c5947c",
+      "bytes": 7711548,
+      "format": "GLB",
+      "sceneTriangles": 9310,
+      "sceneMeshInstances": 4,
+      "trianglesAllMeshes": 9310,
+      "meshes": 4,
+      "primitives": 4,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 9,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-e9832f38484f4f85b3f9081b51fa3799": {
+      "sha256": "767b94deb73cc0fb48e84a32fd8cb52d58fa41e6f93270ce8a060db8709e93c5",
+      "bytes": 3888912,
+      "format": "GLB",
+      "sceneTriangles": 15744,
+      "sceneMeshInstances": 2,
+      "trianglesAllMeshes": 15744,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 5,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-69fd19ab6fe545999fa1e71bea910288": {
+      "sha256": "50723eb7b48cd6a1f59ccf046d09140bbfac2de6835564d7dfcca6ff3aaab16a",
+      "bytes": 4194736,
+      "format": "GLB",
+      "sceneTriangles": 100000,
+      "sceneMeshInstances": 2,
+      "trianglesAllMeshes": 100000,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-54911b7d81a44991804c87c6fc58c4df": {
+      "sha256": "3ff2d558b65285f4f5e698c95dd79f70305cd3c8a84b8abcdfa25d5212bb8a1e",
+      "bytes": 2017264,
+      "format": "GLB",
+      "sceneTriangles": 9518,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 9518,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-83483a66f8974d7e8f2e7bbde518d606": {
+      "sha256": "c151abc0a2e9377f4e6a1022c0351f61cf95bc5c8de9bb849974604e1e8266bc",
+      "bytes": 2136912,
+      "format": "GLB",
+      "sceneTriangles": 1854,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 1854,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-ff0abe17dc64498191bb41c905d00ab0": {
+      "sha256": "5a4f73482d640b50698117aa7ee0cb0c72e8490cb82764cc5805eaa52fbeb5b1",
+      "bytes": 6657780,
+      "format": "GLB",
+      "sceneTriangles": 18984,
+      "sceneMeshInstances": 2,
+      "trianglesAllMeshes": 18984,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-68dff75bd52345a296800686ffa95eb4": {
+      "sha256": "24597f0caa8cbc48f52a95c869cca6e7b2bacf08b9f780afa2214e394c420c6b",
+      "bytes": 2203992,
+      "format": "GLB",
+      "sceneTriangles": 2776,
+      "sceneMeshInstances": 4,
+      "trianglesAllMeshes": 2776,
+      "meshes": 4,
+      "primitives": 4,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-ee5316d1e26640dcacdb0c9813eadc3f": {
+      "sha256": "99bbb0cc8f63a0457441ded7db0d0f160cb3fc00c404f011fdab73c4e5ae352d",
+      "bytes": 5418204,
+      "format": "GLB",
+      "sceneTriangles": 3704,
+      "sceneMeshInstances": 5,
+      "trianglesAllMeshes": 3704,
+      "meshes": 5,
+      "primitives": 5,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 7,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-dd40f5b267f84146ad7ec912cf12fbe8": {
+      "sha256": "8072d0510ba58924bfb0d81c32ec2c09ae2e70ad2ed2f7b9a0c8bc50ec9ae749",
+      "bytes": 3530180,
+      "format": "GLB",
+      "sceneTriangles": 8742,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 8742,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-195436495a6442598f7cf3cac21cdbaa": {
+      "sha256": "c1e13df7fa9b13159970bf2262466632fa57abf4f346c503bc589f9dc6c26d33",
+      "bytes": 3134904,
+      "format": "GLB",
+      "sceneTriangles": 49514,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 49514,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_unlit"
+      ],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-02c8d53e3a37414a891aa36383889025": {
+      "sha256": "633cda04d3bf1b10a3093d910d273bf0a34538f5ef48d2fa657c73cb0707c7bd",
+      "bytes": 2082624,
+      "format": "GLB",
+      "sceneTriangles": 3190,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 3190,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-92d1cbc20e8c440aad9be60586d5efa6": {
+      "sha256": "744fc76f3bfd655c224712d86b345934ecaebdea699a747d1294056a9023d377",
+      "bytes": 1090232,
+      "format": "GLB",
+      "sceneTriangles": 768,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 768,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-0fd3dd1da381468c86d3bbe50a4db27b": {
+      "sha256": "15532febf51a3a0848452ea79efe29d08bd92f14aec8c36fff9c50ee6c93a497",
+      "bytes": 2926672,
+      "format": "GLB",
+      "sceneTriangles": 26793,
+      "sceneMeshInstances": 1,
+      "trianglesAllMeshes": 26793,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-d2230c5644234b3781cd7b2a6cec9638": {
+      "sha256": "5e6cbb510038c1431edc5fb1391a3b256cf7baa66498501280276f8a9751e9fa",
+      "bytes": 7639568,
+      "format": "GLB",
+      "sceneTriangles": 79372,
+      "sceneMeshInstances": 151,
+      "trianglesAllMeshes": 79372,
+      "meshes": 151,
+      "primitives": 151,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 1,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-504248ed68e3480a807aced6f002b2d5": {
+      "sha256": "dd7cad08f9788220f4499c8f9bd287297e29665f6001cd5d1b93949c528c1553",
+      "bytes": 1499068,
+      "format": "GLB",
+      "sceneTriangles": 4822,
+      "sceneMeshInstances": 4,
+      "trianglesAllMeshes": 4822,
+      "meshes": 4,
+      "primitives": 4,
+      "materials": 1,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 3,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-4b765920f7c34676acda91c0bfd87abd": {
+      "sha256": "427f937989ce75c82606f40200efb455b0c5e03500d354c1e1837e92bb81b4b4",
+      "bytes": 5088812,
+      "format": "GLB",
+      "sceneTriangles": 11680,
+      "sceneMeshInstances": 85,
+      "trianglesAllMeshes": 11680,
+      "meshes": 85,
+      "primitives": 85,
+      "materials": 3,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "KHR_materials_transmission"
+      ],
+      "embeddedImages": 6,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    "sketchfab-97038d6aa2cd4a7782e6dac2c408b5b5": {
+      "sha256": "ad5734584c5820a53f767167fdf7d9f0a406922db05c337149ad66a968d810ed",
+      "bytes": 865076,
+      "format": "GLB",
+      "sceneTriangles": 18088,
+      "sceneMeshInstances": 2,
+      "trianglesAllMeshes": 18088,
+      "meshes": 2,
+      "primitives": 2,
+      "materials": 2,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 4,
+      "imageDimensions": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    "seu-c17-exterior": {
+      "sha256": "5ca697a9e88b1b8c23fcb80ff81415a997511cf828203c56e2dff20fa4d4d487",
+      "bytes": 61643292,
+      "format": "GLB",
+      "sceneTriangles": 684382,
+      "sceneMeshInstances": 166,
+      "trianglesAllMeshes": 684382,
+      "meshes": 166,
+      "primitives": 166,
+      "materials": 41,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [],
+      "embeddedImages": 0,
+      "imageDimensions": []
     }
   }
 }
