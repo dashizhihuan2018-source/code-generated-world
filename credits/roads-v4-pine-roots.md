@@ -12,6 +12,5 @@
 
 [分类制作记录](../guide/roads.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-roads/d36024099b6fd99b38a7d55a41ebc14e4b626210/assets/be4ed51ddf0e0e5b623f/source-roads-be4ed51ddf0e0e5b623f.zip)
 
 近景复核　盘根沿泥土伸展、细根起伏和树皮剥落清楚，根与土有遮挡和湿苔过渡，适合林道贴地近景。

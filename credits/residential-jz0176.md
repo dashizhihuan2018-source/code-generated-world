@@ -1,9 +1,9 @@
 # JZ0176 · 十一层宽面小高层住宅
 
+南空原创部分保留所有权利，使用须联系作者授权。[申请授权](https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0176&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0176%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82) · [使用说明](../MODEL-LICENSE.md)
+
+作者及数据来源　代码生成世界 contributors
+
 以米建模，Y 轴向上。按方案假设生成，供体量与组景试排。 电梯仅表达井道体量。 外包尺寸（宽 × 高 × 深）约 32.6 × 35.435 × 15.54 米。
-
-代码生成世界 contributors · 原创示意模型 · 保留权利，生成器 MIT。仅供方案示意，项目使用须核实实际尺寸。
-
-从图鉴下载该编号的生成器，解压后运行 `python3 build_one.py JZ0176 JZ0176.glb`。许可参见源码包 LICENSE。
 
 GLB SHA-256 `e07b29ec6356aae93fc65dac4e58a0a50d42234821d8a04bd1e1675086f89b1d`

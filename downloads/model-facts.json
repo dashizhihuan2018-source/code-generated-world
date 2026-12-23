@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "bb4fedf54a5e04fffb6d9c7a13e05c0868fbe0728dcb86da00fc4c052319490a",
+  "catalog_sha256": "29f88e0ea8b29d112c7c5f88558eb86d69a6b849f2f6f9f83805b7f1e9a8ae09",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "6898b8766d5cfc17c060dda8e660ef417e0d6c89109341f0641522d56d140618",
@@ -50947,12 +50947,12 @@
       ]
     },
     "seu-c17-exterior": {
-      "sha256": "5ca697a9e88b1b8c23fcb80ff81415a997511cf828203c56e2dff20fa4d4d487",
-      "bytes": 61643292,
+      "sha256": "f1906abc8fb1b15d5ecaad2a62b6221c8d4feca07724880354fd4eea82771176",
+      "bytes": 61685244,
       "format": "GLB",
-      "sceneTriangles": 684382,
+      "sceneTriangles": 684838,
       "sceneMeshInstances": 166,
-      "trianglesAllMeshes": 684382,
+      "trianglesAllMeshes": 684838,
       "meshes": 166,
       "primitives": 166,
       "materials": 41,

@@ -12,6 +12,5 @@
 
 [分类制作记录](../guide/roads.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-roads/d36024099b6fd99b38a7d55a41ebc14e4b626210/assets/be4ed51ddf0e0e5b623f/source-roads-be4ed51ddf0e0e5b623f.zip)
 
 近景复核　几件苔岩的长短、凹窝及残苔区分明显，近图能读出石脚与苔面间剥落，宜拆散布置于路径边。

@@ -12,6 +12,5 @@
 
 [分类制作记录](../guide/roads.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-roads/d36024099b6fd99b38a7d55a41ebc14e4b626210/assets/0b80a879d97641e2355a/source-roads-0b80a879d97641e2355a.zip)
 
 推荐近景复核　圆形格栅的双圈、细辐条与外围旧砖缝在近照都可辨，适合表现铸件和砖地交接，整片另有盲道作方位参照。

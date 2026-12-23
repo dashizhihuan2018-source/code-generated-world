@@ -12,6 +12,5 @@
 
 [分类制作记录](../guide/roads.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-roads/d36024099b6fd99b38a7d55a41ebc14e4b626210/assets/be4ed51ddf0e0e5b623f/source-roads-be4ed51ddf0e0e5b623f.zip)
 
 近景复核　深色顶面有斑驳矿痕，斜断面留有浅色定向层理，面与边过渡都有细部，可作路边独石。

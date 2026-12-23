@@ -1,17 +1,25 @@
-# 弯道点坝弧脊间水
+# ST0091 · 弯道点坝弧脊间水
+
+南空原创部分保留所有权利，使用须联系作者授权。[申请授权](https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20ST0091&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AST0091%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82) · [使用说明](../MODEL-LICENSE.md)
+
+作者及数据来源　Code Generated World contributors；Dimitrios Savva, Kless Gyzen
 
 不同年代沉积的弧形砂脊夹浅洼，粗粒沿内弯脊线聚集，外槽水深增加。
 
 - 素材 ID `water-v4-hz-pointbar-scroll`
-- 作者或数据提供方　Code Generated World contributors；Dimitrios Savva, Kless Gyzen
-- 使用许可　[MIT（原创构造、程序）；CC0-1.0（扫描输入）](https://polyhaven.com/license)
+
 - [原作或数据记录](https://polyhaven.com/a/damp_beach_sand_02)
-- 署名　原创构造 MIT。damp_beach_sand_02 — Dimitrios Savva (CC0) / rock_moss_set_01 — Kless Gyzen (CC0)
+
 - 处理　由所列来源重建三维几何与表面材质。
+
 - SHA-256　`4cd50e05e29b7bf1d9c435f6e08a30445001b01ee96b8bf4dad6be90ea609b7e`
 
 [分类制作记录](../guide/water.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-water/78d74e5836445220584c624d56c37b2fc0d3242e/assets/af50cac30fc16c22bdb7/source-water-af50cac30fc16c22bdb7.zip)
-
 推荐近景复核　弧形滩脊、其间浅槽及沿脊集中的不同粒径砾石在斜视中均可跟踪，适合取一段滩脊与岸线的关系。
+
+第三方素材或数据许可　CC0-1.0（扫描输入）
+
+[第三方许可](https://polyhaven.com/license)
+
+补充署名　原创构造 原创部分保留权利。damp_beach_sand_02 — Dimitrios Savva (CC0) / rock_moss_set_01 — Kless Gyzen (CC0)

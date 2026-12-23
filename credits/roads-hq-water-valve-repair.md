@@ -12,6 +12,5 @@ Raunox 的独立井框、井盖网格嵌入非规则回填带。水字铭文、�
 
 [分类制作记录](../guide/roads.md)
 
-[生成器及依赖](https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-roads/d36024099b6fd99b38a7d55a41ebc14e4b626210/assets/be4ed51ddf0e0e5b623f/source-roads-be4ed51ddf0e0e5b623f.zip)
 
 近景复核　铸铁井盖的锈蚀、凸字与放射筋清楚；不同粒径修补层围绕盖座，裂缝穿入老路面，适合贴地近景。

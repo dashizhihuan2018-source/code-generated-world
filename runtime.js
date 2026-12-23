@@ -25,6 +25,7 @@ export async function findAsset(id, catalogURL = publicCatalog) {
 /** Returns the loaded glTF, including scene and any embedded animation clips. */
 export async function loadAsset(id, {catalogURL=publicCatalog,loader,lod='detail'} = {}) {
   const asset = await findAsset(id,catalogURL);
+  if (asset.authorization) throw new Error('原创模型使用须联系南空授权 '+asset.authorization);
   if (asset.format!=='GLB') throw new TypeError(asset.format+' 素材请从 '+asset.file+' 下载后在体积编辑器中打开。');
   let file = asset.file;
   if (lod !== 'detail') {

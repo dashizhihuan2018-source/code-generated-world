@@ -11,6 +11,7 @@ const labels = {trees:'树木',vehicles:'车辆',people:'人物',props:'街道�
 const repository = 'https://github.com/dashizhihuan2018-source/code-generated-world';
 const sourceNames = {generated:'原创生成',collected:'作者原作',derived:'数据重建'};
 function sourceLabel(asset) {
+  if (asset.authorization) return asset.origin==='derived'?'原创改编 · 需授权':'原创 · 需授权';
   if (asset.sourcePlatform==='Sketchfab') return 'Sketchfab';
   return asset.origin==='derived' && asset.modifier ? '授权模型改编' : sourceNames[asset.origin];
 }
@@ -95,6 +96,8 @@ function setProject(value, update = true) {
     $('#projectLinks').append(kit);
   }
   $('#projectLinks').hidden=!['housing','tuisi','seu'].includes(project);
+  $('#textures').hidden=false;
+  $('#bundle').toggleAttribute('download',project==='rocketbox');
   if(project==='rocketbox'){
     $('#projectLinks').hidden=false;
     $('#bundle').href='./downloads/rocketbox.json';
@@ -102,18 +105,12 @@ function setProject(value, update = true) {
     $('#textures').href='https://github.com/dashizhihuan2018-source/code-generated-world-people/blob/main/catalogs/rocketbox-115.json';
     $('#textures').textContent='原始素材与动作清单';
   } else if(!$('#projectLinks').hidden) {
-    $('#bundle').href='./downloads/'+(housing?'housing/housing-50.zip':project+(project==='seu'?'-models-v2.zip':'-models-v1.zip'));
-    $('#bundle').textContent=housing?'50 件原创模型 · GLB / IFC / OBJ ↓':'下载'+collections[project].label+'模型（'+models.length+' 件）';
-    if (project==='seu') {
-      $('#bundle').textContent='东大基础包 · 56 件（含旧版 RW0021）↓';
-      const cycling=$('#bundle').cloneNode(false);
-      cycling.id='cyclingPack';
-      cycling.href='./downloads/seu-cycling-v1.zip';
-      cycling.textContent='骑行更新包 · RW0021 精修与 CL0112 新增 ↓';
-      $('#bundle').after(cycling);
-    }
-    $('#textures').href='./downloads/'+(housing?'housing/generators.zip':project+'-textures-v1.zip');
-    $('#textures').textContent=housing?'配套生成器 ↓':'下载 2K 材质包';
+    const title='模型授权申请 · '+collections[project].label;
+    $('#bundle').href=repository+'/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent('模型编号、用途和范围（请勿填写隐私信息）');
+    $('#bundle').textContent='原创模型申请授权 ↗';
+    $('#textures').hidden=housing;
+    $('#textures').href='./downloads/'+project+'-textures-v1.zip';
+    $('#textures').textContent='下载 2K 材质包';
     if(!housing) $('#projectNote').textContent+=' 配套材质来自 Poly Haven，供试配，未烘入模型。';
   }
   if(update) {
@@ -192,7 +189,7 @@ function matchesAnimalUse(asset, filter) {
   return use.useDetail===filter;
 }
 function hangzhouSelection(asset) {
-  return asset.city==='杭州' && asset.review==='推荐近景' && Boolean(asset.generator) &&
+  return asset.city==='杭州' && asset.review==='推荐近景' && Boolean(asset.hasRecipe || asset.generator) &&
     asset.structureReview?.countsIndependently!==false;
 }
 function render() {
@@ -216,7 +213,7 @@ function render() {
   const models=scope.get(project);
   const subset=project==='housing' && collections.housing.sets[$('#housingSet').value];
   const items = numbered ? models.filter(a=>a.number===query.toUpperCase()) : models.filter(a =>
-    (!subset || subset.includes(a.number)) && (!placesEnabled || !menu.value || a.scene===menu.value) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : source==='sketchfab-02' ? a.selection==='seu-housing-02' : source==='sketchfab-selection' ? ['seu-housing-01','seu-housing-02'].includes(a.selection) : source==='sketchfab' ? /^(https?:\/\/)(www\.)?sketchfab\.com\//i.test(a.url) : a.origin===source)) &&
+    (!subset || subset.includes(a.number)) && (!placesEnabled || !menu.value || a.scene===menu.value) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator || a.hasRecipe) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : source==='sketchfab-02' ? a.selection==='seu-housing-02' : source==='sketchfab-selection' ? ['seu-housing-01','seu-housing-02'].includes(a.selection) : source==='sketchfab' ? /^(https?:\/\/)(www\.)?sketchfab\.com\//i.test(a.url) : a.origin===source)) &&
     [a.id,a.name,a.sourcePlatform,a.projectCode,...(sceneTags.get(a.number) || []),a.category==='people'?'居民 行人':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
   if(subset) items.sort((a,b)=>subset.indexOf(a.number)-subset.indexOf(b.number));
   const label=project?collections[project].label:'总库';
@@ -305,11 +302,19 @@ function inspect(asset, updateURL=true) {
   if(asset.viewNote)specs.push(['观察',asset.viewNote]);
   if(asset.detailNote)specs.push(['局部图',asset.detailNote]);
   specs.push(['作者',asset.author],['许可',asset.license]);
+  if(asset.upstreamLicense)specs.push(['上游许可',asset.upstreamLicense]);
   if(asset.origin==='derived' && asset.modifier)specs.push(['改编方',asset.modifier],['署名',asset.attribution]);
   $('#spec').replaceChildren(...specs.flatMap(([key,value]) => [el('dt',key),el('dd',String(value))]));
   if(asset.format==='GLB') showModelProfile(asset);
-  $('#download').href=asset.file;$('#download').textContent='下载 '+asset.format;
-  $('#rebuild').hidden=!asset.generator;
+  const restricted=Boolean(asset.authorization);
+  const action=$('#download');
+  action.href=asset.authorization || asset.file;
+  action.textContent=restricted?'向南空申请授权 ↗':'下载 '+asset.format;
+  action.toggleAttribute('download',!restricted);
+  action.target=restricted?'_blank':'_self';
+  action.rel='noopener';
+  $('#command').hidden=$('#copy').hidden=restricted;
+  $('#rebuild').hidden=restricted || !asset.generator;
   $('#extras').replaceChildren();
   const roomAsset=collections.seu?.furniture?.[asset.number];
   if (roomAsset && project==='seu') {
@@ -342,6 +347,7 @@ function inspect(asset, updateURL=true) {
       menu.add(option);
     }
     const updateDownload=()=>{
+      if(restricted) return;
       $('#download').href=menu.value;
       $('#download').textContent='下载'+menu.selectedOptions[0].dataset.label+' GLB';
     };
@@ -364,12 +370,13 @@ function inspect(asset, updateURL=true) {
     }
   }
   for (const [url,label] of [[(wildlife || vehicle) ? null : asset.localSource,asset.city ? asset.city+'地点与尺度依据' : '地点与尺度依据'],[asset.sourceArchive,'下载重建源包'],[asset.legacy?.file,'下载原版 · '+(asset.legacy?.name || '')],[asset.editor,'作者编辑源件']]) {
-    if(!url)continue;
+    if(!url || (restricted && /下载|源件/.test(label)))continue;
     const link=el('a',label+' ↗','ref');link.href=url;link.target='_blank';link.rel='noopener';$('#extras').append(link);
   }
   $('#ref').href=asset.url;$('#ref').target='_blank';$('#ref').rel='noopener';
   $('#license').href='https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/'+asset.id+'.md';
-  $('#ref').textContent='原始资料 ↗';
+  $('#ref').textContent=restricted?'授权说明 ↗':'原始资料 ↗';
+  if(restricted)$('#ref').href=asset.licenseUrl;
   if(asset.project==='housing' && asset.generator){
     $('#ref').href=asset.generator.archive;
     $('#ref').textContent='下载生成器 ↗';
@@ -494,6 +501,7 @@ async function copy(text) {
 }
 $('#copy-number').onclick=()=>copy(selected.number);
 $('#copy').onclick=()=>{
+  if(selected?.authorization)return;
   const lod=$('#tree-lod')?.selectedOptions[0]?.dataset.lod;
   const options=lod ? ", { lod: '"+lod+"' }" : '';
   return copy(selected.format==='VDB'
@@ -502,7 +510,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4065').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4066').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -526,11 +534,13 @@ async function showModelProfile(asset) {
   }
 }
 $('#rebuild').onclick=()=>{
+  if(selected?.authorization)return;
   const lod=$('#tree-lod')?.selectedOptions[0]?.dataset.lod;
   const option=lod ? ' --lod '+lod : '';
   return copy("curl -fLsS 'https://dashizhihuan2018-source.github.io/code-generated-world/world.py' -o world.py && python3 world.py --rebuild '"+(selected.number || selected.id)+"'"+option+" --out ./world-assets");
 };
 $('#command').onclick=()=>{
+  if(selected?.authorization)return;
   const level=$('#tree-lod')?.selectedOptions[0]?.dataset.lod;
   const suffix=level && level!=='detail' ? '-'+level : '';
   return copy("curl -fL '"+new URL($('#tree-lod')?.value || selected.file,document.baseURI).href+"' -o '"+selected.id+suffix+"."+selected.format.toLowerCase()+"' && curl -fL 'https://dashizhihuan2018-source.github.io/code-generated-world/credits/"+selected.id+".md' -o '"+selected.id+"-CREDITS.md'");
@@ -561,8 +571,8 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4065'),
-    readJSON('./downloads/scene-collections.json?v=4065').catch(()=>({}))
+    readJSON('./catalog.json?v=4066'),
+    readJSON('./downloads/scene-collections.json?v=4066').catch(()=>({}))
   ]);
   catalog=models;
   buildCollections(scenes);

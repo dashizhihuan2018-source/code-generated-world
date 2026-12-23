@@ -53,6 +53,8 @@ def lookup(asset_id, catalog_url):
     asset = next((entry for entry in catalog if entry.get(key) == value), None)
     if not asset:
         raise ValueError(f"未找到素材 {asset_id}")
+    if asset.get("authorization"):
+        raise PermissionError("原创模型使用须联系南空授权 " + asset["authorization"])
     return asset
 
 
