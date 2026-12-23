@@ -1,0 +1,28 @@
+#motors[hidden],#motor-more[hidden]{display:none}
+#motors{margin:12px 0 35px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+#motors h3,#motor-view h3{font-size:clamp(20px,2.1vw,28px);letter-spacing:-.03em;margin:0}
+#motors p,#motor-view p{color:var(--muted);font-size:14px;line-height:1.65;margin:4px 0 14px}
+#motors .grid{row-gap:20px}
+#motors .art{aspect-ratio:12/7;background:#e8ecef}
+#motors .art img{width:100%;height:100%;object-fit:contain}
+#motors .cardhead{flex-wrap:wrap;margin-top:8px}
+#motors .cardhead strong{font-size:clamp(15px,1.35vw,18px)}
+#motors .cardhead small{font-size:12px}
+#motor-more{display:block;background:none;color:var(--green);border:1px solid var(--line);padding:10px 24px;border-radius:5px;margin:22px auto 0}
+#motor-view{padding:0;width:min(890px,94vw);overscroll-behavior:contain}
+#motor-view::backdrop{background:#0d211db0;backdrop-filter:blur(5px)}
+.motor-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#motor-view header,#motor-view section{padding:16px 20px}
+#motor-view button,#motor-more{cursor:pointer}
+#motor-view button{color:inherit;border:1px solid var(--line);border-radius:5px;background:none;min-height:36px;padding:5px 12px}
+#motor-view button[aria-pressed=true]{background:var(--green);color:white}
+#motor-dial{width:100%;aspect-ratio:12/7;touch-action:pan-y;cursor:grab;background-color:#e7ecef;background-repeat:no-repeat;user-select:none;position:relative}
+#motor-dial:active{cursor:grabbing}
+#motor-dial span{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);color:#415348;font-size:12px;white-space:nowrap}
+#motor-view .motor-variants{display:flex;gap:6px;flex-wrap:wrap}
+#motor-view .motor-arrows{display:flex;gap:10px;align-items:center;font:13px var(--mono)}
+#motor-view .motor-spec{margin-top:12px;font-size:14px;line-height:1.6}
+#motor-view p{margin-bottom:0;font-size:13px}
+#motor-view a{color:var(--green);text-underline-offset:3px}
+#motor-view a:focus-visible,#motor-dial:focus-visible{outline:3px solid var(--green);outline-offset:-3px}
+@media(max-width:600px){#motor-view header,#motor-view section{padding:12px}#motor-view h3{font-size:18px}#motor-dial span{font-size:10px;bottom:4px}#motor-view .motor-arrows{margin-left:auto}#motors .grid{gap:16px 10px}#motors .cardhead small{font-size:10px}}

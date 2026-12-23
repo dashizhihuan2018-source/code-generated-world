@@ -1,3 +1,4 @@
+import {renderMotors} from './motors.js?v=1';
 import {mountExhibit} from './exhibit.js?v=20261209-gallery';
 
 // 32° perspective views from the component review of these exact GLBs.
@@ -224,6 +225,8 @@ function render() {
   $('#categories').querySelectorAll('button').forEach(b => {
     const active=b.dataset.value===category;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active);
   });
+  const motorCount=renderMotors(!project && (category==='vehicles'||(!category&&!!query)) && !source && !vehicleFilter && !closeOnly && !$('#rebuildOnly').checked,query);
+  if(motorCount)$('#count').textContent='实渲 '+motorCount+' 组 · 编号模型 '+items.length+' 件';
   const showMedusa = !project && (category === 'people' || (!category && query && '美杜莎 彩鳞 medusa'.includes(query))) &&
     (!query || '美杜莎 彩鳞 medusa 人物 动作'.includes(query)) && !source && !$('#rebuildOnly').checked;
   const cards = items.map((a,i) => {
