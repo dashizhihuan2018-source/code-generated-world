@@ -20,14 +20,23 @@ let catalog = [], category = '', selected, studio, object, frame, generation = 0
 let modelProfiles, treeEditor, treeRequest;
 const codeTree = asset => asset?.category==='trees' && /^SM00(59|6[0-3])$/.test(asset.number);
 
-async function loadVerifiedModel(asset,loader,signal) {
+const campusPreview = asset => ['JZ0191','JZ0192','SM0059'].includes(asset.number);
+
+async function loadVerifiedModel(asset,loader,signal,part=false) {
+  const number=asset.number, campus=campusPreview(asset);
+  if(part)asset=asset.partView;
   const url=$('#tree-lod')?.value || asset.file;
   const hash=asset.streetLOD?.levels.find(level=>level.file===url)?.hash || asset.hash;
   const mirror=url.replace(/^https:\/\/raw\.githubusercontent\.com\/([^/]+\/[^/]+)\/([0-9a-f]{40})\//,'https://cdn.jsdelivr.net/gh/$1@$2/');
-  for (const path of new Set([url,mirror])) {
+  const paths=[url,mirror];
+  if(campus && url===asset.file) {
+    const file=number+(part?'-south':'')+'.glb';
+    paths.unshift('https://dashizhihuan2018-source.github.io/seu-digital-twin/scene-kit/models/'+file+'?v='+hash.slice(0,12));
+  }
+  for (const path of new Set(paths)) {
     const request=new AbortController();
     const stop=()=>request.abort();
-    const timer=setTimeout(stop,path===url?(project==='linjian' && asset.bytes>18000000?90000:12000):45000);
+    const timer=setTimeout(stop,(campus || project==='linjian') && asset.bytes>18000000 ? 90000 : (path===mirror ? 45000 : 12000));
     signal.addEventListener('abort',stop);
     try {
       if(signal.aborted)throw new Error('已取消读取');
@@ -452,7 +461,7 @@ $('#edit-tree').onclick=()=>{if(treeEditor)treeEditor.open();else preview(false,
 async function preview(autoOrbit = false, edit = false, part = false) {
   treeRequest?.abort();
   const editable=codeTree(selected);
-  treeRequest=(editable || selected.project==='linjian' || (project==='linjian' && collections.linjian.numbers.includes(selected.number)))?new AbortController():null;
+  treeRequest=(editable || campusPreview(selected) || selected.project==='linjian' || (project==='linjian' && collections.linjian.numbers.includes(selected.number)))?new AbortController():null;
   const request=treeRequest;
   if(request){$('#edit-tree').disabled=true;$('#view').disabled=true}
   const revision = ++generation;
@@ -461,7 +470,7 @@ async function preview(autoOrbit = false, edit = false, part = false) {
     $('#status').textContent='正在读取 '+asset.format+' 模型…';
     const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js?v=4066trees1'),import('./vendor/viewer-tools.js')]);
     const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-    const model = request ? await loadVerifiedModel(asset,loader,request.signal) : asset.volume
+    const model = request ? await loadVerifiedModel(asset,loader,request.signal,part) : asset.volume
       ? {scene:await (await import('./volume.js')).loadVolume(asset.volume)}
       : await loader.loadAsync(part ? asset.partView.file : ($('#tree-lod')?.value || asset.file));
     const next = model.scene;
