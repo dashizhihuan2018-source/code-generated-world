@@ -17,7 +17,33 @@ function sourceLabel(asset) {
   return asset.origin==='derived' && asset.modifier ? '授权模型改编' : sourceNames[asset.origin];
 }
 let catalog = [], category = '', selected, studio, object, frame, generation = 0;
-let modelProfiles;
+let modelProfiles, treeEditor, treeRequest;
+const codeTree = asset => asset?.category==='trees' && /^SM00(59|6[0-3])$/.test(asset.number);
+
+async function loadTree(asset,loader,signal) {
+  const url=$('#tree-lod')?.value || asset.file;
+  const hash=asset.streetLOD?.levels.find(level=>level.file===url)?.hash || asset.hash;
+  const mirror=url.replace(/^https:\/\/raw\.githubusercontent\.com\/([^/]+\/[^/]+)\/([0-9a-f]{40})\//,'https://cdn.jsdelivr.net/gh/$1@$2/');
+  for (const path of new Set([url,mirror])) {
+    const request=new AbortController();
+    const stop=()=>request.abort();
+    const timer=setTimeout(stop,path===url?12000:45000);
+    signal.addEventListener('abort',stop);
+    try {
+      if(signal.aborted)throw new Error('已取消读取');
+      const response=await fetch(path,{signal:request.signal,referrerPolicy:'no-referrer'});
+      if(!response.ok)throw new Error(String(response.status));
+      const data=await response.arrayBuffer();
+      const digest=await crypto.subtle.digest('SHA-256',data);
+      const hex=Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');
+      if(hex!==hash)throw new Error('模型校验失败');
+      return await loader.parseAsync(data,'');
+    }catch(e){
+      if(signal.aborted||path===mirror)throw e;
+      $('#status').textContent='正在从备用地址读取同版树木…';
+    }finally{clearTimeout(timer);signal.removeEventListener('abort',stop)}
+  }
+}
 let project = '';
 let collections = {};
 const scope = new Map(), sceneTags = new Map();
@@ -25,7 +51,7 @@ const notes = {
   rocketbox: '40 名成人、71 名职业角色、4 名儿童。可按 RW 编号或微软原名搜索，打开 3D 预览可切换行走与站立。',
   housing: '住宅更新从拆前现状、施工临设到回迁入住。尺寸供方案选型，使用前按项目复核。人物等共享素材请逐件查看署名与许可。',
   tuisi: '同里退思园的屋宇、门窗、山石、花木与铺地。形制与尺寸为选型推拟，可用 TS01 等原编号查找。',
-  seu: '东南大学四牌楼与九龙湖的建筑、植物、行人、通勤自行车与人文楼家具。搜索“人文楼”查看 49 件室内素材，输入 JZ0191 查看新文科大楼外观。局部为估绘，供组景与外观比对。',
+  seu: '东南大学四牌楼与九龙湖的建筑、植物、行人、通勤自行车与人文楼家具。选择树木后点“编辑植被”，可调整树形、枝叶和新枝。搜索“人文楼”查看 49 件室内素材，输入 JZ0191 查看新文科大楼外观。局部为估绘，供组景与外观比对。',
   hangzhou: '杭州街巷、园林与水岸模型。可按地点筛选，查看每件模型的适用场景和依据。'
 };
 function buildCollections(data) {
@@ -215,7 +241,7 @@ function render() {
   const subset=project==='housing' && collections.housing.sets[$('#housingSet').value];
   const items = numbered ? models.filter(a=>a.number===query.toUpperCase()) : models.filter(a =>
     (!subset || subset.includes(a.number)) && (!placesEnabled || !menu.value || a.scene===menu.value) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator || a.hasRecipe) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : source==='sketchfab-02' ? a.selection==='seu-housing-02' : source==='sketchfab-selection' ? ['seu-housing-01','seu-housing-02'].includes(a.selection) : source==='sketchfab' ? /^(https?:\/\/)(www\.)?sketchfab\.com\//i.test(a.url) : a.origin===source)) &&
-    [a.id,a.name,a.sourcePlatform,a.projectCode,...(sceneTags.get(a.number) || []),a.category==='people'?'居民 行人':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
+    [a.id,a.name,codeTree(a)?'可编辑代码树 编辑植被 参数化树木':'',a.sourcePlatform,a.projectCode,...(sceneTags.get(a.number) || []),a.category==='people'?'居民 行人':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
   if(subset) items.sort((a,b)=>subset.indexOf(a.number)-subset.indexOf(b.number));
   const label=project?collections[project].label:'总库';
   const scopeText=label+' '+models.length+' 件'+(project?' · 总库 '+catalog.length+' 件':'');
@@ -234,6 +260,7 @@ function render() {
     const art = el('span',null,'art'), img = el('img');
     img.src = a.preview; img.alt = ''; img.loading = i<4?'eager':'lazy';
     art.append(img,el('span',sourceLabel(a),'type'));
+    if(codeTree(a))art.append(el('span','可编辑代码树','tree-badge'));
     const head = el('span',null,'cardhead');
     head.append(el('strong',a.name),el('small',(a.number ? a.number+' · ' : '')+labels[a.category]+' / '+a.format));
     card.append(art,head,el('span',a.description,'summary'));
@@ -259,6 +286,8 @@ function render() {
 }
 function inspect(asset, updateURL=true) {
   selected = asset;
+  $('#edit-tree').hidden=!codeTree(asset);
+  $('#edit-tree').disabled=false;
   setOrbit(false);
   $('#orbit-motion').hidden = true;
   $('#gait').hidden=true;
@@ -393,15 +422,21 @@ function setOrbit(active) {
   $('#orbit-motion').textContent = active ? '暂停环绕' : '开始环绕';
 }
 $('#orbit-motion').onclick = () => setOrbit(!orbit);
-async function preview(autoOrbit = false) {
+$('#edit-tree').onclick=()=>{if(treeEditor)treeEditor.open();else preview(false,true)};
+async function preview(autoOrbit = false, edit = false) {
+  treeRequest?.abort();
+  treeRequest=codeTree(selected)?new AbortController():null;
+  const request=treeRequest;
+  if(request){$('#edit-tree').disabled=true;$('#view').disabled=true}
   const revision = ++generation;
   try {
     const asset=selected;
     $('#status').textContent='正在读取 '+asset.format+' 模型…';
-    const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js?v=4062'),import('./vendor/viewer-tools.js')]);
-    const model = asset.volume
+    const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js?v=4066trees1'),import('./vendor/viewer-tools.js')]);
+    const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+    const model = request ? await loadTree(asset,loader,request.signal) : asset.volume
       ? {scene:await (await import('./volume.js')).loadVolume(asset.volume)}
-      : await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync($('#tree-lod')?.value || asset.file);
+      : await loader.loadAsync($('#tree-lod')?.value || asset.file);
     const next = model.scene;
     let mixer;
     const walk = model.animations?.find(clip=>clip.name==='Walk');
@@ -449,13 +484,21 @@ async function preview(autoOrbit = false) {
     }
     if (revision!==generation) {disposeObject(next);return;}
     studio ??= makeStudio($('#canvas'),{interactive:true});
+    let panel;
+    try{
+      [panel]=await Promise.all([request?import('./tree-panel.js?v=1'):null,studio.environmentReady]);
+    }catch(error){disposeObject(next);throw error}
+    if(revision!==generation){disposeObject(next);return}
+    cancelAnimationFrame(frame);
+    treeEditor?.dispose();treeEditor=null;
     if(object)disposeObject(object);
-    object=next;await studio.environmentReady;
-    if(revision!==generation)return;
+    object=next;
     $('#poster').hidden=true;$('#canvas').hidden=false;$('#view').hidden=true;$('#detailpic').hidden=true;
     const reviewedView=asset.componentView;
     const componentView=reviewedView?.modelSHA256===asset.hash ? reviewedView : componentViews[asset.hash];
-    studio.show(object,{componentView,background:asset.volume?'#63819d':'#d6d7cf',shadows:!asset.volume,direction:asset.direction});
+    const fit=target=>studio.show(target,{componentView,background:asset.volume?'#63819d':'#d6d7cf',shadows:!asset.volume,direction:asset.direction});
+    if(panel)treeEditor=panel.mountTree(asset,object,{fit,stopOrbit:()=>setOrbit(false)});
+    fit(treeEditor?.base || object);
     $('#gait').hidden=!mixer;
     $('#orbit-motion').hidden = asset.format !== 'GLB';
     setOrbit(autoOrbit && !matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -463,22 +506,26 @@ async function preview(autoOrbit = false) {
     focusButton.dataset.label=componentView ? '查看'+componentView.label : '查看三维局部';
     focusButton.textContent=focusButton.dataset.label;
     focusButton.hidden=!studio.hasDetail;
-    $('#status').textContent='拖动旋转，滚轮或双指缩放。';
+    $('#status').textContent=treeEditor?'拖动旋转，双指缩放。右键也可编辑植被。':'拖动旋转，滚轮或双指缩放。';
+    if(edit)treeEditor?.open();
     
     cancelAnimationFrame(frame);
     let previousTime;
     function draw(t) {
       const stage=$('.stage'), ratio=Math.min(2,window.devicePixelRatio || 1);
       const w=Math.max(1,Math.round(stage.clientWidth*ratio)),h=Math.max(1,Math.round(stage.clientHeight*ratio));
-      if ($('#canvas').width!==w || $('#canvas').height!==h) studio.resize(w,h);
+      const resized=$('#canvas').width!==w || $('#canvas').height!==h;
+      if(resized)studio.resize(w,h);
       const dt = previousTime === undefined ? 0 : Math.min((t - previousTime) / 1000, 0.05);
       mixer?.update(dt);
-      studio.draw(dt);
+      const changed=treeEditor?.draw(t);
+      studio.draw(dt,!treeEditor || changed || resized);
       previousTime = t;
       frame=requestAnimationFrame(draw);
     }
     frame=requestAnimationFrame(draw);
   } catch (e) {if(revision===generation)$('#status').textContent='预览未能打开。'+e.message;}
+  finally{if(revision===generation)$('#edit-tree').disabled=$('#view').disabled=false}
 }
 $('#detail').addEventListener('close',async () => {
   const url=new URL(location.href);
@@ -486,10 +533,12 @@ $('#detail').addEventListener('close',async () => {
   url.searchParams.delete('preview');
   history.replaceState(null,'',url);
   ++generation;cancelAnimationFrame(frame);
+  treeRequest?.abort();treeRequest=null;treeEditor?.dispose();treeEditor=null;
+  $('#view').disabled=false;
   $('#gait').onclick=null;
   setOrbit(false);
   const previous=object;object=null;
-  if(previous)(await import('./studio.js?v=4062')).disposeObject(previous);
+  if(previous)(await import('./studio.js?v=4066trees1')).disposeObject(previous);
 });
 $('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close();});
 $('#detailpic').onclick=()=>{const zoom=$('#detailpic').textContent==='查看局部';$('#poster').src=zoom?selected.detail:selected.preview;$('#detailpic').textContent=zoom?'查看全貌':'查看局部';};
@@ -597,7 +646,8 @@ try {
   const linked=catalog.find(asset=>asset.id===shared || (shared && asset.number===shared.toUpperCase()));
   if (linked) {
     inspect(linked, false);
-    if (params.get('preview') === '1' && (linked.format === 'GLB' || linked.volume)) {
+    if (params.get('preview') === 'edit' && codeTree(linked))preview(false,true);
+    else if (params.get('preview') === '1' && (linked.format === 'GLB' || linked.volume)) {
       preview(linked.format === 'GLB');
     }
   }

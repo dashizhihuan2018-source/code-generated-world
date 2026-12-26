@@ -1,0 +1,65 @@
+/* Copyright © 2026 Nankong. 保留所有权利 */
+.tree-badge{position:absolute;bottom:10px;left:10px;color:#f8faea;background:#164635ed;border-radius:4px;padding:5px 9px;font-size:12px;font-weight:600}
+#edit-tree,.tree-actions button,#tree-tabs button{font:inherit;border:1px solid var(--line);border-radius:6px;background:none;font-size:14px;padding:8px 12px}
+#edit-tree{display:flex;align-items:center;gap:7px;background:#dff2b7;color:#153e31;font-weight:650;border:1px solid #bfd994}
+#edit-tree:disabled,#view:disabled{cursor:progress;opacity:.62}
+#detail.tree-open{width:min(1080px,96vw);max-height:95dvh}
+.tree-open .info{display:none}
+.tree-open .details{grid-template-columns:minmax(0,1fr) clamp(350px,36vw,410px);gap:24px}
+.tree-open .stage{min-height:0}
+#tree-controls{position:absolute;bottom:14px;left:12px;display:flex;gap:6px}
+#tree-controls button{position:static;background:#fafbf1e8}
+#tree-controls [aria-pressed=true],#tree-save{background:var(--green);color:white;border-color:var(--green)}
+#tree-panel{display:flex;flex-direction:column;min-width:0;height:min(645px,calc(94dvh - 91px));padding:6px 2px 2px}
+#tree-panel header{display:flex;align-items:center;justify-content:space-between}
+#tree-panel header>span{font-size:13px;color:var(--green);font-weight:600}
+#tree-meta{font:12px/1.4 var(--mono);color:var(--muted)}
+#tree-title{font-size:27px;margin:4px 0 12px}
+#tree-tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;background:#e9eddf;border-radius:7px;padding:4px}
+#tree-tabs button{padding:7px 2px;border:0;color:#425a4d;font-weight:600}
+#tree-tabs [aria-pressed=true]{background:#fff;color:#153f31;box-shadow:0 1px 3px #263b301f}
+#tree-fields{overflow:auto;flex:1;overscroll-behavior:contain;margin-block:8px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+#tree-fields label{display:grid;grid-template-columns:6em minmax(0,1fr) 5em;align-items:center;gap:10px;min-height:49px;margin:0 2px;border-bottom:1px solid #dce2d4;font-size:14px}
+#tree-fields output{font:13px var(--mono);text-align:right;color:var(--green)}
+#tree-fields input[type=range]{width:100%;height:34px;cursor:pointer;appearance:none;margin:0;background:linear-gradient(to right,#38765c var(--fill),#d7dfce var(--fill)) center/100% 4px no-repeat;accent-color:var(--green)}
+#tree-fields input::-webkit-slider-thumb{appearance:none;width:16px;height:16px;background:#fff;border:3px solid var(--green);box-shadow:0 1px 3px #20362e33;border-radius:50%}
+.tree-color{display:flex;gap:8px;align-items:center}
+.tree-color input{cursor:pointer;padding:0;height:32px;flex:1;min-width:32px;border:0;background:none}
+.tree-color input::-webkit-color-swatch-wrapper{padding:2px 0}
+.tree-color input::-webkit-color-swatch{border:1px solid #20362e26;border-radius:5px}
+.tree-color button{color:var(--muted);font-size:12px;border:0;background:none;padding:6px 0;white-space:nowrap}
+#tree-fields p,#tree-message{margin:5px 0 10px;font-size:13px;color:var(--muted);line-height:1.5}
+.tree-actions{display:flex;gap:8px;border-top:1px solid var(--line);padding-top:14px}
+.tree-actions button{padding:10px 15px}
+#tree-reset{border-color:transparent;margin-right:auto;padding-left:0}
+#tree-save{font-weight:600}
+@media(max-width:760px) and (orientation:portrait){
+  #detail.tree-open{padding:12px}
+  .tree-open .details{grid-template-columns:minmax(0,1fr);gap:10px}
+  .tree-open .stage{height:31dvh}
+  .tree-open .detailbar{margin-bottom:8px}
+  #tree-panel{padding:0;height:calc(63dvh - 80px)}
+  #tree-title{font-size:21px;margin:0}
+  #tree-panel header{margin-bottom:8px}
+  #tree-meta{font-size:11px}
+  #tree-tabs button{padding:6px 2px;font-size:13px}
+  #tree-fields label{min-height:43px;font-size:13px;gap:6px;grid-template-columns:6em minmax(0,1fr) 4.6em}
+  #tree-fields output{font-size:12px}
+  .tree-actions{padding-top:8px}
+  .tree-actions button{padding:8px 10px;font-size:13px}
+  #tree-message{font-size:12px;margin:0 0 6px}
+  #tree-controls{bottom:7px;left:7px}
+  #tree-controls button,.tree-open .stage button{padding:5px 7px;font-size:12px}
+}
+@media(orientation:landscape) and (max-height:570px){
+  #detail.tree-open{padding:8px}
+  .tree-open .details{grid-template-columns:minmax(0,1fr) minmax(295px,48%);gap:10px}
+  .tree-open .detailbar{margin-bottom:5px}
+  #tree-panel{height:calc(94dvh - 56px);padding:0}
+  #tree-panel header>span,#tree-meta{display:none}
+  #tree-title{font-size:17px;margin:0 0 4px}
+  #tree-tabs button,.tree-actions button{padding:5px;font-size:13px}
+  #tree-fields label{font-size:12px;min-height:36px;gap:6px}
+  .tree-actions{padding-top:4px}
+  #tree-message{margin:0;font-size:11px}
+}

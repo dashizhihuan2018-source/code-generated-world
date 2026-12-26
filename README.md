@@ -14,6 +14,10 @@
 
 [新文科大楼 C17](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&asset=JZ0191&preview=1) 同步构建 256 的外观模型。[东大模型与配景](https://dashizhihuan2018-source.github.io/seu-digital-twin/scene-kit/) · [第二批 24 件](https://dashizhihuan2018-source.github.io/code-generated-world/?source=sketchfab-02#library) · 按编号调用清单 [东大](downloads/sketchfab-seu.json) / [住宅](downloads/sketchfab-housing.json)。
 
+[东大可编辑代码树](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&category=trees#library) · [直接编辑法国梧桐](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&category=trees&asset=SM0059&preview=edit#library)
+
+法国梧桐、六朝松、湖岸垂柳、落叶玉兰、梅园梅花沿用 SM0059–SM0063。点「编辑植被」或在三维预览中右键，调整树形、枝叶、表皮，或增加多级新枝。玉兰和梅花按花朵调整。风动可以单独开关。「保存本株」按编号保存到当前浏览器，垂柳两档共用修改。「恢复原貌」后再保存即可清除修改。预览不改变公共模型，不同步到东大 App。原创模型和专用建模源码仍需授权。
+
 [校园行人](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&category=people#library) 新增 10 件 Microsoft Rocketbox 成人角色。可在 3D 预览中切换行走与站立。每件 GLB 含 Walk、Idle 动画，Y 向上，+Z 朝前，沿路径播放时按 `gltf.scene.userData.stride` 米推进一个行走周期。模型和动作沿用微软 MIT 许可。
 
 [RW0021 建筑系学生](https://dashizhihuan2018-source.github.io/code-generated-world/?asset=RW0021&preview=1) 保留原号，增加跑步、冲刺和骑行。可独立调用 [CL0112 通勤自行车](https://dashizhihuan2018-source.github.io/code-generated-world/?asset=CL0112&preview=1)。人物详情提供红色外套原版。

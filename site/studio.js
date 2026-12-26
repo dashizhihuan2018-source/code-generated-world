@@ -157,7 +157,12 @@ export function studio(canvas, {interactive = false, transparent = false} = {}) 
     controls.update();
     return Boolean(wholeView);
   }
-  function draw(delta){controls?.update(delta);renderer.render(scene,camera);}
+  let dirty=true;
+  controls?.addEventListener('change',()=>{dirty=true});
+  function draw(delta, force=true){
+    controls?.update(delta);
+    if(force||dirty){renderer.render(scene,camera);dirty=false}
+  }
   function setOrbit(active) {
     if (controls) {
       controls.autoRotate = active;
