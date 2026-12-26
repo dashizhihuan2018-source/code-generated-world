@@ -1,4 +1,4 @@
-import {renderMotors} from './motors.js?v=1';
+import {renderMotors} from './motors.js?v=2';
 import {mountExhibit} from './exhibit.js?v=20261209-gallery';
 
 // 32° perspective views from the component review of these exact GLBs.
@@ -20,14 +20,14 @@ let catalog = [], category = '', selected, studio, object, frame, generation = 0
 let modelProfiles, treeEditor, treeRequest;
 const codeTree = asset => asset?.category==='trees' && /^SM00(59|6[0-3])$/.test(asset.number);
 
-async function loadTree(asset,loader,signal) {
+async function loadVerifiedModel(asset,loader,signal) {
   const url=$('#tree-lod')?.value || asset.file;
   const hash=asset.streetLOD?.levels.find(level=>level.file===url)?.hash || asset.hash;
   const mirror=url.replace(/^https:\/\/raw\.githubusercontent\.com\/([^/]+\/[^/]+)\/([0-9a-f]{40})\//,'https://cdn.jsdelivr.net/gh/$1@$2/');
   for (const path of new Set([url,mirror])) {
     const request=new AbortController();
     const stop=()=>request.abort();
-    const timer=setTimeout(stop,path===url?12000:45000);
+    const timer=setTimeout(stop,path===url?(project==='linjian' && asset.bytes>18000000?90000:12000):45000);
     signal.addEventListener('abort',stop);
     try {
       if(signal.aborted)throw new Error('已取消读取');
@@ -40,7 +40,7 @@ async function loadTree(asset,loader,signal) {
       return await loader.parseAsync(data,'');
     }catch(e){
       if(signal.aborted||path===mirror)throw e;
-      $('#status').textContent='正在从备用地址读取同版树木…';
+      $('#status').textContent='正在从备用地址读取同版模型…';
     }finally{clearTimeout(timer);signal.removeEventListener('abort',stop)}
   }
 }
@@ -49,6 +49,7 @@ let collections = {};
 const scope = new Map(), sceneTags = new Map();
 const notes = {
   rocketbox: '40 名成人、71 名职业角色、4 名儿童。可按 RW 编号或微软原名搜索，打开 3D 预览可切换行走与站立。',
+  linjian: '从办公区入口到宿舍院落，可按用途选取房屋、设施、植被和人物。车辆栏另列四款车的多角度实渲和小米 SU7 外部演示。尺寸供布置参考。',
   housing: '住宅更新从拆前现状、施工临设到回迁入住。尺寸供方案选型，使用前按项目复核。人物等共享素材请逐件查看署名与许可。',
   tuisi: '同里退思园的屋宇、门窗、山石、花木与铺地。形制与尺寸为选型推拟，可用 TS01 等原编号查找。',
   seu: '东南大学四牌楼与九龙湖的建筑、植物、行人、通勤自行车与人文楼家具。选择树木后点“编辑植被”，可调整树形、枝叶和新枝。搜索“人文楼”查看 49 件室内素材，输入 JZ0191 查看新文科大楼外观。局部为估绘，供组景与外观比对。',
@@ -62,7 +63,7 @@ function buildCollections(data) {
   for(const [key,{label,numbers,topics}] of Object.entries(collections)){
     scope.set(key,numbers.map(number=>{
       const tags=sceneTags.get(number) || [];
-      tags.push(label,topics?.[number] || '',key==='housing'?'住宅更新 小区':key==='tuisi'?'苏园':'');
+      tags.push(label,topics?.[number] || '',key==='housing'?'住宅更新 小区':key==='tuisi'?'苏园':key==='linjian'?'临建 临设 临时建筑 营地':'');
       sceneTags.set(number,tags);
       return byNumber.get(number);
     }).filter(Boolean));
@@ -80,8 +81,19 @@ function buildCollections(data) {
   for(const link of document.querySelectorAll('a[href="#library"]')){
     link.onclick=event=>{event.preventDefault();setProject('');};
   }
-  for(const [name,ids] of Object.entries(collections.housing?.sets || {})){
-    $('#housingSet').add(new Option(name+' · '+ids.length,name));
+}
+function showSets(project) {
+  const housing=project==='housing', linjian=project==='linjian';
+  $('#housingPanel').hidden=!housing&&!linjian;
+  $('#housingTools').hidden=!housing;
+  $('#housingTools').open=false;
+  $('#fleetLink').hidden=!linjian;
+  if(!housing&&!linjian)return;
+  const menu=$('#housingSet'),label=linjian?'临建':'住宅';
+  menu.setAttribute('aria-label',label+'组合');
+  menu.replaceChildren(new Option('全部'+label+'模型 · 按组合筛选',''));
+  for(const [name,ids] of Object.entries(collections[project].sets || {})){
+    menu.add(new Option(name+' · '+ids.length,name));
   }
 }
 function setProject(value, update = true) {
@@ -109,20 +121,25 @@ function setProject(value, update = true) {
     b.replaceChildren(document.createTextNode(labels[key] || '全部'),el('span',String(total),'tally'));
     b.disabled=!total;
   }
-  const housing=project==='housing';
-  $('#housingPanel').hidden=!housing;
-  $('#housingTools').open=false;
+  const housing=project==='housing',linjian=project==='linjian';
+  showSets(project);
   $('#projectNote').hidden=!notes[project];
   $('#projectNote').textContent=notes[project] || '';
   $('#cyclingPack')?.remove();
   $('#sceneKit')?.remove();
-  if(project==='seu'||project==='housing'){
+  if(linjian){
+    const kit=el('a','临建编号清单 ↓','ref');
+    kit.id='sceneKit';
+    kit.href='./downloads/linjian.json';
+    kit.download='linjian.json';
+    $('#projectLinks').append(kit);
+  } else if(project==='seu'||housing){
     const kit=el('a',project==='seu'?'新文科大楼与配景 ↗':'住宅配景调用清单 ↓','ref');
     kit.id='sceneKit';
     kit.href=project==='seu'?'https://dashizhihuan2018-source.github.io/seu-digital-twin/scene-kit/':'./downloads/sketchfab-housing.json';
     $('#projectLinks').append(kit);
   }
-  $('#projectLinks').hidden=!['housing','tuisi','seu'].includes(project);
+  $('#projectLinks').hidden=!['housing','linjian','tuisi','seu'].includes(project);
   $('#textures').hidden=false;
   $('#bundle').toggleAttribute('download',project==='rocketbox');
   if(project==='rocketbox'){
@@ -135,10 +152,10 @@ function setProject(value, update = true) {
     const title='模型授权申请 · '+collections[project].label;
     $('#bundle').href=repository+'/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent('模型编号、用途和范围（请勿填写隐私信息）');
     $('#bundle').textContent='原创模型申请授权 ↗';
-    $('#textures').hidden=housing;
+    $('#textures').hidden=housing||linjian;
     $('#textures').href='./downloads/'+project+'-textures-v1.zip';
     $('#textures').textContent='下载 2K 材质包';
-    if(!housing) $('#projectNote').textContent+=' 配套材质来自 Poly Haven，供试配，未烘入模型。';
+    if(!housing&&!linjian) $('#projectNote').textContent+=' 配套材质来自 Poly Haven，供试配，未烘入模型。';
   }
   if(update) {
     render();
@@ -159,7 +176,7 @@ window.addEventListener('popstate',()=>{
 });
 $('#housingSet').onchange=()=>{
   const name=$('#housingSet').value;
-  setProject('housing',false);
+  setProject(project,false);
   $('#housingSet').value=name;
   category='';
   $('#source').value=$('input[type=search]').value='';
@@ -231,14 +248,14 @@ function render() {
   menu.value=places.includes(previous) ? previous : '';
   $('#placeFilter').hidden=!placesEnabled;
   const vehicleMenu=$('#vehicle-use');
-  vehicleMenu.hidden=category!=='vehicles';
+  vehicleMenu.hidden=category!=='vehicles'||project==='linjian';
   const vehicleFilter=vehicleMenu.hidden ? '' : vehicleMenu.value;
   const animalMenu=$('#animal-use');
   animalMenu.hidden=category!=='animals';
   const numbered=/^[a-z]{2}[0-9]{4}$/i.test(query);
   const closeOnly = $('#closeOnly').checked;
   const models=scope.get(project);
-  const subset=project==='housing' && collections.housing.sets[$('#housingSet').value];
+  const subset=collections[project]?.sets?.[$('#housingSet').value];
   const items = numbered ? models.filter(a=>a.number===query.toUpperCase()) : models.filter(a =>
     (!subset || subset.includes(a.number)) && (!placesEnabled || !menu.value || a.scene===menu.value) && (!vehicleFilter || (vehicleFilter==='field' ? a.vehicleUse?.fieldUse : a.vehicleUse?.kind===vehicleFilter)) && (animalMenu.hidden || matchesAnimalUse(a,animalMenu.value)) && (!$('#rebuildOnly').checked || a.generator || a.hasRecipe) && (!closeOnly || a.review==='推荐近景') && (!category || a.category===category) && (category!=='roads' || !$('#landform').value || a.subtype===$('#landform').value) && (!source || (inHangzhou ? (!shortlist || hangzhouSelection(a)) && a.city==='杭州' && (!menu.value || a.scene===menu.value) : source==='sketchfab-02' ? a.selection==='seu-housing-02' : source==='sketchfab-selection' ? ['seu-housing-01','seu-housing-02'].includes(a.selection) : source==='sketchfab' ? /^(https?:\/\/)(www\.)?sketchfab\.com\//i.test(a.url) : a.origin===source)) &&
     [a.id,a.name,codeTree(a)?'可编辑代码树 编辑植被 参数化树木':'',a.sourcePlatform,a.projectCode,...(sceneTags.get(a.number) || []),a.category==='people'?'居民 行人':'',a.description,a.scene,a.season,a.localNote,labels[a.category],a.author].join(' ').toLowerCase().includes(query));
@@ -251,8 +268,14 @@ function render() {
   $('#categories').querySelectorAll('button').forEach(b => {
     const active=b.dataset.value===category;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active);
   });
-  const motorCount=renderMotors(!project && (category==='vehicles'||(!category&&!!query)) && !source && !vehicleFilter && !closeOnly && !$('#rebuildOnly').checked,query);
-  if(motorCount)$('#count').textContent='实渲 '+motorCount+' 组 · 编号模型 '+items.length+' 件';
+  const fleet=project==='linjian' && (!subset || subset.some(n=>n.startsWith('CL')));
+  const extras=(!project||fleet) && (category==='vehicles'||(!category&&(query||subset))) &&
+    !source && !vehicleFilter && !closeOnly && !$('#rebuildOnly').checked;
+  const motorCount=renderMotors(extras,query,fleet?collections.linjian.motors:null);
+  const demo=fleet && extras && ['小米su7','xiaomi','车辆','汽车','alphardex'].some(term=>term.includes(query.replace(/\s+/g,'')));
+  $('#externalCar').hidden=!demo;
+  if(!project && motorCount)$('#count').textContent='实渲 '+motorCount+' 组 · 编号模型 '+items.length+' 件';
+  else if(motorCount||demo)$('#count').textContent=['编号模型 '+items.length+' 件',motorCount?'实渲 '+motorCount+' 组':'',demo?'外部演示 1 项':''].filter(Boolean).join(' · ');
   const showMedusa = !project && (category === 'people' || (!category && query && '美杜莎 彩鳞 medusa'.includes(query))) &&
     (!query || '美杜莎 彩鳞 medusa 人物 动作'.includes(query)) && !source && !$('#rebuildOnly').checked;
   const cards = items.map((a,i) => {
@@ -309,6 +332,9 @@ function inspect(asset, updateURL=true) {
   $('#copy-number').hidden=!asset.number;
   if(asset.projectCode)specs.push(['选材原编号',asset.projectCode]);
   if(asset.scene)specs.push(['适用场景',asset.scene]);
+  if(project==='linjian' && asset.project!==project && collections.linjian.topics[asset.number]){
+    specs.push(['临建设计选用',collections.linjian.topics[asset.number]]);
+  }
   if(asset.season)specs.push(['适用时节',asset.season]);
   const vehicle=asset.vehicleUse;
   if(vehicle)specs.push(['车辆用途',vehicle.kind],['证据范围',vehicle.scope]);
@@ -425,7 +451,8 @@ $('#orbit-motion').onclick = () => setOrbit(!orbit);
 $('#edit-tree').onclick=()=>{if(treeEditor)treeEditor.open();else preview(false,true)};
 async function preview(autoOrbit = false, edit = false, part = false) {
   treeRequest?.abort();
-  treeRequest=codeTree(selected)?new AbortController():null;
+  const editable=codeTree(selected);
+  treeRequest=(editable || selected.project==='linjian' || (project==='linjian' && collections.linjian.numbers.includes(selected.number)))?new AbortController():null;
   const request=treeRequest;
   if(request){$('#edit-tree').disabled=true;$('#view').disabled=true}
   const revision = ++generation;
@@ -434,7 +461,7 @@ async function preview(autoOrbit = false, edit = false, part = false) {
     $('#status').textContent='正在读取 '+asset.format+' 模型…';
     const [{studio:makeStudio,disposeObject}, {GLTFLoader,MeshoptDecoder}] = await Promise.all([import('./studio.js?v=4066trees1'),import('./vendor/viewer-tools.js')]);
     const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-    const model = request ? await loadTree(asset,loader,request.signal) : asset.volume
+    const model = request ? await loadVerifiedModel(asset,loader,request.signal) : asset.volume
       ? {scene:await (await import('./volume.js')).loadVolume(asset.volume)}
       : await loader.loadAsync(part ? asset.partView.file : ($('#tree-lod')?.value || asset.file));
     const next = model.scene;
@@ -486,7 +513,7 @@ async function preview(autoOrbit = false, edit = false, part = false) {
     studio ??= makeStudio($('#canvas'),{interactive:true});
     let panel;
     try{
-      [panel]=await Promise.all([request?import('./tree-panel.js?v=1'):null,studio.environmentReady]);
+      [panel]=await Promise.all([editable?import('./tree-panel.js?v=1'):null,studio.environmentReady]);
     }catch(error){disposeObject(next);throw error}
     if(revision!==generation){disposeObject(next);return}
     cancelAnimationFrame(frame);
@@ -569,7 +596,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4067').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4068').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -616,7 +643,7 @@ $('#vehicle-use').onchange=render;$('#animal-use').onchange=render;$('#rebuildOn
   }
   render();
 };$('input[type=search]').oninput=event=>{
-  if (/^(?:住宅|老旧|原拆原建|单元门|加装电梯|外挂电梯|宅间|小区|邻里|退思园|苏园|东大|东南大学|东大数字孪生|(?:ts|[gsvp])\d{2})/i.test(event.target.value.trim())) $('#closeOnly').checked=false;
+  if (/^(?:临建|临设|营地|住宅|老旧|原拆原建|单元门|加装电梯|外挂电梯|宅间|小区|邻里|退思园|苏园|东大|东南大学|东大数字孪生|(?:ts|[gsvp])\d{2})/i.test(event.target.value.trim())) $('#closeOnly').checked=false;
   render();
 };
 function restoreSource(params) {
@@ -630,8 +657,8 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4067'),
-    readJSON('./downloads/scene-collections.json?v=4067').catch(()=>({}))
+    readJSON('./catalog.json?v=4068'),
+    readJSON('./downloads/scene-collections.json?v=4068').catch(()=>({}))
   ]);
   catalog=models;
   buildCollections(scenes);

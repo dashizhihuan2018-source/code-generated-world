@@ -4,11 +4,13 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-总库按固定编号收录 **1206 件三维素材**，包括 434 件原创程序模型、465 件作者原作、307 件数据重建或授权改编模型。首页可按类别浏览全部模型，可按编号查看模型和授权说明。
+总库按固定编号收录 **1228 件三维素材**，包括 455 件原创程序模型、465 件作者原作、308 件数据重建或授权改编模型。首页可按类别浏览全部模型，可按编号查看模型和授权说明。
 
 [场景库](downloads/scene-collections.json) 按编号引用总库。同一件模型可以用于多个场景，统计时只计一次。新增场景从总库选取编号，新增模型通过 `tools/assign_asset_numbers.py` 登记。SQLite 可用 `SELECT a.number,a.name FROM model_scene m JOIN asset a USING(number) WHERE m.scene='housing' ORDER BY m.position` 读取住宅场景。
 
 [原拆原建住宅 · 294 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=housing#library) 涵盖九类模型。原创住宅模型和生成器须联系南空授权。其他模型逐件查看署名与许可。知末选材链接、材质和场景合成单独列出。
+
+[临建设计 · 38 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian#library) 包含 21 件房屋、设施和场地部件，7 种植被、6 个人物和 4 款车。[按编号查找](downloads/linjian.json) · [停车与车辆](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&category=vehicles#library)。另列 4 款知末车辆实渲与小米 SU7 外部演示。
 
 [退思园 42 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=tuisi#library) · [东大数字孪生 128 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu#library)
 
@@ -31,14 +33,14 @@
 | 类别 | 全部来源 | 推荐近景 | 近景结构（扣除已签认同型） | 可从源文件重建 | 杭州场景 | 杭州可重建近景结构 |
 |---|---:|---:|---:|---:|---:|---:|
 | 树木 | 79 | 57 | 57 | 41 | 26 | 26 |
-| 车辆 | 112 | 110 | 109 | 38 | 89 | 30 |
+| 车辆 | 113 | 110 | 109 | 38 | 89 | 30 |
 | 人物 | 127 | 11 | 11 | 0 | 0 | 0 |
-| 街道配景 | 252 | 121 | 120 | 61 | 111 | 34 |
+| 街道配景 | 260 | 121 | 120 | 61 | 111 | 34 |
 | 天气 | 79 | 66 | 66 | 52 | 46 | 41 |
 | 水体 | 103 | 90 | 87 | 83 | 75 | 72 |
 | 动物 | 113 | 97 | 97 | 41 | 91 | 26 |
-| 建筑 | 192 | 84 | 84 | 66 | 32 | 32 |
-| 道路与地形 | 149 | 128 | 128 | 129 | 103 | 103 |
+| 建筑 | 201 | 84 | 84 | 66 | 32 | 32 |
+| 道路与地形 | 153 | 128 | 128 | 129 | 103 | 103 |
 
 [浏览杭州可重建近景](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=hangzhou-rebuildable#library)可按类型和地点选择独立结构。下载 SQLite 后，可用 `SELECT number, name, scene FROM hangzhou_rebuildable ORDER BY number;` 读取同一批素材。
 

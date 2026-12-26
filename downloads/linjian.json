@@ -1,0 +1,465 @@
+{
+  "label": "临建设计",
+  "sets": {
+    "办公与接待": [
+      "JZ0193",
+      "JZ0194",
+      "PJ0253",
+      "JZ0201",
+      "PJ0254",
+      "PJ0260",
+      "RW0025",
+      "RW0026",
+      "RW0030"
+    ],
+    "宿舍与生活": [
+      "JZ0195",
+      "JZ0196",
+      "JZ0197",
+      "JZ0198",
+      "JZ0199",
+      "PJ0258",
+      "PJ0259",
+      "DL0153"
+    ],
+    "出入口与围挡": [
+      "PJ0253",
+      "JZ0201",
+      "PJ0254",
+      "PJ0260",
+      "DL0152",
+      "RW0037",
+      "RW0038"
+    ],
+    "后勤与用电": [
+      "JZ0200",
+      "PJ0257",
+      "PJ0256",
+      "PJ0258",
+      "PJ0255",
+      "RW0035"
+    ],
+    "停车与车辆": [
+      "DL0150",
+      "PJ0255",
+      "DL0152",
+      "CL0113",
+      "CL0082",
+      "CL0052",
+      "CL0021"
+    ],
+    "绿化与地被": [
+      "DL0151",
+      "SM0006",
+      "SM0054",
+      "SM0066",
+      "SM0071",
+      "SM0072",
+      "SM0075",
+      "SM0077"
+    ],
+    "施工与来访人员": [
+      "RW0035",
+      "RW0037",
+      "RW0038",
+      "RW0025",
+      "RW0026",
+      "RW0030"
+    ]
+  },
+  "models": [
+    {
+      "number": "JZ0193",
+      "name": "双层办公室",
+      "usage": "双层办公室",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=JZ0193",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0193&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0193%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "JZ0194",
+      "name": "三开间会议室",
+      "usage": "三开间会议室",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=JZ0194",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0194&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0194%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "JZ0195",
+      "name": "管理人员宿舍",
+      "usage": "管理人员宿舍",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=JZ0195",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0195&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0195%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "JZ0196",
+      "name": "工人宿舍",
+      "usage": "工人宿舍",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=JZ0196",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0196&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0196%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "JZ0197",
+      "name": "四开间食堂",
+      "usage": "四开间食堂",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=JZ0197",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0197&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0197%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "JZ0198",
+      "name": "双开间卫生间",
+      "usage": "双开间卫生间",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=JZ0198",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0198&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0198%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "JZ0199",
+      "name": "单开间淋浴间",
+      "usage": "单开间淋浴间",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=JZ0199",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0199&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0199%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "JZ0200",
+      "name": "双开间库房",
+      "usage": "双开间库房",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=JZ0200",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0200&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0200%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "PJ0253",
+      "name": "办公区大门",
+      "usage": "办公区大门",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=PJ0253",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20PJ0253&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9APJ0253%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "JZ0201",
+      "name": "门卫室",
+      "usage": "门卫室",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=JZ0201",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0201&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0201%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "DL0150",
+      "name": "五车位停车组",
+      "usage": "五车位停车组",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=DL0150",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20DL0150&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ADL0150%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "DL0151",
+      "name": "条形绿化带",
+      "usage": "条形绿化带",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=DL0151",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20DL0151&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ADL0151%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "PJ0254",
+      "name": "三杆旗台",
+      "usage": "三杆旗台",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=PJ0254",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20PJ0254&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9APJ0254%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "DL0152",
+      "name": "场内道路",
+      "usage": "场内道路",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=DL0152",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20DL0152&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ADL0152%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "DL0153",
+      "name": "室外篮球场",
+      "usage": "室外篮球场",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=DL0153",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20DL0153&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ADL0153%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "PJ0255",
+      "name": "单坡车棚",
+      "usage": "单坡车棚",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=PJ0255",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20PJ0255&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9APJ0255%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "PJ0256",
+      "name": "室外消火栓",
+      "usage": "室外消火栓",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=PJ0256",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20PJ0256&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9APJ0256%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "PJ0257",
+      "name": "临时配电箱",
+      "usage": "临时配电箱",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=PJ0257",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20PJ0257&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9APJ0257%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "PJ0258",
+      "name": "室外洗漱池",
+      "usage": "室外洗漱池",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=PJ0258",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20PJ0258&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9APJ0258%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "PJ0259",
+      "name": "双坡晾晒棚",
+      "usage": "双坡晾晒棚",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=PJ0259",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20PJ0259&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9APJ0259%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "PJ0260",
+      "name": "蓝白围挡",
+      "usage": "蓝白围挡",
+      "author": "Nankong",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=PJ0260",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20PJ0260&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9APJ0260%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "CL0113",
+      "name": "Apollo Intensa Emozione",
+      "usage": "Apollo Intensa Emozione",
+      "author": "ASFGH234",
+      "license": "CC BY 4.0",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=CL0113",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-vehicles/36fee9c030c9257345bbfaf8f68b136a9eb35755/assets/linjian/apollo-571a3a67648c.glb",
+      "sha256": "571a3a67648c3dbdd1984d1c458e0019040ba11508e0f6cc9b925737893278a6",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/linjian-apollo.md"
+    },
+    {
+      "number": "CL0082",
+      "name": "日产 Micra 小型车",
+      "usage": "日产 Micra 小型车",
+      "author": "Nissan France",
+      "license": "CC BY 4.0",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=CL0082",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-vehicles/cfe3b857acdd8a4ee26672a85330d6c3d10107b6/assets/e7baa206c20fc806566d/vehicles-v4-nissan-micra-e7baa206c20fc806.glb",
+      "sha256": "e7baa206c20fc806566d1e3d13dddc10b6bb7c852b91b8a2c59fb52d2945ab4e",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/vehicles-v4-nissan-micra.md"
+    },
+    {
+      "number": "CL0052",
+      "name": "特斯拉 Model 3 轿车",
+      "usage": "特斯拉 Model 3 轿车",
+      "author": "Ameer Studio",
+      "license": "CC BY 4.0",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=CL0052",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-vehicles/cfe3b857acdd8a4ee26672a85330d6c3d10107b6/assets/2cddfb83735a7d9c0bef/vehicles-v4-tesla-model3-2cddfb83735a7d9c.glb",
+      "sha256": "2cddfb83735a7d9c0beffaef84b7fad73b864b4b7bd7f24740f3f2eed3015c96",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/vehicles-v4-tesla-model3.md"
+    },
+    {
+      "number": "CL0021",
+      "name": "本田 Honda e 电动掀背车",
+      "usage": "本田 Honda e 电动掀背车",
+      "author": "Alex Murias",
+      "license": "CC BY 4.0",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=CL0021",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-vehicles/cfe3b857acdd8a4ee26672a85330d6c3d10107b6/assets/42d114ab235e5a84d66a/vehicles-hq-honda-e.glb",
+      "sha256": "42d114ab235e5a84d66a267a29b1869955220d9bfe99cf2da46edb69e678aec1",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/vehicles-hq-honda-e.md"
+    },
+    {
+      "number": "SM0006",
+      "name": "满觉陇桂花",
+      "usage": "满觉陇桂花",
+      "author": "代码生成世界 contributors；叶片影像 Juni (jam343)",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权。第三方材料沿用原许可",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=SM0006",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20SM0006&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ASM0006%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "SM0054",
+      "name": "杭州紫薇 · 秋季果序",
+      "usage": "杭州紫薇 · 秋季果序",
+      "author": "代码生成世界 contributors",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=SM0054",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20SM0054&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ASM0054%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "SM0066",
+      "name": "疏竹十竿",
+      "usage": "疏竹十竿",
+      "author": "代码生成世界 contributors",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=SM0066",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20SM0066&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ASM0066%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "SM0071",
+      "name": "红叶石楠绿篱",
+      "usage": "红叶石楠绿篱",
+      "author": "代码生成世界 contributors",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=SM0071",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20SM0071&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ASM0071%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "SM0072",
+      "name": "金叶灌木丛",
+      "usage": "金叶灌木丛",
+      "author": "代码生成世界 contributors",
+      "license": "南空原创部分保留所有权利，使用须联系作者授权",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=SM0072",
+      "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20SM0072&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ASM0072%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+    },
+    {
+      "number": "SM0075",
+      "name": "狗牙根草丛",
+      "usage": "狗牙根草丛",
+      "author": "Rico Cilliers",
+      "license": "CC0-1.0",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=SM0075",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-trees/2e16758b704794450323c0210603e772eb300fb9/assets/3b651c248d65bedddc05/residential-sm0075-3b651c248d65bedd.glb",
+      "sha256": "3b651c248d65bedddc055838434dba2381e4577e1acf6241c218a3b5a53ab77e",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/residential-sm0075.md"
+    },
+    {
+      "number": "SM0077",
+      "name": "花境勋章菊",
+      "usage": "花境勋章菊",
+      "author": "James Ray Cock、Jenelle van Heerden",
+      "license": "CC0-1.0",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=SM0077",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-trees/2e16758b704794450323c0210603e772eb300fb9/assets/356f35cea8ec83db7fe0/residential-sm0077-356f35cea8ec83db.glb",
+      "sha256": "356f35cea8ec83db7fe0d011a866c32006c635bb2eadeb576e34a1be16cbf6bf",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/residential-sm0077.md"
+    },
+    {
+      "number": "RW0035",
+      "name": "建筑工人 · 女 01",
+      "usage": "施工女工 · 交谈说明",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=RW0035",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/fe7203b507ec108bbcc4/people-rocketbox-construction-female-01.glb",
+      "sha256": "fe7203b507ec108bbcc4d217598d09a7e6c58e9f54d28fce2b1a0a3c9866e2d7",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/people-rocketbox-construction-female-01.md"
+    },
+    {
+      "number": "RW0037",
+      "name": "建筑工人 · 男 02",
+      "usage": "施工男工 · 巡查",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=RW0037",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/9f175cf3ab243e9d6626/people-rocketbox-construction-male-02.glb",
+      "sha256": "9f175cf3ab243e9d66261e75ce3a4454bb9ffa403208a20596d49556e87f9a9d",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/people-rocketbox-construction-male-02.md"
+    },
+    {
+      "number": "RW0038",
+      "name": "建筑工人 · 男 03",
+      "usage": "施工男工 · 站立等候",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=RW0038",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/135d16d47bac937f4e38/people-rocketbox-construction-male-03.glb",
+      "sha256": "135d16d47bac937f4e387e17b186b28ff1fb8070e9835d379a3fe5dc0a32938d",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/people-rocketbox-construction-male-03.md"
+    },
+    {
+      "number": "RW0025",
+      "name": "商务女士 03",
+      "usage": "商务女士 · 步行",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=RW0025",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/7262d6007b928a1b5324/people-rocketbox-business-female-03.glb",
+      "sha256": "7262d6007b928a1b53243e8a1e9d6032b68348ab33ea84be6f4ed793e3738faa",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/people-rocketbox-business-female-03.md"
+    },
+    {
+      "number": "RW0026",
+      "name": "商务女士 04",
+      "usage": "商务女士 · 引导来访",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=RW0026",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/6b904c69b61208532739/people-rocketbox-business-female-04.glb",
+      "sha256": "6b904c69b612085327392feb53249b7bccbbe26762488bdaca9e9b4370db6759",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/people-rocketbox-business-female-04.md"
+    },
+    {
+      "number": "RW0030",
+      "name": "商务男士 04",
+      "usage": "商务男士 · 前往办公楼",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "preview": "https://dashizhihuan2018-source.github.io/code-generated-world/?collection=linjian&asset=RW0030",
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-people/4b12854b8c7e65c8e7df7d3b06e51db90b291da3/assets/a645bd5a1f0cac15e78a/people-rocketbox-business-male-04.glb",
+      "sha256": "a645bd5a1f0cac15e78adb163eb05e41e4a39534f980992a4a5a5ea90f7ed6fb",
+      "credits": "https://dashizhihuan2018-source.github.io/code-generated-world/credits/people-rocketbox-business-male-04.md"
+    }
+  ],
+  "vehicleViews": [
+    {
+      "name": "比亚迪汉 DM-i",
+      "sourceId": "1155952398",
+      "url": "https://3d.znzmo.com/3dmoxing/1155952398.html"
+    },
+    {
+      "name": "坦克 400",
+      "sourceId": "1172510585",
+      "url": "https://3d.znzmo.com/3dmoxing/1172510585.html"
+    },
+    {
+      "name": "特斯拉 Model Y",
+      "sourceId": "1110128387",
+      "url": "https://3d.znzmo.com/3dmoxing/1110128387.html"
+    },
+    {
+      "name": "坦克 700",
+      "sourceId": "1207706782",
+      "url": "https://3d.znzmo.com/3dmoxing/1207706782.html"
+    }
+  ],
+  "externalDemo": {
+    "name": "小米 SU7",
+    "author": "alphardex",
+    "url": "https://su7-replica.netlify.app/"
+  }
+}

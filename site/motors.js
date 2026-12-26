@@ -48,15 +48,19 @@ view.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefaul
 dial.onpointerdown=e=>{if(e.button!==0)return;dial.setPointerCapture(e.pointerId);drag=[e.clientX,idx]};
 dial.onpointermove=e=>{if(drag&&dial.hasPointerCapture(e.pointerId))step(drag[1]+Math.round((e.clientX-drag[0])*active.frames/dial.clientWidth))};
 dial.onlostpointercapture=()=>{drag=null};
-export function renderMotors(visible,query){
+export function renderMotors(visible,query,selection=null){
  const q=query.replace(/\s+/g,'');
- const list=visible?rows.filter(g=>(g.name+' '+g.keywords+' 汽车 车辆 '+g.variants.map(v=>v.tag+' '+v.id).join(' ')).toLowerCase().replace(/\s+/g,'').includes(q)):[];
+ const source=selection?rows.flatMap(group=>{
+  const variants=group.variants.filter(v=>selection.some(item=>item.sourceId===v.id));
+  return variants.length?[{...group,variants,note:'临建设计选用车型，展示同来源车辆的站内实渲。'}]:[];
+ }):rows;
+ const list=visible?source.filter(g=>(g.name+' '+g.keywords+' 汽车 车辆 '+g.variants.map(v=>v.tag+' '+v.id).join(' ')).toLowerCase().replace(/\s+/g,'').includes(q)):[];
  shelf.hidden=!list.length;
  if(!list.length){last='';return 0}
  if(last!==q){last=q;expanded=false}
  const grid=shelf.querySelector('.grid'),more=shelf.querySelector('button#motor-more');
  const count=list.reduce((s,g)=>s+g.variants.length,0);
- shelf.querySelector('p').textContent=list.length+' 组 · '+count+' 份实渲，可旋转查看。部分车型含多种配色或场景实例。原模型请在知末核对授权。';
+ shelf.querySelector('p').textContent=selection?'拖动查看不同角度。原模型请在知末核对授权。':list.length+' 组 · '+count+' 份实渲，可旋转查看。部分车型含多种配色或场景实例。原模型请在知末核对授权。';
  function draw(){
   grid.replaceChildren();
   for(const g of list.slice(0,expanded?list.length:8)){
