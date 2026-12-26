@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "94cf452c7bba69cac9c6f0f2d7e99066008ec5ed85f7dca3d53108d3f2311a17",
+  "catalog_sha256": "8b6bcacdcaf70baf97554b9ec0ab353df270b3396c24d9cb142460c78ee68fbc",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "6898b8766d5cfc17c060dda8e660ef417e0d6c89109341f0641522d56d140618",
@@ -40562,23 +40562,23 @@
       "maxTextureEdge": 2048
     },
     "trees-proc-nanjing-london-plane": {
-      "sha256": "cbf690ac3bc2d7230ce7f91c84a58de04da89cb77c046c1da0294d9672a9f29d",
-      "bytes": 3914600,
+      "sha256": "1aa8ae2163f10654d9cb23ef912823ba1a2fd145776a562da62eed493b8886c0",
+      "bytes": 14816300,
       "format": "GLB",
-      "sceneTriangles": 9804,
+      "sceneTriangles": 64466,
       "sceneMeshInstances": 1,
-      "trianglesAllMeshes": 9804,
+      "trianglesAllMeshes": 64466,
       "meshes": 1,
-      "primitives": 3,
-      "materials": 3,
+      "primitives": 5,
+      "materials": 5,
       "animations": 0,
       "skins": 0,
       "extensions": [],
-      "embeddedImages": 3,
+      "embeddedImages": 4,
       "imageDimensions": [
         [
-          1600,
-          1240
+          2160,
+          2120
         ],
         [
           768,
@@ -40587,9 +40587,13 @@
         [
           1024,
           1024
+        ],
+        [
+          2048,
+          2048
         ]
       ],
-      "maxTextureEdge": 1600
+      "maxTextureEdge": 2160
     },
     "seu-liuchao": {
       "sha256": "b048df1f27f24375aa5f17b51ddeb3a081c60cb6fff9634e558322777c2855d9",

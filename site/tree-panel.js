@@ -1,5 +1,5 @@
 // Copyright © 2026 Nankong. 保留所有权利
-import {specimen, sections, clean} from './tree-runtime.min.js?v=1';
+import {specimen, sections, clean} from './tree-runtime.min.js?v=2';
 
 const $=id=>document.getElementById(id);
 const panel=$('tree-panel'), detail=$('detail'), stage=detail.querySelector('.stage');
@@ -78,7 +78,7 @@ export function mountTree(asset,source,{fit,stopOrbit}){
     active=true;stopOrbit();detail.classList.add('tree-open');
     panel.hidden=false;$('edit-tree').hidden=true;$('tree-controls').hidden=false;
     $('tree-title').textContent=asset.name;
-    $('tree-meta').textContent=asset.number+'  /  原高约 '+tree.H.toFixed(2)+' m';
+    $('tree-meta').textContent=asset.number+(plane?'  /  中央大道 003':'')+'  /  原高约 '+tree.H.toFixed(2)+' m';
     tabs.replaceChildren();
     sections.forEach(([name],i)=>{
       const btn=document.createElement('button');

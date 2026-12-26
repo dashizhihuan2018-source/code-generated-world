@@ -29,7 +29,8 @@ async function loadVerifiedModel(asset,loader,signal,part=false) {
   const hash=asset.streetLOD?.levels.find(level=>level.file===url)?.hash || asset.hash;
   const mirror=url.replace(/^https:\/\/raw\.githubusercontent\.com\/([^/]+\/[^/]+)\/([0-9a-f]{40})\//,'https://cdn.jsdelivr.net/gh/$1@$2/');
   const paths=[url,mirror];
-  if(campus && url===asset.file) {
+  // Only request the campus mirror for a matching revision of the tree.
+  if(campus && url===asset.file && (number!=='SM0059' || hash.startsWith('cbf690ac3bc2'))) {
     const file=number+(part?'-south':'')+'.glb';
     paths.unshift('https://dashizhihuan2018-source.github.io/seu-digital-twin/scene-kit/models/'+file+'?v='+hash.slice(0,12));
   }
@@ -522,7 +523,7 @@ async function preview(autoOrbit = false, edit = false, part = false) {
     studio ??= makeStudio($('#canvas'),{interactive:true});
     let panel;
     try{
-      [panel]=await Promise.all([editable?import('./tree-panel.js?v=1'):null,studio.environmentReady]);
+      [panel]=await Promise.all([editable?import('./tree-panel.js?v=2'):null,studio.environmentReady]);
     }catch(error){disposeObject(next);throw error}
     if(revision!==generation){disposeObject(next);return}
     cancelAnimationFrame(frame);
@@ -605,7 +606,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4068').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4068-a003').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -666,7 +667,7 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4068'),
+    readJSON('./catalog.json?v=4068-a003'),
     readJSON('./downloads/scene-collections.json?v=4068').catch(()=>({}))
   ]);
   catalog=models;

@@ -14,7 +14,7 @@
 
 [退思园 42 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=tuisi#library) · [东大数字孪生 128 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu#library)
 
-[新文科大楼 C17](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&asset=JZ0191&preview=1) 按构建 261 更新南立面和左墙。新增 [李文正图书馆 JZ0192](https://dashizhihuan2018-source.github.io/code-generated-world/?asset=JZ0192&preview=1) 整楼和南入口，四牌楼梧桐沿用 SM0059。[东大模型与配景](https://dashizhihuan2018-source.github.io/seu-digital-twin/scene-kit/) · [第二批 24 件](https://dashizhihuan2018-source.github.io/code-generated-world/?source=sketchfab-02#library) · 按编号调用清单 [东大](downloads/sketchfab-seu.json) / [住宅](downloads/sketchfab-housing.json)。
+[新文科大楼 C17](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&asset=JZ0191&preview=1) 按构建 261 更新南立面和左墙。新增 [李文正图书馆 JZ0192](https://dashizhihuan2018-source.github.io/code-generated-world/?asset=JZ0192&preview=1) 整楼和南入口，四牌楼梧桐沿用 SM0059，初次打开和「恢复原貌」均采用中央大道 003 号树的夏季形态。[东大模型与配景](https://dashizhihuan2018-source.github.io/seu-digital-twin/scene-kit/) · [第二批 24 件](https://dashizhihuan2018-source.github.io/code-generated-world/?source=sketchfab-02#library) · 按编号调用清单 [东大](downloads/sketchfab-seu.json) / [住宅](downloads/sketchfab-housing.json)。
 
 [东大可编辑代码树](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&category=trees#library) · [直接编辑法国梧桐](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&category=trees&asset=SM0059&preview=edit#library)
 
