@@ -4,15 +4,15 @@
 
 [杭州场景模型选用索引](guide/hangzhou.md) · [打开图文素材库](https://dashizhihuan2018-source.github.io/code-generated-world/) · [生成街角](https://dashizhihuan2018-source.github.io/code-generated-world/examples/street.html) · [下载 Python 调用工具](https://dashizhihuan2018-source.github.io/code-generated-world/world.py)
 
-总库按固定编号收录 **1205 件三维素材**，包括 433 件原创程序模型、465 件作者原作、307 件数据重建或授权改编模型。首页可按类别浏览全部模型，可按编号查看模型和授权说明。
+总库按固定编号收录 **1206 件三维素材**，包括 434 件原创程序模型、465 件作者原作、307 件数据重建或授权改编模型。首页可按类别浏览全部模型，可按编号查看模型和授权说明。
 
 [场景库](downloads/scene-collections.json) 按编号引用总库。同一件模型可以用于多个场景，统计时只计一次。新增场景从总库选取编号，新增模型通过 `tools/assign_asset_numbers.py` 登记。SQLite 可用 `SELECT a.number,a.name FROM model_scene m JOIN asset a USING(number) WHERE m.scene='housing' ORDER BY m.position` 读取住宅场景。
 
 [原拆原建住宅 · 294 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=housing#library) 涵盖九类模型。原创住宅模型和生成器须联系南空授权。其他模型逐件查看署名与许可。知末选材链接、材质和场景合成单独列出。
 
-[退思园 42 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=tuisi#library) · [东大数字孪生 127 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu#library)
+[退思园 42 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=tuisi#library) · [东大数字孪生 128 件](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu#library)
 
-[新文科大楼 C17](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&asset=JZ0191&preview=1) 同步构建 256 的外观模型。[东大模型与配景](https://dashizhihuan2018-source.github.io/seu-digital-twin/scene-kit/) · [第二批 24 件](https://dashizhihuan2018-source.github.io/code-generated-world/?source=sketchfab-02#library) · 按编号调用清单 [东大](downloads/sketchfab-seu.json) / [住宅](downloads/sketchfab-housing.json)。
+[新文科大楼 C17](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&asset=JZ0191&preview=1) 按构建 261 更新南立面和左墙。新增 [李文正图书馆 JZ0192](https://dashizhihuan2018-source.github.io/code-generated-world/?asset=JZ0192&preview=1) 整楼和南入口，四牌楼梧桐沿用 SM0059。[东大模型与配景](https://dashizhihuan2018-source.github.io/seu-digital-twin/scene-kit/) · [第二批 24 件](https://dashizhihuan2018-source.github.io/code-generated-world/?source=sketchfab-02#library) · 按编号调用清单 [东大](downloads/sketchfab-seu.json) / [住宅](downloads/sketchfab-housing.json)。
 
 [东大可编辑代码树](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&category=trees#library) · [直接编辑法国梧桐](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=seu&category=trees&asset=SM0059&preview=edit#library)
 
@@ -37,7 +37,7 @@
 | 天气 | 79 | 66 | 66 | 52 | 46 | 41 |
 | 水体 | 103 | 90 | 87 | 83 | 75 | 72 |
 | 动物 | 113 | 97 | 97 | 41 | 91 | 26 |
-| 建筑 | 191 | 84 | 84 | 66 | 32 | 32 |
+| 建筑 | 192 | 84 | 84 | 66 | 32 | 32 |
 | 道路与地形 | 149 | 128 | 128 | 129 | 103 | 103 |
 
 [浏览杭州可重建近景](https://dashizhihuan2018-source.github.io/code-generated-world/?collection=hangzhou-rebuildable#library)可按类型和地点选择独立结构。下载 SQLite 后，可用 `SELECT number, name, scene FROM hangzhou_rebuildable ORDER BY number;` 读取同一批素材。

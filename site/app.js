@@ -423,7 +423,7 @@ function setOrbit(active) {
 }
 $('#orbit-motion').onclick = () => setOrbit(!orbit);
 $('#edit-tree').onclick=()=>{if(treeEditor)treeEditor.open();else preview(false,true)};
-async function preview(autoOrbit = false, edit = false) {
+async function preview(autoOrbit = false, edit = false, part = false) {
   treeRequest?.abort();
   treeRequest=codeTree(selected)?new AbortController():null;
   const request=treeRequest;
@@ -436,7 +436,7 @@ async function preview(autoOrbit = false, edit = false) {
     const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
     const model = request ? await loadTree(asset,loader,request.signal) : asset.volume
       ? {scene:await (await import('./volume.js')).loadVolume(asset.volume)}
-      : await loader.loadAsync($('#tree-lod')?.value || asset.file);
+      : await loader.loadAsync(part ? asset.partView.file : ($('#tree-lod')?.value || asset.file));
     const next = model.scene;
     let mixer;
     const walk = model.animations?.find(clip=>clip.name==='Walk');
@@ -505,7 +505,13 @@ async function preview(autoOrbit = false, edit = false) {
     const focusButton=$('#focus3d');
     focusButton.dataset.label=componentView ? '查看'+componentView.label : '查看三维局部';
     focusButton.textContent=focusButton.dataset.label;
-    focusButton.hidden=!studio.hasDetail;
+    focusButton.hidden=!studio.hasDetail && !asset.partView;
+    if(asset.partView){
+      focusButton.dataset.part=part?'1':'0';
+      $('#name').textContent=part?asset.name+' · '+asset.partView.label:asset.name;
+      $('#desc').textContent=part?'南入口 R2a 局部 · 3.3 MiB。下方参数为整楼数据。':asset.description;
+      focusButton.textContent=part?'返回整楼':'查看'+asset.partView.label;
+    }
     $('#status').textContent=treeEditor?'拖动旋转，双指缩放。右键也可编辑植被。':'拖动旋转，滚轮或双指缩放。';
     if(edit)treeEditor?.open();
     
@@ -543,6 +549,7 @@ $('#detail').addEventListener('close',async () => {
 $('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close();});
 $('#detailpic').onclick=()=>{const zoom=$('#detailpic').textContent==='查看局部';$('#poster').src=zoom?selected.detail:selected.preview;$('#detailpic').textContent=zoom?'查看全貌':'查看局部';};
 $('#focus3d').onclick=()=>{
+  if(selected.partView)return preview(false,false,$('#focus3d').dataset.part!=='1');
   setOrbit(false);
   $('#focus3d').textContent=studio.toggleDetail()?'返回原视角':$('#focus3d').dataset.label;
 };
@@ -562,7 +569,7 @@ $('#copy').onclick=()=>{
 };
 async function showModelProfile(asset) {
   try {
-    modelProfiles ||= fetch('./downloads/model-facts.json?v=4066').then(response => {
+    modelProfiles ||= fetch('./downloads/model-facts.json?v=4067').then(response => {
       if (!response.ok) throw Error(response.status);
       return response.json();
     });
@@ -623,8 +630,8 @@ async function readJSON(path) {
 }
 try {
   const [models,scenes]=await Promise.all([
-    readJSON('./catalog.json?v=4066'),
-    readJSON('./downloads/scene-collections.json?v=4066').catch(()=>({}))
+    readJSON('./catalog.json?v=4067'),
+    readJSON('./downloads/scene-collections.json?v=4067').catch(()=>({}))
   ]);
   catalog=models;
   buildCollections(scenes);

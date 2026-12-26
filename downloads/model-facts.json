@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "29f88e0ea8b29d112c7c5f88558eb86d69a6b849f2f6f9f83805b7f1e9a8ae09",
+  "catalog_sha256": "a0f10815b7046795f96979e9fd1fd677eebe98cb56026a864758be9ba2ebb616",
   "profiles": {
     "trees-proc-hz-tallow": {
       "sha256": "6898b8766d5cfc17c060dda8e660ef417e0d6c89109341f0641522d56d140618",
@@ -40562,30 +40562,34 @@
       "maxTextureEdge": 2048
     },
     "trees-proc-nanjing-london-plane": {
-      "sha256": "2394ac481eff569165f23db06c496b44b6db3c052fffff82243e3f54655a18ca",
-      "bytes": 249868,
+      "sha256": "cbf690ac3bc2d7230ce7f91c84a58de04da89cb77c046c1da0294d9672a9f29d",
+      "bytes": 3914600,
       "format": "GLB",
-      "sceneTriangles": 2836,
+      "sceneTriangles": 9804,
       "sceneMeshInstances": 1,
-      "trianglesAllMeshes": 2836,
+      "trianglesAllMeshes": 9804,
       "meshes": 1,
-      "primitives": 2,
-      "materials": 2,
+      "primitives": 3,
+      "materials": 3,
       "animations": 0,
       "skins": 0,
       "extensions": [],
-      "embeddedImages": 2,
+      "embeddedImages": 3,
       "imageDimensions": [
         [
-          576,
-          576
+          1600,
+          1240
         ],
         [
           768,
           768
+        ],
+        [
+          1024,
+          1024
         ]
       ],
-      "maxTextureEdge": 768
+      "maxTextureEdge": 1600
     },
     "seu-liuchao": {
       "sha256": "b048df1f27f24375aa5f17b51ddeb3a081c60cb6fff9634e558322777c2855d9",
@@ -50947,12 +50951,12 @@
       ]
     },
     "seu-c17-exterior": {
-      "sha256": "f1906abc8fb1b15d5ecaad2a62b6221c8d4feca07724880354fd4eea82771176",
-      "bytes": 61685244,
+      "sha256": "77195abf977faf16fcb2faeff9138d099e942f2f75d5d6afd6649d7d8fbb03de",
+      "bytes": 61141712,
       "format": "GLB",
-      "sceneTriangles": 684838,
+      "sceneTriangles": 679774,
       "sceneMeshInstances": 166,
-      "trianglesAllMeshes": 684838,
+      "trianglesAllMeshes": 679774,
       "meshes": 166,
       "primitives": 166,
       "materials": 41,
@@ -50961,6 +50965,80 @@
       "extensions": [],
       "embeddedImages": 0,
       "imageDimensions": []
+    },
+    "seu-li-wenzheng-library": {
+      "sha256": "cb7856ffc2a1283b4e89da8762a7b77893b4ffac69b22dcbce6fcb42a0b6ae25",
+      "bytes": 6895560,
+      "format": "GLB",
+      "sceneTriangles": 601142,
+      "sceneMeshInstances": 119,
+      "trianglesAllMeshes": 601142,
+      "meshes": 119,
+      "primitives": 215,
+      "materials": 65,
+      "animations": 0,
+      "skins": 0,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_materials_emissive_strength",
+        "KHR_mesh_quantization"
+      ],
+      "embeddedImages": 13,
+      "imageDimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          200,
+          110
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "maxTextureEdge": 512
     }
   }
 }

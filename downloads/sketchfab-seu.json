@@ -1,5 +1,135 @@
 [
   {
+    "id": "seu-c17-exterior",
+    "category": "buildings",
+    "name": "新文科大楼 · C17",
+    "description": "九龙湖校区新文科大楼，构建 261 更新南立面及左墙。保留东北角窗框和横梁的对齐修订。",
+    "scene": "九龙湖校区",
+    "city": "南京",
+    "project": "seu",
+    "projectCode": "C17",
+    "author": "Nankong",
+    "origin": "generated",
+    "license": "南空原创部分保留所有权利，使用须联系作者授权",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/MODEL-LICENSE.md",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/seu-c17-exterior.md",
+    "hash": "77195abf977faf16fcb2faeff9138d099e942f2f75d5d6afd6649d7d8fbb03de",
+    "format": "GLB",
+    "bytes": 61141712,
+    "triangles": 679774,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-buildings/8dcc6a958875a7dbc34f9c049e057dda5d1bff0d/assets/seu-c17/exterior-77195abf.glb",
+    "preview": "media/seu-c17-exterior-77195abf977f.webp",
+    "direction": [
+      1.25,
+      0.87,
+      2
+    ],
+    "structure": "外观包围盒约 181.72 × 88.51 × 79.78 米（X × Y × Z）。",
+    "review": "选型参考",
+    "use": "校园外景与立面对照",
+    "viewNote": "按项目资料估绘。保留原模型坐标，仅含外观，不含室内、场地或设备数据。",
+    "extensions": [],
+    "imageCount": 0,
+    "number": "JZ0191",
+    "detail": "media/seu-c17-south-77195abf977f.webp",
+    "detailNote": "南立面与左侧墙体近景。",
+    "componentView": {
+      "target": [
+        0,
+        32,
+        28
+      ],
+      "extent": 66,
+      "direction": [
+        -0.49,
+        0.04,
+        1
+      ],
+      "modelSHA256": "77195abf977faf16fcb2faeff9138d099e942f2f75d5d6afd6649d7d8fbb03de",
+      "label": "南立面近景"
+    },
+    "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0191&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0191%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
+  },
+  {
+    "id": "seu-li-wenzheng-library",
+    "category": "buildings",
+    "origin": "generated",
+    "format": "GLB",
+    "scene": "九龙湖校区",
+    "city": "南京",
+    "project": "seu",
+    "review": "选型参考",
+    "use": "校园外景与入口对照",
+    "viewNote": "公开预览仅含建筑外观，南入口为独立局部。",
+    "name": "李文正图书馆",
+    "author": "Nankong",
+    "license": "南空原创部分保留所有权利，使用须联系作者授权",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/MODEL-LICENSE.md",
+    "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0192&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0192%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/seu-li-wenzheng-library.md",
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-buildings/8dcc6a958875a7dbc34f9c049e057dda5d1bff0d/assets/seu-library/exterior-cb7856ff.glb",
+    "hash": "cb7856ffc2a1283b4e89da8762a7b77893b4ffac69b22dcbce6fcb42a0b6ae25",
+    "description": "九龙湖校区李文正图书馆。整楼展示双庭院、屋顶与南广场台阶，可切换至南入口 R2a 查看门廊。",
+    "bytes": 6895560,
+    "triangles": 601142,
+    "preview": "media/seu-li-wenzheng-library-cb7856ffc2a1.webp",
+    "direction": [
+      1.25,
+      0.87,
+      2
+    ],
+    "extensions": [
+      "EXT_meshopt_compression",
+      "KHR_materials_emissive_strength",
+      "KHR_mesh_quantization"
+    ],
+    "imageCount": 13,
+    "structure": "外观包围盒约 208.22 × 34.64 × 148.29 米（X × Y × Z）。",
+    "detail": "media/seu-library-south-24b7ef93d9f9.webp",
+    "detailNote": "南入口 R2a 台阶、花池及门廊。",
+    "partView": {
+      "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-buildings/8dcc6a958875a7dbc34f9c049e057dda5d1bff0d/assets/seu-library/south-r2a-24b7ef93.glb",
+      "hash": "24b7ef93d9f9279363ab32447b237afdffc7afe3f37968700119757769bed2bd",
+      "bytes": 3460656,
+      "label": "南入口",
+      "triangles": 52744
+    },
+    "number": "JZ0192"
+  },
+  {
+    "id": "trees-proc-nanjing-london-plane",
+    "name": "法国梧桐",
+    "category": "trees",
+    "description": "四牌楼校区巡检 003 号梧桐，树高约 27.7 米。保留枝杈、根颈涂白与夏叶，R5 树皮烘焙为静态材质。",
+    "origin": "generated",
+    "author": "Nankong",
+    "license": "南空原创部分保留所有权利，使用须联系作者授权",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/MODEL-LICENSE.md",
+    "city": "南京",
+    "scene": "东南大学 · 四牌楼",
+    "project": "seu",
+    "localNote": "东大数字孪生 · 巡检 003 单株静态参考，尺寸依据模型。",
+    "use": "选材与场景试配",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/trees-proc-nanjing-london-plane.md",
+    "hash": "cbf690ac3bc2d7230ce7f91c84a58de04da89cb77c046c1da0294d9672a9f29d",
+    "format": "GLB",
+    "bytes": 3914600,
+    "review": "选型参考",
+    "preview": "media/trees-proc-nanjing-london-plane-cbf690ac3bc2.webp",
+    "triangles": 9804,
+    "extensions": [],
+    "imageCount": 3,
+    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-trees/a7b5d5b3c9eddb7eeecc33e3054f7d54ea5bede9/assets/seu-plane/plane-r5-cbf690ac.glb",
+    "direction": [
+      1.25,
+      0.87,
+      2
+    ],
+    "number": "SM0059",
+    "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20SM0059&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9ASM0059%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82",
+    "structure": "外观包围盒约 23.43 × 27.69 × 22.99 米（X × Y × Z）。"
+  },
+  {
     "id": "sketchfab-828d0a491d09460db168365006894647",
     "category": "props",
     "name": "石雕龙首",
@@ -644,56 +774,5 @@
     "sourcePlatform": "Sketchfab",
     "selection": "seu-housing-02",
     "number": "PJ0242"
-  },
-  {
-    "id": "seu-c17-exterior",
-    "category": "buildings",
-    "name": "新文科大楼 · C17",
-    "description": "东南大学九龙湖校区，构建 256。主楼东北角的横梁、窗台与竖框已对齐，保留裙房和其他立面。",
-    "scene": "九龙湖校区",
-    "city": "南京",
-    "project": "seu",
-    "projectCode": "C17",
-    "author": "Nankong",
-    "origin": "generated",
-    "license": "南空原创部分保留所有权利，使用须联系作者授权",
-    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/MODEL-LICENSE.md",
-    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/credits/seu-c17-exterior.md",
-    "hash": "f1906abc8fb1b15d5ecaad2a62b6221c8d4feca07724880354fd4eea82771176",
-    "format": "GLB",
-    "bytes": 61685244,
-    "triangles": 684838,
-    "file": "https://raw.githubusercontent.com/dashizhihuan2018-source/code-generated-world-buildings/c8c24b1b7626b066fe23a963d8b8c5fd2765e79f/assets/seu-c17/exterior-f1906abc.glb",
-    "preview": "media/seu-c17-exterior-f1906abc8fb1.webp",
-    "direction": [
-      1.25,
-      0.87,
-      2
-    ],
-    "structure": "外观包围盒约 181.72 × 88.51 × 79.78 米（X × Y × Z）。",
-    "review": "选型参考",
-    "use": "校园外景与立面对照",
-    "viewNote": "按项目资料估绘。保留原模型坐标，仅含外观，不含室内、场地或设备数据。",
-    "extensions": [],
-    "imageCount": 0,
-    "number": "JZ0191",
-    "detail": "media/seu-c17-corner-f1906abc8fb1.webp",
-    "detailNote": "主楼东北角横梁、竖框和窗台对齐。",
-    "componentView": {
-      "target": [
-        51.87,
-        31.26,
-        -43.25
-      ],
-      "extent": 21,
-      "direction": [
-        0.656,
-        0.048,
-        -0.754
-      ],
-      "modelSHA256": "f1906abc8fb1b15d5ecaad2a62b6221c8d4feca07724880354fd4eea82771176",
-      "label": "东北角近景"
-    },
-    "authorization": "https://github.com/dashizhihuan2018-source/code-generated-world/issues/new?title=%E6%A8%A1%E5%9E%8B%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7%20%C2%B7%20JZ0191&body=%E6%A8%A1%E5%9E%8B%E7%BC%96%E5%8F%B7%EF%BC%9AJZ0191%0A%E7%94%A8%E9%80%94%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E6%9C%9F%E9%99%90%EF%BC%9A%0A%0A%E8%AF%B7%E5%8B%BF%E5%9C%A8%E5%85%AC%E5%BC%80%E8%AE%AE%E9%A2%98%E5%A1%AB%E5%86%99%E9%9A%90%E7%A7%81%E4%BF%A1%E6%81%AF%E6%88%96%E4%B8%8A%E4%BC%A0%E4%BF%9D%E5%AF%86%E6%96%87%E4%BB%B6%E3%80%82"
   }
 ]
